@@ -1,0 +1,123 @@
+{
+  "target_problem": {
+    "title": "Conjecture 1 of Rotaru, Glineur, and Patrinos (Mathematical Programming, 2026; arXiv:2406.17506v2): Two-Dimensional Tightness of Variable-Stepsize Gradient Descent on Smooth Weakly Convex Functions",
+    "primary_source": {
+      "authors": ["Teodor Rotaru", "François Glineur", "Panagiotis Patrinos"],
+      "title": "Exact worst-case convergence rates of gradient descent: a complete analysis for all constant stepsizes over nonconvex and convex functions",
+      "venue": "Mathematical Programming (2026)",
+      "arxiv_id": "arXiv:2406.17506v2",
+      "date": "2026-01",
+      "section_and_label": "Section 5.3, Conjecture 1 (and Proposition 5.9, Theorem 2.5)",
+      "verbatim_statement": "Conjecture 1 (Lower bound for gamma_i L in (1, gamma_bar_L_1]): There exists a two-dimensional function f in F_{mu, L} interpolating the triplets defined in Proposition 5.9, satisfying (1/(2L)) min_{0<=i<=N} ||nabla f(x_i)||^2 = (f(x_0) - f(x_N)) / sum_{i=0}^{N-1} [gamma_i L (2 - gamma_i L)(2 - gamma_i mu) / (2 - gamma_i L - gamma_i mu)]."
+    },
+    "resolution_summary": "Disproved in full generality for every curvature ratio kappa = mu/L < 0 and every horizon N >= 5 (and already every N >= 3 for kappa > kappa_3 ~ -2.052472835, including standard L-smooth nonconvex optimization kappa = -1): not only does Proposition 5.9's alternating-sign 2D construction fail, NO two-dimensional function f in F_{mu, L} with positive objective gap (under any of the 2^{N-1} rotation sign sequences) can attain Theorem 2.5 at equality on strictly interior alternating schedules. On the boundary alternating family, Theorem 2.5 is proved to remain exactly tight for ALL N >= 1 and ALL kappa < 0 in higher dimension d = floor(N/2) + 2 (exact d = 3 for N = 3) via an explicit closed-form rational rank-(m+1) Block-Markov Gram matrix with exact block-LDL^T factorization, all-positive-monomial interpolation certificates, and augmented minimizer (x_N - g_N, 0, 0) via Lemma 5.5, while a strictly interior rank-3 rational witness establishes a strict d = 2 vs. d = 3 separation at kappa = -1, N = 3.",
+    "no_exact_duplicate_found_in_searched_sources": true
+  },
+  "searched_sources": [
+    {
+      "authors": ["Teodor Rotaru", "François Glineur", "Panagiotis Patrinos"],
+      "title": "Exact worst-case convergence rates of gradient descent: a complete analysis for all constant stepsizes over nonconvex and convex functions",
+      "venue": "Mathematical Programming (2026) / arXiv:2406.17506v2",
+      "year": 2026,
+      "relevance": "Primary source. Proves Theorem 2.5 (upper bound for variable stepsizes in (0, gamma_bar_L_1(kappa)]), proves 2D tightness for constant stepsizes (Proposition 5.10), and explicitly leaves variable-stepsize 2D tightness for gamma_i L in (1, gamma_bar_L_1(kappa)] as open Conjecture 1."
+    },
+    {
+      "authors": ["Teodor Rotaru", "Panagiotis Patrinos", "François Glineur"],
+      "title": "Tight Convergence Rates in Gradient Mapping for the Difference-of-Convex Algorithm",
+      "venue": "arXiv:2506.01791v2",
+      "year": 2025,
+      "relevance": "Studies DCA / Proximal Gradient Descent under constant stepsizes and states a distinct DCA Conjecture 1 (partially addressed separately in this repository); does not resolve arXiv:2406.17506v2 Conjecture 1 on variable-stepsize nonconvex GD."
+    },
+    {
+      "authors": ["Hadi Abbaszadehpeivasti", "Etienne de Klerk", "Moslem Zamani"],
+      "title": "The exact worst-case convergence rate of the gradient method with fixed step lengths for L-smooth functions",
+      "venue": "Optimization Letters 16 (2022) / arXiv:2104.05468",
+      "year": 2022,
+      "relevance": "Establishes tight worst-case gradient-norm bounds for smooth nonconvex GD (including variable stepsizes in Theorem 2 of arXiv:2104.05468); does not treat weakly convex mu < 0 or refute 2D vs higher-dimensional variable-stepsize tightness of Rotaru-Glineur-Patrinos Conjecture 1."
+    },
+    {
+      "authors": ["Adrien B. Taylor", "Julien M. Hendrickx", "François Glineur"],
+      "title": "Smooth strongly convex interpolation and exact worst-case performance of first-order methods",
+      "venue": "Mathematical Programming 161 (2017)",
+      "year": 2017,
+      "relevance": "Establishes necessary and sufficient interpolation conditions for F_{mu, L} (and Remark 3.13 / Theorem 3.14 extension to weakly convex mu < 0) used in our exact PEP dual and primal Gram-matrix certificates."
+    },
+    {
+      "authors": ["Jason M. Altschuler", "Pablo A. Parrilo"],
+      "title": "Acceleration by Stepsize Hedging I: Multi-Step Descent and the Silver Stepsize Schedule",
+      "venue": "arXiv:2309.07879 / Mathematical Programming",
+      "year": 2023,
+      "relevance": "Introduces the Silver Stepsize Schedule for strongly convex and convex smooth optimization via recursive gluing; does not treat weakly convex variable-stepsize 2D tightness."
+    },
+    {
+      "authors": ["Jinho Bok", "Jason M. Altschuler"],
+      "title": "Accelerating Proximal Gradient Descent via Silver Stepsizes",
+      "venue": "COLT 2025 / arXiv:2412.05497",
+      "year": 2025,
+      "relevance": "Extends silver stepsize acceleration to composite convex / strongly convex proximal GD via Laplacian SOS certificates; distinct convex setting."
+    },
+    {
+      "authors": ["Benjamin Grimmer", "Kevin Shu", "Alex L. Wang"],
+      "title": "Composing Optimized Stepsize Schedules for Gradient Descent",
+      "venue": "Mathematics of Operations Research (2025) / arXiv:2410.16249",
+      "year": 2025,
+      "relevance": "Develops f-, g-, and s-composable stepsize schedules for smooth convex optimization. Its open question on s-composability of balanced constant stepsizes was recently resolved in 2026 preprints; distinct from nonconvex variable-stepsize tightness."
+    },
+    {
+      "authors": ["Benjamin Grimmer", "Kevin Shu", "Alex L. Wang"],
+      "title": "A Strengthened Conjecture on the Minimax Optimal Constant Stepsize for Gradient Descent",
+      "venue": "arXiv:2407.11739",
+      "year": 2024,
+      "relevance": "Proposes low-rank PEP certificate equations for Drori-Teboulle constant stepsize conjecture in smooth convex GD (resolved in 2026 via arXiv:2605.11421); distinct convex constant-stepsize problem."
+    },
+    {
+      "authors": ["Guy Kornowski", "Ohad Shamir"],
+      "title": "Open Problem: Anytime Convergence Rate of Gradient Descent",
+      "venue": "COLT 2024 (PMLR 247) / arXiv:2406.13888",
+      "year": 2024,
+      "relevance": "Poses anytime acceleration of smooth convex GD, subsequently resolved affirmatively by Zhang, Lee, Du, and Chen (COLT 2025); distinct from nonconvex GD."
+    },
+    {
+      "authors": ["Baptiste Goujaud", "Adrien Taylor", "Aymeric Dieuleveut"],
+      "title": "Provable non-accelerations of the heavy-ball method",
+      "venue": "arXiv:2307.11291",
+      "year": 2023,
+      "relevance": "Proves non-acceleration of Polyak heavy-ball on F_{mu, L} (mu > 0). Follow-up COLT 2025 open problem arXiv:2502.19916 was largely addressed in arXiv:2610.09912."
+    },
+    {
+      "authors": ["Marc Teboulle", "Yakov Vaisbourd"],
+      "title": "An elementary approach to tight worst case complexity analysis of gradient based methods",
+      "venue": "Mathematical Programming 201 (2023)",
+      "year": 2023,
+      "relevance": "Elementary tight analysis of smooth convex GD with dynamic stepsizes; distinct convex setting."
+    },
+    {
+      "authors": ["Zehao Zhang", "Rujun Jiang"],
+      "title": "Accelerated Gradient Descent by Concatenation of Stepsize Schedules",
+      "venue": "SIAM Journal on Optimization (2025/2026)",
+      "year": 2025,
+      "relevance": "Concatenation framework for smooth convex and strongly convex stepsize schedules; distinct from weakly convex nonconvex GD."
+    },
+    {
+      "authors": ["Shuvomoy Das Gupta", "Bart P. G. Van Parys", "Ernest K. Ryu"],
+      "title": "Branch-and-bound performance estimation programming: a unified methodology for constructing optimal optimization methods",
+      "venue": "Mathematical Programming 204 (2024)",
+      "year": 2024,
+      "relevance": "BnB-PEP numerical methodology for designing optimal first-order methods; does not address arXiv:2406.17506v2 Conjecture 1."
+    },
+    {
+      "authors": ["Anne Rubbens", "Julien M. Hendrickx", "Adrien Taylor"],
+      "title": "A constructive approach to strengthen algebraic descriptions of function and operator classes",
+      "venue": "arXiv (2025)",
+      "year": 2025,
+      "relevance": "Strengthens algebraic descriptions of non-interpolable function classes via SDP relaxations; F_{mu, L} interpolation is already exact."
+    },
+    {
+      "authors": ["Kaizhao Liu", "Yuhan Ye"],
+      "title": "Silver Rate Is (Almost) Optimal for Gradient Descent: The Strongly Convex Case",
+      "venue": "arXiv:2609.26873",
+      "year": 2026,
+      "relevance": "Asymptotic lower bound for strongly convex predetermined stepsize schedules; distinct from nonconvex variable-stepsize tightness."
+    }
+  ]
+}
