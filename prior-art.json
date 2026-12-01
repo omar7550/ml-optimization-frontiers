@@ -46,6 +46,17 @@
     },
     {
       "authors": [
+        "Jinze Zhao"
+      ],
+      "title": "Constant Steps Are s-Composable: An Exact Interpolation Certificate for Gradient Descent",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "date": "2026-09-10",
+      "arxiv_id": "2609.11784v1",
+      "relationship": "Independently proves s-composability for all N >= 1 at the single balanced crossing stepsize h_N solving (1 + N h_N)(h_N - 1)^N = 1 via an explicit smooth-convex interpolation certificate. Does not address the constant-step curve away from h_N."
+    },
+    {
+      "authors": [
         "Salah R. Chikhi"
       ],
       "title": "Last-Iterate Performance of Gradient Descent and Relaxed Proximal Point via s-Composability",
