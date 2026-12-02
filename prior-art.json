@@ -1,0 +1,118 @@
+{
+  "problem_id": "Exact all-n squared-distance rates, intermediate-iterate objective-gap constants, sharp all-horizon envelope, and spike phase transition for the strongly convex Altschuler-Parrilo silver stepsize schedule",
+  "checked_on": "2026-12-01",
+  "verdict": "NOT_FOUND",
+  "no_exact_duplicate_found_in_searched_sources": true,
+  "target_verdicts": {
+    "theorem_1_all_n_distance": "NOT_FOUND. Altschuler-Parrilo Part I (arXiv:2309.07879, 2023/2025) proves the sharp distance rate tau_{2^k} = ((1-z_{2^k})/(1+z_{2^k}))^2 at completed power-of-two horizons of the finite-horizon schedule h^{(2^k)} = [tilde{h}^{(2^k-1)}, b_{2^k}] (ending with b_{2^k}), and Part II Remark 2.2 (arXiv:2309.16530) establishes the smooth-convex schedule limit as q -> 0+. Zhang-Jiang (arXiv:2611.05242v1, Nov 2026, Proposition 5.1(i) & Theorem 5.2) recovers h^{(2^k)} via appending the boundary terminal step beta(s_{2^k-1}) = b_{2^k} to the primitive schedule h_circ^{(2^k-1)} (which Lemma 3 extends to the full interval alpha in (0, beta(s)]). Zhang-Lee-Du-Chen (arXiv:2411.17668) achieve anytime acceleration via a different, specially constructed schedule. No prior proof was found of the exact all-n squared-distance rate delta(n; q) = prod_{i=1}^n (1 - q h_i)^2 for every integer n >= 1 of the unmodified infinite strongly convex silver schedule h^{(infty)} (and consequently every intermediate iterate 1 <= n <= 2^k - 1 of h^{(2^k)}), nor of its strict anytime monotonicity and universal < 4*tau_{2^k} distance guarantee.",
+    "theorem_2_fq1_transfer": "NOT_FOUND. Grimmer-Shu-Wang (arXiv:2410.16249v2) and Zhang-Jiang (arXiv:2611.05242v1) study primitive/f-dominant/g-bounded concatenation to synthesize optimized stepsizes; no prior proof was found of the F_{q,1} comparison-point suffix-transfer identity for unmodified prefixes of the infinite strongly convex silver schedule (including its closed-form discriminant and Schur-complement M > 0 extension).",
+    "theorem_3_intermediate_function_gap": "NOT_FOUND for n = 2^k (k >= 1), n = 2^k + 2^j - 1 (j >= 1, k >= j + 2), and n = 2^k + 2^j (j >= 1, k >= j + 2) for all q = mu/L in (0, 1). Prior work (Zhang-Jiang arXiv:2611.05242v1 Theorem 3.2 + Prop 3.4 + Theorem 5.2) covers the primitive dyadic-minus-one horizons n = 2^k - 1 with exact rate 1/(2(1 + 2 s_k + q s_k^2)).",
+    "theorem_4_envelope_and_spike_transition": "NOT_FOUND. No prior proof was found of the sharp all-horizon objective-gap envelope sup_{n>=2} tau(n; q) = tau(2; q) = (1/2)*((w_1-1)/(w_1+1))^2 or of the exact power-of-two spike ratio lim_{k->infty} tau(2^k; q)/tau(2^k-1; q) = (1-q)^2/(4q) = (kappa-1)^2/(4*kappa) with sharp phase transition at kappa_* = rho^2 = 3 + 2*sqrt(2)."
+  },
+  "venues_searched": [
+    "arXiv (math.OC) through 2026-12-01",
+    "OpenAlex forward citations of Altschuler-Parrilo Part I (W4405375809) and Part II (W4404668568)",
+    "evidencepress.org/sitemap.xml (10,877 URLs screened)",
+    "PEPit documentation and reference examples",
+    "COLT 2024 / COLT 2025 / Mathematical Programming / JACM primary sources"
+  ],
+  "evidence": [
+    {
+      "id": "arXiv:2309.07879",
+      "authors": "Jason M. Altschuler and Pablo A. Parrilo",
+      "title": "Acceleration by Stepsize Hedging I: Multi-Step Descent and the Silver Stepsize Schedule",
+      "url": "https://arxiv.org/abs/2309.07879",
+      "year": "2023/2025",
+      "relevance": "Primary source defining y_{2^k}, z_{2^k}, a_{2^k} = psi(y_{2^k}), b_{2^k} = psi(z_{2^k}), the finite-horizon schedule h^{(2^k)} = [tilde{h}^{(2^k-1)}, b_{2^k}], the infinite limit h^{(infty)} (Sec. 1.1.3 & Remark 3.3), and Theorem 1.1 proving ||x_{2^k} - x_*||^2 <= tau_{2^k} ||x_0 - x_*||^2 only at completed power-of-two horizons of h^{(2^k)}."
+    },
+    {
+      "id": "arXiv:2309.16530",
+      "authors": "Jason M. Altschuler and Pablo A. Parrilo",
+      "title": "Acceleration by Stepsize Hedging II: Silver Stepsize Schedule for Smooth Convex Optimization",
+      "url": "https://arxiv.org/abs/2309.16530",
+      "year": "2023/2025",
+      "relevance": "Smooth convex counterpart of Part I; Remark 2.2 establishes the smooth-convex schedule limit as q -> 0+."
+    },
+    {
+      "id": "arXiv:2411.17668",
+      "authors": "Zihan Zhang, Jason D. Lee, Simon S. Du, and Yuxin Chen",
+      "title": "Anytime Acceleration of Gradient Descent",
+      "url": "https://arxiv.org/abs/2411.17668",
+      "year": "2024",
+      "relevance": "Achieves anytime accelerated gradient descent via a different specially designed stepsize schedule; does not analyze unmodified prefixes of the Altschuler-Parrilo strongly convex silver schedule."
+    },
+    {
+      "id": "arXiv:2611.05242v1",
+      "authors": "Zehao Zhang and Rujun Jiang",
+      "title": "Accelerated Concatenation of Stepsize Schedules for Smooth Strongly Convex Gradient Descent",
+      "url": "https://arxiv.org/abs/2611.05242v1",
+      "year": "2026",
+      "relevance": "Defines curvature-dependent primitive, f-dominant, and g-bounded schedules via sigma_q(h), proves exact function-value rate 1/(2(1+2s+qs^2)) for primitive schedules (Theorem 3.2 & Prop. 3.4), proves Proposition 5.1 appending beta(s) = (qs+s+2)/(2qs+q+1) to a primitive schedule for exact distance contraction ((1-q)/(2qs+q+1))^2, and proves Theorem 5.2 identifying tilde{h}_sil^{(2^k-1)} with O-ConPP and h_sil^{(2^k)} with O-ConPPr. Does not analyze intermediate iterates of h^{(infty)} (using a_{2^{k+1}} < b_{2^k}), non-dyadic prefixes of h^{(infty)}, intermediate function-value spikes, or the all-horizon envelope."
+    },
+    {
+      "id": "arXiv:2609.26873",
+      "authors": "Kaizhao Liu and Yuhan Ye",
+      "title": "Silver Rate Is (Almost) Optimal for Gradient Descent: The Strongly Convex Case",
+      "url": "https://arxiv.org/abs/2609.26873",
+      "year": "2026",
+      "relevance": "Proves asymptotic minimax lower bounds Omega(kappa^{1/p_sil - o(1)} log(1/delta)) over all predetermined nonnegative stepsize schedules for both squared distance and function error; does not determine exact intermediate constants of the strongly convex silver schedule."
+    },
+    {
+      "id": "COLT-2024-Kornowski-Shamir",
+      "authors": "Guy Kornowski and Ohad Shamir",
+      "title": "On the Non-Anytime Convergence of the Silver Stepsize Schedule",
+      "url": "https://proceedings.mlr.press/v247/kornowski24a.html",
+      "year": "2024",
+      "relevance": "Establishes intermediate nonconvergence lower bounds for the smooth (non-strongly) convex silver schedule (mu = 0); does not cover exact strongly convex (mu > 0) intermediate upper bounds or exact all-n distance contraction."
+    },
+    {
+      "id": "arXiv:2410.16249v2",
+      "authors": "Benjamin Grimmer, Kevin Shu, and Alex L. Wang",
+      "title": "Composing Optimized Stepsize Schedules for Gradient Descent",
+      "url": "https://arxiv.org/abs/2410.16249v2",
+      "year": "2024/2025",
+      "relevance": "Introduces s-composability and recursive schedule composition for smooth convex optimization (mu = 0); does not treat strongly convex intermediate iterates of h^{(infty)}."
+    },
+    {
+      "id": "arXiv:2611.30100v1",
+      "authors": "Yechan Jeong and Youngjoon Hong",
+      "title": "Silver rate is sharp for gradient descent",
+      "url": "https://arxiv.org/abs/2611.30100v1",
+      "year": "2026",
+      "relevance": "Proves sharp smooth-convex (mu = 0) minimax lower bounds and asymmetric Huber lower-bound constructions; does not establish strongly convex (mu > 0) upper certificates or exact intermediate constants."
+    },
+    {
+      "id": "arXiv:2609.13765v2",
+      "authors": "M. Chikhi",
+      "title": "Last-Iterate Performance of Gradient Descent and Relaxed Proximal Point via s-Composability",
+      "url": "https://arxiv.org/abs/2609.13765v2",
+      "year": "2026",
+      "relevance": "Treats smooth convex (mu = 0) s-composable schedules and proximal objective gaps; does not cover strongly convex intermediate silver iterates."
+    },
+    {
+      "id": "arXiv:2609.11788",
+      "authors": "Liu et al.",
+      "title": "Optimal Recursive Composition and Dyadic Phase Laws for Gradient Descent with Predetermined Stepsizes",
+      "url": "https://arxiv.org/abs/2609.11788",
+      "year": "2026",
+      "relevance": "Analyzes smooth-convex (mu = 0) prescribed-horizon optimized recursive schedules ConPP/OBS-S and ConPD/OBS-F; distinct schedules from unmodified strongly convex silver prefixes."
+    },
+    {
+      "id": "arXiv:2406.17506v2",
+      "authors": "Teodor Rotaru, Francois Glineur, and Panagiotis Patrinos",
+      "title": "Exact worst-case convergence rates of gradient descent: a complete analysis for all constant stepsizes over nonconvex and convex functions",
+      "url": "https://arxiv.org/abs/2406.17506v2",
+      "year": "2024/2026",
+      "relevance": "Treats constant stepsizes and a dynamic growing stepsize sequence; does not establish exact intermediate rates for the strongly convex silver schedule."
+    },
+    {
+      "id": "arXiv:2605.31386",
+      "authors": "Jason M. Altschuler and Pablo A. Parrilo",
+      "title": "Stepsize Hedging: an Alternative Mechanism for Accelerating Gradient Descent",
+      "url": "https://arxiv.org/abs/2605.31386",
+      "year": "2026",
+      "relevance": "Expository Research Highlight surveying stepsize hedging and the silver schedule; contains no exact intermediate-iterate strongly convex proofs."
+    }
+  ],
+  "recall_caveat": "NOT_FOUND indicates no prior proof of these exact theorems was located in the searched venues through 2026-12-01; bibliographic databases can lag very recent or unpublished manuscripts."
+}
