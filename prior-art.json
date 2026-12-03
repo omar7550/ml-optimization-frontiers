@@ -1,0 +1,293 @@
+{
+  "problem_id": "thg_2018_pgm_table2",
+  "problem": "Exact analytical resolution of the mixed-measure worst-case convergence conjectures in Table 2 (and Table 3) of Taylor, Hendrickx, and Glineur (JOTA 2018, arXiv:1705.04398) for the Proximal Gradient Method (PGM) on composite smooth strongly convex minimization F = f + h across all horizons N >= 1, all 0 <= mu <= L < infinity, and constant stepsizes 0 < gamma <= 1/L (with extensions to gamma_D2F(mu, L) > 1/L for D2F and gamma_crit(mu, L) in (1/L, 3/(2L)) for F2G).",
+  "verdict": "PARTIAL_OVERLAP_CELL_32_COROLLARY",
+  "exact_match": "partial",
+  "cell_by_cell_verdicts": {
+    "table2_cell_21_strongly_convex_D2F": {
+      "verdict": "NOT_FOUND",
+      "exact_match": "no",
+      "notes": "No prior proof located for F(x_N) - F_* <= (mu/2) ||x_0 - x_*||^2 / (rho^{-2N} - 1) for composite PGM with mu > 0 (all N >= 1, 0 < gamma <= gamma_D2F(mu, L) > 1/L; up to gamma_crit(mu, L) at N = 1). Genuinely novel main contribution (Theorem 2)."
+    },
+    "table2_cell_31_strongly_convex_D2G": {
+      "verdict": "NOT_FOUND",
+      "exact_match": "no",
+      "notes": "No prior proof located for ||nabla f(x_N) + s_N||^2 <= mu^2 ||x_0 - x_*||^2 / (rho^{-N} - 1)^2 for composite PGM with mu > 0 (all N >= 1, 0 < gamma <= 1/L; up to gamma_D2F(mu, L) for even N). Genuinely novel main contribution (Theorem 3)."
+    },
+    "table3_cell_31_convex_odd_N_D2G": {
+      "verdict": "NOT_FOUND",
+      "exact_match": "no",
+      "notes": "No prior proof located for ||nabla f(x_N) + s_N||^2 <= ||x_0 - x_*||^2 / (gamma^2 N^2) at odd horizons N = 2m + 1 for composite convex (mu = 0) PGM on 0 < gamma <= 1/L (Theorem 4(b) part 3). Note: even horizons N = 2m follow by combining Condat-Richtarik (arXiv:2611.32428v1, Thm. 1.2 & Cor. 4.1) with Rotaru-Patrinos-Glineur (AISTATS 2025, arXiv:2503.04486v1)."
+    },
+    "table2_cell_32_strongly_convex_and_convex_F2G": {
+      "verdict": "SOLVED_AS_COROLLARY",
+      "exact_match": "yes",
+      "notes": "Corollary of published work: Rotaru, Patrinos, and Glineur (AISTATS 2025, arXiv:2503.04486v1, Theorem 1, Proposition 4, Table 1, Table 2 merged regime p_{1,5} for the composite nonsmooth splitting, and Appendix A.2, regime p_5 under f_1 = h + ||.||^2/(2*gamma), f_2 = ||.||^2/(2*gamma) - f) combined with Taylor-Hendrickx-Glineur (2018, Theorem 3.2) residual contraction yields ||nabla f(x_N) + s_N||^2 <= 2*mu (F(x_0) - F(x_N)) / (rho^{-2N} - 1) through the exact same branch boundary 1 + 2*rho - L*gamma*(1+rho) >= 0 (gamma <= gamma_crit(mu, L)), and Abbaszadehpeivasti, de Klerk, and Zamani (JOTA 2023, DOI 10.1007/s10957-023-02199-z, Corollary 3.1(i)) covers short-step mu = 0; THG (2018, Appendix B) already supplies the matching 1D witness. Our Theorem 1 provides a self-contained direct PGM proof and the explicit rank-1/rank-2 building blocks used inside Theorem 3."
+    },
+    "table3_cell_21_convex_D2F": {
+      "verdict": "SOLVED",
+      "exact_match": "yes",
+      "notes": "Previously established for projected GD at gamma = 1/L by Drori (2014, Ch. 2), for composite convex PGM at gamma = 1/L by Teboulle and Vaisbourd (Math. Program. 2023, Theorem 7), and for composite convex PGM through gamma <= 3/(2L) by Condat and Richtarik (arXiv:2611.32428v1, Nov. 2026, Theorem 1.2 and Corollary 4.1). Our Theorem 4(b) part 2 provides a cross-term-free unified Lyapunov specialization on 0 < gamma <= 1/L."
+    }
+  },
+  "step0_sweep_date": "2026-12-03",
+  "primary_source": {
+    "authors": [
+      "Adrien B. Taylor",
+      "Julien M. Hendrickx",
+      "Francois Glineur"
+    ],
+    "title": "Exact Worst-Case Convergence Rates of the Proximal Gradient Method for Composite Convex Minimization",
+    "venue": "Journal of Optimization Theory and Applications, 178(2), 455-476",
+    "year": 2018,
+    "doi": "https://doi.org/10.1007/s10957-018-1298-1",
+    "arxiv_id": "1705.04398v4",
+    "openalex_id": "https://openalex.org/W2615571142",
+    "cited_by_count": 107,
+    "cited_by_count_verified_date": "2026-12-03",
+    "target_claim": "Section 4 ('Mixed Performance Measures and Sublinear Convergence Rates', label mixedperf) and Table 2 ('Summary of the lower bounds obtained for the case gamma=1/L, conjectured to be exact', label tab1:exactres_1L): the three starred mixed-measure bounds for PGM on F = f + h with f in F_{mu,L}(R^d), h in F_{0,infty}(R^d), gamma = 1/L, rho = 1 - mu/L: (C1) F(x_N) - F_* <= (mu/2) ||x_0 - x_*||^2 / (rho^{-2N} - 1), (C2) ||nabla f(x_N) + s_N||^2 <= mu^2 ||x_0 - x_*||^2 / (rho^{-N} - 1)^2, and (C3) ||nabla f(x_N) + s_N||^2 <= 2*mu (F(x_0) - F_*) / (rho^{-2N} - 1), together with their mu -> 0+ limits in Table 3 (label tab1:exactres_1L_mu0).",
+    "verbatim_quotes": [
+      "Then, we present additional results that were obtained numerically using the performance estimation approach, for which we did not manage to find an analytical proof.",
+      "We now focus on the case of step size gamma = 1/L and report lower bounds (corresponding to the performance of some explicitly identified functions of the form (CCM)) for all combinations of performance measures in Table 2. We conjecture those lower bounds to be tight, as they appear to numerically match the true worst-case values obtained using the performance estimation framework (i.e., the lower bounds numerically match the computed worst cases for all tested values of mu, L and gamma).",
+      "Table 2 caption: Summary of the lower bounds obtained for the case gamma=1/L, conjectured to be exact."
+    ]
+  },
+  "angles_completed": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "evidence": [
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/1705.04398",
+      "quote": "We now focus on the case of step size gamma=1/L and report lower bounds ... We conjecture those lower bounds to be tight, as they appear to numerically match the true worst-case values obtained using the performance estimation framework.",
+      "notes": "Latest arXiv revision (1705.04398v4) and companion repository github.com/AdrienTaylor/ProximalGradientMethod confirm Table 2 cells marked (*) were only numerically tested via PESTO scripts (PESTO_DistanceToFunctionValues.m, PESTO_DistanceToGradient.m, PESTO_FunctionValuesToGradient.m). Appendix B of 1705.04398v4 already supplies the 1D matching lower-bound family f(x) = (mu/2)x^2 + cx on x >= 0."
+    },
+    {
+      "venue": "B",
+      "url": "https://arxiv.org/abs/2503.04486",
+      "quote": "Rotaru, Patrinos, and Glineur (AISTATS 2025, arXiv:2503.04486v1) Theorem 1, Proposition 4, Table 1, Table 2 (merged regime p_{1,5} for the composite nonsmooth splitting), and Appendix A.2 establish tight DCA one-step decrease in terms of the residual subgradient ||nabla f(x_{k+1}) + s_{k+1}||^2 under the splitting f_1 = h + ||.||^2/(2*gamma), f_2 = ||.||^2/(2*gamma) - f (regime p_5), with the exact branch boundary 1 + 2*rho - L*gamma*(1+rho) >= 0 (i.e., gamma <= gamma_crit(mu, L)).",
+      "notes": "Combined with Taylor-Hendrickx-Glineur (2018, Theorem 3.2) residual contraction, this already yields Table 2 Cell (3,2) (and its F(x_0) - F(x_N) strengthening and mu = 0 limit through 3/(2L)). Does NOT prove Table 2 Cell (2,1) (D2F) or Cell (3,1) (D2G)."
+    },
+    {
+      "venue": "B",
+      "url": "https://arxiv.org/abs/2611.32428",
+      "quote": "Condat and Richtarik (Nov. 2026, arXiv:2611.32428v1, Theorem 1.2 and Corollary 4.1) prove F(x_N) - F_* <= ||x_0 - x_*||^2 / (4*gamma*N) for composite convex (mu = 0) PGM through stepsizes gamma <= 3/(2L), extending Drori (2014) and Teboulle-Vaisbourd (2023).",
+      "notes": "Covers convex (mu = 0) Table 3 Cell (2,1), and when combined with Rotaru-Patrinos-Glineur (AISTATS 2025, arXiv:2503.04486v1) recovers convex Table 3 Cell (3,1) at even horizons N = 2m. Does NOT prove strongly convex (mu > 0) Table 2 Cells (2,1) or (3,1), nor odd-horizon N = 2m+1 convex Table 3 Cell (3,1)."
+    },
+    {
+      "venue": "B",
+      "url": "https://doi.org/10.1007/s10957-023-02199-z",
+      "quote": "Abbaszadehpeivasti, de Klerk, and Zamani (JOTA 2023, Corollary 3.1(i)) establish the short-step mu = 0 composite residual-subgradient bound from DCA.",
+      "notes": "Covers short-step mu = 0 Table 3 Cell (3,2); does not prove strongly convex Table 2 Cells (2,1) or (3,1)."
+    },
+    {
+      "venue": "B",
+      "url": "https://doi.org/10.5281/zenodo.24525073",
+      "quote": "Limits. Constant stepsizes only; worst-case guarantees; the smooth part must have bounded curvature. The residual-gradient conjectures of the thesis, short steps for weakly convex proximal gradient and time-varying stepsize schedules remain open.",
+      "notes": "2026 unrefereed Zenodo record 24525074 (concept DOI 10.5281/zenodo.24525073, OpenAlex W7239824291) resolves DCA/PGM gradient-mapping ||x^N - x^{N+1}||^2 bounds from Rotaru-Patrinos-Glineur (arXiv:2506.01791), distinct from arXiv:2503.04486v1 and from strongly convex Table 2 Cells (2,1) and (3,1)."
+    },
+    {
+      "venue": "B",
+      "url": "https://api.openalex.org/works?filter=cites:W2615571142",
+      "quote": "Total indexed citing works in OpenAlex through 2026-12-03: 105 (cited_by_count = 107). None resolve strongly convex composite Table 2 Cell (2,1) (D2F) or Cell (3,1) (D2G).",
+      "notes": "All 105 indexed citing works were screened; exact distinctions are documented in closely_related_prior_work."
+    },
+    {
+      "venue": "C",
+      "url": "https://export.arxiv.org/api/query",
+      "quote": "arXiv full-text queries for 'proximal gradient' + 'strongly convex' + 'Taylor' + 'Hendrickx', 'proximal gradient' + 'exact worst-case' + 'strongly convex', and '1705.04398' found no resolution of strongly convex composite Table 2 Cells (2,1) or (3,1).",
+      "notes": "Confirmed alongside cross-provider check of 2023-2026 preprints."
+    },
+    {
+      "venue": "D",
+      "url": "https://github.com/PerformanceEstimation/PEPit/tree/master/PEPit/examples/composite_convex_minimization",
+      "quote": "PEPit composite_convex_minimization examples (proximal_gradient.py, proximal_gradient_quadratics.py) implement only the diagonal distance contraction ||x_n - x_*||^2 <= max{(1-L*gamma)^2, (1-mu*gamma)^2}^n ||x_0 - x_*||^2 from THG 2018 Theorem 3.1.",
+      "notes": "Neither PEPit nor github.com/AdrienTaylor/ProximalGradientMethod contains analytical proofs for Table 2 Cells (2,1) or (3,1)."
+    },
+    {
+      "venue": "E",
+      "url": "https://evidencepress.org/sitemap.xml",
+      "quote": "Full sitemap scan of evidencepress.org (1,029,417 bytes) and lefttosolve.com (124,006 bytes) plus web searches on zenodo.org and 2025-2026 preprints (Peppy arXiv:2609.35762, Bok-Altschuler arXiv:2506.23756, Lean-PEP W7233910633) found no proof of strongly convex composite Table 2 Cells (2,1) or (3,1) or odd-N convex Table 3 Cell (3,1).",
+      "notes": "Peppy (2609.35762) tests PGM only for mu = 0 distance-to-objective-gap; Bok-Altschuler (2506.23756) studies mu = 0 composite extensions of silver stepsizes, OGM, and OGM-G."
+    }
+  ],
+  "closely_related_prior_work": [
+    {
+      "authors": [
+        "Teodor Rotaru",
+        "Panagiotis Patrinos",
+        "Francois Glineur"
+      ],
+      "title": "Tight Analysis of Difference-of-Convex Algorithm (DCA) Improves Convergence Rates for Proximal Gradient Descent",
+      "venue": "AISTATS 2025 (PMLR 258)",
+      "year": 2025,
+      "arxiv_id": "2503.04486v1",
+      "openalex_id": "https://openalex.org/W4416113491",
+      "relationship": "Theorem 1, Proposition 4, Table 1, Table 2 (merged regime p_{1,5} for the composite nonsmooth splitting), and Appendix A.2 (regime p_5 under f_1 = h + ||.||^2/(2*gamma), f_2 = ||.||^2/(2*gamma) - f) establish the tight one-step residual-subgradient decrease for PGM through the exact branch boundary 1 + 2*rho - L*gamma*(1+rho) >= 0 (gamma <= gamma_crit(mu, L)). Combined with THG (2018, Theorem 3.2) residual contraction, this yields Table 2 Cell (3,2) (including F(x_0) - F(x_N) and the mu = 0 limit through 3/(2L)). Does NOT prove Table 2 Cell (2,1) (D2F) or Cell (3,1) (D2G)."
+    },
+    {
+      "authors": [
+        "Teodor Rotaru",
+        "Panagiotis Patrinos",
+        "Francois Glineur"
+      ],
+      "title": "Tight Convergence Rates in Gradient Mapping for the Difference-of-Convex Algorithm",
+      "venue": "Springer / arXiv preprint",
+      "year": 2025,
+      "arxiv_id": "2506.01791",
+      "openalex_id": "https://openalex.org/W4414898088",
+      "relationship": "Distinct from arXiv:2503.04486v1: analyzes DCA and PGM in terms of the gradient mapping ||x_k - x_{k+1}||^2 (one-step step length) rather than the residual subgradient ||nabla f(x_N) + s_N||^2 or distance-initialized Table 2 Cells (2,1) and (3,1)."
+    },
+    {
+      "authors": [
+        "Hadi Abbaszadehpeivasti",
+        "Etienne de Klerk",
+        "Moslem Zamani"
+      ],
+      "title": "On the Rate of Convergence of the Difference-of-Convex Algorithm (DCA)",
+      "venue": "Journal of Optimization Theory and Applications, 198, 427-446",
+      "year": 2023,
+      "doi": "https://doi.org/10.1007/s10957-023-02199-z",
+      "openalex_id": "https://openalex.org/W3203963792",
+      "relationship": "Corollary 3.1(i) establishes the short-step non-strongly convex (mu = 0) residual-subgradient bound via DCA (covering short-step Table 3 Cell (3,2)). Does not cover mu > 0 Table 2 Cells (2,1) or (3,1)."
+    },
+    {
+      "authors": [
+        "Laurent Condat",
+        "Peter Richtarik"
+      ],
+      "title": "Exact Last-Iterate Bounds and Optimal Stepsizes for Proximal Stochastic Gradient Descent",
+      "venue": "arXiv preprint (November 2026)",
+      "year": 2026,
+      "arxiv_id": "2611.32428v1",
+      "relationship": "Theorem 1.2 (and Corollary 4.1 explicitly for the deterministic zero-noise case) establishes F(x_N) - F_* <= ||x_0 - x_*||^2 / (4*gamma*N) for composite convex (mu = 0) PGM across stepsizes 0 < gamma <= 3/(2L), extending Drori (2014) and Teboulle-Vaisbourd (2023). Combining this with Rotaru-Patrinos-Glineur (AISTATS 2025, arXiv:2503.04486v1) recovers convex Table 3 Cell (3,1) for every even horizon N = 2m, but leaves odd-horizon convex Cell (3,1) and both strongly convex (mu > 0) Table 2 Cells (2,1) and (3,1) unresolved."
+    },
+    {
+      "authors": [
+        "Yoel Drori"
+      ],
+      "title": "Contributions to the Complexity Analysis of Optimization Algorithms",
+      "venue": "PhD Thesis, Tel Aviv University",
+      "year": 2014,
+      "relationship": "Chapter 2 proves the mu = 0 projected gradient special case F(x_N) - F_* <= L ||x_0 - x_*||^2 / (4N) at gamma = 1/L (noted in THG 2018 Table 3 as (**)). Does not cover general composite h or mu > 0."
+    },
+    {
+      "authors": [
+        "Marc Teboulle",
+        "Yakov Vaisbourd"
+      ],
+      "title": "An elementary approach to tight worst case complexity analysis of gradient based methods",
+      "venue": "Mathematical Programming, 201, 63-96",
+      "year": 2023,
+      "doi": "https://doi.org/10.1007/s10107-022-01899-0",
+      "openalex_id": "https://openalex.org/W4304957737",
+      "relationship": "Theorem 7 proves the mu = 0 composite PGM objective-gap bound F(x_N) - F_* <= L ||x_0 - x_*||^2 / (4N) at gamma = 1/L (Table 3 cell (2,1)). Does not cite THG 2018 (W2615571142) and does not prove the strongly convex (mu > 0) Table 2 conjectures or composite residual-subgradient bounds."
+    },
+    {
+      "authors": [
+        "Jungbin Kim"
+      ],
+      "title": "A Proof of the Exact Convergence Rate of Gradient Descent",
+      "venue": "arXiv preprint",
+      "year": 2024,
+      "arxiv_id": "2412.04427v2",
+      "openalex_id": "https://openalex.org/W4405095894",
+      "relationship": "Solo-authored proof of Drori-Teboulle (2014) Conjecture 1 and Taylor-Hendrickx-Glineur (2017) Conjecture 2 for UNCONSTRAINED smooth strongly convex GD (h = 0), where the exact denominator is (kappa - 1) + (1 - kappa*h)^{-2N}. In composite PGM (h in F_{0,infty}), the nonsmooth term strictly enlarges the worst-case bound to denominator (1 - mu*gamma)^{-2N} - 1; unconstrained GD bounds do not imply composite PGM bounds."
+    },
+    {
+      "authors": [
+        "Teodor Rotaru",
+        "Francois Glineur",
+        "Panagiotis Patrinos"
+      ],
+      "title": "Exact worst-case convergence rates of gradient descent: a complete analysis for all constant stepsizes over nonconvex and convex functions",
+      "venue": "Mathematical Programming",
+      "year": 2026,
+      "arxiv_id": "2406.17506v2",
+      "openalex_id": "https://openalex.org/W4400065037",
+      "relationship": "Establishes complete exact constant-stepsize gradient-norm bounds for UNCONSTRAINED gradient descent (h = 0) across weakly convex, convex, and strongly convex functions; does not address composite PGM with nonsmooth h."
+    },
+    {
+      "authors": [
+        "Guoyong Gu",
+        "Junfeng Yang"
+      ],
+      "title": "Tight Convergence Rate in Subgradient Norm of the Proximal Point Algorithm",
+      "venue": "arXiv preprint",
+      "year": 2023,
+      "arxiv_id": "2301.03175v1",
+      "openalex_id": "https://openalex.org/W7115172849",
+      "relationship": "Resolves the pure Proximal Point Algorithm (f = 0) subgradient-norm conjecture of Taylor-Hendrickx-Glineur (SIOPT 2017, arXiv:1512.07516); distinct from composite PGM with smooth strongly convex f + nonsmooth h."
+    },
+    {
+      "authors": [
+        "Salah R. Chikhi"
+      ],
+      "title": "Last-Iterate Performance of Gradient Descent and Relaxed Proximal Point via s-Composability",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "arxiv_id": "2609.13765v2",
+      "openalex_id": "https://openalex.org/W7213372745",
+      "relationship": "Studies smooth convex (mu = 0) unconstrained GD and relaxed proximal point at balanced s-composable stepsizes; does not address strongly convex composite PGM Table 2."
+    },
+    {
+      "authors": [
+        "Xiaoya Zhang",
+        "Hui Zhang"
+      ],
+      "title": "A New Exact Worst-Case Linear Convergence Rate of the Proximal Gradient Method",
+      "venue": "arXiv preprint",
+      "year": 2019,
+      "arxiv_id": "1902.09181",
+      "openalex_id": "https://openalex.org/W2917958581",
+      "relationship": "Establishes one-step linear contraction of the proximal gradient mapping ||G_t(x^+)|| <= rho(t) ||G_t(x)|| and a refined descent lemma in terms of G_t(x) = (x - x^+)/t rather than the residual subgradient nabla f(x_N) + s_N or distance-initialized Table 2 Cells (2,1) and (3,1)."
+    },
+    {
+      "authors": [
+        "Beier Chen",
+        "Hui Zhang"
+      ],
+      "title": "On proximal gradient mapping and its minimization in norm via potential function-based acceleration",
+      "venue": "Pacific Journal of Optimization / arXiv preprint",
+      "year": 2025,
+      "arxiv_id": "2212.07149",
+      "openalex_id": "https://openalex.org/W4388380311",
+      "relationship": "Studies the proximal gradient mapping G(x, t) rather than the residual subgradient nabla f(x_N) + s_N and derives O(1/k) non-tight potential bounds; does not prove Table 2 Cells (2,1) or (3,1)."
+    },
+    {
+      "authors": [
+        "Jinho Bok",
+        "Jason M. Altschuler"
+      ],
+      "title": "Optimized methods for composite optimization: a reduction perspective",
+      "venue": "Mathematical Programming",
+      "year": 2026,
+      "arxiv_id": "2506.23756",
+      "openalex_id": "https://openalex.org/W4416519735",
+      "relationship": "Derives composite extensions of silver stepsizes, OGM, and OGM-G in the non-strongly convex (mu = 0) setting; does not address strongly convex (mu > 0) constant-stepsize PGM or Table 2 Cells (2,1) and (3,1)."
+    },
+    {
+      "authors": [
+        "Jaewook J. Suh",
+        "TaeHo Yoon",
+        "Edward Duc Hien Nguyen",
+        "Bicheng Ying"
+      ],
+      "title": "Peppy (arXiv:2609.35762): Workflow for Tight Convergence Analysis of Optimization Algorithms",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "arxiv_id": "2609.35762",
+      "openalex_id": "https://openalex.org/W7214711889",
+      "relationship": "Benchmark case study for PGM treats only mu = 0 distance-to-objective-gap (reproducing the L/(4N) bound of Teboulle-Vaisbourd 2023) using a potential with cross terms; does not treat mu > 0 or residual subgradient norms."
+    }
+  ],
+  "unresolved_gaps": [
+    "Direct automated query to zenodo.org/api/records returned HTTP 403 Forbidden (rate/bot protection); compensated via web search on site:zenodo.org and full OpenAlex 2024-2026 citation index (which includes Zenodo records such as record 24525074 / concept DOI 10.5281/zenodo.24525073, W7239824291).",
+    "Provisional coverage limitation: full-text searches of paywalled doctoral theses (e.g., unpublished thesis chapters not mirrored on arXiv/OpenAlex) and non-indexed working-paper repositories (such as rStation or institutional repositories) cannot be exhaustively ruled out."
+  ],
+  "recall_caveat": "NOT_FOUND for strongly convex composite Table 2 Cells (2,1) and (3,1) and odd-horizon convex Table 3 Cell (3,1) means no prior proof was located across venues A-E through 2026-12-03; Table 2 Cell (3,2) is explicitly reclassified as a corollary of Rotaru-Patrinos-Glineur (AISTATS 2025, arXiv:2503.04486v1) + THG (2018, Theorem 3.2), and convex Table 3 Cell (2,1) / even-N Cell (3,1) are credited to Drori (2014), Teboulle-Vaisbourd (2023), and Condat-Richtarik (arXiv:2611.32428v1)."
+}
