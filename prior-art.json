@@ -1,0 +1,186 @@
+{
+  "problem_id": "sun_ye_2021_ccd_triangular_truncation",
+  "problem": "Refutation of Sun & Ye (Mathematical Programming 185:487-520, 2021; arXiv:1604.07130v2, Section 4.4 Conjecture 4.1) on the operator norm of the lower triangular part Gamma = T_n(A) of equal-diagonal symmetric PSD matrices with tau = lambda_max(A)/lambda_avg(A) >= C_1 log^2 n, sharp minimax characterization Theta(1 + ln(n/tau)), self-contained dyadic effective-rank upper bound, and large-kappa dense-sweep refutation of their uniform conjectured C-CD complexity bound B_conj = O(n^2 kappa max{tau, C log^2 n}).",
+  "verdict": "NOT_FOUND",
+  "exact_match": "no",
+  "step0_sweep_date": "2026-12-03",
+  "angles_completed": ["A", "B", "C", "D", "E"],
+  "pedigree_verification": {
+    "doi": "10.1007/s10107-019-01437-5",
+    "openalex_id": "https://openalex.org/W2979298859",
+    "openalex_cited_by_count": 71,
+    "crossref_cited_by_count": 22,
+    "opencitations_coci_count": 16,
+    "verified_date": "2026-12-03",
+    "venue_tier": "Mathematical Programming, Vol. 185, pp. 487-520, 2021 (published online Oct 11, 2019; 71 live OpenAlex citations >= 50 bar)"
+  },
+  "primary_source": {
+    "authors": [
+      "Ruoyu Sun",
+      "Yinyu Ye"
+    ],
+    "title": "Worst-case complexity of cyclic coordinate descent: O(n^2) gap with randomized version",
+    "venue": "Mathematical Programming, 185, 487-520",
+    "year": 2021,
+    "online_first_date": "2019-10-11",
+    "doi": "10.1007/s10107-019-01437-5",
+    "arxiv_id": "1604.07130v2",
+    "arxiv_published": "2016-04-25",
+    "arxiv_updated": "2018-08-12",
+    "target_claim": "Section 4.4, Conjecture 4.1 (arXiv:1604.07130v2; Conjecture 3.1 in v1): If A is symmetric PSD with equal diagonal entries and tau = lambda_max/lambda_avg >= C_1 log^2 n for some constant C_1, then the lower triangular part (with diagonals) Gamma satisfies ||Gamma|| <= C_2 ||A||; and preceding conjectured uniform C-CD complexity bound B_conj = O(n^2 kappa max{tau, C log^2 n}) under the dense-sweep model (Section 3.2)."
+  },
+  "searched_sources": [
+    "Angle A: arXiv:1604.07130v1-v2 TeX source and version history; Springer Nature Link metadata for 10.1007/s10107-019-01437-5; follow-up work by Ruoyu Sun (Xiao-Xiao-Sun SIOPT 2021, 10.1137/19M1292473)",
+    "Angle B: OpenAlex single-work citation record W2979298859 (71 citations); Crossref metadata (22 citations); all 16 OpenCitations COCI forward-citing DOIs resolved via Crossref through 2026-12-03; web search of citing optimization literature",
+    "Angle C: Exact phrase and formula searches ('If A is symmetric PSD with equal diagonal entries', 'triangular truncation' + 'effective rank'/'equal diagonal'/'Sun and Ye'/'cyclic coordinate descent', 'lower triangular part' + 'log^2 n')",
+    "Angle D: MathOverflow triangular truncation / Schatten-p discussions; matrix analysis literature (Angelos-Cowen-Narayan 1992, Mathias 1993, Kwapien-Pelczynski 1970, Davies 1988, Weiqi Zhou triangular truncation extremal matrices)",
+    "Angle E: Zenodo REST API ('triangular truncation', '1604.07130', 'Sun' 'Ye' 'coordinate descent', 'lower triangular part' 'PSD'); GitHub repository search; evidencepress.org sitemap.xml; rstation.ai; aixiv.science; web search across 2024-2026 preprints"
+  ],
+  "evidence": [
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/1604.07130",
+      "quote": "If A is symmetric PSD with equal diagonal entries and tau = lambda_max/lambda_avg >= C_1 log^2 n for some constant C_1, then the lower triangular part (with diagonals) Gamma, defined as Gamma_{ij} = A_{ij}, i <= j and Gamma_{ij} = 0, i > j, satisfies ||Gamma|| <= C_2 ||A||.",
+      "notes": "Verified verbatim from arXiv:1604.07130v2 TeX source; no subsequent arXiv revision (v2 dated 2018-08-12) or erratum resolves the conjecture. Springer reference list for 10.1007/s10107-019-01437-5 cites Angelos-Cowen-Narayan (1992), matching the Section 4.4 triangular-truncation analysis."
+    },
+    {
+      "venue": "B",
+      "url": "https://doi.org/10.1137/19M1292473",
+      "quote": "Two Symmetrized Coordinate Descent Methods Can Be O(n^2) Times Slower Than the Randomized Version",
+      "notes": "Xiao, Xiao, and Sun (SIOPT 2021) extend the O(n^2) gap to symmetric Gauss-Seidel and Gaussian back substitution using Sun-Ye's rank-1-plus-identity construction (tau = Theta(n)); they do not address or resolve Conjecture 4.1 or the intermediate-tau regime 1 << tau << n."
+    },
+    {
+      "venue": "D",
+      "url": "https://doi.org/10.1016/0024-3795(92)90414-6",
+      "quote": "Triangular truncation and finding the norm of a Hadamard multiplier",
+      "notes": "Angelos, Cowen, and Narayan (Linear Algebra Appl. 170:117-135, 1992) prove the general n x n bound ||T_n(A)|| <= (1 + 1/pi + (1/pi) ln n)||A||; Mathias (SIMAX 1993, 10.1137/0614080) and Kwapien-Pelczynski (Studia Math. 1970, 10.4064/sm-34-1-43-67) characterize the Theta(log n) worst-case growth over all matrices/circulants; Davies (JLMS 1988, 10.1112/jlms/s2-37.121.148) bounds triangular truncation on Schatten classes S_p. None of these treat the equal-diagonal PSD effective-rank phase transition Theta(1 + ln(n/tau)) or Sun-Ye's C-CD conjecture."
+    },
+    {
+      "venue": "E",
+      "url": "https://zenodo.org/api/records?q=%221604.07130%22&sort=mostrecent",
+      "quote": "0 hits",
+      "notes": "Zero matching preprints or notes on Zenodo, GitHub, Evidence Press sitemap, rStation, or aiXiv as of 2026-12-03."
+    }
+  ],
+  "closely_related_prior_work": [
+    {
+      "authors": ["Peter Oswald"],
+      "title": "On the convergence rate of SOR: a worst case estimate",
+      "venue": "Computing, 52(3), 245-255",
+      "year": 1994,
+      "relationship": "Introduces the alternating odd-reciprocal Toeplitz matrix seed lifted into Family A (credited via Oswald & Zhou 2015, Section 4)."
+    },
+    {
+      "authors": ["Peter Oswald", "Weiqi Zhou"],
+      "title": "Convergence analysis for Kaczmarz-type methods in a Hilbert space framework",
+      "venue": "Linear Algebra and its Applications, 478, 131-161",
+      "year": 2015,
+      "url": "https://zhou.ac.cn/articles/kaczmarz.pdf",
+      "relationship": "Decisive predecessor: Theorem 4 explicitly writes the trace-sum bound (sum_j lambda_j)^{1/p} on the normalized Schatten-p norms of A and its diagonal before relaxing to algebraic rank (via Macaev's inequality), which already implies the O(1 + ln r_eff) order bound; Section 4 also gives the alternating odd-reciprocal Toeplitz seed of Family A (citing Oswald 1994). Our work adds an elementary self-contained dyadic p = 2^m proof with explicit constant 1 + (2e / ln 3) ln r_eff, lifts the seeds via block replication to refute Sun & Ye's equal-diagonal tau-parameterized Conjecture 4.1 across all tau = o(n), and establishes the kernel-compressed spectral lower bound refuting B_conj."
+    },
+    {
+      "authors": ["MathOverflow answer 181917 (question 177198)"],
+      "title": "Algebraic-rank Schatten-p upper bound for triangular truncation of positive semidefinite matrices",
+      "venue": "MathOverflow",
+      "year": 2014,
+      "url": "https://mathoverflow.net/a/181917",
+      "relationship": "Gives the algebraic-rank Schatten-p triangular-truncation argument (the explicit trace-sum step (sum_j lambda_j)^{1/p} appears in Oswald & Zhou 2015, Theorem 4)."
+    },
+    {
+      "authors": ["Weiqi Zhou"],
+      "title": "Triangular truncation and its extremal matrices",
+      "venue": "Numerical Linear Algebra with Applications, 23(4), 642-655",
+      "year": 2016,
+      "url": "https://zhou.ac.cn/articles/truncation.pdf",
+      "relationship": "Decisive predecessor for Family B's seed: Lemma 4 and Example 1 give a sign matrix S such that our circulant half-band projection satisfies B_m = D(I_m + S)D^* with diagonal unitary D_{jj} = i^j (0-based indexing), where diagonal unitary conjugation commutes with triangular truncation. We lift B_m via Kronecker block replication B_m otimes J_r and analyze the kernel-compressed normal operator Q_0 Gamma_0 Q_0 to refute Sun & Ye's Conjecture 4.1 and B_conj across 1 << tau << n."
+    },
+    {
+      "authors": ["James R. Angelos", "Carl C. Cowen", "Sivaram K. Narayan"],
+      "title": "Triangular truncation and finding the norm of a Hadamard multiplier",
+      "venue": "Linear Algebra and its Applications, 170, 117-135",
+      "year": 1992,
+      "doi": "10.1016/0024-3795(92)90414-6",
+      "relationship": "Provides the n-dependent upper bound ||T_n(A)|| <= (1 + 1/pi + (1/pi) ln n)||A|| used in Sun & Ye (2021) Proposition 3.1; does not depend on effective rank n/tau."
+    },
+    {
+      "authors": ["Roy Mathias"],
+      "title": "The Hadamard Operator Norm of a Circulant and Applications",
+      "venue": "SIAM Journal on Matrix Analysis and Applications, 14(4), 1152-1167",
+      "year": 1993,
+      "doi": "10.1137/0614080",
+      "relationship": "Establishes sharp asymptotic constants for Hadamard multipliers including triangular truncation on general and Hermitian matrices; does not constrain diagonal equality with prescribed tau = lambda_max/lambda_avg."
+    },
+    {
+      "authors": ["S. Kwapien", "A. Pelczynski"],
+      "title": "The main triangle projection in matrix spaces and its applications",
+      "venue": "Studia Mathematica, 34(1), 43-67",
+      "year": 1970,
+      "doi": "10.4064/sm-34-1-43-67",
+      "relationship": "Classical proof that the main triangle projection has operator norm Theta(log n) on n x n matrices."
+    },
+    {
+      "authors": ["E. B. Davies"],
+      "title": "Lipschitz Continuity of Functions of Operators in the Schatten Classes",
+      "venue": "Journal of the London Mathematical Society, s2-37(1), 148-157",
+      "year": 1988,
+      "doi": "10.1112/jlms/s2-37.121.148",
+      "relationship": "Proves O(p) boundedness of triangular truncation on Schatten classes S_p (2 <= p < infinity); our Lemma 1 and Lemma 2 provide a self-contained elementary proof for p = 2^m with explicit constant p / ln 3."
+    },
+    {
+      "authors": ["Amir Beck", "Luba Tetruashvili"],
+      "title": "On the Convergence of Block Coordinate Descent Type Methods",
+      "venue": "SIAM Journal on Optimization, 23(4), 2037-2060",
+      "year": 2013,
+      "doi": "10.1137/120887679",
+      "relationship": "Classical cyclic block coordinate descent upper bounds."
+    },
+    {
+      "authors": ["Ching-pei Lee", "Stephen J. Wright"],
+      "title": "Random permutations fix a worst case for cyclic coordinate descent",
+      "venue": "IMA Journal of Numerical Analysis, 39(3), 1246-1275",
+      "year": 2019,
+      "doi": "10.1093/imanum/dry040",
+      "relationship": "Analyzes random-permutation coordinate descent on Sun & Ye's worst-case rank-1-plus-identity matrix; does not address Sun & Ye's Conjecture 4.1 on deterministic triangular truncation or B_conj."
+    },
+    {
+      "authors": ["Stephen J. Wright", "Ching-pei Lee"],
+      "title": "Analyzing random permutations for cyclic coordinate descent",
+      "venue": "Mathematics of Computation, 89(325), 2217-2248",
+      "year": 2020,
+      "doi": "10.1090/MCOM/3530",
+      "relationship": "Analyzes random-permutation coordinate descent; does not refute Sun & Ye's deterministic Conjecture 4.1 or B_conj."
+    },
+    {
+      "authors": ["Peijun Xiao", "Zhisheng Xiao", "Ruoyu Sun"],
+      "title": "Two Symmetrized Coordinate Descent Methods Can Be O(n^2) Times Slower Than the Randomized Version",
+      "venue": "SIAM Journal on Optimization, 31(4), 2726-2752",
+      "year": 2021,
+      "doi": "10.1137/19M1292473",
+      "relationship": "Extends Sun & Ye's tau = Theta(n) worst-case gap to symmetric Gauss-Seidel and Gaussian back substitution; does not resolve Conjecture 4.1 or the intermediate-tau regime."
+    },
+    {
+      "authors": ["M. Gurbuzbalaban", "A. Ozdaglar", "P. A. Parrilo"],
+      "title": "Why random reshuffling beats stochastic gradient descent",
+      "venue": "Mathematical Programming, 186, 49-84",
+      "year": 2021,
+      "arxiv_id": "1803.08200",
+      "relationship": "Studies random reshuffling / cyclic ordering methods; does not address Sun & Ye's Conjecture 4.1 or B_conj."
+    },
+    {
+      "authors": ["Y. Kamri", "F. Glineur", "J. M. Hendrickx"],
+      "title": "Performance Estimation for Cyclic Coordinate Descent",
+      "venue": "arXiv preprint",
+      "year": 2025,
+      "arxiv_id": "2507.16675",
+      "relationship": "Studies PEP analysis of cyclic coordinate descent; does not refute Sun & Ye's Conjecture 4.1 or give the intermediate-tau spectral lower bound."
+    }
+  ],
+  "honest_scope_limits": [
+    "Part 3B establishes a large-kappa cycle-count lower bound (kappa >= kappa_0(m, r, s) for fixed m, r, s and gamma in (0, 1/4], or kappa >= kappa_0(m, r, s, gamma) for any gamma in (0, 1)), which refutes Sun & Ye's uniform complexity conjecture B_conj across all 1 << tau << n under their conventional dense-sweep cost model (O(n^2) per cycle). It does NOT hold uniformly over every feasible (n, tau, kappa): at the minimal feasible condition number kappa = tau(n-1)/(n-tau), the trace constraint forces a rank-1-plus-identity spectrum with O(tau kappa) cycles.",
+    "The algebraic-rank Schatten-p argument (MathOverflow answer 181917, 2014), the explicit trace-sum step implying the O(1 + ln r_eff) order bound (Oswald & Zhou 2015, Linear Algebra Appl. 478:131-161, Theorem 4), and both unlifted seed matrices (Oswald 1994, Computing 52(3):245-255; Oswald & Zhou 2015, Section 4; Zhou 2016, Numer. Linear Algebra Appl. 23(4):642-655, Lemma 4 & Example 1) are credited explicitly. Our distinct contributions are the self-contained dyadic constant, the equal-diagonal block-replication lifting resolving Sun & Ye's Conjecture 4.1 and minimax phase transition, and the kernel-compressed normal operator spectral lower bound refuting B_conj."
+  ],
+  "unresolved_gaps": [
+    "Full text behind Springer paywall for 10.1007/s10107-019-01437-5 was verified via public metadata, reference list, and arXiv:1604.07130v2 TeX source; aixiv.co and aixiv.org returned connection errors (521 / connection refused), while aixiv.science was fetched cleanly; hexagonmath.com did not resolve in DNS."
+  ],
+  "recall_caveat": "NOT_FOUND means no prior proof or refutation was located in these venues as of 2026-12-03; it does not mathematically guarantee novelty."
+}
