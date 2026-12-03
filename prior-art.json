@@ -1,0 +1,213 @@
+{
+  "problem_id": "dragomir_2022_iga_inertia",
+  "problem": "Complete analytical resolution of the IGA Failure of Inertia Conjecture of Dragomir, Taylor, d'Aspremont, and Bolte (Mathematical Programming 194(1-2):41-83, 2022; arXiv:1911.08510v3, Section 4.5.3): for the Improved Interior Gradient Algorithm (IGA, Auslender and Teboulle 2006) on relatively smooth convex optimization (f, h) in B_L with arbitrary stepsize lambda > 0, horizon N >= 1, and inertia weights t = (t_0, ..., t_{N-1}) in [1, infinity)^N, determine the exact necessary and sufficient condition for finite fixed-horizon worst-case suboptimality f(x_N) - f_* under general normalization alpha * D_h(x_*, x_0) + beta * (f(x_0) - f_*), compute exact tight dimension-free rates in all finite regimes, prove explicit 1D/2D fixed-horizon unboundedness in all violating regimes, and characterize the sharp 1D vs. 2D dimension phase transition.",
+  "verdict": "NOT_FOUND",
+  "exact_match": "no",
+  "regime_by_regime_verdicts": {
+    "canonical_stepsize_lambda_eq_1_over_L": {
+      "verdict": "NOT_FOUND",
+      "exact_match": "no",
+      "notes": "Dragomir et al. (2022, Section 4.5.3) observed numerical SDP unboundedness of the IGA PEP for several choices of lambda in (0, 1/L] and sequences t_k > 1, and explicitly stated the conjecture without proof. No prior analytical proof of fixed-horizon worst-case unboundedness for arbitrary sequences with t_{k_0} > 1 at lambda = 1/L (or max_k lambda * t_k > 1/L) was found across all searched venues through 2026-12-03. Theorem 2(a) proves this unconditionally in dimension n = 1 via an explicit C^1 piecewise-quadratic family in B_L(R) (and in the strict subclass underline{B}_L(R) via Remark 1)."
+    },
+    "consecutive_inertia_small_lambda_any_N": {
+      "verdict": "NOT_FOUND",
+      "exact_match": "no",
+      "notes": "No prior proof located showing that any two consecutive non-unit weights t_{k_0} > 1, t_{k_0+1} > 1 cause fixed-horizon worst-case unboundedness for every lambda > 0 (even lambda << 1/L) in dimension n = 2 over smooth strongly-convex Euclidean-Lipschitz instances in underline{B}_L(R^2). Theorem 2(b) proves this via an exact rank-1 recession ray lifted by 2D smooth strongly-convex interpolation."
+    },
+    "isolated_alternating_inertia_disproof_and_exact_rates": {
+      "verdict": "NOT_FOUND",
+      "exact_match": "no",
+      "notes": "No prior work located refuting the universal-stepsize reading of the conjecture for lambda < 1/L by proving that every sequence t in [1, infinity)^N satisfying (F1) lambda * t_k <= 1/L and (F2) no consecutive t_k > 1, t_{k+1} > 1 (e.g., alternating t = (1, t_*, 1, t_*, ...) preserving t_0 = 1 with 1 < t_* <= 1/(L*lambda)) has finite O(1/N) worst-case suboptimality with exact tight dimension-free constant max(1/(alpha*S_N + beta), (1 - 1/t_{N-1})/(alpha*S_{N-1} + beta)). Theorem 1 extends Dragomir et al. (2022, Section 4.5.1) to prove both the upper bound on general closed convex C and matching 1D C^1 lower-bound witnesses in B_L(R) (and underline{B}_L(R) via Remark 1)."
+    },
+    "dimension_1_vs_2_phase_transition": {
+      "verdict": "NOT_FOUND",
+      "exact_match": "no",
+      "notes": "No prior work located proving the sharp 1D vs. 2D separation: in dimension n = 1, IGA is trapped in [x_*, x_0] with f(x_N) - f_* <= f(x_0) - f_* whenever sum_{k=0}^{N-1} lambda * t_k <= 1/L (even with consecutive t_k > 1), whereas dimension n = 2 has fixed-horizon worst-case unboundedness at N = k_0 + 2 for every lambda > 0, and dimension n = 1 becomes unbounded as soon as a contiguous block of weights > 1 satisfies sum_{k=k_0}^{k_1} lambda * t_k > 1/L (Theorem 3)."
+    },
+    "subunit_weights_t_in_0_1": {
+      "verdict": "NOT_FOUND",
+      "exact_match": "no",
+      "notes": "No prior work located establishing the 1D extrapolation blowup for t_{N-1} in (0, 1) (valid for arbitrarily small lambda > 0 with eta = (1/2) * lambda * t_{N-1}) and the algebraic collapse phenomenon on C = R^n when t_k + t_{k+1} = 1 followed by t_{k+2} = 1 (Proposition 4)."
+    }
+  },
+  "step0_sweep_date": "2026-12-03",
+  "primary_source": {
+    "authors": [
+      "Radu-Alexandru Dragomir",
+      "Adrien Taylor",
+      "Alexandre d'Aspremont",
+      "Jérôme Bolte"
+    ],
+    "title": "Optimal complexity and certification of Bregman first-order methods",
+    "venue": "Mathematical Programming, 194(1-2), 41-83 (published online April 21, 2021; issue year 2022)",
+    "year": 2022,
+    "online_publication_date": "2021-04-21",
+    "doi": "https://doi.org/10.1007/s10107-021-01618-1",
+    "arxiv_id": "1911.08510v3",
+    "arxiv_updated_date": "2021-02-17",
+    "openalex_id": "https://openalex.org/W2989762492",
+    "cited_by_count": 119,
+    "openalex_work_counts_by_year_recent": {
+      "2026": 23,
+      "2025": 22
+    },
+    "openalex_forward_citation_rows": 113,
+    "openalex_forward_citation_year_counts_recent": {
+      "2026": 23,
+      "2025": 18
+    },
+    "cited_by_count_verified_date": "2026-12-03",
+    "target_claim": "Section 4.5.3 ('Beyond NoLips: inertial Bregman algorithms', paragraph 'IGA in the general relatively-smooth case: failure of inertia'): conjecture that for any sequence {t_k}_{k>=0} in IGA (Algorithm 2, Auslender-Teboulle 2006) with t_{k_0} > 1 for some k_0, it is not possible to bound f(x_N) - f_* in general over (f, h) in B_L.",
+    "verbatim_quotes": [
+      "For Algorithm \\ref{algo:iga} with the setting that $(f,h) \\in \\mathcal{B}_L(C)$ and several choices of step size in $(0,1/L]$, the solver states the value of the corresponding performance estimation problem \\textbf{is unbounded}, i.e., there does not exist any $\\theta$ such that the bound~\\eqref{eq:iga_bound} holds for every instance $(f,h) \\in \\bl$.",
+      "One could legitimately wonder whether there exist other sequences $\\{t_k\\}_{k\\geq 0}$ with $t_k > 1$, perhaps \\textit{less aggressive} than the one in Algorithm \\ref{algo:iga}, such that the method converges (note that choosing $t_k = 1 \\,\\,\\, \\forall k \\geq 0$ would yield the standard NoLips scheme). After solving the PEP with several choices of such sequences and observing that it is unbounded, we formulate the following conjecture: for \\textit{any} sequence $\\{t_k \\}_{k \\geq 0}$, in IGA, such that $t_{k_0} > 1$ for some $k_0$, it is not possible to bound $f(x_N)-f_*$ in general. Of course, this constitutes numerical evidence and not a formal proof.",
+      "The conjecture could be proved by constructing worst-case functions in the same spirit as in Section \\ref{s:complexity}, with some pathological lack of smoothness that would cause the iterates to diverge when taking a step size larger than $1/L$."
+    ]
+  },
+  "angles_completed": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "searched_sources": [
+    "Angle A: arXiv:1911.08510v3 LaTeX source (updated 2021-02-17), OpenAlex record W2989762492 (cited_by_count = 119), Radu-Alexandru Dragomir author works (A5052668617) and 2021 doctoral thesis (W7150788928), companion GitHub repository RaduAlexandruDragomir/BregmanPerformanceEstimation",
+    "Angle B: Complete OpenAlex forward-citation sweep of filter=cites:W2989762492 (all 113 indexed forward-citation rows through 2026-12-03, including 23 works dated 2026 and 18 works dated 2025 by publication_year), with full-text LaTeX inspection of all 2026 Bregman/PEP citing preprints",
+    "Angle C: arXiv API queries across math.OC, cs.LG, stat.ML for 'Improved Interior Gradient', 'failure of inertia', 'Dragomir' + 'IGA', 'Auslender' + 'relatively smooth' + 'conjecture'",
+    "Angle D: PEPit documentation/codebase search and optimization worst-case literature (Mathematical Programming, SIOPT, MOR, COAP, JOTA, 2016-2026)",
+    "Angle E: Zenodo API records search, Evidence Press full sitemap.xml scan through 2026-12-03, GitHub and web search for 2024-2026 preprints"
+  ],
+  "evidence": [
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/1911.08510",
+      "quote": "After solving the PEP with several choices of such sequences and observing that it is unbounded, we formulate the following conjecture: for \\textit{any} sequence $\\{t_k \\}_{k \\geq 0}$, in IGA, such that $t_{k_0} > 1$ for some $k_0$, it is not possible to bound $f(x_N)-f_*$ in general. Of course, this constitutes numerical evidence and not a formal proof.",
+      "notes": "Latest arXiv revision (1911.08510v3, updated 2021-02-17) and Dragomir's doctoral thesis (2021, OpenAlex W7150788928) leave the IGA conjecture open as numerical PEP evidence only. None of Dragomir's subsequent papers (2021-2026) proves or disproves it."
+    },
+    {
+      "venue": "B",
+      "url": "https://arxiv.org/abs/2607.27476",
+      "quote": "While Dragomir et al. (Mathematical Programming, 2022) have already showed that acceleration might be impossible under relative smoothness, their prox-function is pathological and constructed together with the hard instance. In contrast, we show non-acceleration for a specific prox-function with particularly favorable structure.",
+      "notes": "Aguirre and Ostrovskii (arXiv:2607.27476v1, published/updated 2026-07-29) prove an Omega(L/T) lower bound for negative-entropy relative smoothness; they do not study IGA divergence or the IGA inertia conjecture."
+    },
+    {
+      "venue": "B",
+      "url": "https://arxiv.org/abs/2609.38741",
+      "quote": "this rate cannot be improved over the full relatively smooth class \\citep{dragomir2022optimal}. Acceleration therefore requires additional structure.",
+      "notes": "Scieur (ABrA-GD, arXiv:2609.38741v1, published/updated 2026-09-30) designs an adaptive accelerated Bregman method under bounded local dual BLDF; does not analyze or resolve Dragomir et al.'s IGA conjecture."
+    },
+    {
+      "venue": "B",
+      "url": "https://arxiv.org/abs/2609.34773",
+      "quote": "\\citet{dragomir2022optimal} prove $\\O(1/k)$ worst-case optimal for their Bregman first-order methods under convexity and relative smoothness alone.",
+      "notes": "Yamashita, Takahashi, and Takeda (arXiv:2609.34773v2, published 2026-09-28, updated 2026-11-20) propose geometry-accelerated BPG with backtracking; does not analyze IGA unboundedness or the t_{k_0} > 1 conjecture."
+    },
+    {
+      "venue": "B",
+      "url": "https://arxiv.org/abs/2610.20420",
+      "quote": "Dragomir et al.~\\citep{dragomir2021} show that the $\\cO(k^{-1})$ worst-case rate is optimal within their Bregman first-order oracle model. Our approach introduces inertia through interpolation and reconstruction in dual space.",
+      "notes": "Chen (arXiv:2610.20420v3, published 2026-10-14, updated 2026-11-11) develops dual-inertial Bregman methods with energy-based safeguarding; does not resolve Dragomir et al.'s IGA conjecture."
+    },
+    {
+      "venue": "B",
+      "url": "https://arxiv.org/abs/2609.35762",
+      "quote": "However, PEP provides numerical---rather than analytic---certificates for a proof",
+      "notes": "Suh, Yoon, Nguyen, Ying, and Ma (arXiv:2609.35762v1, published/updated 2026-09-28, Peppy workflow for tight convergence analysis of optimization algorithms) cite Dragomir et al. only in the PEP background; their case studies are Euclidean FGM/OGM/FISTA, not Bregman IGA."
+    },
+    {
+      "venue": "B",
+      "url": "https://doi.org/10.1007/s10107-026-02423-4",
+      "quote": "The adaptive integrated mean: a novel perspective for acceleration and its extension to Bregman first-order methods",
+      "notes": "Merchav, Sabach, and Teboulle (Math. Program. 2026, OpenAlex W7214092357, published 2026-09-23) study adaptive integrated mean / BAPG under L-smad and auxiliary kernel structure; does not resolve the IGA conjecture."
+    },
+    {
+      "venue": "B",
+      "url": "https://doi.org/10.1007/s10589-021-00273-8",
+      "quote": "Accelerated Bregman proximal gradient methods for relatively smooth convex optimization",
+      "notes": "Hanzely, Richtarik, and Xiao (COAP 79(2):405-440, 2021, OpenAlex W3140735157) establish accelerated rates for ABPG only under the additional triangle-scaling property (gamma > 1); does not address IGA unboundedness without triangle scaling."
+    },
+    {
+      "venue": "C",
+      "url": "http://export.arxiv.org/api/query",
+      "quote": "[Query summary] 0 hits across arXiv API queries for ('Improved Interior Gradient' AND 'relative'), ('failure of inertia' AND 'Bregman'), ('Dragomir' AND 'IGA'), ('Auslender' AND 'relatively smooth' AND 'conjecture').",
+      "notes": "Confirmed no arXiv preprint claims a proof or refutation of the Dragomir et al. IGA conjecture."
+    },
+    {
+      "venue": "E",
+      "url": "https://zenodo.org/api/records",
+      "quote": "[Query summary] 0 relevant optimization records on Zenodo or Evidence Press sitemap.xml through 2026-12-03.",
+      "notes": "No Zenodo deposit or Evidence Press note addresses Dragomir et al.'s IGA conjecture."
+    }
+  ],
+  "closely_related_prior_work": [
+    {
+      "authors": [
+        "Alfred Auslender",
+        "Marc Teboulle"
+      ],
+      "title": "Interior Gradient and Proximal Methods for Convex and Conic Optimization",
+      "venue": "SIAM Journal on Optimization, 16(3), 697-725",
+      "year": 2006,
+      "doi": "https://doi.org/10.1137/s1052623403427823",
+      "openalex_id": "https://openalex.org/W1986891697",
+      "relationship": "Introduces the Improved Interior Gradient Algorithm (IGA) and proves O(1/N^2) convergence (Theorem 5.2) when f has L_tilde-Lipschitz gradient and h is sigma-strongly convex."
+    },
+    {
+      "authors": [
+        "Heinz H. Bauschke",
+        "Jérôme Bolte",
+        "Marc Teboulle"
+      ],
+      "title": "A Descent Lemma Beyond Lipschitz Gradient Continuity: First-Order Methods Revisited and Applications",
+      "venue": "Mathematics of Operations Research, 42(2), 330-348",
+      "year": 2017,
+      "doi": "https://doi.org/10.1287/moor.2016.0817",
+      "openalex_id": "https://openalex.org/W2551153860",
+      "relationship": "Introduces relative smoothness (L-smooth adaptable functions) and the NoLips/Bregman gradient method with O(1/N) rate, posing acceleration as an open question."
+    },
+    {
+      "authors": [
+        "Haihao Lu",
+        "Robert M. Freund",
+        "Yurii E. Nesterov"
+      ],
+      "title": "Relatively Smooth Convex Optimization by First-Order Methods, and Applications",
+      "venue": "SIAM Journal on Optimization, 28(1), 333-354",
+      "year": 2018,
+      "doi": "https://doi.org/10.1137/16m1099546",
+      "openalex_id": "https://openalex.org/W2535496140",
+      "relationship": "Independently develops relative smoothness and Bregman gradient analysis; asks whether accelerated rates exist without additional kernel regularity."
+    },
+    {
+      "authors": [
+        "Adrien B. Taylor",
+        "Julien M. Hendrickx",
+        "François Glineur"
+      ],
+      "title": "Smooth strongly convex interpolation and exact worst-case performance of first-order methods",
+      "venue": "Mathematical Programming, 161(1-2), 307-345",
+      "year": 2017,
+      "doi": "https://doi.org/10.1007/s10107-016-1009-3",
+      "openalex_id": "https://openalex.org/W1962121538",
+      "relationship": "Provides the exact smooth strongly-convex interpolation theorem (used in Dragomir et al. Proposition 1 and Corollary 2 and explicitly certified in our Theorem 2(b) and verify.py)."
+    },
+    {
+      "authors": [
+        "Filip Hanzely",
+        "Peter Richtárik",
+        "Lin Xiao"
+      ],
+      "title": "Accelerated Bregman proximal gradient methods for relatively smooth convex optimization",
+      "venue": "Computational Optimization and Applications, 79(2), 405-440",
+      "year": 2021,
+      "doi": "https://doi.org/10.1007/s10589-021-00273-8",
+      "openalex_id": "https://openalex.org/W3140735157",
+      "relationship": "Establishes accelerated Bregman proximal gradient methods under the additional triangle-scaling property; complements our proof that without such additional kernel conditions, IGA fails to admit any finite worst-case bound whenever consecutive weights exceed 1."
+    }
+  ],
+  "unresolved_gaps": [
+    "Paywalled conference proceedings or institutional theses not indexed in OpenAlex, arXiv, Zenodo, or Evidence Press as of 2026-12-03."
+  ],
+  "recall_caveat": "NOT_FOUND means no prior proof was located in these venues; it does not mathematically guarantee novelty."
+}
