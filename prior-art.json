@@ -1,0 +1,111 @@
+{
+  "problem_id": "aouchiche_hansen_2014_conj812_distance_energy",
+  "problem": "Conjecture 8.13 (published survey: Mustapha Aouchiche and Pierre Hansen, 'Distance spectra of graphs: A survey', Linear Algebra and its Applications 458:301-386, 2014, DOI: 10.1016/j.laa.2014.06.010, Section 8, p. 377; numbered Conjecture 8.12, p. 52 in the official GERAD preprint G-2013-81, Nov. 2013), quoting Conjecture 4 of Gilles Caporossi, Emma Chasset, and Boris Furtula, 'Some Conjectures and Properties on Distance Energy', Les Cahiers du GERAD G-2009-64, October 2009, Section 3, p. 6: Among all graphs of order n and size m with n <= m <= (n-2)(n-3)/2, the path-complete (Soltes) graph PK_{n,m} maximizes the distance energy E_D(G); together with Companion Conjecture 5 of G-2009-64 (p. 6) asserting E_D(G) <= 4n(n^2 - 2m - n)/(n^2 - 2m) (tight if G is a complete multipartite graph) for (n-2)(n-3)/2 <= m <= n(n-3)/2.",
+  "verdict": "NOT_FOUND",
+  "exact_match": "no",
+  "step0_sweep_date": "2026-12-04",
+  "angles_completed": ["A", "B", "C", "D", "E"],
+  "no_exact_duplicate_found_in_searched_sources": true,
+  "pedigree_verification": {
+    "doi": "10.1016/j.laa.2014.06.010",
+    "preprint_id": "GERAD G-2013-81 (November 2013)",
+    "preprint_url": "https://www.gerad.ca/fr/papers/G-2013-81.pdf",
+    "original_source_id": "GERAD G-2009-64 (October 2009)",
+    "original_source_url": "https://www.gerad.ca/fr/papers/G-2009-64.pdf",
+    "openalex_id": "https://openalex.org/W2062331061",
+    "openalex_cited_by_count": 390,
+    "semantic_scholar_paper_id": "cb3103facbbf8f15e47047712aa6647eea989a7b",
+    "semantic_scholar_citation_count": 368,
+    "opencitations_count": 257,
+    "crossref_recheck_note": "HTTP 429 during live verification; OpenAlex (390), Semantic Scholar (368), and OpenCitations (257) all reproduced cleanly.",
+    "verified_date": "2026-12-04",
+    "venue_tier": "Linear Algebra and its Applications (Vol. 458, pp. 301-386, 2014; 390 reproduced OpenAlex citations, 368 reproduced Semantic Scholar citations, 257 reproduced OpenCitations citations)"
+  },
+  "primary_source": {
+    "authors": [
+      "Mustapha Aouchiche",
+      "Pierre Hansen"
+    ],
+    "title": "Distance spectra of graphs: A survey",
+    "venue": "Linear Algebra and its Applications, 458, 301-386",
+    "year": 2014,
+    "doi": "10.1016/j.laa.2014.06.010",
+    "original_conjecture_source": "Gilles Caporossi, Emma Chasset, and Boris Furtula, 'Some Conjectures and Properties on Distance Energy', Les Cahiers du GERAD G-2009-64, October 2009, Section 3, Conjecture 4 (p. 6) and Conjecture 5 (p. 6).",
+    "target_claim": "Published LAA 458 (2014), Section 8, Conjecture 8.13, p. 377 (and GERAD preprint G-2013-81, Nov. 2013, Conjecture 8.12, p. 52, citing [32]): 'Among all graphs of order n and size m with n <= m <= (n - 2)(n - 3)/2, the path-complete graph PK_{n,m} maximizes the distance energy.' Original wording in GERAD G-2009-64 (Oct. 2009), Section 3, p. 6 (where the preceding sentence states that Conjecture 4 describes the graphs maximizing E_D when m <= (n-2)(n-3)/2): 'Conjecture 4 Let G be a graph on n vertices and m <= (n - 2)(n - 3)/2 edges, then G is composed of a path appended to a clique with possibly some edges between vertices of the clique and the vertex of the path adjacent to the clique.' Companion Conjecture 5 (p. 6): 'Let G be a graph on n vertices and (n - 2)(n - 3)/2 <= m <= n(n - 3)/2 edges, then ED(G) <= 4n(n^2 - 2m - n)/(n^2 - 2m), and the bound is tight if G is a complete multipartite graph.'"
+  },
+  "searched_sources": [
+    "Angle A: Official open-access GERAD technical report G-2013-81 (Nov. 2013, Section 8, Conjecture 8.12, p. 52, plus references [32] and [128]) and original source report G-2009-64 (Oct. 2009, Caporossi, Chasset, and Furtula, read verbatim: Lemma 1-2, Theorem 1-2, Corollaries 1-3, Conjectures 1-6, pp. 1-7).",
+    "Angle B: Live citation verification on OpenAlex W2062331061 (390 citations), Semantic Scholar (368 citations), and OpenCitations COCI v2 for doi:10.1016/j.laa.2014.06.010 (257 citations; 245 metadata records retrieved across 243 distinct citing DOIs via OpenCitations Meta API and screened for energy, multipartite, path-complete, Soltes, Caporossi, and conjecture). Direct abstract/theorem inspection of closest citing works: Stevanovic, Milosevic, Hic & Pokorny (MATCH 70(1):157-162, 2013), X. Zhang (LAA 450:108-120, 2014), W. So (Spec. Matrices 5:61-63, 2017), Lin et al. (LAA 467:29-39, 2015), Sun, Das & Shang (Mathematics 9(4):360, 2021, DOI: 10.3390/math9040360), Jin et al. (LAA 2021, clique trees), Sun (LAA 2021, edge deletion on CMGs), Tian et al. (LAA 2020), and Varghese et al. (LAA 2018).",
+    "Angle C: Targeted web and arXiv API searches for 'Caporossi' + 'Chasset' + 'Furtula' + 'distance energy', 'Conjecture 8.12' + 'Aouchiche', 'Conjecture 4' + 'Caporossi' + 'distance energy', 'path-complete' / 'PK_{n,m}' / 'Soltes' + 'distance energy', '4n(n^2 - 2m - n)' + 'distance energy', and all arXiv papers with title 'distance energy' (12 hits; 0 addressing Conjecture 8.12 or Conjecture 4/5 of G-2009-64).",
+    "Angle D: Full sitemap scans of evidencepress.org/sitemap.xml (10,904 URLs; 0 relevant hits), rstation.ai/sitemap.xml (7 URLs; 0 hits), lefttosolve.com/sitemap.xml (50,000 URLs; 0 relevant hits), and aixiv.science/sitemap.xml (138,993 bytes; 0 relevant hits).",
+    "Angle E: Zenodo REST API (10 explicit AND queries via curl, HTTP 200, 0 relevant hits) and GitHub REST API repository search (4 queries, 0 hits)."
+  ],
+  "zenodo_search_log": [
+    {"query": "\"Caporossi\" AND \"distance energy\"", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"distance energy\" AND \"path-complete\"", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"distance energy\" AND \"Soltes\"", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"distance energy\" AND \"Aouchiche\"", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"distance energy\" AND \"maximizes\"", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"distance energy\" AND \"multipartite\"", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"distance energy\" AND \"Conjecture 8.12\"", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"PK_{n,m}\"", "total_hits": 2, "relevant_hits": 0},
+    {"query": "\"distance energy\" AND \"counterexample\"", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"distance energy\" AND \"clique\"", "total_hits": 0, "relevant_hits": 0}
+  ],
+  "github_and_alt_venue_log": {
+    "github_repo_queries": [
+      {"query": "\"distance energy\" \"path-complete\"", "total_count": 0},
+      {"query": "\"distance energy\" \"Caporossi\"", "total_count": 0},
+      {"query": "\"Conjecture 8.12\" \"distance energy\"", "total_count": 0},
+      {"query": "\"distance energy\" \"Soltes\"", "total_count": 0}
+    ],
+    "evidencepress_sitemap_hits": 0,
+    "rstation_ai_sitemap_hits": 0,
+    "lefttosolve_sitemap_hits": 0,
+    "aixiv_science_sitemap_hits": 0
+  },
+  "closest_prior_art": [
+    {
+      "citation": "Mustapha Aouchiche and Pierre Hansen, 'Distance spectra of graphs: A survey', Linear Algebra and its Applications 458:301-386, 2014 (DOI: 10.1016/j.laa.2014.06.010, Section 8, Conjecture 8.13, p. 377; GERAD G-2013-81, Nov. 2013, Section 8, Conjecture 8.12, p. 52).",
+      "relationship": "Primary survey source recording Conjecture 8.13 (preprint 8.12) on PK_{n,m} maximizing distance energy over n <= m <= (n-2)(n-3)/2."
+    },
+    {
+      "citation": "Gilles Caporossi, Emma Chasset, and Boris Furtula, 'Some Conjectures and Properties on Distance Energy', Les Cahiers du GERAD G-2009-64, October 2009, pp. 1-7.",
+      "relationship": "Original source posing Conjecture 1 (complete multipartite formula 4(n - gamma)), Conjecture 4 (path-complete maximizer for m <= (n-2)(n-3)/2), and Conjecture 5 (upper bound 4n(n^2-2m-n)/(n^2-2m) for (n-2)(n-3)/2 <= m <= n(n-3)/2)."
+    },
+    {
+      "citation": "Dragan Stevanovic, M. Milosevic, Pavel Hic, and M. Pokorny, 'Proof of a conjecture on distance energy of complete multipartite graphs', MATCH Commun. Math. Comput. Chem. 70(1):157-162, 2013; Xiaolong Zhang, 'On the distance energy of complete multipartite graphs', Linear Algebra Appl. 450:108-120, 2014; Wasin So, 'A shorter proof of the distance energy of complete multipartite graphs', Spec. Matrices 5:61-63, 2017 (DOI: 10.1515/spma-2017-0005).",
+      "relationship": "Proved Caporossi-Chasset-Furtula Conjecture 1 that E_D(K_{p_1,...,p_gamma}) = 4(n - gamma) when all p_i >= 2. Our Lemma 1 gives a self-contained 6-line proof crediting these works, and Theorem 1 deploys this family to refute Conjecture 8.12 / Conjecture 4 for every n >= 12."
+    },
+    {
+      "citation": "Ronald L. Graham and Henry O. Pollak, 'On the addressing problem for loop switching', Bell Syst. Tech. J. 50:2495-2519, 1971; Ronald L. Graham and Laszlo Lovasz, 'Distance matrix polynomials of trees', Adv. Math. 29(1):60-88, 1978.",
+      "relationship": "Classical tree distance inertia (1, 0, n-1) and tree inverse distance formula, specialized in our self-contained Lemma 3 for P_ell."
+    },
+    {
+      "citation": "Shaowei Sun, Kinkar Chandra Das, and Yilun Shang, 'On Maximal Distance Energy', Mathematics 9(4):360, 2021 (DOI: 10.3390/math9040360), resolving a clique-tree conjecture of Huiqiu Lin et al. (LAA 467:29-39, 2015).",
+      "relationship": "Maximizes distance energy over the restricted class of clique trees (where every block is a clique); does not address general graphs of fixed order n and size m or Conjecture 8.12 / Conjecture 4."
+    },
+    {
+      "citation": "Ludovit Soltes, 'Transmission in graphs: a bound and vertex removing', Math. Slovaca 41:11-16, 1991.",
+      "relationship": "Introduces path-complete (Soltes) graphs PK_{n,m} and proves they uniquely maximize Wiener index / average distance among connected graphs of fixed order n and size m."
+    },
+    {
+      "citation": "Bo Zhou and Aleksandar Ilic, 'On Distance Spectral Radius and Distance Energy of Graphs', MATCH Commun. Math. Comput. Chem. 64(1):261-280, 2010 (arXiv:1101.4393, Theorem 10).",
+      "relationship": "Establishes E_D(G) <= 2(n-1) + E(complement(G)) for diameter-2 graphs via the decomposition D(G) = (J_n - I_n) + A(complement(G)), from which Cauchy-Schwarz immediately gives 2(n-1) + sqrt(2*n*m_bar); does not compare against E_D(PK_{n,m}) or study Conjecture 8.13/8.12."
+    },
+    {
+      "citation": "Roberto C. Diaz and Oscar Rojo, 'Sharp upper bounds on the distance energies of a graph', Linear Algebra and its Applications 545:55-75, 2018 (DOI: 10.1016/j.laa.2018.01.032).",
+      "relationship": "Establishes sharp upper bounds on graph distance energies (publisher full text paywalled; bibliographic details verified via Crossref); does not compare against E_D(PK_{n,m}) or study Conjecture 8.13/8.12."
+    },
+    {
+      "citation": "B. Parvathalu and Harishchandra S. Ramane, 'On diameter and distance energy of complement of regular graphs', Algebraic Structures and Their Applications 13(1):49-55, 2026 (DOI: 10.22034/as.2025.22111.1740, Theorem 2.4).",
+      "relationship": "Derives the general distance spectrum and distance energy formula for the complement of a regular graph with diameter 2 underlying our Paley-complement calculation; does not compare against E_D(PK_{n,m}) or study Conjecture 8.13/8.12."
+    }
+  ],
+  "novelty_assessment": "Targeted 5-angle prior-art checks (provisional to the venues screened) found no prior refutation of Aouchiche-Hansen Conjecture 8.13 (preprint 8.12) / Caporossi-Chasset-Furtula Conjecture 4, nor of Companion Conjecture 5 on small orders. Specifically, the contribution supported by this search is: (1) the complete all-order n >= 12 refutation of Conjecture 8.13/8.12 via explicit complete multipartite graphs G_n (starting at K_{6,3,3} and K_{5,5,2} for n=12, m=45, with exact rational Sylvester certification for 12 <= n <= 56 and closed-form nuclear-norm proof for all n >= 57); (2) the two-sided universal closed-form nuclear-norm/Rayleigh bounds and exact asymptotic scaling law for E_D(PK_{n,m}) across all density regimes (Theorem 2); (3) the explicit comparison of Paley-complement graphs H_{p,t} = complement(t * P(p^2)) (building on the regular-complement spectrum formula of Parvathalu-Ramane 2026, Thm. 2.4) and universal-vertex-padded graphs H^{(n)} against E_D(PK_{n,m}), proving E_D(H_{p,p^4})/E_D(PK) > (3/14) n^{1/6} + 3/7 for every odd prime power p >= 3, all-order Omega(n^{1/6}) lower bound for every n >= 5^6 matching the O(n^{1/6}) diameter-2 upper bound (via Zhou-Ilic 2010 Thm. 10 + Cauchy-Schwarz), and the sharp diameter-2 crossover at m_bar = Theta(n^{3/2}) (Theorem 3); and (4) exact exhaustive verification at (n,m)=(6,6), sharp n=12 complete-multipartite onset certification across all 33 admissible CMGs (including all 16 with singleton parts), and 12 explicit exact rational counterexamples refuting Companion Conjecture 5 across 5 <= n <= 10 (plus noting tightness failure at K_{5,4,3}) (Theorem 4). Lemma 1 credits Stevanovic-Milosevic-Hic-Pokorny (2013), Zhang (2014), and So (2017); Lemma 3 credits Graham-Pollak (1971) and Graham-Lovasz (1978).",
+  "unresolved_gaps": [
+    "Published numbering (Conjecture 8.13, LAA 458, p. 377) vs. GERAD preprint numbering (Conjecture 8.12, G-2013-81, p. 52) and original CCF wording (Conjecture 4 & Conjecture 5, G-2009-64, p. 6) were all verified verbatim.",
+    "Crossref returned HTTP 429 during live citation checking, so Crossref counts were not retrieved; OpenAlex (390), Semantic Scholar (368), and OpenCitations (257) were reproduced cleanly.",
+    "Novelties are provisional to the screened venues (OpenCitations citing metadata, arXiv, web, Zenodo, GitHub, evidencepress.org, rstation.ai, lefttosolve.com, and aixiv.science)."
+  ]
+}
