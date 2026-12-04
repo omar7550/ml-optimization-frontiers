@@ -1,0 +1,273 @@
+{
+  "schema_version": "step0-prior-art-v2",
+  "sweep_date": "2026-12-04",
+  "problem_slug": "shi_ling_wu_yin_2015_extra_exact_frontier",
+  "problem_title": "Complete Exact Step-Size Frontiers, Cocoercive-vs-Gradient Popov Separation, Strongly Convex Overshooting Acceleration, and Indefinite-Mixing Phase Diagram for Generalized EXTRA and Exact Diffusion",
+  "exact_match": false,
+  "verdict": "PARTIAL_OVERLAP",
+  "headline_pedigree": {
+    "primary_anchor": {
+      "authors": "W. Shi, Q. Ling, G. Wu, and W. Yin",
+      "year": 2015,
+      "title": "EXTRA: An Exact First-Order Algorithm for Decentralized Consensus Optimization",
+      "venue": "SIAM Journal on Optimization, Vol. 25, No. 2, pp. 944-966",
+      "doi": "10.1137/14096668X",
+      "arxiv_id": "1404.6264v4",
+      "openalex_id": "W1571416372",
+      "live_citations_verified_2026_12_04": {
+        "openalex": 1545,
+        "crossref": 1086,
+        "opencitations": 987
+      },
+      "verbatim_open_questions_from_tex": {
+        "source_file": "arXiv:1404.6264v4 (EXTRA_submitted_R1.tex)",
+        "theorem_numbering_note": "In arXiv:1404.6264v4, Theorem 3.3 proves convergence under 0 < alpha < 2*lambda_min(W_tilde)/L, Theorems 3.5 and 3.7 establish the strongly convex / linear-rate results referenced in Remark 2, and Remark 3 discusses step-size optimization.",
+        "remark_2_title": "Acceleration by overshooting \\widetilde{W}",
+        "remark_2_summary": "Referring to Theorems 3.5 and 3.7 (arXiv:1404.6264v4), Remark 2 notes that Assumption 1's upper ordering (I+W)/2 >= W_tilde can be relaxed in the strongly convex setting, and that overshot choices such as W_tilde = (1.5I+W)/2.5 still achieve linear convergence and were observed to slightly accelerate EXTRA.",
+        "remark_3_title": "Step size optimization",
+        "remark_3_quote": "We tried deriving an optimal step size and corresponding explicit linear convergence rate by optimizing certain quantities that appear in the proof, but it becomes quite tricky and messy.",
+        "assumption_1_part_4_restriction": "W_tilde > 0 and (I + W)/2 >= W_tilde >= W, yielding Theorem 3.3 (arXiv:1404.6264v4) bound alpha < 2 * lambda_min(W_tilde) / L (which collapses to 0 as lambda_min(W) -> -1+ for canonical W_tilde = (I + W)/2)."
+      }
+    },
+    "secondary_anchors": [
+      {
+        "authors": "W. Shi, Q. Ling, G. Wu, and W. Yin",
+        "year": 2015,
+        "title": "A Proximal Gradient Algorithm for Decentralized Composite Optimization",
+        "venue": "IEEE Transactions on Signal Processing, Vol. 63, No. 22, pp. 6013-6023",
+        "doi": "10.1109/TSP.2015.2461520",
+        "openalex_id": "W1627780903",
+        "openalex_citations": 369
+      },
+      {
+        "authors": "Z. Li, W. Shi, and M. Yan",
+        "year": 2019,
+        "title": "A Decentralized Proximal-Gradient Method with Network Independent Step-Sizes and Separated Convergence Rates",
+        "venue": "IEEE Transactions on Signal Processing, Vol. 67, No. 17, pp. 4494-4506",
+        "doi": "10.1109/TSP.2019.2926022",
+        "arxiv_id": "1704.07807v2",
+        "openalex_id": "W2609549560",
+        "openalex_citations": 307
+      },
+      {
+        "authors": "K. Yuan, B. Ying, X. Zhao, and A. H. Sayed",
+        "year": 2019,
+        "title": "Exact Diffusion for Distributed Optimization and Learning—Part I: Algorithm Development",
+        "venue": "IEEE Transactions on Signal Processing, Vol. 67, No. 3, pp. 708-723",
+        "doi": "10.1109/TSP.2018.2875898",
+        "arxiv_id": "1702.05122v2",
+        "openalex_id": "W2964165783",
+        "openalex_citations": 286,
+        "opencitations": 139
+      },
+      {
+        "authors": "K. Yuan, B. Ying, X. Zhao, and A. H. Sayed",
+        "year": 2019,
+        "title": "Exact Diffusion for Distributed Optimization and Learning—Part II: Convergence Analysis",
+        "venue": "IEEE Transactions on Signal Processing, Vol. 67, No. 3, pp. 724-739",
+        "doi": "10.1109/TSP.2018.2875883",
+        "arxiv_id": "1702.05142v2",
+        "openalex_id": "W2659643337",
+        "openalex_citations": 102
+      },
+      {
+        "authors": "S. A. Alghunaim, E. K. Ryu, K. Yuan, and A. H. Sayed",
+        "year": 2021,
+        "title": "Decentralized Proximal Gradient Algorithms With Linear Convergence Rates",
+        "venue": "IEEE Transactions on Automatic Control, Vol. 66, No. 6, pp. 2787-2794",
+        "doi": "10.1109/TAC.2020.3009363",
+        "arxiv_id": "1909.06479v3",
+        "openalex_id": "W2972989493",
+        "openalex_citations": 157
+      },
+      {
+        "authors": "J. Xu, Y. Tian, Y. Sun, and G. Scutari",
+        "year": 2021,
+        "title": "Distributed Algorithms for Composite Optimization: Unified Framework and Convergence Analysis",
+        "venue": "IEEE Transactions on Signal Processing, Vol. 69, pp. 3555-3570",
+        "doi": "10.1109/TSP.2021.3086579",
+        "arxiv_id": "2002.11534v2",
+        "openalex_id": "W3007193855",
+        "openalex_citations": 117
+      },
+      {
+        "authors": "A. Sundararajan, B. Van Scoy, and L. Lessard",
+        "year": 2020,
+        "title": "Analysis and Design of First-Order Distributed Optimization Algorithms over Time-Varying Graphs",
+        "venue": "IEEE Transactions on Control of Network Systems, Vol. 7, No. 4, pp. 1597-1608",
+        "doi": "10.1109/TCNS.2020.2988009",
+        "arxiv_id": "1907.05448v2",
+        "openalex_id": "W2958392238",
+        "openalex_citations": 65,
+        "opencitations": 38
+      },
+      {
+        "authors": "Z. Li and M. Yan",
+        "year": 2021,
+        "title": "New convergence analysis of a primal-dual algorithm with large stepsizes",
+        "venue": "Advances in Computational Mathematics, Vol. 47, Article 9",
+        "doi": "10.1007/s10444-020-09840-9",
+        "arxiv_id": "1711.06785v2",
+        "openalex_id": "W3122323444",
+        "openalex_citations": 34
+      },
+      {
+        "authors": "Y. Li and M. Yan",
+        "year": 2021,
+        "title": "On linear convergence of two decentralized algorithms",
+        "venue": "Journal of Optimization Theory and Applications, Vol. 189, No. 1, pp. 271-290",
+        "doi": "10.1007/s10957-021-01833-y",
+        "arxiv_id": "1906.07225",
+        "openalex_id": "W3134851553",
+        "openalex_citations": 9
+      },
+      {
+        "authors": "S. Colla and J. M. Hendrickx",
+        "year": 2023,
+        "title": "Automatic Performance Estimation for Decentralized Optimization",
+        "venue": "IEEE Transactions on Automatic Control, Vol. 68, No. 12, pp. 7136-7150",
+        "doi": "10.1109/TAC.2023.3251902",
+        "arxiv_id": "2203.05963v3",
+        "openalex_id": "W4223500407",
+        "openalex_citations": 17
+      },
+      {
+        "authors": "L. Qin and Y. Pu",
+        "year": 2025,
+        "title": "Convergence Analysis of EXTRA in Non-convex Distributed Optimization",
+        "venue": "arXiv preprint",
+        "arxiv_id": "2503.11104"
+      },
+      {
+        "authors": "S. Colla and J. M. Hendrickx",
+        "year": 2026,
+        "title": "Exploiting Agent Symmetries for Performance Analysis of Distributed Optimization Methods",
+        "venue": "Open Journal of Mathematical Optimization, Vol. 7, Article 1, pp. 1-42",
+        "doi": "10.5802/ojmo.49"
+      }
+    ]
+  },
+  "five_angle_sweep": {
+    "angle_a_primary_and_followups": {
+      "sources_inspected_verbatim": [
+        "arXiv:1404.6264v4 (EXTRA_submitted_R1.tex) — verified Assumption 1, Theorem 3.3 (alpha < 2*lambda_min(W_tilde)/L), Theorems 3.5 & 3.7 (strongly convex linear rates), Remark 2 (overshooting W_tilde = (1.5I+W)/2.5), Remark 3 (step size optimization).",
+        "arXiv:1711.06785v2 (Z. Li & M. Yan 2021, Adv. Comput. Math.) — verified canonical slice W_tilde = (I+W)/2 only, proving alpha*L < (5 + 3*lambda_min)/4 under 5I + 3W > 0; does NOT treat general W_tilde != (I+W)/2, indefinite W_tilde, overshot W_tilde > (I+W)/2, cocoercive-vs-gradient separation, or strongly convex overshooting acceleration.",
+        "arXiv:1906.07225 (Y. Li & M. Yan 2021, JOTA 189(1):271-290, OpenAlex W3134851553, 9 citations) — Assumption 1 and Theorems 4.1-4.2 already relaxed W_tilde > 0 to W_tilde > -I/3 for EXTRA under the classical upper ordering W_tilde <= (I+W)/2 with a general-mixing step-size theorem, and proved h < 2 for smooth canonical NIDS under W > -5I/3 (permitting indefinite (I+W)/2 in signed mixing). Does NOT cover overshot W_tilde not<= (I+W)/2, arbitrarily negative W_tilde in (-1, -1/3], the exact C_{1/L} Regime II frontier / Gamma=0 parabola / bipartite optimal overshooting, Popov grad F_{0,L}-vs-C_{1/L} separation, Remark 2 overshooting acceleration, or the full Exact Diffusion / NIDS phase diagram up to the sharp theta = 2/3 breakpoint.",
+        "arXiv:1704.07807v2 (Z. Li, W. Shi & M. Yan 2019, NIDS) — verified NIDS requires W_tilde > 0 and W_tilde <= (I+W)/2 (with specific c <= 1/(1 - lambda_min(W)) parameterization) to obtain alpha < 2/L.",
+        "Shi, Ling, Wu & Yin (2015, PG-EXTRA, IEEE TSP) — extends EXTRA to composite nonsmooth problems under the same W_tilde > 0, (I+W)/2 >= W_tilde >= W assumptions."
+      ],
+      "findings": "While Y. Li & M. Yan (JOTA 2021) already relaxed W_tilde > 0 to W_tilde > -I/3 under W_tilde <= (I+W)/2 (and W > -5I/3 for canonical signed NIDS) and Xu et al. (IEEE TSP 2021, Assumption 20) allowed singular B with 2I + W - 3W_tilde >= 0 under convex h <= 1, the complete Schur-triangle C_{1/L} frontier (including overshooting and indefinite lt <= -1/3), the Popov grad F_{0,L}-vs-C_{1/L} separation, the analytical proof of Remark 2 overshooting acceleration, and the sharp h < 2 Exact Diffusion / NIDS phase diagram with exact breakpoint theta = 2/3 remained open."
+    },
+    "angle_b_citation_graph": {
+      "citing_papers_checked": [
+        {
+          "citation": "Yuan, Ying, Zhao & Sayed (2019, IEEE TSP, Exact Diffusion Parts I & II, 286 & 102 citations)",
+          "overlap": "Establishes Exact Diffusion under W_tilde = (I+W)/2 > 0 (requiring W_tilde > 0 and W_tilde <= (I+W)/2) and proves wider stability range than canonical EXTRA; does NOT cover indefinite/singular W_tilde <= 0 or the exact sharp theta = 2/3 breakpoint."
+        },
+        {
+          "citation": "Alghunaim, Ryu, Yuan & Sayed (2021, IEEE TAC, 157 citations)",
+          "overlap": "Unified primal-dual linear rate framework for EXTRA/Exact Diffusion/NIDS under B^2 = W_tilde - W and standard PSD assumptions; gives sufficient bounds without exact C_{1/L} Regime II frontier, Popov separation, or overshooting acceleration proof."
+        },
+        {
+          "citation": "Xu, Tian, Sun & Scutari (2021, IEEE TSP, arXiv:2002.11534v2, 117 citations)",
+          "overlap": "Unified ABC framework for distributed composite optimization: Assumption 20 allows singular positive semidefinite B >= 0, and specializing to Exact Diffusion (A = B = W_tilde >= 0, C = W_tilde - W) yields precisely 2I + W - 3W_tilde >= 0 (i.e., 0 <= lt <= (2 + lam)/3, restricted to the PSD portion W_tilde >= 0); moreover, their convex Theorem 24 proves only h <= 1 in that specialization. Our Theorem 4 both extends to strictly indefinite mixing lt in (-1, 0) and upgrades the step-size bound to the sharp centralized frontier h < 2 on all C_{1/L} across -1 <= lam < lt <= (2 + lam)/3 via a single diagonal Lyapunov and proves theta = 2/3 is the exact sharp breakpoint beyond which h_max < 2. Xu et al. contain no phase-transition parabola Gamma = 0, no Popov functional separation, and no Remark 2 overshooting proof."
+        },
+        {
+          "citation": "Y. Li & M. Yan (2021, JOTA 189(1):271-290, arXiv:1906.07225, OpenAlex W3134851553, 9 citations)",
+          "overlap": "Assumption 1 and Theorems 4.1-4.2 (under restricted strong convexity for linear rates) already allowed W_tilde > -I/3 for EXTRA under W_tilde <= (I+W)/2 with a general-mixing step-size theorem, and proved h < 2 for smooth canonical NIDS under W > -5I/3 (permitting indefinite (I+W)/2). Our work strictly extends this to the entire Schur triangle T_Schur (including arbitrary overshooting W_tilde not<= (I+W)/2 and indefinite lt in (-1, -1/3]), derives the exact C_{1/L} Regimes I & II frontier and Gamma = 0 parabola, proves unbounded Popov grad F_{0,L}-vs-C_{1/L} separation (for dim H >= 2), resolves Remark 2 overshooting acceleration, and proves the complete Exact Diffusion / NIDS h < 2 phase diagram for all -1 <= lam < lt <= (2+lam)/3 up to the exact breakpoint theta = 2/3."
+        },
+        {
+          "citation": "Sundararajan, Van Scoy & Lessard (2020, IEEE TCNS, 65 citations)",
+          "overlap": "IQC/LMI numerical framework for worst-case linear rates of distributed first-order methods (including canonical EXTRA and NIDS); uses numerical SDP solves rather than closed-form exact frontiers over all T_Schur, Popov separation on C_{1/L} vs grad F_{0,L}, or analytical proof of Remark 2 overshooting acceleration."
+        },
+        {
+          "citation": "Colla & Hendrickx (2023, IEEE TAC, 17 citations; and 2026, Open J. Math. Optim. Vol. 7, Art. 1, DOI 10.5802/ojmo.49)",
+          "overlap": "Automated PEP numerical frameworks for decentralized optimization (2023) and symmetry-reduced 2-agent PEP formulations (2026); numerical SDP analyses that do not derive closed-form exact T_Schur frontiers, Popov separation, or the diagonal Exact Diffusion full-2/L phase diagram."
+        },
+        {
+          "citation": "Qin & Pu (2025, arXiv:2503.11104)",
+          "overlap": "Dynamical-systems analysis of EXTRA in smooth non-convex optimization (first-order stationarity and strict-saddle avoidance); orthogonal to exact convex/cocoercive step-size frontiers on T_Schur, Popov separation, strongly convex overshooting acceleration, and Exact Diffusion phase diagrams."
+        }
+      ]
+    },
+    "angle_c_exact_phrase_and_formula_searches": {
+      "queries_run": [
+        "\"EXTRA\" \"overshooting\" \"step size\" \"decentralized\"",
+        "\"Acceleration by overshooting\" EXTRA Shi Ling Wu Yin",
+        "\"EXTRA\" \"indefinite\" mixing matrix OR \"negative eigenvalue\" W_tilde",
+        "\"Exact Diffusion\" \"indefinite\" OR \"singular\" mixing matrix step size 2/L",
+        "\"EXTRA\" \"Popov\" Lyapunov OR \"cocoercive\" \"smooth convex\" separation",
+        "\"(5 + 3\" \"EXTRA\" \"stepsize\" OR \"overshot\" \"W_tilde\""
+      ],
+      "findings": "No paper in the literature derives the phase-transition parabola Gamma(lam, lt) = (lt-lam)^2 + 4*lam - 12*lt + 8 = 0, the exact Regime II C_{1/L} frontier 2(1-lt)(2s-3-lam)/(2-s)^2, the unbounded Popov separation between grad F_{0,L} and C_{1/L}, the analytical proof of Shi-Ling-Wu-Yin Remark 2 overshooting acceleration, or the diagonal P_ED = diag(1, 2/(u^2(2-u^2))) theorem covering all indefinite/singular W_tilde and exact theta = 2/3 breakpoint."
+    },
+    "angle_d_cross_field_and_2025_2026_preprints": {
+      "preprints_inspected": [
+        {
+          "arxiv_id": "2607.23601v1",
+          "date": "2026-07",
+          "authors": "Tian, Chai & Xu",
+          "topic": "Exact worst-case convergence rate of DIGing / gradient tracking via PEP",
+          "tex_verification": "Checked TeX source directly: focuses on DIGing / gradient tracking (sigma = 1/3 inflection point); zero occurrences of 'overshot' or 'Popov', only 7-9 background citations of EXTRA."
+        },
+        {
+          "arxiv_id": "2609.20265v1",
+          "date": "2026-09",
+          "authors": "Tian, Chai & Xu",
+          "topic": "Follow-up exact PEP analysis of gradient tracking / Aug-DGM",
+          "tex_verification": "Checked TeX source directly: zero occurrences of 'overshot' or 'Popov'; orthogonal to Generalized EXTRA / Exact Diffusion mixing-pair frontiers."
+        },
+        {
+          "arxiv_id": "2609.18373v1",
+          "date": "2026-09",
+          "topic": "Reflected / projected gradient methods (centralized)",
+          "relevance": "Orthogonal (centralized variational inequalities, not decentralized EXTRA)."
+        },
+        {
+          "arxiv_id": "2609.06409v2",
+          "date": "2026-09",
+          "topic": "Reflected forward-backward step-size analysis (centralized)",
+          "relevance": "Orthogonal (centralized operator splitting)."
+        }
+      ],
+      "tools_checked": [
+        "PEPit (Goujaud et al., Math. Prog. Comp. 2024) — centralized PEP toolbox; decentralized extension is Colla-Hendrickx (2023), numerical only.",
+        "AutoLyap (2025-2026 automated Lyapunov SDP toolbox) — numerical SDP synthesis; contains no closed-form exact T_Schur frontier, Popov separation, or indefinite-W_tilde Exact Diffusion theorems."
+      ],
+      "late_2026_search_status": "Queried arXiv API for 2025-2026 preprints (including 2610.* and 2611.*) matching EXTRA, Exact Diffusion, NIDS, decentralized PEP, and overshooting mixing matrices; zero exact matches found."
+    },
+    "angle_e_textbooks_monographs_and_surveys": {
+      "works_checked": [
+        "E. K. Ryu and W. Yin (2022), Large-Scale Convex Optimization: Algorithms & Analyses via Monotone Operators (Cambridge Univ. Press) — presents EXTRA under canonical W_tilde = (I+W)/2 > 0 via Condat-Vu / primal-dual lifting.",
+        "A. H. Sayed (2022), Inference and Learning from Data (Cambridge Univ. Press) — covers Exact Diffusion under W_tilde = (I+W)/2 > 0.",
+        "A. Nedic, A. Olshevsky, and M. G. Rabbat (2018), Network Topology and Communication-Computation Tradeoffs in Decentralized Optimization, Proc. IEEE 106(5):953-976.",
+        "R. Xin, S. Pu, A. Nedic, and U. A. Khan (2020), A General Framework for Decentralized Optimization with First-Order Methods, Proc. IEEE 108(11):1869-1889."
+      ],
+      "findings": "All standard textbooks and surveys restrict EXTRA and Exact Diffusion / NIDS to positive definite W_tilde > 0 and W_tilde <= (I+W)/2."
+    }
+  },
+  "novelty_scope_breakdown": {
+    "known_prior_art_properly_attributed": [
+      "Shi, Ling, Wu & Yin (2015, SIAM J. Optim., arXiv:1404.6264v4): EXTRA algorithm, primal-dual equivalence under W_tilde > 0 and (I+W)/2 >= W_tilde >= W, Theorem 3.3 step-size bound alpha*L < 2*lambda_min(W_tilde) (which is 1 + lambda_min for canonical W_tilde = (I+W)/2), strongly convex linear rates (Theorems 3.5 & 3.7), empirical observation of overshooting acceleration in Remark 2, and step-size optimization difficulty in Remark 3.",
+      "Z. Li & M. Yan (2021, Adv. Comput. Math.): Canonical slice W_tilde = (I+W)/2 (theta = 1/2) improved step-size bound alpha*L < (5 + 3*lambda_min)/4 for PG-EXTRA (a single 1D slice of our Regime I frontier 1 + (lam + lt)/2 at lt = (1 + lam)/2).",
+      "Y. Li & M. Yan (2021, JOTA 189(1):271-290, arXiv:1906.07225): Assumption 1 and Theorems 4.1-4.2 already relaxed W_tilde > 0 to W_tilde > -I/3 for EXTRA under W_tilde <= (I+W)/2 with a general-mixing step-size theorem, and proved h < 2 for smooth canonical NIDS under W > -5I/3 (permitting indefinite (I+W)/2 in signed mixing).",
+      "Yuan, Ying, Zhao & Sayed (2019, IEEE TSP) and Z. Li, W. Shi & M. Yan (2019, IEEE TSP): Exact Diffusion / NIDS achieves alpha*L < 2 on smooth convex functions when W_tilde > 0 and W_tilde <= (I+W)/2.",
+      "Xu, Tian, Sun & Scutari (2021, IEEE TSP, arXiv:2002.11534v2): Unified ABC framework where Assumption 20 already permits singular B and yields 2I + W - 3W_tilde >= 0 (lt <= (2+lam)/3) for the Exact Diffusion specialization, proving convex convergence up to h <= 1 (Theorem 24)."
+    ],
+    "strictly_new_contributions_in_this_work": [
+      "Theorem 1: Complete necessary and sufficient C_{1/L} step-size frontier across the entire Schur mixing triangle T_Schur = {-1 <= lam < lt < 1} (extending beyond both W_tilde > -I/3 and W_tilde <= (I+W)/2 to cover arbitrary overshooting and indefinite lt in (-1, -1/3]), exact phase-transition parabola Gamma(lam, lt) = (lt-lam)^2 + 4*lam - 12*lt + 8 = 0, closed-form rational 2x2 Lyapunov P_I in Regime I, closed-form rank-1 Q(s) Lyapunov P_II with det(P_II) = 1/(lt-lam) and exact initialized-trajectory 2D rotated 1/L-cocoercive sharpness witnesses (dim H >= 2) in Regime II, and exact bipartite optimal overshooting theta*(-1) = 6 - 3*sqrt(3), h*(-1) = 12*sqrt(3) - 20 (+56.92% over Z. Li-Yan).",
+      "Theorem 2: Exact Bregman-Popov functional Lyapunov separating smooth convex gradients grad F_{0,L} from general 1/L-cocoercive operators C_{1/L} throughout Regime II (exact single-mode closure via 3-line SOS identity with unbounded separation ratio as lt -> 1-, concrete strictly positive rational 3x3 time-domain Popov Lyapunov matrices P_Pop, exact network-uniform multi-mode Popov discriminant Delta_Pop(x, theta) certifying all theta in (0, theta_unif(lam_min)] up to 0.88819 for bipartite-admitting W (+77.64% over Z. Li-Yan) and 0.97305 for W >= 0, exact slow-mode dynamic-term asymptotic limit (1-s)/(theta*s^2)*[2(1-theta) + theta(1-eta)s] with step-size-independent threshold eta <= 2/theta - 1 and finite-h counter-witness (1/2, 4, 1/40), and universal EXTRA upper bound (3 + lam_min)/2 < 2 attained with equality on the single-mode frontier).",
+      "Theorem 3: First analytical proof of Shi-Ling-Wu-Yin (2015) Remark 2 strongly convex overshooting acceleration — exact universal lower bound max{rho*(lam_min, lt_min, q), sqrt(max(0, lt_2 - q*h))} under attained extremal eigenvalues with d(rho*)/d(theta) < 0, exact zero-slack consensus weight c1*, zero-gap attainment at (h*, rho*) via nonstrict KYP (with observability-enforced strict P_rho > 0) and exact 8x8 nonnegative Bernstein certificates (1 exact zero, 575 positive), concrete rational 2x2 loop-shifted Lyapunov matrices strictly beating canonical theta = 1/2 at Shi-Ling-Wu-Yin's exact example theta = 3/5 ((1.5I+W)/2.5) and theta = 7/10, plus certified optimized-rate slow-mode reversal comparing achievable intermediate-theta rate against universal high-theta lower bounds.",
+      "Theorem 4: Complete exact phase diagram of Generalized Exact Diffusion / NIDS on T_Schur via the single elementary diagonal Lyapunov P_ED = diag(1, 2/(u^2(2-u^2))), upgrading Xu et al. (2021) Theorem 24 (h <= 1) and extending Yuan et al. (2019), Li-Shi-Yan (2019), and Y. Li-M. Yan (JOTA 2021) to prove sharp centralized alpha*L < 2 on all C_{1/L} across ALL -1 <= lam < lt <= (2+lam)/3 (every indefinite lt in (-1, 0), singular lt = 0, canonical, and overshot theta <= 2/3), proving theta = 2/3 is the exact sharp breakpoint beyond which h_max < 2, and explaining indefinite-W_tilde immunity via the exact largest-negative-root frequency maximum and SOS margin 2(s + 1 + lt)^2 / (|lt|(2+s)^2) > 0."
+    ],
+    "honest_open_limitations": [
+      "Restricted to commuting symmetric doubly stochastic (W, W_tilde) (not directed/push-sum, non-commuting, or time-varying graphs).",
+      "Smooth / cocoercive setting (not nonsmooth composite PG-EXTRA / proximal NIDS).",
+      "Multi-mode network-uniform Popov closure for extreme overshooting theta in (theta_unif(lam_min), 1) (requiring higher-order Zames-Falb multipliers beyond 1-step Popov) remains open."
+    ]
+  },
+  "unresolved_gaps": [
+    "Zenodo API returned HTTP 403 during automated sweep; compensated via direct arXiv Atom API, OpenAlex direct DOI lookups, Crossref, OpenCitations, and verbatim arXiv TeX inspection.",
+    "OpenAlex keyword search endpoints occasionally returned HTTP 429 rate-limit responses; anchor paper citation counts (including primary anchor Shi et al. 2015 and Y. Li & M. Yan JOTA 2021, OpenAlex W3134851553) were verified via direct OpenAlex /works/ endpoints plus Crossref and OpenCitations."
+  ]
+}
