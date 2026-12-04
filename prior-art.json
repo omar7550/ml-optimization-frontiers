@@ -1,0 +1,124 @@
+{
+  "problem_id": "berman_dur_shaked_monderer_2015_copositive_maximal_angle",
+  "audit_date": "2026-12-04",
+  "domain": "matrix_theory_convex_cones_copositive_geometry",
+  "verdict": "PARTIAL_OVERLAP",
+  "exact_match": "partial",
+  "angles_completed": ["A", "B", "C", "D", "E"],
+  "no_exact_duplicate_found_in_searched_sources": true,
+  "primary_sources": [
+    {
+      "citation": "A. Berman, M. Dur, and N. Shaked-Monderer, Open problems in the theory of completely positive and copositive matrices, Electronic Journal of Linear Algebra, 29:46-58, 2015",
+      "doi": "10.13001/1081-3810.2943",
+      "url": "https://journals.uwyo.edu/index.php/ela/article/view/1477",
+      "section": "Section 3.3 (Maximal angle between matrices in COP_n), pp. 51-52",
+      "live_citations_2026_12_04": {
+        "crossref": 50,
+        "opencitations": 57,
+        "semantic_scholar": 79
+      }
+    },
+    {
+      "citation": "J.-B. Hiriart-Urruty and A. Seeger, A Variational Approach to Copositive Matrices, SIAM Review, 52(4):593-629, 2010",
+      "doi": "10.1137/090750391",
+      "url": "https://doi.org/10.1137/090750391",
+      "section": "Section 6, Propositions 6.13 and 6.15, Remark 6.18",
+      "live_citations_2026_12_04": {
+        "crossref": 118,
+        "opencitations": 123,
+        "semantic_scholar": 196
+      }
+    },
+    {
+      "citation": "F. Goldberg and N. Shaked-Monderer, On the maximal angle between copositive matrices, Electronic Journal of Linear Algebra, 27:837-850, 2014 (arXiv:1307.7519v2)",
+      "doi": "10.13001/1081-3810.2842",
+      "url": "https://arxiv.org/abs/1307.7519",
+      "section": "Section 2 (Theorem 8, Example 9) and Section 6, Remark 2",
+      "live_citations_2026_12_04": {
+        "crossref": 10,
+        "opencitations": 16,
+        "semantic_scholar": 22
+      }
+    }
+  ],
+  "novelty_scope_breakdown": {
+    "previously_known_in_literature": [
+      "Hiriart-Urruty and Seeger (SIAM Review 2010): proved theta_max(COP_2) = 3*pi/4 and classified the unique pure antipodal pair for n=2 (recovered in Theorem 4(1)).",
+      "Goldberg and Shaked-Monderer (ELA 2014, arXiv:1307.7519v2): disproved the conjecture theta_max(COP_n) = 3*pi/4 for all n by proving lim_{n->infty} gamma_n = lim_{n->infty} theta_max(COP_n) = pi, proved gamma_3 = gamma_4 = 3*pi/4 (Theorem 8), gave the 5-cycle witness up to scale (Example 9) and the strongly regular graph / Petersen construction specializing to cos^2 = 8/15 (Section 3), and explicitly posed the two open questions 'Is theta_max(C_n) = gamma_n?' and 'Is theta_max(P_n + N_n) = gamma_n?' (Section 6, Remark 2).",
+      "Zhang (ELA 2021, DOI: 10.13001/ela.2021.6647): proved gamma_5 = arccos(-(1+1/sqrt(5))/2) = arccos(-(5+sqrt(5))/10) and already treated the three-negative-eigenvalue exclusion for n=5 in Section 3 (our Lemma 4.3 provides a compact polynomial SOS proof of that rank-3 exclusion), while explicitly noting that theta_max(COP_n) and theta_max(PSD_n + N_n) for n >= 3 remain open.",
+      "Gourion (arXiv:2501.03773v1, Jan 2025; Optimization Letters DOI: 10.1007/s11590-025-02254-w): proved theta_max(COP_3) = 3*pi/4 and classified every n=3 maximizer (Theorem 3.1, giving n=3 purity — recovered as an immediate corollary in Theorem 4(1)), explicitly stating that even n=4 remains open and would require at least 16 difficult cases.",
+      "Yu and Zhang (ELA 41:122-141, Jan 2025, DOI: 10.13001/ela.2025.8551): independently proved theta_max(COP_3) = 3*pi/4 via the angular spectrum of P_3 + N_3 and studied related projection and entrywise structure for general matrix-cone sums."
+    ],
+    "newly_proved_in_this_package": [
+      "Theorem 1 (Universal Maximal-Angle Reduction for Sums of Acute Cones): proves that for ANY two nonempty acute convex cones K_1, K_2 in any real inner product space with non-acute sum (c_* > 0), theta_max(K_1 + K_2) = gamma(K_1, K_2) = arccos(-c_*), and in finite dimension with closed K_1, K_2 and pointed non-acute K_1 + K_2, theta_max(K_1 + K_2) is always attained at a pure pair (u, v) in K_1 x K_2; also establishes sharpness of both hypotheses via explicit rational 3D counterexamples.",
+      "Theorem 2 (Exact Orthogonal-Splitting Characterization): gives a complete necessary-and-sufficient characterization of all unit maximizing pairs (X, Y) in K_1 + K_2 for 0 < c_* < 1 as orthogonal combinations of two pure maximizing pairs.",
+      "Theorem 3 (Complete Resolution of theta_max(PSD_n + N_n) = gamma_n for all finite n >= 2, theta_max(COP_4) = 3*pi/4, and theta_max(PSD_5 + N_5) = arccos(-(5+sqrt(5))/10)): completely resolves the second open question of Goldberg and Shaked-Monderer (2014, Section 6 Remark 2) and the PSD_n + N_n attainment and reduction-to-gamma_n problem of Berman, Dur, and Shaked-Monderer (2015, Section 3.3) for all n >= 2; establishes theta_max(COP_4) = 3*pi/4 (no prior proof located in accessible sources checked) and unifies n = 2, 3, 4.",
+      "Theorem 4 (Non-Monotonic Purity Dichotomy & Classification for n = 2, 3, 4, 5): recovers n in {2, 3} purity (Hiriart-Urruty & Seeger 2010; Gourion 2025 Thm. 3.1) as an immediate corollary of Theorem 2, completely classifies all non-pure maximizing pairs at n = 4 as a unique one-parameter 2 oplus 2 block family (up to permutation), and proves that every maximizing pair of theta_max(PSD_5 + N_5) = gamma_5 is pure again (using only gamma_5 > 3*pi/4, independent of Zhang's upper bound for gamma_5)."
+    ],
+    "still_open_and_explicitly_scoped_out": [
+      "Whether theta_max(COP_n) = gamma_n for n >= 5 (where COP_n strictly contains PSD_n + N_n due to Horn and Hildebrand extremal rays).",
+      "Closed-form computation of gamma_n = theta_max(PSD_n + N_n) for finite n >= 6."
+    ]
+  },
+  "evidence": [
+    {
+      "venue": "A",
+      "url": "https://journals.uwyo.edu/index.php/ela/article/view/1477",
+      "quote": "It remains an open question to compute theta_max(COP_n) as well as theta_max(PSD_n + N_n) for finite n > 2, and to verify whether these angles are always attained at a pair of matrices P in PSD_n and N in N_n.",
+      "notes": "Berman, Dur, and Shaked-Monderer (ELA 29, 2015, Section 3.3, p. 52). Live citations: 50 Crossref, 57 OpenCitations, 79 Semantic Scholar."
+    },
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/1307.7519",
+      "quote": "Question. Is theta_max(C_n) = gamma_n? In other words, is the maximal angle in C_n always achieved by a nonnegative matrix and a positive semidefinite matrix? In fact, we do not even know the answer to the following, ostensibly simpler, question: Question. Is theta_max(P_n + N_n) = gamma_n? This is true for n = 2 by the results of [12].",
+      "notes": "Goldberg and Shaked-Monderer (ELA 27, 2014, arXiv:1307.7519v2, Section 6, Remark 2, p. 13)."
+    },
+    {
+      "venue": "B",
+      "url": "https://journals.uwyo.edu/index.php/ela/article/view/6647",
+      "quote": "We hope that the approach used in this paper will provide some insight about the problem to find the maximal angles in the copositive cone and/or in Cone(P_n + N_n) for n >= 3, which is still an open problem as mentioned in [1].",
+      "notes": "Zhang (ELA 37, 2021, p. 708, DOI: 10.13001/ela.2021.6647) proves gamma_5 = arccos(-(1+1/sqrt(5))/2) and confirms theta_max(PSD_n + N_n) and theta_max(COP_n) for n >= 3 remain open."
+    },
+    {
+      "venue": "B",
+      "url": "https://arxiv.org/abs/2501.03773",
+      "quote": "To our knowledge, the maximal angle theta_n between two copositive matrices for n >= 3 is unknown, as well as the maximal angle gamma_n between P_n and N_n for n >= 6. ... Even the case n = 4 could prove very tedious, but maybe possible to handle: a similar approach by case analysis would lead to no less than 16 cases to analyze, with not much of them being easy.",
+      "notes": "Gourion (Jan 2025, arXiv:2501.03773v1; Optimization Letters DOI: 10.1007/s11590-025-02254-w) proves only theta_3 = 3*pi/4 by 3x3 case analysis; confirms n=4 and general theta_max(PSD_n + N_n) = gamma_n remain open."
+    },
+    {
+      "venue": "B",
+      "url": "https://journals.uwyo.edu/index.php/ela/article/view/8551",
+      "quote": "Remark 4.8. From the angular spectrum of P_3 + N_3, we know that the maximal angle of P_3 + N_3 is 3*pi/4. To the best of our knowledge, this is the first time a serious proof of the statement that the maximal angle of the 3 x 3 copositive cone is 3*pi/4 is given.",
+      "notes": "Yu and Zhang (ELA 41:122-141, Jan 2025, DOI: 10.13001/ela.2025.8551, handled by Naomi Shaked-Monderer) compute the angular spectrum of P_3 + N_3 = COP_3; they do not establish theta_max(PSD_n + N_n) = gamma_n or theta_max(COP_4) = 3*pi/4."
+    },
+    {
+      "venue": "B",
+      "url": "https://arxiv.org/abs/2504.04069",
+      "search_summary": "Barbarino, Gillis, and Sossa (arXiv:2504.04069v2, May 2026) study numerical algorithms for cone-constrained Pareto singular values and MA(P_n, N_n).",
+      "notes": "No proof of theta_max(PSD_n + N_n) = gamma_n or theta_max(COP_4) = 3*pi/4."
+    },
+    {
+      "venue": "C",
+      "url": "https://export.arxiv.org/api/query?search_query=all:copositive+AND+all:angle",
+      "search_summary": "3 arXiv hits: arXiv:2501.03773v1 (Gourion, n=3 only), arXiv:1307.7519v2 (Goldberg-Shaked-Monderer 2014), arXiv:1811.00585v2 (unrelated physics); 0 hits for all:\"maximal angle\" AND all:cone.",
+      "notes": "Targeted arXiv and web searches for 'maximal angle' with 'acute cones', 'PSD_n + N_n', 'theta_4', and '4x4 copositive' returned zero proofs of Theorems 1-4."
+    },
+    {
+      "venue": "D",
+      "url": "https://doi.org/10.1007/s40314-020-1115-y",
+      "search_summary": "Checked Orlitzky (Comput. Appl. Math. 39, 2020; nonobtuse <= pi/2 regime), Iusem-Seeger (2005), Seeger-Torki, Oliveira-Sessa-Sossa (arXiv:2310.00081), and alt-venue trackers (evidencepress.org, lefttosolve.com, rstation.ai, aixiv.science).",
+      "notes": "No resolution of theta_max(PSD_n + N_n) = gamma_n or theta_max(COP_4) located; note full text of the 2021 Shaked-Monderer & Berman monograph was not accessible."
+    },
+    {
+      "venue": "E",
+      "url": "https://zenodo.org/api/records?q=copositive+AND+maximal&sort=mostrecent",
+      "search_summary": "Zenodo REST API returned 0 hits for \"maximal angle\" AND cone, 1 unrelated physics hit for copositive AND angle, and 4 unrelated hits (cp-rank / faces / planning) for copositive AND maximal; GitHub search returned 0 matching repositories.",
+      "notes": "Checked Zenodo REST API and GitHub for 2025-2026 preprints or repositories addressing copositive or acute-cone maximal angles."
+    }
+  ],
+  "unresolved_gaps": [
+    "OpenAlex bulk search endpoint and Semantic Scholar bulk search endpoint returned HTTP 429 during this session; live citation counts and full forward-citation lists were verified via direct DOI endpoints on Crossref, OpenCitations, and Semantic Scholar, supplemented by arXiv API, Zenodo REST API, ELA primary PDFs, and web search.",
+    "The full text of the 2021 monograph Shaked-Monderer & Berman ('Copositive and Completely Positive Matrices') was not accessible; priority claims are qualified to the accessible sources checked."
+  ],
+  "recall_caveat": "NOT_FOUND / PARTIAL_OVERLAP reflects no prior proof of Theorems 1-4 located across the five searched venues as of 2026-12-04; it does not mathematically guarantee novelty against unindexed or paywalled works."
+}
