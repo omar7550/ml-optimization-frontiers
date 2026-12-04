@@ -1,0 +1,256 @@
+{
+  "problem_id": "ramaswamy_abstain_embedding_dimension",
+  "audit_date": "2026-12-04",
+  "domain": "statistical_learning_theory_polyhedral_surrogates_discrete_geometry",
+  "verdict": "PARTIAL_OVERLAP",
+  "exact_match": false,
+  "angles_completed": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "no_exact_duplicate_found_in_searched_sources": true,
+  "novelty_scope_breakdown": {
+    "newly_proved_in_this_package": [
+      "Lemma 1 (Direct Facet-Normal Extraction): Self-contained direct proof of a consequence of Finocchiaro, Frongillo, and Waggoner (COLT 2020, Theorem 16) via polyhedral normal-cone finiteness and Minkowski-Weyl finite cone generation: for every n >= 3 and every nondegenerate abstain cost alpha in (0, 1 - 1/n), any collection of compact convex polytopes T_1, ..., T_n subset R^d with D(T) := {p in Delta_n : 0 in sum_y p_y T_y} = gamma_bot(alpha) admits (not necessarily unique) facet-normal vectors v_1, ..., v_n in R^d satisfying h_{T_i}(v_i) = -alpha and h_{T_y}(v_i) = 1 - alpha for all y != i.",
+      "Theorem 1 & Corollary 1.1 (Independent Facet-Normal Derivation at alpha = 1/2 & Hypercube Rigidity): Crediting Y. Cao, H. Bao, and B. An (NeurIPS 2026, Theorem 23 & Appendix F.1) for first proving embdim(l_{1/2}^{(n)}) = ceil(log_2 n) via antipodality of shifted embedded class reports and Danzer-Grunbaum (applicable to all finite convex embeddings), we provide an independent facet-normal derivation via Lemma 1 (requiring solely D(T) = gamma_bot(1/2) at u_bot) that additionally establishes exact parallelotope rigidity (Corollary 1.1): at equality n = 2^d (d >= 2), the facet-normal polytope P = conv{v_1, ..., v_{2^d}} is necessarily a d-dimensional parallelotope (affinely equivalent to [-1, 1]^d).",
+      "Theorem 2(a)-(d) (Complete alpha in (0, 1/2] Polyhedral Embedding Characterization, Exact d = 2 Golden-Ratio Phase Transition, and Sub-log_2 n Polyhedral Embeddings): (a) Proves that for all n >= 3, d >= 1, alpha in (0, 1/2], l_alpha^{(n)} is d-embeddable iff there exist v_1, ..., v_n in R^d satisfying the alpha-origin-separation condition, and constructs an explicit Universal Polar Polyhedral Surrogate L (at most 2n - 1 affine pieces per coordinate) with closed-form link psi and self-contained factor-2 excess-risk bound R_{l_alpha}(psi(u); p) - B_{l_alpha}(p) <= 2*(R_L(u; p) - B_L(p)) for all p in Delta_n, u in R^d. (b) Proves the universal homothet lower bound embdim(l_alpha^{(n)}) >= ceil(log n / log(1/alpha)) and exact Cartesian product closure. (c) Gives the complete exact d = 2 classification for all n >= 1 and all alpha in (0, 1/2]: Half-Plane Obstruction Lemma (no 4 rays in a closed half-plane), Hexagon Impossibility (embdim(l_alpha^{(n)}) >= 3 for all n >= 6 and EVERY alpha in (0, 1/2], strictly surpassing the planar homothet cap floor((1/alpha)^2) for all alpha <= 1/sqrt(6)), and the exact Golden-Ratio Phase Transition for n = 5 proved via a Plucker cross-product identity: embdim(l_alpha^{(5)}) = 2 iff alpha <= (5 - sqrt(5))/10 = 1/(2 + phi), with uniqueness up to GL_2(R) at equality. Combined with Cao, Bao, and An (NeurIPS 2026, Corollary 15, CCdim = 2 for alpha in (0, 1/2)), this immediately yields strict separation embdim > CCdim already at n = 5 for alpha in ((5 - sqrt(5))/10, 1/2) and at all n >= 6 across all alpha in (0, 1/2). (d) Proves strict asymptotic exponential improvements over the ceil(log_2 n) BEP polyhedral embedding dimension (with universal factor-2 regret transfer): embdim(l_alpha^{(n)}) <= 2*ceil(log_5 n) (~0.8614 log_2 n) for alpha <= (5 - sqrt(5))/10 via pentagon products, and embdim(l_alpha^{(n)}) <= 3*ceil(log_{12} n) (~0.8368 log_2 n) for alpha <= (3 - sqrt(5))/4 (sharp for the regular icosahedron configuration) via regular icosahedron products (while for CCdim without embedding on alpha <= 1/2, Cao-Bao-An 2026 already achieve constant dimension 2 for alpha < 1/2 and <= 4 for alpha = 1/2).",
+      "Theorem 3(a)-(c) (The alpha > 1/2 Regime: Neighborly-Polytope Lower Bounds, Continuous-Interval Free-Sum Simplex Embeddings, Exact Plateaus at n = 2k, and Complete Classification for n in {2, 3, 4, 5, 6}): Directly addresses Ramaswamy, Tewari, and Agarwal's open problem (EJS 2018 / arXiv:1505.04137, Section 8 Conclusion) for alpha > 1/2, outside the alpha <= 1/2 regime of Cao-Bao-An (2026). (a) Proves that any d-dimensional polyhedral embedding for alpha in (1/2, 1 - 1/n) induces an antipodal and m(alpha)-neighborly polytope P (m(alpha) := ceil(1/(1-alpha)) - 1 >= 2) with every v_i an exposed vertex, yielding via Radon's theorem embdim(l_alpha^{(n)}) >= max(ceil(log_2 n), min(n - 1, 2*m(alpha))) (exact n - 1 for n in {4, 5}), alongside a general-convex lower bound CCdim(l_alpha^{(n)}) >= m(alpha) = ceil(1/(1-alpha)) - 1 (i.e., >= k - 1 at alpha = 1 - 1/k and >= k on (1 - 1/k, 1 - 1/n)) via Ramaswamy-Agarwal Theorem 16 evaluated at relative-interior points of support faces. (b) Constructs explicit Free-Sum Simplex + Orthogonal-Rays polyhedral embeddings for EVERY k >= 3, EVERY n >= k, and EVERY alpha in the continuous interval (1 - 1/(k-1), 1 - 1/k] (extending to all alpha in (0, 1 - 1/k]), achieving CCdim(l_alpha^{(n)}) <= embdim(l_alpha^{(n)}) <= n - floor(n/k) (strictly beating n - 1 for both CCdim and embdim whenever n >= 2k), complete with an explicit threshold link psi_alpha (valid for any fixed argmin tie-breaking rule) and self-contained linear excess-risk bound R_{l_alpha}(psi_alpha(u); p) - B_{l_alpha}(p) <= (2*alpha / (alpha - (k-2)/(k-1)))*(R_L(u; p) - B_L(p)) (specializing to 2*(k - 1)^2 at alpha = 1 - 1/k). (c) Establishes exact continuous-interval step plateaus for every k >= 3: embdim(l_alpha^{(2k)}) = 2k - 2 for ALL alpha in (1 - 1/(k-1), 1 - 1/k] and 2k - 1 for ALL alpha in (1 - 1/k, 1 - 1/(2k)); proves the sharp +1 step embdim(l_{1-1/k}^{(2k+1)}) = 2k - 1 at alpha = 1 - 1/k via equal-weight Radon partitions + (k-1)-neighborliness; and combines Theorems 1-3 to determine the complete exact value of embdim(l_alpha^{(n)}) across the entire nondegenerate interval alpha in (0, 1 - 1/n) for all n in {2, 3, 4, 5, 6} (while n = 1 has empty nondegenerate interval (0, 0) and embdim = 0 under FFW 2024's representative-set convention)."
+    ],
+    "prior_art_partial_overlaps_attributed": [
+      "Y. Cao, H. Bao, and B. An (NeurIPS 2026; poster https://neurips.cc/virtual/2026/poster/150329; camera-ready PDF https://api2.openreview.net/notes/attachment?id=ivLVYsPFHN&name=pdf), 'Toward Minimal-dimensional Convex Calibrated Surrogate Losses for Classification with Rejection': ALREADY proved (1) embdim(l_{1/2}^{(n)}) = ceil(log_2 n) (Theorem 23 & Appendix F.1, via antipodality of shifted embedded class reports {psi(y) - psi(bot)} and Danzer-Grunbaum, applying to all finite convex embeddings), (2) CCdim(l_alpha^{(n)}) = 2 for n >= 3 and alpha in (0, 1/2) (Corollaries 14-15, via a non-embedding 2D calibrated polyhedral surrogate) and CCdim(l_{1/2}^{(n)}) <= 4 via a 4D non-embedding calibrated polyhedral surrogate (Theorem 19), and (3) REFUTATION of Finocchiaro, Frongillo, and Waggoner (COLT 2020) Conjecture 23 for n > 16 at alpha = 1/2 (Theorem 24), strictly separating CCdim from embdim. Does NOT prove parallelotope rigidity (Corollary 1.1), the alpha < 1/2 polyhedral embedding dimension landscape (alpha-origin-separation, Universal Polar Surrogate, planar Golden-Ratio threshold (5 - sqrt(5))/10, Hexagon Impossibility, sub-log_2 n polyhedral embeddings), or ANY of the alpha > 1/2 regime (neighborly lower bounds, Free-Sum Simplex embeddings n - floor(n/k), or exact phase transitions).",
+      "H. G. Ramaswamy, A. Tewari, and S. Agarwal (Electron. J. Stat. 12(1):530-554, 2018; doi:10.1214/17-EJS1388; arXiv:1505.04137): introduced the multiclass abstain(alpha) loss and the ceil(log_2 n)-dimensional binary-encoded predictions (BEP) convex surrogate for alpha in (0, 1/2], establishing embdim(l_alpha^{(n)}) <= ceil(log_2 n) for alpha <= 1/2, and explicitly posed extending consistent low-dimensional surrogates to alpha > 1/2 as an open future direction (Section 8 Conclusion).",
+      "H. G. Ramaswamy and S. Agarwal (JMLR 17(14):1-45, 2016; arXiv:1408.2764): introduced convex calibration dimension CCdim(L) (with Theorem 16 formulated for nonnegative convex surrogates on convex domains), proved the generic affine-dimension upper bound (Theorem 12, giving n for their abstain Example 4) and feasible-subspace lower bound (Theorem 16), and explicitly conjectured in Section 4.3 (p. 22) that CCdim(L^{(?)}) = Theta(ln n) for the n-class abstain loss (now refuted for CCdim on alpha <= 1/2 by Cao, Bao, and An, NeurIPS 2026, while confirmed as exact ceil(log_2 n) for embdim at alpha = 1/2).",
+      "J. Finocchiaro, R. Frongillo, and B. Waggoner (NeurIPS 2019, arXiv:1907.07330; COLT 2020, PMLR 125:1558-1585, https://proceedings.mlr.press/v125/finocchiaro20a.html; NeurIPS 2021, arXiv:2102.08218; JMLR 25(63):1-60, 2024, https://jmlr.org/papers/v25/22-0743.html): defined polyhedral embedding dimension embdim(l) and representative-set / tight embeddings (JMLR 2024, Definitions 9-10), established the subgradient-polytope characterization (COLT 2020 Theorem 16, of which our Lemma 1 gives a direct consequence proof) and Quadratic Feasibility Program (COLT 2020 Definition 17, Theorem 18, Corollary 19), proved embdim(l_alpha^{(n)}) >= 2 for n >= 3 (Proposition 20), embdim(l_{1/2}^{(n)}) >= 3 for n >= 5 (Proposition 21 & Corollary 22), and a tight general-convex lower bound for n = 3, alpha = 1/2 (NeurIPS 2021, arXiv:2102.08218), and posed Conjecture 23 (embdim(l) = CCdim(l)), which was REFUTED by Cao, Bao, and An (NeurIPS 2026, Theorem 24).",
+      "N. Charoenphakdee, Z. Cui, Y. Zhang, and M. Sugiyama (ICML 2021, PMLR 139:1507-1517; arXiv:2010.11748), 'Classification with Rejection Based on Cost-sensitive Classification': constructs n-dimensional cost-sensitive surrogates specifically for rejection costs c in (0, 1/2) (not high-cost alpha > 1/2); does not study sub-n embedding dimension or polyhedral lower bounds.",
+      "A. Mao, M. Mohri, and Y. Zhong (score-based: arXiv:2310.14770, AISTATS 2024; predictor-rejector: arXiv:2310.14772, ALT 2024) and A. Mao (2025 PhD dissertation, arXiv:2512.22886): analyze H-consistency bounds for score-based and predictor-rejector surrogates in dimension n or n + 1; orthogonal to minimum polyhedral embedding dimension embdim(l_alpha^{(n)}).",
+      "H. Mozannar, H. Lang, D. Wei, P. Sattigeri, S. Das, and D. Sontag (AISTATS 2023, PMLR 206:10520-10545, https://proceedings.mlr.press/v206/mozannar23a.html), Y. Wang and C. Scott (JMLR 25(143):1-51, 2024, https://jmlr.org/papers/v25/23-1599.html), A. Thilagar, R. Frongillo, J. Finocchiaro, and E. Goodwill (ICML 2022, PMLR 162:21329-21359, https://proceedings.mlr.press/v162/thilagar22a.html), and H. Zhang, H. Bao, and J. Honda (2026 workshop paper, https://openreview.net/attachment?id=AMUMjprmfM&name=pdf, 'Multi-Class Classification with Abstention Based on Crammer-Singer Surrogate with Linear Growth Rate'): related surrogate consistency, learning-to-defer, multiclass margin, top-k polyhedral surrogates, and Crammer-Singer abstention surrogates; none address abstain embedding dimension for alpha < 1/2 or alpha > 1/2.",
+      "Standard classical discrete-geometry tools attributed explicitly: Farkas' Lemma, Minkowski-Weyl theorem, Danzer and Grunbaum (1962) on antipodal sets (<= 2^d points in R^d) and Groemer (1961) / Danzer-Grunbaum (1962) parallelotope rigidity at 2^d, Radon's theorem (1921), and Grunbaum (1967, Convex Polytopes) on m-neighborly polytopes."
+    ]
+  },
+  "primary_source": {
+    "authors": [
+      "Harish G. Ramaswamy",
+      "Ambuj Tewari",
+      "Shivani Agarwal"
+    ],
+    "year": 2018,
+    "title": "Consistent Algorithms for Multiclass Classification with an Abstain Option",
+    "venue": "Electronic Journal of Statistics",
+    "volume": "12(1)",
+    "pages": "530-554",
+    "arxiv_id": "1505.04137",
+    "doi": "10.1214/17-EJS1388",
+    "url": "https://projecteuclid.org/journals/electronic-journal-of-statistics/volume-12/issue-1/Consistent-algorithms-for-multiclass-classification-with-an-abstain-option/10.1214/17-EJS1388.full",
+    "arxiv_url": "https://arxiv.org/abs/1505.04137",
+    "co_anchor_sources": [
+      {
+        "authors": [
+          "Yuzhou Cao",
+          "Han Bao",
+          "Bo An"
+        ],
+        "year": 2026,
+        "title": "Toward Minimal-dimensional Convex Calibrated Surrogate Losses for Classification with Rejection",
+        "venue": "Advances in Neural Information Processing Systems (NeurIPS 2026)",
+        "url": "https://neurips.cc/virtual/2026/poster/150329",
+        "pdf_url": "https://api2.openreview.net/notes/attachment?id=ivLVYsPFHN&name=pdf"
+      },
+      {
+        "authors": [
+          "Harish G. Ramaswamy",
+          "Shivani Agarwal"
+        ],
+        "year": 2016,
+        "title": "Convex Calibration Dimension for Multiclass Loss Matrices",
+        "venue": "Journal of Machine Learning Research",
+        "volume": "17(14)",
+        "pages": "1-45",
+        "arxiv_id": "1408.2764",
+        "url": "https://jmlr.org/papers/v17/14-316.html",
+        "openalex_id": "https://openalex.org/W2188209982",
+        "openalex_cited_by_count": 33
+      },
+      {
+        "authors": [
+          "Jessie Finocchiaro",
+          "Rafael Frongillo",
+          "Bo Waggoner"
+        ],
+        "year": 2020,
+        "title": "Embedding Dimension of Polyhedral Losses",
+        "venue": "Proceedings of Thirty Third Conference on Learning Theory (COLT 2020), PMLR",
+        "volume": "125",
+        "pages": "1558-1585",
+        "url": "https://proceedings.mlr.press/v125/finocchiaro20a.html",
+        "openalex_id": "https://openalex.org/W3046276829",
+        "openalex_cited_by_count": 16
+      }
+    ],
+    "exact_targets": [
+      "Ramaswamy, Tewari, and Agarwal (arXiv:1505.04137, Section 8 Conclusion; published EJS 12(1):530-554, 2018): 'Extending these results for other such evaluation metrics, in particular the abstain(alpha) loss for alpha > 1/2, is an interesting future direction.'",
+      "Ramaswamy and Agarwal (JMLR 17(14):1-45, 2016, Section 4.3, p. 22): 'Similarly, for the n-class abstain loss of Example 4, it can be shown that CCdim(L^{(?)}) = O(ln n) (in fact we conjecture it to be Theta(ln n)) (Ramaswamy et al., 2015), whereas the upper bound of Theorem 12 gives CCdim(L^{(?)}) <= n, and the lower bound of Theorem 16 yields only CCdim(L^{(?)}) >= 1.'",
+      "Finocchiaro, Frongillo, and Waggoner (COLT 2020, PMLR 125:1558-1585, Section 5.2, Proposition 21, Corollary 22, and Section 6): established embdim(l_{1/2}^{(n)}) >= 3 for n >= 5; Cao, Bao, and An (NeurIPS 2026) subsequently resolved embdim(l_{1/2}^{(n)}) = ceil(log_2 n) (Theorem 23) and refuted Conjecture 23 for n > 16 (Theorem 24), leaving open parallelotope rigidity at n = 2^d, the entire alpha < 1/2 polyhedral embedding dimension landscape (Golden-Ratio threshold, Hexagon Impossibility, sub-log_2 n embeddings), and the entire alpha > 1/2 regime."
+    ],
+    "pedigree_gate": {
+      "verified_date": "2026-12-04",
+      "official_colt_open_problem": false,
+      "peer_reviewed_venue": "Electronic Journal of Statistics 12(1):530-554 (2018), co-anchored with JMLR 17(14):1-45 (2016), COLT 2020 (PMLR 125:1558-1585), and NeurIPS 2026 (Cao, Bao, & An)",
+      "openalex_id": "https://openalex.org/W2788508747",
+      "openalex_cited_by_count": 121,
+      "opencitations_count": 17,
+      "meets_pedigree_gate": true,
+      "pedigree_basis": "Peer-reviewed Electronic Journal of Statistics (2018) paper with 121 live-verified OpenAlex citations on W2788508747 (>= 50 citation gate by 2.4x, including 12 citations in 2026), directly paired with JMLR 2016 (W2188209982, 33 citations), COLT 2020 (W3046276829, 16 citations), and NeurIPS 2026 (Cao, Bao, & An)."
+    }
+  },
+  "step0_five_angle_audit": {
+    "angle_a_primary_and_author_followups": {
+      "status": "checked_verbatim",
+      "sources_read": [
+        "Y. Cao, H. Bao, and B. An (NeurIPS 2026), Toward Minimal-dimensional Convex Calibrated Surrogate Losses for Classification with Rejection, poster https://neurips.cc/virtual/2026/poster/150329, OpenReview PDF https://api2.openreview.net/notes/attachment?id=ivLVYsPFHN&name=pdf (verified verbatim: Corollaries 14-15, Theorems 19, 23-24, Appendix F.1). Establishes CCdim(l_alpha^{(n)}) = 2 for 0 < alpha < 1/2, CCdim(l_{1/2}^{(n)}) <= 4, embdim(l_{1/2}^{(n)}) = ceil(log_2 n) via antipodality of embedded class reports, and refutes FFW COLT 2020 Conjecture 23 for n > 16.",
+        "H. G. Ramaswamy, A. Tewari, and S. Agarwal (2015/2018), Consistent Algorithms for Multiclass Classification with a Reject/Abstain Option, arXiv:1505.04137 (PDF extracted verbatim); EJS 12(1):530-554, DOI 10.1214/17-EJS1388. Verified Section 1-8 including BEP surrogate (Theorem 2) and Section 8 Conclusion posing alpha > 1/2.",
+        "H. G. Ramaswamy and S. Agarwal (2016), Convex Calibration Dimension for Multiclass Loss Matrices, JMLR 17(14):1-45 (published PDF 14-316.pdf extracted verbatim). Verified Example 4, Theorem 12, Theorem 16, and Section 4.3 p. 22 Theta(ln n) conjecture.",
+        "J. Finocchiaro, R. Frongillo, and B. Waggoner (2019), An Embedding Framework for Consistent Polyhedral Surrogates, NeurIPS 2019, arXiv:1907.07330.",
+        "J. Finocchiaro, R. Frongillo, and B. Waggoner (2020), Embedding Dimension of Polyhedral Losses, COLT 2020, PMLR 125:1558-1585 (https://proceedings.mlr.press/v125/finocchiaro20a.html). Verified Definitions 2-6, Theorem 5, Definition 17, Theorem 18, Corollary 19, Propositions 20-21, Corollary 22, Conjecture 23, and Appendix D.",
+        "J. Finocchiaro, R. Frongillo, and B. Waggoner (2021), Unifying Lower Bounds on Prediction Dimension of Consistent Convex Surrogates, NeurIPS 2021, arXiv:2102.08218: unifies convex calibration dimension and elicitation complexity and proves a tight general-convex lower bound for n = 3, alpha = 1/2.",
+        "J. Finocchiaro, R. Frongillo, and B. Waggoner (2024), An Embedding Framework for the Design and Analysis of Consistent Polyhedral Surrogates, JMLR 25(63):1-60, https://jmlr.org/papers/v25/22-0743.html: formalizes the representative-set embedding convention and rederives the BEP link for alpha = 1/2.",
+        "J. Finocchiaro, R. Frongillo, and E. Nueve (2022), The Structured Abstain Problem and the Lovasz Hinge, COLT 2022, arXiv:2203.08645, and A. Thilagar, R. Frongillo, J. Finocchiaro, and E. Goodwill (2022), Consistent Polyhedral Surrogates for Top-k Classification and Variants, ICML 2022, PMLR 162:21329-21359, https://proceedings.mlr.press/v162/thilagar22a.html."
+      ],
+      "findings": "Cao, Bao, and An (NeurIPS 2026) already resolved embdim(l_{1/2}^{(n)}) = ceil(log_2 n) (Theorem 23), proved constant CCdim on alpha <= 1/2 (2 for alpha < 1/2, <= 4 for alpha = 1/2), and refuted FFW Conjecture 23 for n > 16 (Theorem 24); and Lemma 1 gives a direct proof of a consequence of FFW (COLT 2020) Theorem 16. Neither Cao-Bao-An (2026) nor any earlier work establishes (i) parallelotope rigidity at n = 2^d (Corollary 1.1), (ii) the alpha < 1/2 polyhedral embedding dimension landscape (alpha-origin-separation equivalence, Universal Polar Surrogate with factor-2 regret transfer, Hexagon Impossibility for n >= 6, exact Golden-Ratio threshold (5 - sqrt(5))/10 for n = 5, or asymptotically sub-log_2 n pentagon/icosahedron polyhedral embeddings), or (iii) ANY of the alpha > 1/2 regime (m(alpha)-neighborly lower bounds, continuous-interval Free-Sum Simplex embeddings achieving n - floor(n/k), exact plateaus at n = 2k, sharp resonance step at n = 2k + 1, or complete classification for n in {2, 3, 4, 5, 6})."
+    },
+    "angle_b_live_citation_graph_and_citing_papers": {
+      "status": "checked",
+      "database_counts": {
+        "openalex_W2788508747_RTA2018": 121,
+        "opencitations_10_1214_17_ejs1388": 17,
+        "openalex_W2188209982_RA2016": 33,
+        "openalex_W3046276829_FFW2020": 16,
+        "openalex_W2970323186_FFW2019": 35,
+        "openalex_W4283757707_FFW2024": 9,
+        "openalex_W3131000152_FFW2021": 6
+      },
+      "api_notes": "Bulk OpenAlex citing-work filter queries returned HTTP 429 rate limits; direct single-work OpenAlex lookup W2788508747 verified 121 citations (including 12 in 2026), supplemented by direct lookups on W2188209982, W3046276829, W2970323186, W4283757707, W3131000152, OpenCitations COCI retrieval (17 citing DOIs), OpenReview/NeurIPS 2026 PDF inspection, and PMLR/JMLR/arXiv audits.",
+      "key_citing_papers_audited": [
+        {
+          "authors": "Y. Cao, H. Bao, and B. An",
+          "year": 2026,
+          "url": "https://neurips.cc/virtual/2026/poster/150329",
+          "pdf_url": "https://api2.openreview.net/notes/attachment?id=ivLVYsPFHN&name=pdf",
+          "venue": "NeurIPS 2026",
+          "title": "Toward Minimal-dimensional Convex Calibrated Surrogate Losses for Classification with Rejection",
+          "overlap": "DIRECT PARTIAL OVERLAP (explicitly attributed): Proves embdim(l_{1/2}^{(n)}) = ceil(log_2 n) (Theorem 23, via antipodality of embedded class reports), CCdim(l_alpha^{(n)}) = 2 for alpha in (0, 1/2) (Corollaries 14-15), CCdim(l_{1/2}^{(n)}) <= 4 (Theorem 19), and refutes FFW Conjecture 23 for n > 16 (Theorem 24). Does not study parallelotope rigidity, alpha < 1/2 polyhedral embedding dimension (Golden-Ratio threshold, Hexagon Impossibility, sub-log_2 n polyhedral embeddings), or alpha > 1/2."
+        },
+        {
+          "authors": "N. Charoenphakdee, Z. Cui, Y. Zhang, and M. Sugiyama",
+          "year": 2021,
+          "arxiv_id": "2010.11748",
+          "venue": "ICML 2021, PMLR 139:1507-1517",
+          "title": "Classification with Rejection Based on Cost-sensitive Classification",
+          "overlap": "Constructs n-dimensional cost-sensitive surrogates specifically for rejection cost c in (0, 1/2) (NOT high-cost alpha > 1/2); does not study sub-n embedding dimension, polyhedral lower bounds, or neighborly/antipodal geometry."
+        },
+        {
+          "authors": "A. Mao, M. Mohri, and Y. Zhong",
+          "year": 2024,
+          "arxiv_ids": [
+            "2310.14770",
+            "2310.14772"
+          ],
+          "venue": "AISTATS 2024 (score-based, arXiv:2310.14770) & ALT 2024 (predictor-rejector, arXiv:2310.14772); compiled in A. Mao 2025 PhD thesis (arXiv:2512.22886)",
+          "title": "Theoretically Grounded Loss Functions and Algorithms for Score-Based Multi-Class Abstention; Predictor-Rejector Multi-Class Abstention: Theoretical Analysis and Algorithms",
+          "overlap": "Analyzes H-consistency bounds for score-based and predictor-rejector surrogates in dimension n or n + 1; orthogonal to minimum polyhedral embedding dimension embdim(l_alpha^{(n)})."
+        },
+        {
+          "authors": "H. Mozannar, H. Lang, D. Wei, P. Sattigeri, S. Das, and D. Sontag",
+          "year": 2023,
+          "url": "https://proceedings.mlr.press/v206/mozannar23a.html",
+          "venue": "AISTATS 2023, PMLR 206:10520-10545",
+          "title": "Who Should Predict? Exact Algorithms For Learning to Defer to Humans",
+          "overlap": "Studies learning-to-defer surrogates in dimension n + 1; does not address abstain embedding dimension or low-dimensional polyhedral geometry."
+        },
+        {
+          "authors": "Y. Wang and C. Scott",
+          "year": 2024,
+          "url": "https://jmlr.org/papers/v25/23-1599.html",
+          "venue": "JMLR 25(143):1-51",
+          "title": "Unified Binary and Multiclass Margin-Based Classification",
+          "overlap": "Unifies relative-margin multiclass surrogates and Fenchel-Young losses; orthogonal to abstain polyhedral embedding dimension."
+        },
+        {
+          "authors": "H. Zhang, H. Bao, and J. Honda",
+          "year": 2026,
+          "url": "https://openreview.net/attachment?id=AMUMjprmfM&name=pdf",
+          "venue": "2026 Workshop Paper (OpenReview)",
+          "title": "Multi-Class Classification with Abstention Based on Crammer-Singer Surrogate with Linear Growth Rate",
+          "overlap": "Designs Crammer-Singer-based convex surrogates with linear growth bounds for predictor-rejector abstention; orthogonal to minimum polyhedral embedding dimension."
+        }
+      ]
+    },
+    "angle_c_exact_phrase_and_formula_searches": {
+      "status": "checked",
+      "queries": [
+        "arXiv API: all:\"embedding dimension\" AND all:\"abstain\"",
+        "arXiv API: all:\"convex calibration dimension\" AND all:\"abstain\"",
+        "arXiv API: all:\"Danzer\" AND all:\"surrogate\"",
+        "arXiv API: all:\"neighborly\" AND all:\"surrogate\" AND all:\"loss\"",
+        "Web/OpenReview search: \"Toward Minimal-dimensional Convex Calibrated Surrogate Losses for Classification with Rejection\" (Cao, Bao, & An, NeurIPS 2026)",
+        "Web search: \"embedding dimension\" \"abstain\" (\"pentagon\" OR \"icosahedron\" OR \"neighborly\" OR \"alpha > 1/2\" OR \"golden ratio\")",
+        "Web search: \"Conjecture 23\" \"Finocchiaro\" \"Frongillo\" \"Waggoner\""
+      ],
+      "findings": "Confirmed Cao, Bao, and An (NeurIPS 2026) on embdim(l_{1/2}^{(n)}) = ceil(log_2 n) and Conjecture 23 refutation. Zero hits for parallelotope rigidity at n = 2^d, the alpha < 1/2 polyhedral embedding dimension characterization (exact d = 2 golden-ratio threshold (5 - sqrt(5))/10, Hexagon Impossibility, pentagon/icosahedron sub-log_2 n polyhedral embeddings), m(alpha)-neighborly lower bounds for alpha > 1/2, or continuous-interval Free-Sum Simplex embeddings achieving n - floor(n/k)."
+    },
+    "angle_d_domain_databases_and_forums": {
+      "status": "checked",
+      "venues_checked": [
+        "PMLR (COLT 2020-2025, ICML, AISTATS, ALT), JMLR archives, and NeurIPS 2026 / OpenReview",
+        "arXiv cs.LG / stat.ML / math.MG 2025-2026 recent preprints"
+      ],
+      "findings": "Beyond Cao, Bao, and An (NeurIPS 2026) — explicitly attributed for embdim(l_{1/2}^{(n)}) = ceil(log_2 n), constant CCdim on alpha <= 1/2, and Conjecture 23 refutation — no publication through December 2026 proves Corollary 1.1, Theorem 2(a)-(d), or Theorem 3(a)-(c)."
+    },
+    "angle_e_recent_preprints_zenodo_trackers_and_repos": {
+      "status": "checked",
+      "venues_checked": [
+        "Zenodo API queries (5 targeted queries for abstain embedding dimension, convex calibration dimension abstain, Finocchiaro Frongillo abstain, polyhedral embedding abstain): 0 relevant hits",
+        "GitHub / rstation.ai / evidencepress.org / lefttosolve.com web searches: 0 relevant hits"
+      ],
+      "findings": "No preprints, Zenodo records, or open-problem trackers claim Corollary 1.1, Theorem 2(a)-(d), or Theorem 3(a)-(c)."
+    }
+  },
+  "evidence": [
+    {
+      "venue": "A",
+      "url": "https://api2.openreview.net/notes/attachment?id=ivLVYsPFHN&name=pdf",
+      "quote": "Theorem 23. For a convex surrogate loss L : R^d x Y -> R that embeds l_{01c} for c = 0.5, we have d >= ceil(log_2 K), and thus the embedding dimension for l_{01c} when c = 0.5 is exactly ceil(log_2 K). Theorem 24. When c = 0.5 and K > 16, the embedding dimension of l_{01c} is strictly larger than its convex calibration dimension.",
+      "notes": "Y. Cao, H. Bao, and B. An (NeurIPS 2026, poster https://neurips.cc/virtual/2026/poster/150329; Corollaries 14-15, Theorems 19, 23-24, Appendix F.1). Explicitly credited throughout proof.md for embdim(l_{1/2}^{(n)}) = ceil(log_2 n), CCdim = 2 for alpha in (0, 1/2), CCdim <= 4 for alpha = 1/2, and refutation of FFW Conjecture 23."
+    },
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/pdf/1505.04137.pdf",
+      "quote": "Extending these results for other such evaluation metrics, in particular the abstain(alpha) loss for alpha > 1/2, is an interesting future direction.",
+      "notes": "Section 8 (Conclusion) of Ramaswamy, Tewari, and Agarwal (arXiv:1505.04137; published in EJS 12(1):530-554, 2018). Directly addressed by Theorem 3(a)-(c)."
+    },
+    {
+      "venue": "A",
+      "url": "https://jmlr.org/papers/volume17/14-316/14-316.pdf",
+      "quote": "Similarly, for the n-class abstain loss of Example 4, it can be shown that CCdim(L^{(?)}) = O(ln n) (in fact we conjecture it to be Theta(ln n)) (Ramaswamy et al., 2015), whereas the upper bound of Theorem 12 gives CCdim(L^{(?)}) <= n, and the lower bound of Theorem 16 yields only CCdim(L^{(?)}) >= 1.",
+      "notes": "Section 4.3, p. 22 of Ramaswamy and Agarwal (JMLR 17(14):1-45, 2016). For CCdim on alpha <= 1/2, Cao, Bao, and An (NeurIPS 2026) refuted Theta(ln n) by achieving constant dimension (2 for alpha < 1/2, <= 4 for alpha = 1/2); for polyhedral embedding dimension embdim, Cao-Bao-An (Theorem 23) and our independent facet-normal proof (Theorem 1) establish exact ceil(log_2 n) at alpha = 1/2, while Theorem 2(b)-(d) establishes universal Omega(log n / log(1/alpha)) lower bounds and sub-log_2 n pentagon/icosahedron polyhedral embeddings for alpha < 1/2."
+    },
+    {
+      "venue": "A",
+      "url": "https://proceedings.mlr.press/v125/finocchiaro20a/finocchiaro20a.pdf",
+      "quote": "Corollary 22 The abstain loss with alpha = 1/2 on n >= 5 outcomes has embedding dimension at least 3.",
+      "notes": "Section 5.2, p. 11 of Finocchiaro, Frongillo, and Waggoner (COLT 2020). Extended to exact embdim(l_{1/2}^{(n)}) = ceil(log_2 n) by Cao, Bao, and An (NeurIPS 2026, Theorem 23) and our independent facet-normal + hypercube-rigidity proof (Theorem 1 & Corollary 1.1), and further extended to the complete alpha < 1/2 and alpha > 1/2 embedding dimension landscapes in Theorems 2 and 3."
+    },
+    {
+      "venue": "B",
+      "url": "https://openalex.org/W2788508747",
+      "quote": "OpenAlex W2788508747 ('Consistent algorithms for multiclass classification with an abstain option', Harish G. Ramaswamy, Ambuj Tewari, Shivani Agarwal, Electron. J. Stat. 12(1):530-554, 2018, DOI 10.1214/17-EJS1388): cited_by_count = 121 (queried live 2026-12-04, including 12 citations in 2026).",
+      "notes": "Exceeds >= 50 citation pedigree gate by 2.4x."
+    }
+  ],
+  "unresolved_gaps": [
+    "Bulk OpenAlex citing-work filter queries returned HTTP 429 during the audit, while direct work lookup W2788508747 verified 121 citations (12 in 2026); compensated by direct single-work OpenAlex lookups (W2188209982, W3046276829, W2970323186, W4283757707, W3131000152), full OpenCitations COCI retrieval (17 citing DOIs), verbatim full-text inspection of Cao, Bao, and An (NeurIPS 2026) and all Finocchiaro-Frongillo-Waggoner papers (2019-2024), PMLR/JMLR/OpenReview/arXiv searches through December 2026, and Zenodo API searches."
+  ],
+  "recall_caveat": "PARTIAL_OVERLAP / exact_match: false explicitly credits Cao, Bao, and An (NeurIPS 2026) for embdim(l_{1/2}^{(n)}) = ceil(log_2 n), constant CCdim on alpha <= 1/2, and the refutation of FFW Conjecture 23, and reflects that no prior paper establishing Corollary 1.1, Theorem 2(a)-(d), or Theorem 3(a)-(c) was found in the searched corpus; it does not mathematically certify novelty outside the searched venues."
+}
