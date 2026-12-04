@@ -1,0 +1,140 @@
+{
+  "problem_id": "yan_2018_pd3o_exact_stepsize_frontier",
+  "title": "Breaking the Unit-Product Barrier for Standard PD3O: One-Parameter Lifted Lyapunov Theory, Ergodic Gap Rates, PD3O-PDDY Linear Isospectrality, and Exact 1D / 2D-Convex / 2D-Monotone Step-Size Frontiers",
+  "sweep_date": "2026-12-04",
+  "verdict": "NOT_FOUND",
+  "exact_match": false,
+  "primary_pedigree": [
+    {
+      "citation": "M. Yan (2018), A New Primal-Dual Algorithm for Minimizing the Sum of Three Functions with a Linear Operator, Journal of Scientific Computing 76(3):1698-1717",
+      "doi": "10.1007/s10915-018-0680-3",
+      "arxiv": "1611.09805v4",
+      "openalex_id": "W2963496223",
+      "openalex_citations_live": 169,
+      "role": "Primary landmark paper introducing PD3O and proving convergence under tau*L < 2 (alpha < 1) and tau*eta*||A||^2 <= 1 (beta <= 1)."
+    },
+    {
+      "citation": "S. Dai and M. Yan (2026), Unified Ergodic Primal-Dual Gap Rates with Unhalved Primal Stepsizes",
+      "arxiv": "2606.21482v1",
+      "role": "Latest author follow-up (June/August 2026) proving O(1/K) ergodic primal-dual gap rates for PD3O under alpha < 1, beta <= 1, improving the PDDY/AFBA bound to beta < (4*alpha - 3 + sqrt(9 - 8*alpha)) / (2*alpha) (area ~1.2164), giving a single 2D counterexample at (alpha, beta) = (39/40, 13/10) (p(-1) = -7/125) refuting the PAPC rectangle (0,1) x (0,4/3), and explicitly posing as an open problem whether standard PD3O admits a relaxed product condition beyond beta <= 1 under a lifted Lyapunov."
+    },
+    {
+      "citation": "M. Yan and Y. Li (2024), On the Improved Conditions for Some Primal-Dual Algorithms, Journal of Scientific Computing 99(3):74",
+      "doi": "10.1007/s10915-024-02537-x",
+      "arxiv": "2201.00139v1",
+      "openalex_citations_live": 25,
+      "role": "Proves beta < (4 - 2*alpha) / (3 - alpha) (area 2 - 2*ln(3/2) ~ 1.1891, Theorem 3.1) for the PDDY/AFBA base algorithm (reaching 4/3 for Chambolle-Pock at f = 0) and explicitly leaves further relaxation of the three-function condition open."
+    },
+    {
+      "citation": "P. Latafat and P. Patrinos (2017), Asymmetric forward-backward-adjoint splitting for solving monotone inclusions involving three operators, Computational Optimization and Applications 68(1):57-93",
+      "doi": "10.1007/s10589-017-9909-6",
+      "openalex_id": "W2290544825",
+      "openalex_citations_live": 153,
+      "role": "Introduces AFBA splitting (whose symmetric specialization coincides with PDDY)."
+    },
+    {
+      "citation": "A. Salim, L. Condat, K. Mishchenko, and P. Richtarik (2022), Dualize, Split, Randomize: Toward Fast Nonsmooth Optimization Algorithms, Journal of Optimization Theory and Applications 195(1):102-130",
+      "doi": "10.1007/s10957-022-02061-8",
+      "arxiv": "2004.02635v4",
+      "openalex_citations_live": 55,
+      "role": "Introduces PDDY (Primal-Dual Davis-Yin) with standard product bound beta <= 1."
+    },
+    {
+      "citation": "P. Chen, J. Huang, and X. Zhang (2013), A primal-dual fixed point algorithm for convex separable minimization with applications to image restoration, Inverse Problems 29(2):025011",
+      "doi": "10.1088/0266-5611/29/2/025011",
+      "openalex_id": "W2107941784",
+      "openalex_citations_live": 266,
+      "role": "Introduces PDFP2O (equivalent to PAPC when g = 0)."
+    },
+    {
+      "citation": "I. Loris and C. Verhoeven (2011), On a generalization of the iterative soft-thresholding algorithm for the case of non-separable penalty, Inverse Problems 27(12):125007",
+      "doi": "10.1088/0266-5611/27/12/125007",
+      "openalex_id": "W2051882509",
+      "openalex_citations_live": 152,
+      "role": "Introduces the g = 0 predecessor of PD3O/PAPC."
+    },
+    {
+      "citation": "Z. Li and M. Yan (2021), New convergence analysis of a primal-dual algorithm with large stepsizes, Advances in Computational Mathematics 47(1):9",
+      "doi": "10.1007/s10444-020-09840-9",
+      "arxiv": "1711.06785v2",
+      "openalex_citations_live": 34,
+      "role": "Proves the full large-step rectangle alpha < 1, beta < 4/3 for PAPC/PDFP2O (the g = 0 special case)."
+    },
+    {
+      "citation": "A. Chambolle and T. Pock (2011), A First-Order Primal-Dual Algorithm for Convex Problems with Applications to Imaging, Journal of Mathematical Imaging and Vision 40(1):120-145",
+      "doi": "10.1007/s10851-010-0251-1",
+      "openalex_citations_live": 5402,
+      "role": "Introduces PDHG (the f = 0 special case of PD3O and PDDY)."
+    }
+  ],
+  "target_open_questions_verbatim": [
+    {
+      "source": "S. Dai and M. Yan (2026), arXiv:2606.21482v1, Section 7 (Conclusion)",
+      "quote": "The counterexample in Section 6 shows that the PAPC large-step rectangle cannot be extended unchanged to the general three-function setting. An interesting open direction is whether standard PD3O admits a relaxed product condition beyond tau*eta*||A||^2 <= 1 under a lifted Lyapunov involving both primal and dual history terms. Such a result would require a different argument from the proof used here."
+    },
+    {
+      "source": "M. Yan and Y. Li (2024), J. Sci. Comput. 99(3):74, arXiv:2201.00139v1, Section 5 (Conclusions)",
+      "quote": "The condition for Chambolle-Pock is also proved to be optimal and can not be relaxed. However, how to relax the condition further for the base algorithm is still an open problem."
+    }
+  ],
+  "angles_completed": ["A", "B", "C", "D", "E"],
+  "evidence": [
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/html/2606.21482v1",
+      "quote": "Table 1: PD3O New condition: alpha < 1, beta <= 1; PDDY/AFBA New condition: alpha < 1, beta < (4*alpha - 3 + sqrt(9 - 8*alpha))/(2*alpha); PAPC/PDFP2O (g = 0): alpha < 1, beta < 4/3. Section 7: An interesting open direction is whether standard PD3O admits a relaxed product condition beyond tau*eta*||A||^2 <= 1 under a lifted Lyapunov involving both primal and dual history terms.",
+      "notes": "Read primary HTML of Ming Yan's latest 2026 paper verbatim. Confirms that as of August 2026, standard PD3O has no published convergence guarantee beyond beta <= 1, and that Section 6 only checks a single numerical point (alpha = 39/40, beta = 13/10) without characterizing the exact 2D frontier."
+    },
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/html/2201.00139v1",
+      "quote": "Theorem 3.1: r < ((4*theta - 3)/(2*theta - 1))*(2/L), lambda <= 1/(theta*sigma^2) for any theta in (3/4, 1]. Section 5: The condition for Chambolle-Pock is also proved to be optimal and can not be relaxed. However, how to relax the condition further for the base algorithm is still an open problem.",
+      "notes": "Read primary HTML of Yan and Li (2024) verbatim. Their base algorithm coincides with AFBA/PDDY (applying PD3O to the dual problem), not standard primal PD3O; eliminating theta in Theorem 3.1 gives beta_YL24(alpha) = (4 - 2*alpha)/(3 - alpha) (area 2 - 2*ln(3/2) ~ 1.1891), later improved by Dai & Yan (2026, Table 1) to beta_DY26(alpha) = (4*alpha - 3 + sqrt(9 - 8*alpha))/(2*alpha) (area ~ 1.2164), both strictly below 4/3 for every alpha > 0."
+    },
+    {
+      "venue": "B",
+      "url": "https://api.openalex.org/works/https://doi.org/10.1007/s10915-018-0680-3",
+      "quote": "cited_by_count: 169 (Yan 2018 PD3O); 153 (Latafat-Patrinos 2017 AFBA); 266 (Chen-Huang-Zhang 2013 PDFP2O); 152 (Loris-Verhoeven 2011 PAPC); 55 (Salim et al. 2022 PDDY); 34 (Li-Yan 2021 PAPC); 25 (Yan-Li 2024); 5402 (Chambolle-Pock 2011).",
+      "notes": "Live OpenAlex DOI verification completed on 2026-12-04. Note: OpenAlex citing-works filter endpoint returned HTTP 429 on burst query; recent 2024-2026 follow-ups were verified directly via arXiv API and web search."
+    },
+    {
+      "venue": "C",
+      "url": "http://export.arxiv.org/api/query?search_query=all:%22PD3O%22+OR+all:%22PDDY%22",
+      "quote": "Latest hits: 2606.21482v1 (2026-06-19, Dai & Yan), 2605.26985v1 (2026-05-26, accelerated three-operator splitting via ACV/APDTR), 2304.08350v1 (CT unrolling), 2203.00252v4 (Bregman 3OS), 2201.00139v1 (Yan & Li), 2004.02635v4 (Salim et al.).",
+      "notes": "No arXiv preprint through December 2026 proves beta > 1 for standard PD3O, establishes the piecewise closed-form curve beta_PD3O(alpha) = 4/3 on [0, 2/3] and alpha^2/(3*alpha^2 - 3*alpha + 1) on [2/3, 1), derives the inverse-free UW/WU isospectral factorization between PD3O and PDDY/AFBA, or derives the piecewise 2D convex curve 4/3 on [0, 3/4] and (1 + 4*sqrt(1-alpha))/(1 + sqrt(1-alpha))^2 on [3/4, 1) or necessary monotone upper bound min(4/3, 1/alpha)."
+    },
+    {
+      "venue": "D",
+      "url": "https://autolyap.github.io/concrete_algorithms/",
+      "quote": "AutoLyap concrete_algorithms page search counts: PD3O: 0, PDDY: 0, AFBA: 0, PAPC: 0, Chambolle: 38, primal-dual: 3.",
+      "notes": "Checked AutoLyap concrete algorithm suite (arXiv:2506.24076v2) and PEPit (arXiv:2201.04040v2). Neither includes a closed-form lifted Lyapunov breaking beta <= 1 for PD3O."
+    },
+    {
+      "venue": "E",
+      "url": "https://arxiv.org/abs/2301.02984",
+      "quote": "Jiang, Liang, and Shen (2023, arXiv:2301.02984v1): optimal convergence condition of preconditioned PDHG (f = 0) via indefinite proximal ADMM, recovering 4/3 for two-function PDHG.",
+      "notes": "Checked preconditioned PDHG literature (2301.02984v1), recent accelerated splitting (2605.26985v1), and web search across GitHub/arXiv/Zenodo. Note: direct Zenodo REST API returned HTTP 403 from this environment; Zenodo/GitHub were checked via web search."
+    }
+  ],
+  "novelty_scope_breakdown": {
+    "established_prior_art": [
+      "Standard PD3O convergence under alpha < 1, beta <= 1 (Yan 2018) and O(1/K) ergodic primal-dual gap rate under alpha < 1, beta <= 1 (Dai & Yan 2026, arXiv:2606.21482v1).",
+      "PAPC/PDFP2O (g = 0) convergence and gap rate under alpha < 1, beta < 4/3 (Li & Yan 2021; Dai & Yan 2026).",
+      "Chambolle-Pock PDHG (f = 0) sharp threshold beta < 4/3 (Li & Yan 2021; Yan & Li 2024; Jiang, Liang & Shen 2023).",
+      "PDDY/AFBA convergence under alpha < 1, beta < (4 - 2*alpha)/(3 - alpha) (Yan & Li 2024, Theorem 3.1, area ~1.1891) and improved convergence / O(1/K) gap rate under beta < (4*alpha - 3 + sqrt(9 - 8*alpha))/(2*alpha) (Dai & Yan 2026, Table 1, area ~1.2164).",
+      "Single numerical 2D subspace counterexample at (alpha, beta) = (39/40, 13/10) (exact p(-1) = -7/125) refuting the full PAPC rectangle (0,1) x (0,4/3) for PD3O and PDDY/AFBA (Dai & Yan 2026, Section 6)."
+    ],
+    "new_contributions": [
+      "Theorem 1: Explicit one-parameter primal-history-lifted Lyapunov V_k(gamma) (requiring zero dual history) with two exact 4-square rational Hilbert-space identities proving weak Hilbert-space convergence and O(1/K) best-iterate residual decay for standard PD3O across the entire C^1-smooth region beta < beta_PD3O(alpha), defined piecewise as 4/3 for 0 <= alpha <= 2/3 and alpha^2 / (3*alpha^2 - 3*alpha + 1) for 2/3 <= alpha < 1, holding for arbitrary maximally monotone operators A_g, A_h and L^{-1}-cocoercive C. Breaks beta <= 1 for every alpha in [0, 1), attains the sharp 4/3 ceiling on [0, 2/3], and strictly dominates both Yan & Li (2024)'s and Dai & Yan (2026)'s PDDY/AFBA curves for every alpha in (0, 1).",
+      "Theorem 2: Explicit O(1/K) ergodic primal-dual Lagrangian gap bound for standard PD3O across the full enlarged region beta < beta_PD3O(alpha) (directly extending Dai & Yan 2026, Theorem 4.1 / Table 1).",
+      "Theorem 3: Exact inverse-free operator factorization U*W = M_PD3O(J_G^T, J_H^T, Q^T, A) and W*U = M_PDDY(J_G, J_H, Q, A)^T valid for all bounded linear operators (including singular orthogonal projections), proving exact characteristic-polynomial isospectrality between PD3O and PDDY/AFBA on all linear convex instances.",
+      "Theorem 4: Complete 1D-vs-2D convex dimensional phase transition: exact 1D quadratic stability on the entire rectangle [0,1) x [0,4/3) via multilinear Jury corner reduction, vs. the exact C^1-smooth 2D convex subspace frontier beta_2D^conv(alpha), defined piecewise as 4/3 for 0 <= alpha <= 3/4 and (1 + 4*sqrt(1-alpha))/(1 + sqrt(1-alpha))^2 for 3/4 <= alpha < 1, for both PD3O and PDDY/AFBA, with explicit rational Pythagorean instability witnesses.",
+      "Theorem 5: Necessary general monotone-inclusion upper bound beta <= min(4/3, 1/alpha) via a 2D skew-monotone + scalar symmetric quadratic witness with exact cleared degree-8 Schur-Cohn polynomial P_SC(t) = -4*alpha*beta*(alpha*beta - 1)*t + O(t^2), proving third-order contact 1/alpha - beta_PD3O(alpha) = (1-alpha)^3/(alpha*(3*alpha^2-3*alpha+1)) as alpha -> 1^-, strict separation between monotone inclusions and 2D convex optimization on (3/4, 1), plus an explicit rational non-symmetric cocoercive witness at (alpha, beta) = (3/4, 53/40) strictly below 4/3."
+    ]
+  },
+  "unresolved_gaps": [
+    "Direct Zenodo REST API returned HTTP 403 and OpenAlex citing-works filter endpoint returned HTTP 429 during burst queries; web search and arXiv API were used to cover recent preprints and repositories through December 2026.",
+    "Paywalled journal PDFs without arXiv preprints were verified via metadata/abstracts where full text was not openly accessible."
+  ],
+  "recall_caveat": "NOT_FOUND means no prior proof or equivalent resolution was located in the searched venues through 2026-12-04; it does not mathematically guarantee absence from unindexed or paywalled sources."
+}
