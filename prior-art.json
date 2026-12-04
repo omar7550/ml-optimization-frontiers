@@ -1,0 +1,194 @@
+{
+  "problem_id": "reid_williamson_2011_extended_convolution_restricted_fdiv",
+  "audit_date": "2026-12-04",
+  "domain": "information_theory_statistical_learning_convex_analysis",
+  "verdict": "PARTIAL_OVERLAP",
+  "exact_match": false,
+  "angles_completed": ["A", "B", "C", "D", "E"],
+  "no_exact_duplicate_found_in_searched_sources": true,
+  "novelty_scope_breakdown": {
+    "newly_proved_in_this_package": [
+      "Theorem 1 & Corollary 1.1: Exact Fenchel-Rockafellar duality for extended (perspective) infimal convolution (f Box g)(tau) = inf_{x >= 0}(f(x) + tau*g(x/tau)), refutation of literal Theorem 36(5) of Reid and Williamson (JMLR 12:731-817, 2011, pp. 796-798) via explicit exact rational counterexamples (I_{g,g}(P, Q) = 2 != 1/2 = I_{g Box g}(P, Q) for Pearson chi^2 and 2 != 1 for Total Variation), identification and correction of BOTH the dual sign error and singular-pair dual-domain admissibility D_{f,g} = dom(f*) cap (-dom(g*)) (verified via the Hellinger singular counterexample P=(1,0), Q=(0,1): unrestricted 2 != 1 vs admissible 1 = I_{h Box h}) to I^{+-}_{f,g,F}(P, Q) = sup_{rho in F, rho(X) subseteq D_{f,g}}(-E_P[g*(-rho)] - E_Q[f*(rho)]) (plus Appendix G typographical fix (tau-1)^2/(tau+1)), and the unconditional extended-domain Composition Law (f Box g)*(a) = f*(g*(a)) for all f in C_+ and all perspective-symmetric g = g^diamond in C_+ (extending the conjugate-of-composition reformulation noted on Appendix G p. 800).",
+      "Theorem 2: Complete resolution of Reid and Williamson's Spectral Factorization Open Problem (JMLR 2011, Appendix F-G, pp. 799-800): f in C_+ admits g in C_+ with f = g Box g on [0, inf) iff f = f^diamond (perspective-symmetric), and for f(1) = 0, I_f = I_{g Box g} iff I_f is a symmetric f-divergence (realized via f_sym = (f + f^diamond)/2; affine equivalence f - f^diamond = 2c(tau - 1) holds when (0, inf) subseteq dom(f), while restricted-domain counterexample f = delta_{[1,2]} is handled directly via f_sym = delta_{1}). Derives the universal closed-form canonical inversion g_can(t) = ((2-t)/2)*f(t/(2-t)) on (0, 2) via a two-line Jensen identity attained at x*(tau) = 2*tau/(tau+1) (uniquely when f is strictly convex on dom(f) and f(tau) < inf); proves the exact domain-finiteness dichotomy (closed domain [0, inf) iff f(0) < inf via explicit g_ext; open domain (0, inf) iff (0, inf) subseteq dom(f) via explicit odd dual reparameterization covering Jeffreys divergence); and proves the Strict Asymmetry Obstruction via exact Q(sqrt(2)) arithmetic showing f_obs(tau) = max(2-6*tau, 1-2*tau, 0, tau-2, 2*tau-6) admits both g_can and g_ext yet no perspective-symmetric square root g = g^diamond.",
+      "Theorem 3: Self-similar fixed points of bar(g Box g) = c*g (c > 0, g(1) = 0, g >= 0) resolving Reid and Williamson's Appendix G remark on the 'Gaussian-like' role of squared Hellinger divergence: complete classification for c > 1 (only trivial 0 and delta_{1}) and c = 1 (unique nontrivial Total Variation idempotents a|t-1| plus delta_{1}); explicit symmetric alpha-power family g_{alpha,a}(t) = a*|t^alpha - 1|^{1/alpha} with alpha = ln(2)/ln(2/c) satisfying g_{alpha,a}^{Box k} = k^{1-1/alpha}*g_{alpha,a} for c in (0, 1) (specializing to squared Hellinger at c = alpha = 1/2, alongside trivial 0 and delta_{1}); interior Nonlinear Central Limit Theorem lim_{k -> inf} k^{1/alpha - 1}*g^{Box k}(tau) = (kappa / alpha^{1/alpha})*|tau^alpha - 1|^{1/alpha} for all tau > 0 (for raw iterates g^{Box k}) proved via monotone comparison sandwiching on (g*)^{o k}; and global uniqueness of g_{alpha,a} among all solutions of bar(g Box g) = c*g possessing a positive finite pure-power local asymptotic at t = 1 (leaving completely general non-regularly-varying 0 < c < 1 classification open).",
+      "Theorem 4: Complete resolution of Reid and Williamson's final open problem (JMLR 2011, p. 799) asking whether I_{f,F}(P, Q) = int_0^1 Delta L_F^{0-1}(pi, P, Q) * gamma_f(pi) d pi: identifies the singular-pair finite-slope necessity of dual-domain admissibility rho(X) subseteq dom(f*) via triangular discrimination f(t)=(t-1)^2/(t+1) on P=(1,0), Q=(0,1), rho=(2,0) (naive 2 > 1; unrestricted I_{f,R^2} = +inf > 2); proves the exact universal Layer-Cake Identity for every admissible witness rho and universal upper bound I^{adm}_{f,F}(P, Q) <= int_0^1 Delta L_{H(F)}^{0-1} gamma_f d pi; refutes general equality under both constant-augmented zero-threshold C_0^+(F) (bidirectional failure: 3/4 < 4/3 while unaugmented C_0 diverges to -inf, and 8/9 > 4/9) and full-threshold H(F) (monotone-closed Bayes-complete 4/5 < 8/9 on |X|=3; chain-complete non-lattice 25/19 < 139/105 on |X|=4); and proves the exact finite-space necessary and sufficient characterization that universal equality for I^{adm}_{f,F} across all (P, Q) (coinciding with I_{f,F} whenever Q has full support on X or f'_inf = +inf; with strictly convex C^2 f, gamma_f > 0, and empty, X in H(F)) holds iff H(F) is a distributive lattice (inducing a Birkhoff preorder <=) and closure(F) contains every straddling <=-monotone function rho: X -> f'((0, inf))."
+    ],
+    "prior_art_partial_overlaps_attributed": [
+      "M. D. Reid and R. C. Williamson (JMLR 12:731-817, 2011; arXiv:0901.0356): established the integral representation I_f(P, Q) = int_0^1 Delta L^{0-1}(pi, P, Q) gamma_f(pi) d pi (Theorem 12, citing Osterreicher and Vajda 1993 and Liese and Vajda 2006), introduced I_{f,F}, I_{f,g}, and extended infimal convolution f Box g (Definition 35, Corollary 38), gave three forward examples of g Box g including Hellinger self-similarity (p. 799), invoked Hiriart-Urruty and Lemarechal's conjugate-of-composition formula to recast spectral factorization as a compositional square root (Appendix G, p. 800), and explicitly posed the spectral factorization problem (pp. 799-800), the Hellinger self-similarity significance question (p. 799), and the restricted f-divergence integral representation problem (p. 799).",
+      "B. K. Sriperumbudur, K. Fukumizu, A. Gretton, B. Scholkopf, and G. R. G. Lanckriet (arXiv:0901.2698, 2009: 'On integral probability metrics, phi-divergences and binary classification'; and Electron. J. Stat. 6:1550-1599, 2012: 'On the empirical estimation of integral probability metrics', doi:10.1214/12-EJS722): the 2009 preprint resolved Reid and Williamson's middle open problem (whether a non-metric IPM can equal a non-TV f-divergence, acknowledged in footnote 28 on p. 799 of JMLR 2011); orthogonal to our Theorems 1-4.",
+      "X. Nguyen, M. J. Wainwright, and M. I. Jordan (IEEE Trans. Inf. Theory 56(11):5847-5861, 2010; arXiv:0809.0853) and S. Liu and K. Chaudhuri (arXiv:1809.04542, 2018): study restricted Fenchel variational lower bounds for f-divergences and the inductive bias of restricted f-GAN objectives; prior foundational work on restricted variational representations, without resolving Reid and Williamson's integral-representation open problem or Birkhoff distributive-lattice criterion.",
+      "J. Birrell, P. Dupuis, M. A. Katsoulakis, Y. Pantazis, and L. Rey-Bellet (JMLR 23(39):1-70, 2022; arXiv:2011.05953), R. Agrawal and T. Horel (JMLR 22(128):1-59, 2021; arXiv:2006.05973), and R. C. Williamson and Z. Cranko (JMLR 25(103):1-53, 2024; arXiv:2207.11987): study (f, Gamma)-divergences via additive infimal convolution on measures, optimal f-divergence/IPM bounds, and multi-distribution constrained information-risk bridges; verbatim LaTeX source inspection (including arXiv:2207.11987, 177,719 chars, 0 hits for 'infimal' or 'spectral factor') confirms none address Reid and Williamson's perspective-convolution spectral factorization f = g Box g, fixed points bar(g Box g) = c*g, Theorem 36(5) sign defect, or the exact lattice characterization of I^{adm}_{f,F} = int Delta L_{H(F)}^{0-1} gamma_f.",
+      "F. Osterreicher and I. Vajda (IEEE Trans. Inf. Theory 39(3):1036-1039, 1993), F. Liese and I. Vajda (IEEE Trans. Inf. Theory 52(10):4394-4412, 2006), I. Sason and S. Verdu (IEEE Trans. Inf. Theory 62(11):5973-6006, 2016; arXiv:1508.00335), and I. Sason (Entropy 20(12):896, 2018): classical integral representations and inequalities for unrestricted f-divergences (note: Osterreicher and Vajda 2003 studies an Arimoto-entropy family giving Jensen-Shannon at parameter 1, distinct from our symmetric alpha-power family g_{alpha,a}(t) = a|t^alpha - 1|^{1/alpha} which gives TV at alpha = 1).",
+      "Standard classical tools attributed explicitly: Fenchel-Rockafellar convex duality and Theorems 7.4, 10.8, 24.1 (Rockafellar 1970), measurable-selection interchange Theorem 14.60 (Rockafellar and Wets 2004), perspective convexity and conjugate-of-composition (Hiriart-Urruty and Lemarechal 1993), and Birkhoff's representation theorem for finite distributive lattices (Birkhoff 1937)."
+    ]
+  },
+  "primary_source": {
+    "authors": [
+      "Mark D. Reid",
+      "Robert C. Williamson"
+    ],
+    "year": 2011,
+    "title": "Information, Divergence and Risk for Binary Experiments",
+    "venue": "Journal of Machine Learning Research",
+    "volume": "12",
+    "pages": "731-817",
+    "arxiv_id": "0901.0356",
+    "doi": "10.48550/arXiv.0901.0356",
+    "url": "https://jmlr.org/papers/v12/reid11a.html",
+    "pdf_url": "https://jmlr.org/papers/volume12/reid11a/reid11a.pdf",
+    "arxiv_url": "https://arxiv.org/abs/0901.0356",
+    "exact_targets": [
+      "Appendix F, Theorem 36(5) (pp. 796-798 of JMLR 12:731-817): I_{f,g} = I_{f Box g} under I_{f,g}(P, Q) = sup_rho(-E_P g*(rho) - E_Q f*(rho)).",
+      "Appendix F-G, Open Problem 1 (pp. 799-800): 'It suggests the question: given a suitable convex f, does there always exist g such that f = g Box g? ... Whilst it is indeed straightforward to compute (g Box g) given g (although a simple closed form is not always possible), it is far from obvious how to go from a given f to a g such that f = g Box g.'",
+      "Appendix G, Self-Similar Fixed-Point Remark (p. 799): 'If g(t) = (sqrt(t) - 1)^2 (corresponding to Hellinger divergence) then a similar calculation yields (g Box g)(tau) = (1/2)*(sqrt(tau) - 1)^2 = g(tau)/2. Thus this g plays a role analogous to a gaussian kernel in ordinary convolution. The significance of this is unclear.'",
+      "Appendix F, Open Problem 2 (p. 799): 'We end with another open problem. We have seen how L_F and V_F are related. This begs the question whether there is a representation of the form I_{f,F}(P, Q) ?= int_0^1 Delta L_F^{0-1}(pi, P, Q) gamma_f(pi) d pi.'"
+    ],
+    "pedigree_gate": {
+      "verified_date": "2026-12-04",
+      "official_colt_open_problem": false,
+      "peer_reviewed_venue": "Journal of Machine Learning Research (Vol. 12, pp. 731-817, 2011)",
+      "openalex_id": "https://openalex.org/W2110758705",
+      "openalex_cited_by_count": 102,
+      "crossref_note": "JMLR Volume 12 (2011) did not mint Crossref DOIs (ACM DL placeholder 10.5555/1953048.2021029 is not indexed in Crossref/OpenCitations); OpenAlex W2110758705 (DOI 10.48550/arXiv.0901.0356, linking arXiv:0901.0356, ANU Open Research, and CiteSeerX) live-verifies 102 citations on 2026-12-04.",
+      "meets_pedigree_gate": true,
+      "pedigree_basis": "Peer-reviewed Journal of Machine Learning Research (2011) landmark paper with 102 live-verified OpenAlex citations on W2110758705 alone (>= 50 citation gate)."
+    }
+  },
+  "step0_five_angle_audit": {
+    "angle_a_primary_and_author_followups": {
+      "status": "checked_verbatim",
+      "sources_read": [
+        "M. D. Reid and R. C. Williamson (2011), Information, Divergence and Risk for Binary Experiments, JMLR 12:731-817 (published PDF reid11a.pdf and arXiv:0901.0356 LaTeX source). Verified verbatim: Section 5.4 (Theorem 12, Eq. 27-28, pp. 753-754), Section 8.1-8.2 (Theorem 33-34, pp. 772-775), Appendix F (Definition 35, Theorem 36, Lemma 37, Corollary 38, footnote 28, and both open problems, pp. 796-799), and Appendix G (pp. 799-800).",
+        "R. C. Williamson, E. Vernet, and M. D. Reid (2016), Composite Multiclass Losses, JMLR 17(222):1-52 (published PDF https://www.jmlr.org/papers/volume17/14-294/14-294.pdf inspected verbatim via pdftotext, 126,001 chars: addresses multiclass proper composite losses, 0 hits for 'extended infimal', 'spectral factor', 'infimal convolution', 'f-divergence', or 'Theorem 36').",
+        "R. C. Williamson and Z. Cranko (2024), Information Processing Equalities and the Information-Risk Bridge, JMLR 25(103):1-53 (arXiv:2207.11987 LaTeX source inspected verbatim, 177,719 chars: studies multi-distribution constrained information-risk bridges including restricted variational divergences, 0 hits for 'infimal', 'extended infimal', 'spectral factor', or 'Theorem 36')."
+      ],
+      "findings": "Footnote 28 on p. 799 of the published JMLR 2011 paper confirms that the authors updated the arXiv version to record Sriperumbudur et al.'s resolution of the middle IPM question while explicitly keeping the spectral factorization problem (f = g Box g), the Hellinger self-similarity remark, and the restricted f-divergence integral representation problem open. Neither author's subsequent JMLR works (2016, 2024) resolve these problems."
+    },
+    "angle_b_live_citation_graph_and_citing_papers": {
+      "status": "checked",
+      "database_counts": {
+        "openalex_W2110758705": 102
+      },
+      "api_notes": "Direct OpenAlex single-work API lookup for W2110758705 succeeded live on 2026-12-04 (cited_by_count = 102; counts_by_year includes 10 citations in 2026). Bulk OpenAlex filter endpoints and Semantic Scholar Graph API returned HTTP 429 rate limits during the audit; key citing papers were downloaded verbatim from arXiv and audited directly.",
+      "key_citing_papers_audited": [
+        {
+          "authors": "J. Birrell, P. Dupuis, M. A. Katsoulakis, Y. Pantazis, and L. Rey-Bellet",
+          "year": 2022,
+          "arxiv_id": "2011.05953",
+          "venue": "JMLR 23(39):1-70",
+          "title": "(f, Gamma)-Divergences: Interpolating between f-Divergences and Integral Probability Metrics",
+          "overlap": "LaTeX source inspected verbatim. Studies variational (f, Gamma)-divergences via additive infimal convolution on measures; does not study perspective convolution f Box g, spectral factorization f = g Box g, or the integral representation of I_{f,F} via Delta L_F^{0-1}."
+        },
+        {
+          "authors": "R. Agrawal and T. Horel",
+          "year": 2021,
+          "arxiv_id": "2006.05973",
+          "venue": "JMLR 22(128):1-59",
+          "title": "Optimal Bounds between f-Divergences and Integral Probability Metrics",
+          "overlap": "LaTeX source inspected verbatim. Derives sharp scalar inequalities between I_f and IPMs; does not address f = g Box g or I_{f,F} = int Delta L_F^{0-1} gamma_f."
+        },
+        {
+          "authors": "R. C. Williamson and Z. Cranko",
+          "year": 2024,
+          "arxiv_id": "2207.11987",
+          "venue": "JMLR 25(103):1-53",
+          "title": "Information Processing Equalities and the Information-Risk Bridge",
+          "overlap": "LaTeX source (arXiv:2207.11987, 177,719 chars) inspected verbatim. Generalizes information-risk duality to multi-distribution experiments via convex sets and restricted function classes (0 hits for 'infimal' or 'spectral factor'); does not address either Appendix F-G open problem of Reid and Williamson (2011)."
+        },
+        {
+          "authors": "X. Nguyen, M. J. Wainwright, and M. I. Jordan",
+          "year": 2010,
+          "arxiv_id": "0809.0853",
+          "venue": "IEEE Trans. Inf. Theory 56(11):5847-5861",
+          "title": "Estimating divergence functionals and the likelihood ratio by convex risk minimization",
+          "overlap": "Establishes the restricted Fenchel variational lower bound for f-divergence estimation; does not study extended infimal convolution or the integral representation of restricted f-divergences via 0-1 Bayes risk."
+        },
+        {
+          "authors": "S. Liu and K. Chaudhuri",
+          "year": 2018,
+          "arxiv_id": "1809.04542",
+          "venue": "arXiv preprint",
+          "title": "The Inductive Bias of Restricted f-GANs",
+          "overlap": "Studies restricted f-GAN variational objectives; does not address the Reid-Williamson integral-representation open problem or distributive-lattice criterion."
+        },
+        {
+          "authors": "I. Sason and S. Verdu",
+          "year": 2016,
+          "arxiv_id": "1508.00335",
+          "venue": "IEEE Trans. Inf. Theory 62(11):5973-6006",
+          "title": "f-divergence Inequalities",
+          "overlap": "Derives tight scalar inequalities between unrestricted f-divergences (alongside Sason, Entropy 20(12):896, 2018 on unrestricted integral representations); orthogonal to Theorems 1-4."
+        },
+        {
+          "authors": "B. K. Sriperumbudur, K. Fukumizu, A. Gretton, B. Scholkopf, and G. R. G. Lanckriet",
+          "year": 2009,
+          "arxiv_id": "0901.2698",
+          "venue": "arXiv:0901.2698 (2009); related empirical estimation article in Electron. J. Stat. 6:1550-1599 (2012), doi:10.1214/12-EJS722",
+          "title": "On integral probability metrics, phi-divergences and binary classification (2009); On the empirical estimation of integral probability metrics (2012)",
+          "overlap": "The 2009 preprint resolved only the middle open problem (footnote 28 of Reid and Williamson 2011) showing total variation is the unique nontrivial intersection of IPMs and f-divergences; orthogonal to Theorems 1-4."
+        }
+      ]
+    },
+    "angle_c_exact_phrase_and_formula_searches": {
+      "status": "checked",
+      "queries": [
+        "arXiv API: all:\"extended infimal convolution\" AND all:\"divergence\" (0 hits)",
+        "arXiv API: all:\"spectral factorisation\" AND all:\"divergence\" (0 hits)",
+        "arXiv API: all:\"spectral factorization\" AND all:\"f-divergence\" (0 hits)",
+        "arXiv API: all:\"Reid\" AND all:\"Williamson\" AND all:\"open problem\" (0 hits)",
+        "arXiv API: all:\"restricted f-divergence\" OR (all:\"f-divergence\" AND all:\"0-1\") (4 hits, none related to Appendix F-G open problems)",
+        "Web search: \"Reid\" \"Williamson\" (\"f = g\" OR \"extended convolution\" OR \"spectral factorisation\" OR \"spectral factorization\" OR \"infimal convolution\") \"divergence\"",
+        "Web search: \"Information, Divergence and Risk for Binary Experiments\" (\"open problem\" OR \"spectral factorisation\" OR \"g \\Box g\" OR \"f \\Box g\")"
+      ],
+      "findings": "Zero papers on arXiv or indexed web sources resolve either the perspective-convolution spectral factorization problem f = g Box g, the self-similar fixed-point / CLT classification for g Box g = c*g, the Theorem 36(5) sign defect, or the exact distributive-lattice characterization for I_{f,F}(P, Q) = int_0^1 Delta L_F^{0-1}(pi, P, Q) gamma_f(pi) d pi."
+    },
+    "angle_d_domain_databases_and_forums": {
+      "status": "checked",
+      "venues_checked": [
+        "JMLR official archive (jmlr.org/papers/v12/reid11a.html and reid11a.pdf)",
+        "PMLR COLT / ALT proceedings via web search",
+        "Web search across math/ML literature for perspective infimal convolution square roots and restricted f-divergence integral representations"
+      ],
+      "findings": "No erratum to JMLR 12:731-817 (2011) and no published or forum resolution of either Appendix F-G open problem was found."
+    },
+    "angle_e_recent_preprints_zenodo_trackers_and_repos": {
+      "status": "checked",
+      "venues_checked": [
+        "Zenodo API exact phrase queries: '\"extended infimal convolution\"' (0 hits), '\"Information, Divergence and Risk for Binary Experiments\"' (0 hits), '\"g \\Box g\"' (2 unrelated biology hits inspected)",
+        "GitHub / evidencepress.org / rstation.ai / lefttosolve.com web search for Reid Williamson extended infimal convolution / spectral factorisation / I_{f,F}",
+        "arXiv 2024-2026 recent preprints via arXiv API sorted by submittedDate descending"
+      ],
+      "findings": "Zero matching preprints, Zenodo records, or tracker entries claim resolution of these open problems."
+    }
+  },
+  "evidence": [
+    {
+      "venue": "A",
+      "url": "https://jmlr.org/papers/volume12/reid11a/reid11a.pdf",
+      "quote": "It suggests the question: given a suitable convex f, does there always exist g such that f = g Box g? This is analogous to the question of spectral factorisation (Sayed and Kailath, 2001) for ordinary linear convolution. We do not know the answer to this question, but have collected a few examples in Appendix G that demonstrates it is certainly true for some f.",
+      "notes": "Published JMLR 2011 p. 799 (Appendix F). Resolved completely by Theorem 2 (necessary and sufficient perspective-symmetry condition f = f^diamond, explicit canonical inversion g_can, domain-finiteness dichotomy, and strict Q(sqrt(2)) symmetric square-root obstruction)."
+    },
+    {
+      "venue": "A",
+      "url": "https://jmlr.org/papers/volume12/reid11a/reid11a.pdf",
+      "quote": "If g(t) = (sqrt(t) - 1)^2 (corresponding to Hellinger divergence) then a similar calculation yields (g Box g)(tau) = 1/2 (sqrt(tau) - 1)^2 = g(tau)/2. Thus this g plays a role analogous to a gaussian kernel in ordinary convolution. The significance of this is unclear.",
+      "notes": "Published JMLR 2011 p. 799 (Appendix G). Resolved by Theorem 3 (complete classification for c >= 1, explicit symmetric alpha-power family for c in (0, 1), interior Nonlinear CLT k^{1/alpha - 1} g^{Box k} -> g_{alpha,a}, and global uniqueness under positive finite pure-power local asymptotics at t = 1)."
+    },
+    {
+      "venue": "A",
+      "url": "https://jmlr.org/papers/volume12/reid11a/reid11a.pdf",
+      "quote": "We end with another open problem. We have seen how L_F and V_F are related. This begs the question whether there is a representation of the form I_{f,F}(P, Q) ?= int_0^1 Delta L_F^{0-1}(pi, P, Q) gamma_f(pi) d pi.",
+      "notes": "Published JMLR 2011 p. 799 (Appendix F). Resolved completely by Theorem 4 (Layer-Cake Identity, strict refutation under both C_0(F) and H(F) with Witnesses 1-4, and exact distributive-lattice + straddling monotone completeness characterization on finite X)."
+    },
+    {
+      "venue": "B",
+      "url": "https://openalex.org/W2110758705",
+      "quote": "OpenAlex W2110758705 ('Information, Divergence and Risk for Binary Experiments', Mark D. Reid and Robert Charles Williamson, DOI 10.48550/arXiv.0901.0356): cited_by_count = 102 (queried live 2026-12-04).",
+      "notes": "Meets >= 50 citation pedigree gate by more than 2x on the arXiv OpenAlex record alone."
+    }
+  ],
+  "unresolved_gaps": [
+    "Bulk OpenAlex citing-work list queries and Semantic Scholar Graph API returned HTTP 429 rate limits during the audit; compensated by live single-work OpenAlex lookup (W2110758705), verbatim LaTeX audits of the four closest citing JMLR papers (2016, 2021, 2022, 2024), arXiv API searches, Zenodo API queries, and web searches through December 2026."
+  ],
+  "recall_caveat": "NOT_FOUND / PARTIAL_OVERLAP means no prior resolution of these specific Appendix F-G open problems was located in the searched venues; it does not mathematically guarantee novelty beyond the searched corpus."
+}
