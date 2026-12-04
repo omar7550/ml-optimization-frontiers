@@ -1,0 +1,136 @@
+{
+  "problem_id": "ryu_2020_malitsky_tam_2023_minimal_lifting_exact",
+  "problem": "Exact block-relaxation hyperbolic stability frontier and chiral boundary dichotomy on maximally monotone operators, exact heterogeneous strongly monotone super-over-relaxation frontier with odd-even parity dichotomy for all n >= 2, exact closed-form 1-step OSPEP contraction factors on sector-bounded operators, strict global contraction and metric-independent spectral dominance of Ryu (2020) over Malitsky-Tam (2023, n = 3), exact Fiedler O(1/n^2) scaling barrier, and certified super-over-relaxation acceleration beyond classical (0, 1] for Ryu (Math. Program. 2020) and Malitsky-Tam (Math. Program. 2023) minimal-lifting resolvent splittings.",
+  "verdict": "PARTIAL_OVERLAP",
+  "exact_match": "partial",
+  "step0_sweep_date": "2026-12-04",
+  "angles_completed": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "no_exact_duplicate_found_in_searched_sources": true,
+  "novelty_scope_breakdown": {
+    "newly_proved_in_this_package": [
+      "Universal unreduced Jacobi-tridiagonal spectral-divergence converse on R^2 proving rho_spec(T) > 1 for every point outside cl(R_n) (Theorem 1(b)) and every point with lambda_min(Q(gamma; mu)) < 0 across arbitrary heterogeneous strong-monotonicity moduli mu in [0, inf)^n (Theorem 2(a)), plus the exact chiral boundary dichotomy on Ryu's hyperbola (2-theta_1)(2-theta_2) = 1: explicit 2D skew-symmetric period-2 cycles on the entire upper branch theta_1 in (1, 3/2) and 1D period-2 cycle at (1, 1), contrasted with complete absence of non-fixed unit-circle eigenvalues across all finite-dimensional linear maximally monotone operators on the entire lower branch theta_1 in (0, 1), theta_2 in (1, 3/2) (Theorem 1(c)).",
+      "Exact heterogeneous support criterion for uniform super-over-relaxation (mu_2,...,mu_{n-1} > 0 and mu_1 + mu_n > 0 for MT; mu_3 > 0 and mu_1 + mu_2 > 0 for Ryu) and the sharp even-n threshold gamma*_{MT}(2r, mu) = 1 + delta_{anti}(2r, mu) strictly above 1 + mu / (2 cos^2(pi/(2n))) with exact n = 4 radical (5+4*mu-sqrt(9+16*mu+8*mu^2))/2, exact Schur-complement interlacing via the trailing principal spectrum 4 sin^2(m*pi/(n-1)), strict concavity in mu > 0 for every even n >= 4, and strict monotonic decrease in n to the universal limit 1 + mu/2 (Theorem 2(b)-(c)).",
+      "All-parameter closed-form 1-step OSPEP Euclidean contraction factors on S_{mu,L}^3 at theta = gamma = 1: exact mu-independent formula rho_Ryu(L) across all 0 < mu < L with mu*L >= 1 (proved globally by reflected-resolvent elimination of x_3, positive-coefficient 3-minor certification over Q(L)[sqrt(D_Ryu(L))], and Loewner monotonicity in mu) and exact centered formula rho_MT3(L) on S_{1/L,L}^3 for all L > 1 (proved globally by upper-triangular complementary-slackness multipliers and exact Sturm root counts on all 4 scaled minors over Q[t]), plus four certified off-centered rational/radical LDL^T benchmarks for MT3 (Theorem 3).",
+      "Strict global contraction dominance rho_Ryu(L) < rho_MT3(L) on S_{1/L,L}^3 for all L >= 1 (kappa = L^2 >= 1) via manifestly positive trace and discriminant difference polynomials (asymptotic speed-up factor 1/(2 - sqrt(2)) = 1 + sqrt(2)/2 approx 1.7071x), metric-independent spectral dominance at kappa = 1 (5/8 < (1+sqrt(3))/4 at unrelaxed 1; 5/11 < 1/sqrt(3) at optimal super-over-relaxation), exact fixed-(n, gamma) large-L Fiedler expansion 1 - 4*gamma*sin^2(pi/(2n))/(1+L) + O_{n,gamma}((1+L)^{-2}), and strictly certified purely rational LDL^T OSPEP acceleration strictly beyond classical (0, 1] for both Ryu (theta = 6/5 on S_{1/2,2}^3) and Malitsky-Tam (gamma = 7/5 on S_{1,2}^3) (Theorem 4)."
+    ],
+    "prior_art_context_and_attributions": [
+      "E. K. Ryu (Math. Program. 182(1-2):233-273, 2020; DOI 10.1007/s10107-019-01403-1; arXiv:1802.07534): proved uniqueness of DRS as the unconditionally convergent frugal 2-operator resolvent splitting without lifting (up to equivalence), proved impossibility of 3-operator frugal resolvent splitting without lifting (Theorem 3), and introduced the 3-operator minimal-lifting resolvent splitting on finite-dimensional spaces with uniform theta in (0, 1) (Theorem 4, Section 4.1; the real Hilbert-space weak-convergence extension on R_3 is established in our Theorem 1(a)).",
+      "Y. Malitsky & M. K. Tam (Math. Program. 201(1-2):231-262, 2023; DOI 10.1007/s10107-022-01906-4; arXiv:2108.02897v2): introduced the n-operator minimal-lifting resolvent splitting (fixed-point encoding Lemma 4.2), proved weak convergence for uniform gamma in (0, 1) (Theorem 4.5) and strong convergence of shadow iterates x_i^k with weak convergence of lifted iterates z^k at gamma in (0, 1] under uniform monotonicity of A_2,...,A_n (Theorem 4.9), and noted the (n-1)-cycle permutation at gamma = 1 for A_1 = ... = A_n = 0 (Remark 4.4).",
+      "A. Akerman, E. Chenchene, P. Giselsson, & E. Naldi (arXiv:2504.10999, Theorem 4.5 and Remark 4.4) and D. Zelazo & M. Burger (arXiv:1408.2187, Theorem III.3): Akerman et al.'s LMI implies the zero-modulus weighted matrix sufficiency criterion Q(0) >= 0 and strict averagedness region R_n (under y = W^{-1/2} z and M = -B^T W^{1/2}), and Zelazo-Burger Theorem III.3 implies the one-negative-edge signed-cycle PSD reduction (Lemma 3.1). Our Theorem 1 adds the stronger 2D spectral-divergence converse outside cl(R_n) and the chiral boundary dichotomy on partial R_3.",
+      "R. Bassett & P. Barkley (Math. Program. Comput. 2026, DOI 10.1007/s12532-026-00304-7, Theorem 1 and Section 6), S. Bartz, M. N. Dao, & H. M. Phan (arXiv:1910.14185, Corollary 5.9), and F. A. Simi & M. K. Tam (Optimization 75(8):2091-2116, 2026 [published online 2025], DOI 10.1080/02331934.2025.2527370, Lemma 3.2 and Theorem 3.6): Bassett-Barkley Theorem 1 establishes gamma < 1 + 2*mu/||W|| (specializing to odd-n MT and uniform Ryu sufficiency alongside an analytical PEP framework); Bartz-Dao-Phan Corollary 5.9 establishes the n = 2 DRS threshold under gamma_{MT} = 2*kappa (including nonexpansiveness at equality); and Simi-Tam Lemma 3.2 / Theorem 3.6 establish the uniform-relaxation MT strong-monotonicity energy inequality and related linear convergence results. None of these sources establishes the universal 2D spectral-divergence converse, the sharp even-n threshold gamma*_{MT}(2r, mu), or the closed-form 3-operator OSPEP contraction factors rho_Ryu(L) and rho_MT3(L).",
+      "Related graph/matrix/preconditioned resolvent splitting frameworks: R. Campoy (Comput. Optim. Appl. 2022, DOI 10.1007/s10589-022-00395-7), F. J. Aragon-Artacho, Y. Malitsky, M. K. Tam, & D. Torregrosa-Belen (Comput. Optim. Appl. 2022, DOI 10.1007/s10589-022-00400-z), M. Morin, S. Banert, & P. Giselsson (arXiv:2206.11177), M. K. Tam (Optim. Lett. 18:1541-1559, 2024, DOI 10.1007/s11590-023-02064-y, arXiv:2211.04594), and K. Bredies, E. Chenchene, & E. Naldi (SIOPT 34:1569-1594, 2024, DOI 10.1137/22M1535097, arXiv:2211.04782).",
+      "Optimal Design of Resolvent Splitting Algorithms (arXiv:2407.16159, 2024) used numerical mixed-integer SDPs to search for graph communication topologies and numerically observed that dense designs beat sparse Malitsky-Tam; it derived no closed-form contraction factor, no analytic dominance proof, no even-n super-over-relaxation threshold, and no spectral-divergence converse.",
+      "On the optimal relaxation parameter of graph-based splitting methods for subspaces (arXiv:2604.04206, 2026) analyzed linear-subspace normal cones only (proving optimal uniform relaxation equals 1 when graph and subgraph coincide), completely disjoint from strongly monotone super-over-relaxation and general sector contraction factors."
+    ]
+  },
+  "pedigree_verification": {
+    "primary_anchor_1": {
+      "citation": "E. K. Ryu (2020), Mathematical Programming 182(1-2):233-273",
+      "doi": "10.1007/s10107-019-01403-1",
+      "arxiv_id": "1802.07534",
+      "openalex_id": "https://openalex.org/W2789065465",
+      "openalex_cited_by_count": 79,
+      "semantic_scholar_paper_id": "d40fa7f5fa6ed7d70304e5ca0e7a487f95e9fd60",
+      "semantic_scholar_citation_count": 79,
+      "semantic_scholar_influential_citation_count": 16,
+      "opencitations_coci_count": 42,
+      "crossref_status": "HTTP 429 rate-limited on 2026-12-04",
+      "verified_date": "2026-12-04"
+    },
+    "primary_anchor_2": {
+      "citation": "Y. Malitsky and M. K. Tam (2023), Mathematical Programming 201(1-2):231-262",
+      "doi": "10.1007/s10107-022-01906-4",
+      "arxiv_id": "2108.02897v2",
+      "openalex_id": "https://openalex.org/W4312202117",
+      "openalex_cited_by_count": 54,
+      "semantic_scholar_paper_id": "25e87636a526b00f14858a62a917d74231f0b4cb",
+      "semantic_scholar_citation_count": 53,
+      "semantic_scholar_influential_citation_count": 13,
+      "opencitations_coci_count": 19,
+      "crossref_status": "HTTP 429 rate-limited on 2026-12-04",
+      "verified_date": "2026-12-04"
+    },
+    "venue_tier": "Mathematical Programming (both primary anchors independently exceed the >= 50 citation threshold: Ryu 2020 has 79 OpenAlex / 79 S2 with 16 influential citations; Malitsky-Tam 2023 has 54 OpenAlex / 53 S2 with 13 influential citations, all live-verified on 2026-12-04)"
+  },
+  "primary_sources": [
+    {
+      "authors": [
+        "Ernest K. Ryu"
+      ],
+      "title": "Uniqueness of DRS as the 2 operator resolvent-splitting and impossibility of 3 operator resolvent-splitting",
+      "venue": "Mathematical Programming 182(1-2):233-273",
+      "year": 2020,
+      "doi": "10.1007/s10107-019-01403-1",
+      "arxiv_id": "1802.07534",
+      "classical_condition": "Uniform relaxation theta in (0, 1) for unconditional weak convergence on M_0^3 (Theorem 4, Section 4.1 / thm:attainment; Theorem 3 is the 3-operator no-lifting impossibility result); no block-relaxation frontier, no strongly monotone super-over-relaxation frontier, and no exact contraction factor."
+    },
+    {
+      "authors": [
+        "Yura Malitsky",
+        "Matthew K. Tam"
+      ],
+      "title": "Resolvent splitting for sums of monotone operators with minimal lifting",
+      "venue": "Mathematical Programming 201(1-2):231-262",
+      "year": 2023,
+      "doi": "10.1007/s10107-022-01906-4",
+      "arxiv_id": "2108.02897v2",
+      "classical_condition": "Uniform relaxation gamma in (0, 1) for weak convergence on M_0^n (arXiv:2108.02897v2 Lemma 4.2, Remark 4.4, Theorem 4.5) and gamma in (0, 1] under uniform monotonicity of A_2,...,A_n (Theorem 4.9); no gamma > 1 super-over-relaxation frontier, no block-relaxation hyperbolic frontier, and no exact contraction factor."
+    }
+  ],
+  "searched_sources": [
+    "Angle A (Primary Papers & Key Related Papers Verbatim TeX Audit): Downloaded and audited full LaTeX sources of Ryu (arXiv:1802.07534 / Math. Program. 2020), Malitsky & Tam (arXiv:2108.02897v2 / Math. Program. 2023), M. K. Tam (arXiv:2211.04594 / Optim. Lett. 2024), Bredies, Chenchene & Naldi (arXiv:2211.04782 / SIOPT 2024), and Optimal Design of Resolvent Splitting Algorithms (arXiv:2407.16159), plus targeted attribution checks of Akerman-Chenchene-Giselsson-Naldi (arXiv:2504.10999), Zelazo-Burger (arXiv:1408.2187), Bassett-Barkley (Math. Program. Comput. 2026), Bartz-Dao-Phan (arXiv:1910.14185), F. A. Simi & M. K. Tam (Optimization 75(8):2091-2116, 2026 [published online 2025]), Campoy (2022), Aragon-Artacho-Malitsky-Tam-Torregrosa-Belen (2022), and Morin-Banert-Giselsson (arXiv:2206.11177).",
+    "Angle B (Live Citation Graph & 2018-2026 Forward Citation Screening): Verified live citation counts on 2026-12-04 via OpenAlex (Ryu 79, Malitsky-Tam 54), Semantic Scholar (Ryu 79 with 16 influential, Malitsky-Tam 53 with 13 influential), and OpenCitations COCI (Ryu 42, Malitsky-Tam 19). Audited all 79 forward-citing papers of Ryu (2020) returned by Semantic Scholar through November 2026 and inspected abstracts of all 16 potentially related 2022-2026 arXiv preprints (including arXiv:2611.29137, 2611.05884, 2610.38935, 2610.36278, 2607.18932, 2604.04206, 2603.24795, 2511.19637, 2507.07428, 2505.16564, 2504.14987, 2504.10999, 2504.07364, 2407.16159, 2211.04782, 2211.04594, 2206.11177).",
+    "Angle C (Exact Phrase & Formula Web/arXiv Searches): Executed targeted searches for '(Ryu OR Malitsky Tam) resolvent splitting (super-over-relaxation OR gamma > 1 OR theta > 1 OR 1 + 2/3 OR 2 - theta_1 OR cos^2(pi/(2n)) OR contraction factor)' and 'Ryu splitting contraction OR linear convergence (three-operator OR minimal lifting) site:arxiv.org'.",
+    "Angle D (Domain Libraries & Open-Problem Trackers): Audited full GitHub trees of AutoLyap/AutoLyap (main branch: 303 files, 0 Ryu/Malitsky-Tam minimal-lifting files), PerformanceEstimation/PEPit (master branch: 265 files, 0 Ryu/Malitsky-Tam minimal-lifting files), and pepflow-lib/PEPFlow (main branch: 149 files, 0 Ryu/Malitsky-Tam minimal-lifting files). Audited evidencepress.org sitemap (1,029,779 bytes, 0 relevant hits), lefttosolve.com (235,540 bytes, 0 hits), rstation.ai (9,393 bytes, 0 hits), and aixiv.science (1,027 bytes, 0 hits).",
+    "Angle E (Zenodo REST API & GitHub Repository Search): Queried https://zenodo.org/api/records with explicit AND queries ('\"resolvent splitting\" AND \"minimal lifting\"', '\"Ryu\" AND \"resolvent splitting\"', '\"Malitsky\" AND \"Tam\" AND \"resolvent\"', '\"Ryu\" AND \"three-operator\" AND \"contraction\"', '\"Malitsky\" AND \"Tam\" AND \"contraction\"') — all returned 0 hits. GitHub repository search returned 0 repositories matching '\"resolvent splitting\" \"minimal lifting\"' or '\"Ryu splitting\" contraction'."
+  ],
+  "evidence": [
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/1802.07534",
+      "quote": "The pair (T, S) ... is a fixed-point encoding, and (T, S) converges unconditionally for theta in (0, 1) and alpha > 0.",
+      "notes": "Ryu (2020) Theorem 4, Section 4.1 (thm:attainment) establishes only uniform theta in (0, 1) on M_0^3 via nonexpansiveness at theta = 1; no block relaxation, no strong monotonicity super-over-relaxation, and no contraction factor."
+    },
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/2108.02897v2",
+      "quote": "Let n >= 2, let A = (A_1,...,A_n) in A_n with zer(sum A_i) != empty, and let gamma in (0, 1) ... Further suppose A_i is uniformly monotone ... and let gamma in (0, 1].",
+      "notes": "Malitsky & Tam (arXiv:2108.02897v2) Theorems 4.5 and 4.9 restrict gamma to (0, 1) and (0, 1] respectively; Remark 4.4 notes non-averagedness at gamma = 1 via the (n-1)-cycle on A_i = 0, with no gamma > 1 frontier, no block-relaxation region, and no contraction factor."
+    },
+    {
+      "venue": "B",
+      "url": "https://arxiv.org/abs/2407.16159",
+      "quote": "Using the Performance Estimation Problem (PEP) framework, we provide parameter selections, such as step size, which for high dimensional problems provide optimal contraction factors in the algorithms.",
+      "notes": "Numerical mixed-integer SDP design paper only; provides no closed-form analytic contraction factors, no analytic Ryu vs. Malitsky-Tam proof, and no super-over-relaxation or block-relaxation frontier."
+    },
+    {
+      "venue": "B",
+      "url": "https://arxiv.org/abs/2604.04206",
+      "quote": "Our main result establishes that when the graph and subgraph coincide, the optimal relaxation parameter is exactly 1, thereby extending known results for the Douglas-Rachford algorithm to a much broader class of methods.",
+      "notes": "Restricted to normal cones of closed linear subspaces (zero strong monotonicity, uniform relaxation only)."
+    },
+    {
+      "venue": "D",
+      "url": "https://github.com/AutoLyap/AutoLyap",
+      "quote": "Full recursive tree audit (303 files on main): 0 files implementing Ryu (2020) or Malitsky-Tam (2023) minimal-lifting resolvent splitting.",
+      "notes": "Same 0-hit result verified on PerformanceEstimation/PEPit (265 files) and pepflow-lib/PEPFlow (149 files)."
+    },
+    {
+      "venue": "E",
+      "url": "https://zenodo.org/api/records",
+      "quote": "0 records returned across all 5 explicit AND queries for Ryu / Malitsky-Tam minimal-lifting resolvent splitting.",
+      "notes": "Verified on 2026-12-04."
+    }
+  ],
+  "unresolved_gaps": [
+    "Crossref REST API returned HTTP 429 (Too Many Requests) for both DOIs on 2026-12-04; live citation counts were instead verified via OpenAlex, Semantic Scholar, and OpenCitations COCI.",
+    "Semantic Scholar and OpenAlex forward-citation list queries for Malitsky & Tam (2023) hit HTTP 429 after Ryu (2020)'s full 79-citation list was retrieved; all post-2021 papers citing Malitsky & Tam (2023) that also cite Ryu (2020) were screened via Ryu's complete 79-paper list plus arXiv/web searches."
+  ],
+  "recall_caveat": "PARTIAL_OVERLAP transparently attributes the zero-modulus LMI / one-negative-edge sufficiency criteria (Akerman et al. arXiv:2504.10999; Zelazo-Burger arXiv:1408.2187) and odd-n / n=2 / uniform-relaxation strong-monotonicity sufficiency bounds (Bassett-Barkley 2026; Bartz-Dao-Phan arXiv:1910.14185; F. A. Simi & M. K. Tam 2026 [online 2025]), while recording that no exact duplicate was located in the searched sources as of 2026-12-04 for the 2D spectral-divergence converse, chiral boundary dichotomy, even-n sharp threshold, closed-form 3-operator OSPEP contraction factors, strict global contraction dominance, or certified super-over-relaxation acceleration."
+}
