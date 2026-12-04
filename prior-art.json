@@ -1,0 +1,142 @@
+{
+  "problem_id": "lorenz_pock_2015_moudafi_oliny_2003_ifb_exact",
+  "problem": "Exact tight step-size and inertia stability frontiers, negative-inertia super-2/L barrier breaking (up to 9/(4L) for Lorenz-Pock 2015 and 8/(3L) for unified Double-Inertial Forward-Backward at (alpha, beta) = (-2/3, -1/2)), exact fourth-power Lyapunov coercivity identity, exact boundary convergence dichotomy, strongly monotone exact two-branch stability and closed-form rank-1 SOS contraction factor for Moudafi-Oliny 2003, and exact strong-monotonicity dominance reversal between Moudafi-Oliny (2003) and Lorenz-Pock (2015) on monotone inclusions 0 in A(x) + B(x).",
+  "verdict": "PARTIAL_OVERLAP",
+  "exact_match": "partial",
+  "step0_sweep_date": "2026-12-04",
+  "angles_completed": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "no_exact_duplicate_found_in_searched_sources": true,
+  "novelty_scope_breakdown": {
+    "newly_proved_in_this_package": [
+      "Theorem 1: Unified two-parameter Double-Inertial Forward-Backward (DiFB) splitting x_{k+1} = J_{gamma A}(x_k + alpha(x_k - x_{k-1}) - gamma B(x_k + beta(x_k - x_{k-1}))) on M_0(H) x C_{1/L}(H), extending the positive-inertia region of Roldan & Vega (arXiv:2412.02045v1 Section 5.1 eq. (5.2)) to the full two-branch surface 0 < gamma*L < c_Lyap(alpha, beta) := min(2(1 - 3*alpha)/(1 - beta)^2, 2(1 + alpha)/(1 + beta)^2) for all alpha in (-1, 1/3) and beta in R via a 3-term quadratic Lyapunov V_k with closed-form weight delta = (1 + alpha - (c/2)*(1 - beta^2))/2; exact fourth-power coercivity determinant identity det(G) = (sqrt(1 + alpha) - sqrt(1 - 3*alpha))^4 / 16 > 0 along the inner ridge beta*(alpha) = (sqrt(1 + alpha) - sqrt(1 - 3*alpha))/(sqrt(1 + alpha) + sqrt(1 - 3*alpha)) plus direct coercivity on |beta| >= 1; negative-inertia super-2/L barrier breaking reaching gamma*L = 9/4 at alpha = -1/3 for Lorenz-Pock (beta = alpha) and uniquely peaking at gamma*L = 8/3 at the exact rational pair (alpha, beta) = (-2/3, -1/2) for DiFB; plus immediate preconditioned enlargement of Lorenz & Pock (arXiv:1403.3522v2, Theorems 5 and 9) primal-dual saddle-point splitting by factors 9/8 and 4/3.",
+      "Theorem 2: Complete exact analytical sharpness of Branch 1 c = 2(1 - 3*alpha)/(1 - beta)^2 everywhere it is active (sqrt(1-3*alpha)*|1+beta| <= sqrt(1+alpha)*|1-beta|, meeting Branch 2 at both beta*(alpha) in (-1, 1) and beta**(alpha) = 1/beta*(alpha) for alpha != 0, covering ALL of Lorenz-Pock 2015 across alpha in (-1, 1/3), ALL positive-inertia Moudafi-Oliny 2003 across alpha in [0, 1/3), and both crossing curves including (-2/3, -1/2, 8/3)) via an explicit 2D skew-linear operator family A = t*u*J, B = (L/(1 + t^2*v^2))*(t^2*v^2*I + t*v*J) whose exact Jury stability expansion is J = (1 + alpha)*(1 - alpha)^2*(1 - 3*alpha)*c*(2(1 - 3*alpha) - c*(1 - beta)^2)*t^2 + O(t^4); complete full-(alpha, gamma*L)-plane classification (c > 0, dim H >= 2 for necessity, plus declared c = 0 iPPA slice) for both Moudafi-Oliny (2003) and Lorenz-Pock (2015) (including the alpha = -1 equal-vs.-unequal initialization parity split); and exact boundary convergence dichotomy proving global weak convergence on the entire strict Branch-1 boundary via rank-1 Landau-Kolmogorov telescoping AND at BOTH crossing endpoints beta in {beta*(alpha), beta**(alpha)} (alpha != 0, including the 8/3 peak) via cocoercivity-slack bilateral-limit telescoping, versus period-2 failure on the negative-inertia Moudafi-Oliny boundary c = 2(1 + alpha).",
+      "Theorem 3: Complete exact strongly monotone theory for Moudafi-Oliny (2003) on M_mu(H) x C_{1/L}(H) (tau = gamma*mu > 0, c = gamma*L >= 0, dim H >= 2 for necessity): exact C^1-smooth two-branch stability frontier c_MO(alpha, tau) = 2 + tau + 2*alpha for alpha in (-1 - tau/2, tau/8] and 2(1 - 3*alpha) + 4*sqrt(2*tau*alpha) for alpha in [tau/8, alpha_max(tau)), uniquely maximized at alpha = 2*tau/9 with peak c = 2 + (4/3)*tau, certified globally in Hilbert space by two explicit closed-form 3x3 SOS Lyapunov matrices and matched identically by 1D and 2D linear witnesses (including admissible larger-modulus tau' = (3*alpha-1)^2/(8*alpha) >= tau unit-circle witnesses for alpha >= alpha_max(tau)); exact closed-form rank-1 skew-branch contraction factor r_MO^skew(alpha, tau, c) with zero-slack 2D linear witness; and proof that alpha*_MO(tau, c) > 0 is globally optimal over ALL alpha in R and strictly accelerates unaccelerated forward-backward (r_FB = 1/(1+tau)) for every tau > 0 and every c in [0, 2).",
+      "Theorem 4: Exact strong-monotonicity dominance reversal between Moudafi-Oliny (2003) and Lorenz-Pock (2015): whereas Lorenz-Pock strictly dominates Moudafi-Oliny at every alpha in (-1, 1/3) \\ {0} when tau = 0, for EVERY tau > 0 Moudafi-Oliny strictly overtakes and dominates Lorenz-Pock at positive inertia (at alpha = 2*tau/9, c_MO = 2 + (4/3)*tau > 1 + 9*(1+tau)/(9+4*tau) >= c_LP with strict gap >= tau*(21+16*tau)/(3*(9+4*tau)) > 0, reaching +50% at tau = 1, alpha = 1/2), while Lorenz-Pock retains strict dominance at negative inertia (certified globally at alpha = -1/3 for all tau > 0 to linear convergence on 0 < c < 9/4 + (3/2)*tau > 4/3 + tau = c_MO(-1/3, tau) by an explicit rational 3x3 SOS Lyapunov, and weak convergence at tau = 0 on 0 < c <= 9/4); plus exact real-branch global nonlinear certification of the 1D LP-iFB ceiling c = (2 + tau + 2*alpha)/(1 + 2*alpha) on the exact rational region tau >= 2*alpha^2*(5 + 9*alpha)/(1 + 8*alpha + 11*alpha^2) for alpha >= 0 (including strong convergence at the equality threshold via an exact Bezout identity)."
+    ],
+    "prior_art_partial_overlaps_attributed": [
+      "A. Moudafi and M. Oliny (J. Comput. Appl. Math. 155(2):447-454, 2003; DOI 10.1016/S0377-0427(02)00906-8) introduced the inertial forward-backward splitting scheme x_{k+1} = J_{gamma A}(x_k + alpha_k(x_k - x_{k-1}) - gamma B(x_k)) and proved weak convergence under non-negative inertia alpha_k >= 0 and an implicit summability assumption sum alpha_k ||x_k - x_{k-1}||^2 < infty (with sufficient constant-alpha restrictions strictly inside alpha < 1/3). They did not establish the exact tight triangle c < min(2(1+alpha), 2(1-3*alpha)), negative inertia alpha in (-1, 0), boundary convergence on c = 2(1-3*alpha), analytical sharpness, or the strongly monotone exact frontier and closed-form contraction factor.",
+      "D. A. Lorenz and T. Pock (J. Math. Imaging Vis. 51(2):311-325, 2015; DOI 10.1007/s10851-014-0523-2; arXiv:1403.3522v2) introduced the Nesterov-extrapolated inertial forward-backward scheme y_k = x_k + alpha_k(x_k - x_{k-1}), x_{k+1} = J_{gamma A}(y_k - gamma B(y_k)) and proved (arXiv:1403.3522v2 Theorem 2, eq. (17)) weak convergence for non-negative nondecreasing alpha_k in [0, 1/3) under (1 - 3*alpha_k)*M - (1 - alpha_k)^2*(lambda_k/2)*L >= eps*M (equivalently gamma*L < 2(1-3*alpha)/(1-alpha)^2 on alpha in [0, 1/3)) and preconditioned primal-dual convergence (arXiv:1403.3522v2 Theorem 5, iteration (21), conditions (22)-(24) for scalar metrics; Theorem 9 for operator preconditioning). They restricted alpha_k >= 0, did not consider negative inertia breaking gamma*L = 2 (up to 9/4 at alpha = -1/3), did not prove exact boundary convergence or analytical sharpness, and did not analyze strongly monotone exact frontiers or the MO-vs-LP reversal.",
+      "F. Roldan and C. Vega (J. Optim. Theory Appl. 2025, DOI 10.1007/s10957-025-02694-5; arXiv:2412.02045v1, Algorithm 2.3 and Section 5.1, eq. (5.2)) already study the same two-extrapolation recurrence (DiFB) assuming alpha_n, beta_n in [0, 1] and prove weak convergence under constant-parameter specialization whenever alpha, beta in [0, 1], alpha - (c/2)*beta >= 0, and 1 - 3*alpha - (c/2)*(1 - beta)^2 > 0 (covering the full strict positive-inertia Moudafi-Oliny interior at beta = 0 and the Branch-1 interior restricted to alpha, beta in [0, 1], while both beta < 0 and beta > 1 lie outside their parameter domain). They do not establish our negative-inertia extension alpha in (-1, 0) or unrestricted beta in R breaking gamma*L < 2 up to 9/(4L) and 8/(3L), our Branch-2 surface and fourth-power ridge coercivity identity, our exact 2D skew-linear Schur-Cohn sharpness and boundary weak convergence (including both crossing endpoints), or our strongly monotone MO-iFB frontier, closed-form rank-1 skew contraction factor, and MO-vs-LP dominance reversal.",
+      "T. Pock and S. Sabach (SIAM J. Imaging Sci. 9(4):1756-1787, 2016; DOI 10.1137/16M1064064; arXiv:1702.02505v1) introduced two distinct inertial parameters (alpha, beta) in iPALM for nonconvex nonsmooth composite minimization, and P. Ochs, Y. Chen, T. Brox, and T. Pock (SIAM J. Imaging Sci. 7(2):1388-1419, 2014; DOI 10.1137/130942954) analyzed proximal heavy-ball (iPiano) for nonconvex composite optimization; neither studies the exact two-parameter frontier on general monotone inclusions M_0 x C_{1/L} or negative-inertia super-2/L barrier breaking up to 8/(3L).",
+      "P. R. Johnstone and P. Moulin (arXiv:1502.02281v5) analyzed global weak and local linear convergence of inertial forward-backward splitting strictly in convex optimization (A = partial g, B = grad f) with alpha_k >= 0 and step size lambda_k <= 1/L (or < 2/L locally).",
+      "J. Maulen, I. Fierro, and J. Peypouquet (Set-Valued Var. Anal. 32:10, 2024; arXiv:2210.03791v4) and D. Cortild and J. Peypouquet (JOTA 204, 2025) analyzed inertial Krasnoselskii-Mann (iKM) iterations with alpha >= 0; the pure single-operator B = 0 limit (tau >= 0, c = 0) reduces to Alvarez & Attouch (2001) inertial PPA (already resolved in sibling directory alvarez_attouch_2001_inertial_ppa_exact, whose alpha_max(tau) = (3 + 4*tau + 2*sqrt(2*tau*(3+2*tau)))/9 appears as the c = 0 endpoint of our Theorem 3). Our two-operator splitting with forward cocoercive B (c > 0) exhibits non-compositional dynamics for beta != alpha (including MO-iFB beta = 0, the optimal ridge beta*(alpha), the 8/(3L) peak, and the tau > 0 MO-vs-LP dominance reversal) that cannot be reduced to single-operator iKM/iPPA.",
+      "Recent 2025 arXiv preprint on 3-iterate double-inertial FB (Isik, Karahan, & Erkaymaz, arXiv:2505.03794v1) uses a 3-iterate inertial term w_k = p_k + theta(p_k - p_{k-1}) + delta(p_{k-1} - p_{k-2}) constrained to lambda < 2/L, distinct from our 2-iterate DiFB (alpha, beta) splitting and exact frontier/sharpness/reversal theorems."
+    ]
+  },
+  "pedigree_verification": {
+    "primary_anchor_lorenz_pock": {
+      "citation": "D. A. Lorenz and T. Pock (2015), 'An Inertial Forward-Backward Algorithm for Monotone Inclusions', Journal of Mathematical Imaging and Vision 51(2):311-325",
+      "doi": "10.1007/s10851-014-0523-2",
+      "arxiv_id": "1403.3522",
+      "openalex_id": "https://openalex.org/W2095980290",
+      "openalex_cited_by_count": 547,
+      "crossref_is_referenced_by_count": 389,
+      "opencitations_coci_count": 356,
+      "verified_date": "2026-12-04"
+    },
+    "primary_anchor_moudafi_oliny": {
+      "citation": "A. Moudafi and M. Oliny (2003), 'Convergence of a splitting inertial proximal method for monotone operators', Journal of Computational and Applied Mathematics 155(2):447-454",
+      "doi": "10.1016/S0377-0427(02)00906-8",
+      "openalex_id": "https://openalex.org/W1989464734",
+      "openalex_cited_by_count": 364,
+      "crossref_is_referenced_by_count": 253,
+      "opencitations_coci_count": 240,
+      "verified_date": "2026-12-04"
+    },
+    "related_anchor_ipalm": {
+      "citation": "T. Pock and S. Sabach (2016), 'Inertial Proximal Alternating Linearized Minimization (iPALM) for Nonconvex and Nonsmooth Problems', SIAM Journal on Imaging Sciences 9(4):1756-1787",
+      "doi": "10.1137/16M1064064",
+      "arxiv_id": "1702.02505",
+      "openalex_id": "https://openalex.org/W2549127690",
+      "openalex_cited_by_count": 251,
+      "crossref_is_referenced_by_count": 179,
+      "opencitations_coci_count": 165,
+      "verified_date": "2026-12-04"
+    },
+    "related_anchor_ipiano": {
+      "citation": "P. Ochs, Y. Chen, T. Brox, and T. Pock (2014), 'iPiano: Inertial Proximal Algorithm for Nonconvex Optimization', SIAM Journal on Imaging Sciences 7(2):1388-1419",
+      "doi": "10.1137/130942954",
+      "openalex_id": "https://openalex.org/W2000462146",
+      "openalex_cited_by_count": 537,
+      "crossref_is_referenced_by_count": 371,
+      "opencitations_coci_count": 334,
+      "verified_date": "2026-12-04"
+    },
+    "venue_tier": "Journal of Mathematical Imaging and Vision (547 OpenAlex / 389 Crossref / 356 OpenCitations) and Journal of Computational and Applied Mathematics (364 OpenAlex / 253 Crossref / 240 OpenCitations)"
+  },
+  "primary_source": {
+    "authors": [
+      "Dirk A. Lorenz",
+      "Thomas Pock"
+    ],
+    "title": "An Inertial Forward-Backward Algorithm for Monotone Inclusions",
+    "journal": "Journal of Mathematical Imaging and Vision",
+    "volume": "51",
+    "issue": "2",
+    "pages": "311-325",
+    "year": 2015,
+    "doi": "10.1007/s10851-014-0523-2",
+    "arxiv_url": "https://arxiv.org/abs/1403.3522"
+  },
+  "evidence": [
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/1403.3522",
+      "quote": "Theorem 2 (eq:cond-alpha): In addition to the conditions to Theorem 1 assume that {lambda_k} and {alpha_k} are nondecreasing sequences and that there exists a eps > 0 such that for all alpha_k, R_k = (1 - 3*alpha_k)*M - (1 - alpha_k)^2*(lambda_k/2)*L >= eps*M. Then x^k converges weakly to a solution of the inclusion 0 in (A+B)(x^*). ... since alpha_k >= 0, the second term is non-negative.",
+      "notes": "Verbatim extraction from arXiv:1403.3522v2 (iPDFB_jmiv.tex). Confirms Lorenz & Pock proved gamma*L < 2(1-3*alpha)/(1-alpha)^2 strictly for alpha >= 0, made zero mention of negative inertia, boundary convergence, sharpness, or strongly monotone contraction/reversal."
+    },
+    {
+      "venue": "A",
+      "url": "https://doi.org/10.1016/S0377-0427(02)00906-8",
+      "quote": "A. Moudafi and M. Oliny (2003), J. Comput. Appl. Math. 155(2):447-454: x_{n+1} = J_{lambda_n A}(x_n + alpha_n(x_n - x_{n-1}) - lambda_n B(x_n)), weak convergence established for alpha_n >= 0 under sum alpha_n ||x_n - x_{n-1}||^2 < infty.",
+      "notes": "Verified bibliographic record and citation counts across OpenAlex (364), Crossref (253), and OpenCitations (240), plus verbatim cross-citations in Lorenz & Pock (1403.3522v2), Johnstone & Moulin (1502.02281v5), and Maulen et al. (2210.03791v4)."
+    },
+    {
+      "venue": "B",
+      "url": "https://arxiv.org/abs/1502.02281",
+      "quote": "A generalization of the I-FBS family has been studied previously in [lorenz2014inertial] in the setting of monotone operator inclusion problems. However our global analysis proves convergence for a wider range of parameter choices than was proved there... 0 < lambda_k <= 1/L ... 0 <= alpha_k <= 1 and limsup alpha_k < 1.",
+      "notes": "Verbatim extraction from arXiv:1502.02281v5 (P. R. Johnstone & P. Moulin). Restricted to convex optimization A = partial g, B = grad f with alpha_k >= 0 and lambda_k <= 1/L; does not treat general monotone inclusions, negative inertia, or exact sharpness."
+    },
+    {
+      "venue": "B",
+      "url": "https://arxiv.org/abs/2210.03791",
+      "quote": "We establish the weak convergence of inertial Krasnoselskii-Mann iterations towards a common fixed point of a family of quasi-nonexpansive operators... extensions beyond the optimization setting was developed in [alvarez2001inertial], followed by [mainge2008convergence, Lorenz2014, moudafi2003convergence].",
+      "notes": "Verbatim extraction from arXiv:2210.03791v4 (Maulen, Fierro & Peypouquet 2024). Treats single-operator iKM with alpha >= 0; does not cover two-parameter DiFB, non-compositional MO-iFB, negative-inertia super-2/L ceilings, or tau > 0 MO-vs-LP reversal."
+    },
+    {
+      "venue": "C",
+      "url": "https://arxiv.org/abs/2505.03794",
+      "quote": "Select parameters delta <= 0, lambda in (0, 2*alpha), vartheta in [0, 1) ... w_k = vartheta(p_k - p_{k-1}) + delta(p_{k-1} - p_{k-2}) + p_k.",
+      "notes": "Verbatim extraction from arXiv:2505.03794v1 (May 2025, manuscript_220325.tex). Uses a 3-iterate inertial term w_k with step size strictly inside (0, 2/L); distinct from our 2-iterate DiFB (alpha, beta) splitting and exact frontier/sharpness/reversal theorems."
+    },
+    {
+      "venue": "C",
+      "url": "https://arxiv.org/abs/2412.02045",
+      "quote": "F. Roldan and C. Vega (JOTA 2025, DOI 10.1007/s10957-025-02694-5; arXiv:2412.02045v1, Section 5.1, eq. (5.2)): two-extrapolation recurrence matching (DiFB) with constant-parameter weak-convergence condition alpha - (c/2)*beta >= 0 and 1 - 3*alpha - (c/2)*(1 - beta)^2 > 0.",
+      "notes": "Direct scheme and positive-inertia Branch-1 sufficiency overlap explicitly attributed in proof.md and novelty_scope_breakdown; negative-inertia 9/(4L) and 8/(3L) ceilings, Branch-2 surface, fourth-power ridge coercivity, exact Jury sharpness, boundary convergence at crossing endpoints, and strongly monotone closed-form contraction and dominance reversal remain distinct."
+    },
+    {
+      "venue": "D",
+      "url": "https://github.com/AutoLyap/AutoLyap/tree/main/autolyap/algorithms",
+      "quote": "AutoLyap/autolyap/algorithms lists 18 algorithm modules (accelerated_proximal_point, chambolle_pock, davis_yin, douglas_rachford, extragradient, forward, gradient, gradient_with_Nesterov_like_momentum, heavy_ball, information_theoretic_exact_method, malitsky_tam_frb, nesterov_constant, nesterov_fast_gradient_method, optimized_gradient_method, proximal_point, triple_momentum, tseng_fbf); zero modules for Lorenz-Pock iFB, Moudafi-Oliny iFB, or Double-Inertial FB. PerformanceEstimation/PEPit contains only convex composite proximal_gradient / accelerated_proximal_gradient and unconstrained heavy_ball_momentum; pepflow-lib/PEPFlow returned 0 matching files.",
+      "notes": "Full GitHub tree audit of AutoLyap, PEPit, and PEPFlow on 2026-12-04. Also checked evidencepress.org (single unrelated Lorenz-Otto-Gendreau match), rstation.ai (0 hits), lefttosolve.com (0 hits), and aixiv.science (0 hits)."
+    },
+    {
+      "venue": "E",
+      "url": "https://zenodo.org/api/records?q=%22inertial+forward-backward%22+AND+%22sharp%22&sort=mostrecent&size=5",
+      "quote": "Zenodo REST API returned 0 hits for '\"inertial forward-backward\" AND \"sharp\"', '\"inertial forward-backward\" AND \"tight\"', '\"Lorenz\" AND \"Pock\" AND \"inertial\"', '\"Moudafi\" AND \"Oliny\" AND \"inertial\"'; and 1 unrelated hit for '\"double inertial\" AND \"forward-backward\"' (2026-10-07, 'Reproducibility package for: A double inertial S-iteration algorithm with Tikhonov regularization').",
+      "notes": "Completed Zenodo REST API explicit AND queries and arXiv targeted formula/author queries on 2026-12-04."
+    }
+  ],
+  "unresolved_gaps": [
+    "Unauthenticated Semantic Scholar paper-search API and OpenAlex filtered citing-works queries returned HTTP 429 during burst queries; live citation verification was completed across three independent registries (OpenAlex DOI lookup, Crossref, and OpenCitations COCI), and forward-citation screening (2022-2026) was completed via arXiv API, targeted web searches, and verbatim inspection of key citing preprints.",
+    "Paywalled publisher PDFs of Moudafi & Oliny (2003, Elsevier JCAM) and 2025-2026 Springer/Elsevier articles without arXiv copies were screened via metadata, abstracts, and verbatim cross-citations rather than direct publisher PDF download."
+  ],
+  "recall_caveat": "PARTIAL_OVERLAP reflects honest attribution of Moudafi & Oliny (2003) for MO-iFB, Lorenz & Pock (arXiv:1403.3522v2, Thms. 2, 5, 9) for LP-iFB and eq. (17) on alpha in [0, 1/3), Roldan & Vega (arXiv:2412.02045v1 Section 5.1 eq. (5.2) / JOTA 2025) for the same two-extrapolation recurrence and positive-inertia Branch-1 sufficiency overlap, Pock & Sabach (2016) for two-parameter inertia in nonconvex iPALM, and Alvarez-Attouch (2001) / sibling alvarez_attouch_2001_inertial_ppa_exact for the c = 0 single-operator iPPA limit. Absence of prior proofs of the remaining results in the searched venues does not mathematically guarantee global novelty outside indexed sources."
+}
