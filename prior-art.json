@@ -1,0 +1,184 @@
+{
+  "problem_id": "reeb_wolf_2015_relative_entropy_asymmetry",
+  "audit_date": "2026-12-04",
+  "domain": "information_theory_quantum_information_convex_analysis",
+  "verdict": "PARTIAL_OVERLAP",
+  "exact_match": false,
+  "angles_completed": ["A", "B", "C", "D", "E"],
+  "no_exact_duplicate_found_in_searched_sources": true,
+  "novelty_scope_breakdown": {
+    "newly_proved_in_this_package": [
+      "Complete affirmative resolution (with strict inequality M(Delta, d) > M(-Delta, d) for all real d > 1, including all integer dimensions d >= 2, and all Delta in (0, log d], with equality iff Delta = 0) of Conjecture 12 of David Reeb and Michael M. Wolf (IEEE Transactions on Information Theory, Vol. 61, No. 3, pp. 1458-1473, March 2015; arXiv:1304.0036v3, Section 3.2.1, p. 14).",
+      "Self-contained convex-analytic duality proof of exact biconjugation M(Delta, d) = M**(Delta, d) and convexity of M(., d) on [-log d, log d] for all real d > 1, via exact closed-form evaluation of M*(lambda, d), global strict unimodality of the positive- and negative-slope dual objectives (using two exact reciprocal/cancellation identities), Danskin's envelope theorem across the piecewise seam lambda = -1, and a self-contained Differentiability-of-Conjugate Lemma (independent of the proof sketch in Reeb and Wolf Section 4.2), plus a two-line integral re-derivation of Reeb and Wolf's Lemma 14 / Eq. (11).",
+      "Two-Branch Coupling Lemma for Symmetric Unimodal Exponential-Family Kernels (Lemma 3.1): proves strict pointwise dual dominance Phi_-(a_tilde; lambda) > Phi_+(a; lambda) for every strictly positive, even, unimodal integrable kernel rho with psi''(t) = rho(t - D), every D in R, every lambda > 0, and every a > 0, switching at the exact seam m = (1 + lambda/2)a = D between the identity coupling a_tilde = a (Branch 1, m >= D) and the reflection coupling a_tilde = 2D - (1 + lambda)a (Branch 2, m < D), where the reflected weight difference collapses identically to 2*lambda*(s - D).",
+      "Theorem 2 (Exact Dual Renyi Entropy Extremal Asymmetry): proves the exact Fenchel-dual reformulation of Conjecture 12, establishing sup_{rho in D(C^d)} (S_alpha(rho) - S(rho)) < sup_{rho in D(C^d)} (S(rho) - S_beta(rho)) for every integer d >= 2 and every conjugate Renyi pair 1/alpha + 1/beta = 2 with alpha in (1/2, 1), beta in (1, infty), together with the boundary min-entropy counterpart sup lambda*(S_alpha(rho) - S(rho)) < sup (lambda*S(rho) - S_infty(rho)) for all alpha in (0, 1/2].",
+      "Theorem 3 (Immediate Resolution of Reeb and Wolf's Conjectured Information-Theoretic Bounds): upgrades the unsigned relative-entropy bound to tight D(sigma || rho) >= M(-|S(sigma) - S(rho)|, d), upgrades universal coding minimax redundancy (Eq. 51) to R* >= M(-(S_max - S_min)/2, d), upgrades classical Shannon channel capacity (Proposition 13, Eq. 52) to C(T) >= M(-(S_max - S_min)/2, |Y|) (and the Holevo quantity for quantum channels), and upgrades classical binary Chernoff information (Eq. 54) to xi(rho_1, rho_2) >= M(-|S(rho_1) - S(rho_2)|/2, d).",
+      "Theorem 4 (Exact State-Swap Breakdown Threshold d_min = 214 and Strict Necessity of Both Coupling Branches): proves via Hermite-Hadamard convexity that for 0 < r < s < 1, D_2(s || r) < D_2(r || s) iff s + r > 1 iff m < D, establishing that Reeb and Wolf's naive state-swap fails for some Delta in (0, log d) if and only if log(d - 1) > D_crit := min_{x > 0} x*(sinh(x) + x)/(sinh(x) - x) approx 5.3572356486 (equivalently d > d_crit := 1 + exp(D_crit) approx 213.137712), yielding the exact minimal integer breakdown dimension d_min = 214 (machine-certified with zero-float interval arithmetic); also proves with certified witnesses that neither Branch 1 nor Branch 2 alone suffices globally (Branch 1 fails even at true dual maximizers such as (d, lambda) = (1000, 5) and (10000, 1))."
+    ],
+    "prior_art_partial_overlaps_attributed": [
+      "David Reeb and Michael M. Wolf (IEEE Trans. Inf. Theory 61(3):1458-1473, 2015; arXiv:1304.0036v3) introduced M(Delta, d), proved the tight lower bound D(sigma || rho) >= M(Delta, d) (Theorem 1), established properties and the analytic lower bound M(Delta, d) >= N(d)(exp(Delta/N(d)) - 1 - Delta/N(d)) >= Delta^2/(2N(d)) + Delta^3/(6N(d)^2) (Theorem 2, Lemma 14), noted in Remark 4 that the cubic RHS is the Taylor expansion around Delta = 0 (implying local asymmetry for sufficiently small Delta > 0), explicitly posed Conjecture 12 (M(Delta, d) >= M(-Delta, d) for all d >= 2 and Delta in [0, log d]) as open on p. 14, and observed on p. 15 at d = 1000, Delta = 6 that naive state-swap D_2(s || r) >= D_2(r || s) fails for the optimal pair.",
+      "K. M. R. Audenaert (arXiv:1304.0409, 2013, 'On the asymmetry of the relative entropy'): established fixed-gap binary-KL monotonicity, which implies the binary KL state-swap sign criterion of our Lemma 4.1 (we include a self-contained Hermite-Hadamard proof).",
+      "Y. Sakai and K. Iwata (arXiv:1601.07678, 2016, 'Extremal Relations Between Shannon Entropy and l_alpha-Norm'): established the two-level reduction for fixed-Shannon Renyi entropy extrema, closely related to the two-level state structure in Theorem 2.",
+      "Standard classical tools used as building blocks and explicitly attributed: Fenchel-Legendre duality (Rockafellar 1970), Danskin's envelope theorem (Danskin 1967), Hermite-Hadamard inequality for convex functions, and the classical minimax identity R* = C(T) (Gallager 1979; Ryabko 1979; Cover and Thomas 2006)."
+    ]
+  },
+  "primary_source": {
+    "authors": [
+      "David Reeb",
+      "Michael M. Wolf"
+    ],
+    "year": 2015,
+    "title": "Tight Bound on Relative Entropy by Entropy Difference",
+    "venue": "IEEE Transactions on Information Theory",
+    "volume": "61",
+    "issue": "3",
+    "pages": "1458-1473",
+    "doi": "10.1109/TIT.2014.2387822",
+    "arxiv_id": "1304.0036v3",
+    "url": "https://doi.org/10.1109/TIT.2014.2387822",
+    "arxiv_url": "https://arxiv.org/abs/1304.0036",
+    "exact_targets": [
+      "Conjecture 12 (Section 3.2.1, p. 14 of arXiv:1304.0036v3; IEEE Trans. Inf. Theory 61(3):1458-1473, 2015): For any d >= 2 and any Delta in [0, log d], it is M(Delta, d) >= M(-Delta, d).",
+      "Three explicitly conditional bounds in Sections 3.2.1-3.2.2 dependent on Conjecture 12: minimax redundancy R* >= M(-(S_max - S_min)/2, d) (below Eq. 51), classical Shannon channel capacity C(T) >= M((S_min - S_max)/2, |Y|) (below Proposition 13, Eq. 52), and classical Chernoff information xi(rho_1, rho_2) >= M(-|S(rho_1) - S(rho_2)|/2, d) (below Eq. 54)."
+    ],
+    "pedigree_gate": {
+      "verified_date": "2026-12-04",
+      "official_colt_open_problem": false,
+      "peer_reviewed_venue": "IEEE Transactions on Information Theory (2015)",
+      "openalex_id": "https://openalex.org/W2021725020",
+      "openalex_cited_by_count": 56,
+      "opencitations_cited_by_count": 33,
+      "crossref_cited_by_count": 29,
+      "meets_pedigree_gate": true,
+      "pedigree_basis": "Peer-reviewed IEEE Transactions on Information Theory (2015) paper with 56 live-verified OpenAlex citations (>= 50 citation gate)."
+    }
+  },
+  "step0_five_angle_audit": {
+    "angle_a_primary_and_author_followups": {
+      "status": "checked_verbatim",
+      "sources_read": [
+        "D. Reeb and M. M. Wolf (2015), Tight Bound on Relative Entropy by Entropy Difference, IEEE Trans. Inf. Theory 61(3):1458-1473, arXiv:1304.0036v3 (13 Mar 2015). Read verbatim: Section 2.1 (Theorems 1-2, Remarks 3-7), Section 2.2 (Theorem 8, Remark 9), Section 3.1-3.2 (Conjecture 12, Proposition 13, Eqs. 45-56), and Section 4.1-4.3 (Proofs of Theorems 1-2, Lemmas 14-15).",
+        "D. Reeb and M. M. Wolf (2014), An improved Landauer Principle with finite-size corrections, New J. Phys. 16:103011, arXiv:1306.4352 (companion thermodynamic paper cited as [RW14]; uses Theorem 1 and Corollary 10, does not resolve Conjecture 12).",
+        "A. Muller-Hermes and D. Reeb (2017), Monotonicity of the Quantum Relative Entropy Under Positive Maps, Ann. Henri Poincare 18:1777-1788, arXiv:1512.06117v3 (unrelated data-processing monotonicity; does not address Conjecture 12)."
+      ],
+      "findings": "Conjecture 12 is stated verbatim on p. 14 of arXiv:1304.0036v3 (final post-acceptance v3 revision) as explicitly open, with the authors noting numerical evidence and observing on p. 15 that naive state-swap fails at d = 1000, Delta = 6. No subsequent paper by Reeb or Wolf resolves Conjecture 12."
+    },
+    "angle_b_live_citation_graph_and_citing_papers": {
+      "status": "checked",
+      "database_counts": {
+        "openalex_W2021725020": 56,
+        "opencitations_doi_10.1109_TIT.2014.2387822": 33,
+        "crossref_doi_10.1109_TIT.2014.2387822": 29
+      },
+      "api_notes": "Single-work OpenAlex lookup (W2021725020), Crossref lookup, and OpenCitations v2 full citation list (33 entries) succeeded live on 2026-12-04. Semantic Scholar Graph API and bulk OpenAlex filter endpoints returned HTTP 429 rate-limit during the audit; all 33 OpenCitations citing entries were retrieved and their Crossref/OpenAlex titles and abstracts were screened, supplemented by arXiv API and web searches through December 2026.",
+      "key_citing_papers_audited": [
+        {
+          "authors": "K. M. R. Audenaert, B. Bergh, N. Datta, M. G. Jabbour, A. Capel, and P. Gondolf",
+          "year": 2025,
+          "doi": "10.1109/tit.2025.3586478",
+          "title": "Continuity Bounds for Quantum Entropies Arising From a Fundamental Entropic Inequality",
+          "overlap": "Abstract verified verbatim via OpenAlex. Establishes upper bounds on |S(rho_1) - S(rho_2)| via Jordan-Hahn decomposition refining Audenaert-Fannes; does not address M(Delta, d) >= M(-Delta, d) or Conjecture 12."
+        },
+        {
+          "authors": "E. P. Hanson and N. Datta",
+          "year": 2018,
+          "doi": "10.1063/1.5000120",
+          "title": "Maximum and minimum entropy states yielding local continuity bounds",
+          "overlap": "Abstract verified verbatim via OpenAlex. Constructs maximum/minimum entropy states in trace-distance neighborhoods; orthogonal to relative-entropy asymmetry M(Delta, d) >= M(-Delta, d)."
+        },
+        {
+          "authors": "P. Boes, N. H. Y. Ng, and H. Wilming",
+          "year": 2022,
+          "doi": "10.1103/prxquantum.3.010325",
+          "title": "Variance of Relative Surprisal as Single-Shot Quantifier",
+          "overlap": "Abstract verified verbatim via OpenAlex. Studies varentropy / single-shot state transitions (citing Reeb-Wolf's varentropy bound Theorem 8); does not address Conjecture 12."
+        },
+        {
+          "authors": "M. E. Shirokov",
+          "year": 2017,
+          "doi": "10.1063/1.4987135",
+          "title": "Tight uniform continuity bounds for the quantum conditional mutual information, for the Holevo quantity, and for capacities of quantum channels",
+          "overlap": "Screened via title/metadata. Uniform continuity bounds in trace distance; does not address Conjecture 12."
+        },
+        {
+          "authors": "Remaining 29 OpenCitations citing papers (2015-2025)",
+          "year": 2025,
+          "title": "Quantum thermometry, finite-bath thermodynamics, quantum speed limits, quantum auto-encoders, SAC regularization, qudit EPI, biological evolutionary limits",
+          "overlap": "All titles retrieved and screened via Crossref/OpenAlex. Zero papers address Conjecture 12, M(Delta, d) >= M(-Delta, d), or dual Renyi supremum asymmetry."
+        }
+      ]
+    },
+    "angle_c_exact_phrase_and_formula_searches": {
+      "status": "checked",
+      "queries": [
+        "Web search: \"Tight Bound on Relative Entropy by Entropy Difference\" \"Conjecture 12\" OR \"M(-Delta\" OR \"asymmetry\"",
+        "Web search: \"Reeb\" \"Wolf\" \"Conjecture 12\" \"relative entropy\"",
+        "arXiv API: all:\"Tight bound on relative entropy\" OR all:\"1304.0036\"",
+        "arXiv API: all:\"Conjecture 12\" AND all:\"Reeb\" AND all:\"entropy\"",
+        "arXiv API: all:\"Renyi entropy\" AND all:\"1/alpha + 1/beta = 2\" AND all:\"sup\""
+      ],
+      "findings": "Web and arXiv searches confirm that Conjecture 12 of Reeb and Wolf (2015) remains open with no published proof, preprint proof, or counterexample."
+    },
+    "angle_d_alt_venues_and_trackers": {
+      "status": "checked",
+      "venues_checked": {
+        "evidencepress.org": "sitemap.xml inspected; 0 matches for Reeb, Wolf, 1304.0036, or relative entropy asymmetry.",
+        "rstation.ai": "/problems/math/papers inspected; 0 matches for Reeb, Wolf, or relative entropy asymmetry.",
+        "lefttosolve.com": "sitemap.xml (4.41 MB) inspected for keywords reeb (0), 1304.0036 (0), relative-entropy (0), entropy-difference (0), renyi (1 unrelated Erdos1192 entry).",
+        "aixiv.science": "sitemap.xml inspected; 0 matches for Reeb, Wolf, 1304.0036, or relative entropy asymmetry."
+      },
+      "findings": "Zero matches on all four alternative mathematical preprint/open-problem trackers."
+    },
+    "angle_e_zenodo_and_github": {
+      "status": "checked",
+      "zenodo_queries": [
+        {
+          "query": "\"Reeb\" AND \"Wolf\" AND \"relative entropy\"",
+          "total_hits": 7,
+          "inspection": "All 7 records inspected by title and creator (records 19487862, 24664438, 23487391, 23576369, 23553920, 23551519, 23484928; quantum foundations, relational actualism, statistical mechanics foundations, semantic capacity). Zero relevance to Conjecture 12."
+        },
+        {
+          "query": "\"relative entropy\" AND \"entropy difference\" AND \"tight\"",
+          "total_hits": 0
+        },
+        {
+          "query": "\"Renyi entropy\" AND \"asymmetry\" AND \"Fenchel\"",
+          "total_hits": 0
+        },
+        {
+          "query": "\"1304.0036\" AND \"entropy\"",
+          "total_hits": 0
+        },
+        {
+          "query": "\"2387822\" AND \"entropy\"",
+          "total_hits": 0
+        },
+        {
+          "query": "\"Conjecture 12\" AND \"Reeb\" AND \"Wolf\"",
+          "total_hits": 0
+        }
+      ],
+      "github_queries": [
+        "\"Reeb\" \"entropy difference\": 0 repositories",
+        "\"1304.0036\": 0 repositories",
+        "\"2387822\" \"relative entropy\": 0 repositories",
+        "\"Tight bound on relative entropy\": 0 repositories"
+      ],
+      "findings": "Zero relevant Zenodo records or GitHub repositories."
+    }
+  },
+  "closest_prior_art": [
+    {
+      "citation": "D. Reeb and M. M. Wolf (2015), Tight Bound on Relative Entropy by Entropy Difference, IEEE Trans. Inf. Theory 61(3):1458-1473 (arXiv:1304.0036v3).",
+      "relation": "Primary source introducing M(Delta, d), proving local cubic expansion around Delta = 0 (Remark 4), noting state-swap failure at d = 1000, Delta = 6, and leaving Conjecture 12 explicitly open."
+    },
+    {
+      "citation": "A. A. Fedotov, P. Harremoes, and F. Topsoe (2003), Refinements of Pinsker's inequality, IEEE Trans. Inf. Theory 49(6):1491-1498.",
+      "relation": "Tight symmetric lower bound on KL divergence in terms of total variation distance; Reeb and Wolf (Remark 6) note that combining Pinsker/Fedotov-Harremoes-Topsoe with Fannes-Audenaert is inherently symmetric in Delta and cannot capture the asymmetry of M(Delta, d)."
+    }
+  ],
+  "unresolved_gaps": [
+    "Semantic Scholar Graph API and OpenAlex bulk citing-works filter endpoint returned HTTP 429 rate-limiting on 2026-12-04; full forward-citation screening relied on OpenCitations v2 (all 33 indexed citations), Crossref metadata, OpenAlex single-work endpoints, arXiv API, Zenodo REST API, GitHub search, four alt-venue trackers, and web search. The 23 citing works counted in OpenAlex (56) beyond OpenCitations (33) could not be enumerated directly via OpenAlex bulk filter due to HTTP 429.",
+    "Non-commuting quantum binary Chernoff information remains outside Theorem 3(d) for the same reason noted in Reeb and Wolf (2015, Section 3.2.2, p. 16): existence of a quantum state sigma satisfying xi(rho_1, rho_2) = D(sigma || rho_1) = D(sigma || rho_2) is not known in the non-commuting setting."
+  ]
+}
