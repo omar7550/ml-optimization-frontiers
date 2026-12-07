@@ -1,0 +1,114 @@
+{
+  "problem_id": "frongillo_kash_2021_bayes_risk_elicitation_conjecture",
+  "problem": "Section 6 Conjecture ('Tighter characterization for Bayes risks') of Rafael M. Frongillo and Ian A. Kash, 'Elicitation complexity of statistical properties' (Biometrika 108(4):857-879, 2021; DOI: 10.1093/biomet/asaa093; arXiv:1506.07212v3, Section 6, p. 18; journal expansion of NeurIPS 2015 and companion to Frongillo, Kash & Becker, COLT 2016 Open Problem, PMLR Vol. 49, pp. 1655-1658): Characterize properties Gamma for which an eliciting loss L has Bayes risk L_bar = f o Gamma for some link f, and determine whether this is only possible when Gamma is an invertible link of a linear property, i.e., Gamma(p) = phi(E_p[g(Y)]) for invertible phi and arbitrary g.",
+  "verdict": "PARTIAL_OVERLAP",
+  "exact_match": "partial",
+  "step0_sweep_date": "2026-12-04",
+  "angles_completed": ["A", "B", "C", "D", "E"],
+  "no_exact_duplicate_found_in_searched_sources": true,
+  "novelty_scope_breakdown": {
+    "newly_proved_in_this_package": [
+      "Global zero-regularity proof of the Frongillo & Kash (2021, §6) Bayes-risk conjecture for all k = 1 identifiable properties on arbitrary convex sets of distributions P (finite- or infinite-dimensional), plus sharpness at k = 1, n = 3 in E_1 \\ I_1 (Theorem 1).",
+      "Sharp refutation of the conjecture for every k >= 2 and every n >= k + 2 inside C_strong (via the C^infinity 2-strongly convex loss L(a, omega) = ||a||_2^2 - <a, X(omega)> - Z(omega)||a||_2 with exact Bayes risk -||Gamma(p)||_2^2, Condition 1 on relint(Delta_n), and Remark 1 extension under Condition 3) (Theorem 2).",
+      "Exact dichotomy between the relative-interior threshold (k >= 2, d >= k + 1) and closed-simplex boundary-edge collapse at (k = 2, n = 3) via L((a,b),p) = a^2 + b^2 - 2xab - 2ya, together with the complete local C^2 conical-gradient characterization (flat vs. curved k-cones and added-baseline apex a_0 = c) (Theorem 3)."
+    ],
+    "prior_art_partial_overlaps_attributed": [
+      "Frongillo & Kash (COLT 2015, PMLR Vol. 40, Theorem 6) supply the supporting-subgradient characterization of eliciting losses underlying Lemma 1.",
+      "Parikh & Boyd (Foundations and Trends in Optimization 1(3):127-239, 2014, Section 6.3.2) document the classical second-order / Lorentz cone Moreau envelope G(x, z) = (1/2)||Pi_K(x, z)||_2^2 realized on the interior cone patch of Theorem 2.",
+      "Jingyi Jia (arXiv:2610.24009, Oct. 15, 2026) proves an affine-fiber criterion and constructs a C^1 manifold of supporting coefficients without loss/report regularity for the distinct central-moment conjecture of Frongillo & Kash."
+    ]
+  },
+  "pedigree_verification": {
+    "doi": "10.1093/biomet/asaa093",
+    "arxiv_id": "1506.07212v3",
+    "openalex_id": "https://openalex.org/W2895050199",
+    "openalex_cited_by_count": 56,
+    "semantic_scholar_paper_id": "80938b02c5c7d87f17d551a738e62b0931d8c74e",
+    "semantic_scholar_citation_count": 47,
+    "crossref_cited_by_count": 13,
+    "opencitations_count": 14,
+    "verified_date": "2026-12-04",
+    "companion_colt_open_problem": "Rafael M. Frongillo, Ian A. Kash, and Stephen Becker, 'Open Problem: Property Elicitation and Elicitation Complexity', COLT 2016 (PMLR Vol. 49, pp. 1655-1658, Question 3).",
+    "venue_tier": "Biometrika (56 live OpenAlex citations, 47 live Semantic Scholar citations, 14 OpenCitations, 13 Crossref on journal DOI; expanded journal version of NeurIPS 2015; companion to official COLT 2016 Open Problem)"
+  },
+  "primary_source": {
+    "authors": [
+      "Rafael M. Frongillo",
+      "Ian A. Kash"
+    ],
+    "title": "Elicitation complexity of statistical properties",
+    "venue": "Biometrika, 108(4), 857-879",
+    "year": 2021,
+    "doi": "10.1093/biomet/asaa093",
+    "arxiv_id": "1506.07212v3",
+    "arxiv_updated": "2020-08-27",
+    "target_claim": "arXiv:1506.07212v3, Section 6 ('Tighter characterization for Bayes risks'), p. 18: 'Consider a loss L eliciting some property Gamma of elicitation complexity k. Intuitively, Corollary 7 says the elicitation complexity of the Bayes risk L_bar is k + 1, unless L_bar happens to be a link of Gamma. Yet we lack a characterization of properties Gamma for which L_bar = f o Gamma for some link f and some L eliciting Gamma. We conjecture that this relationship is only possible if Gamma is link of a linear property, i.e., Gamma(p) = phi(E_p[g(Y)]) for some invertible phi and arbitrary g. As intuition, L_bar(p) must have slope zero along level sets of Gamma.'"
+  },
+  "searched_sources": [
+    "Angle A: Primary manuscript arXiv:1506.07212v3 (read verbatim: Sections 2, 4, 5, and 6, including Definition 4, Theorem 1, Theorem 3, Theorem 4, Corollary 6, Corollary 7, Proposition 3, Proposition 7, and Section 6 'Tighter characterization for Bayes risks'), plus companion COLT 2016 Open Problem (Frongillo, Kash & Becker, PMLR Vol. 49, read verbatim) and Fissler & Ziegel (Ann. Stat. 2016, arXiv:1503.08123, read verbatim).",
+    "Angle B: Live citation counts reproduced on 2026-12-04 via OpenAlex (W2895050199: 56 citations), Semantic Scholar (80938b02c5c7d87f17d551a738e62b0931d8c74e: 47 citations), OpenCitations (10.1093/biomet/asaa093: 14 citations), and Crossref (10.1093/biomet/asaa093: 13 citations). Forward 2020-2026 arXiv and web literature sweep covering Frongillo, Kash, Finocchiaro, Waggoner, Fissler, Ziegel, Lambert, and Steinwart.",
+    "Angle C: Exact phrase and formula searches across arXiv and web for 'link of a linear property', 'slope zero along level sets', 'Tighter characterization for Bayes risks', 'elicitation complexity' + 'Bayes risk' + 'level sets', 'constant on level sets' + 'Bayes risk', and '10.1093/biomet/asaa093'.",
+    "Angle D: Full sitemap/archive scans on 2026-12-04 of evidencepress.org/sitemap.xml (0 relevant hits), lefttosolve.com/sitemap.xml (0 relevant hits), rstation.ai/problems/math/papers (0 relevant hits), and aixiv.science/sitemap.xml (0 relevant hits).",
+    "Angle E: Zenodo REST API (7 explicit AND queries: 0 hits on all 7) and GitHub REST API repository search (4 queries: 0 hits on all 4)."
+  ],
+  "zenodo_search_log": [
+    {"query": "\"Frongillo\" AND \"elicitation\"", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"elicitation complexity\" AND \"Bayes risk\"", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"Bayes risk\" AND \"link of a linear property\"", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"elicitable\" AND \"Bayes risk\" AND \"level sets\"", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"Frongillo\" AND \"Kash\" AND \"conjecture\"", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"property elicitation\" AND \"linear property\"", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"1506.07212\" AND \"elicitation\"", "total_hits": 0, "relevant_hits": 0}
+  ],
+  "github_and_alt_venue_log": {
+    "github_repo_queries": [
+      {"query": "\"elicitation complexity\" \"Bayes risk\"", "total_count": 0},
+      {"query": "\"Frongillo\" \"elicitation complexity\"", "total_count": 0},
+      {"query": "\"1506.07212\"", "total_count": 0},
+      {"query": "\"asaa093\"", "total_count": 0}
+    ],
+    "evidencepress_sitemap_hits": 0,
+    "lefttosolve_sitemap_hits": 0,
+    "rstation_ai_papers_hits": 0,
+    "aixiv_science_sitemap_hits": 0
+  },
+  "closest_prior_art": [
+    {
+      "citation": "Rafael M. Frongillo and Ian A. Kash, 'Elicitation complexity of statistical properties', Biometrika 108(4):857-879, 2021 (DOI: 10.1093/biomet/asaa093; arXiv:1506.07212v3).",
+      "relationship": "Primary source. Establishes elic_C(L_bar) in {k, k+1} (Theorem 1), shows elic_I(L_bar) = k when L_bar = f o Gamma and k+1 when Condition 1 holds and L_bar is non-constant on Gamma_r (Corollary 7, Proposition 3), notes the dropped-y^2 squared loss example L(r,y) = r^2 - 2ry (p. 18), and explicitly poses the Section 6 conjecture resolved here."
+    },
+    {
+      "citation": "Rafael M. Frongillo, Ian A. Kash, and Stephen Becker, 'Open Problem: Property Elicitation and Elicitation Complexity', COLT 2016 (PMLR Vol. 49, pp. 1655-1658).",
+      "relationship": "Official COLT Open Problem posing Questions 1-3 on characterizing elicitable properties, eliciting losses, and elicitation complexity classes C_k, explicitly cross-referencing Frongillo & Kash (2015a,c) for related conjectures."
+    },
+    {
+      "citation": "Rafael M. Frongillo and Ian A. Kash, 'Vector-valued property elicitation', COLT 2015 (PMLR Vol. 40, pp. 710-727, Theorem 6); Jacob D. Abernethy and Rafael M. Frongillo, 'A characterization of scoring rules for linear properties', COLT 2012 (PMLR Vol. 23).",
+      "relationship": "PARTIAL OVERLAP (attributed in proof.md): COLT 2015 Theorem 6 supplies the supporting-subgradient characterization of eliciting losses underlying Lemma 1, and COLT 2012 characterizes scoring rules for linear properties, without resolving which nonlinear properties admit L_bar = f o Gamma."
+    },
+    {
+      "citation": "Jingyi Jia, 'An Unbounded Gap Between Identification and Identifiable Elicitation: Central Moments', arXiv:2610.24009 (Oct. 15, 2026).",
+      "relationship": "PARTIAL OVERLAP (attributed in proof.md): proves an affine-fiber criterion and constructs a C^1 manifold of supporting coefficients without loss/report regularity to resolve the distinct central-moment conjecture of Frongillo & Kash; does not address the Section 6 Bayes-risk conjecture."
+    },
+    {
+      "citation": "Neal Parikh and Stephen Boyd, 'Proximal Algorithms', Foundations and Trends in Optimization 1(3):127-239, 2014 (Section 6.3.2).",
+      "relationship": "PARTIAL OVERLAP (attributed in proof.md): classical second-order / Lorentz cone projection and Moreau envelope G(x, z) = (1/2)||Pi_K(x, z)||_2^2 realized on the interior cone region of Theorem 2."
+    },
+    {
+      "citation": "Tobias Fissler and Johanna F. Ziegel, 'Higher order elicitability and Osband's principle', Ann. Stat. 44(4):1680-1707, 2016 (DOI: 10.1214/16-AOS1439).",
+      "relationship": "Establishes Osband's principle for vector-valued identifiable properties and joint elicitability of (VaR, Expected Shortfall), refuting an earlier Frongillo-Kash conjecture on component elicitability, but does not address when a Bayes risk L_bar is a link of Gamma."
+    },
+    {
+      "citation": "Ingo Steinwart, Chloe Pasin, Robert C. Williamson, and Siyu Zhang, 'Elicitation and identification of properties', COLT 2014 (PMLR Vol. 35, pp. 482-526); Nicolas S. Lambert, 'Elicitation and evaluation of statistical forecasts', 2018.",
+      "relationship": "Characterizes 1D elicitable properties and their eliciting losses via convex level sets and identification functions; does not address the Bayes-risk constancy condition L_bar = f o Gamma or the k >= 2 conical-gradient counterexamples."
+    },
+    {
+      "citation": "Jessica Finocchiaro and Rafael M. Frongillo, 'Convex elicitation of continuous properties', NeurIPS 2018.",
+      "relationship": "Studies which 1D real-valued properties are elicited by convex losses (a distinct question from when an eliciting loss has Bayes risk L_bar = f o Gamma)."
+    }
+  ],
+  "novelty_assessment": "PARTIAL_OVERLAP reflects the explicitly attributed building blocks in Frongillo & Kash (COLT 2015, Thm. 6), Parikh & Boyd (2014, §6.3.2), and Jia (arXiv:2610.24009, Oct. 2026). Across all five Step 0 prior-art angles through 2026-12-04, no exact prior match was located for the global zero-regularity k = 1 scalar theorem (Theorem 1), the strongly convex finite-simplex refutation for all k >= 2, n >= k + 2 (Theorem 2), the closed-simplex Delta_3 boundary-collapse vs. relative-interior threshold dichotomy (Theorem 3(a)), or the full local C^2 conical-gradient equivalence (Theorem 3(b)).",
+  "unresolved_gaps": [
+    "The published Biometrika PDF (10.1093/biomet/asaa093) returned HTTP 403 on academic.oup.com; verbatim quotes and section references are verified against the author-final open-access preprint arXiv:1506.07212v3 (27 Aug 2020) and cross-checked against public indexing metadata.",
+    "OpenAlex batch-filter citation queries hit HTTP 429 from this IP after the single-work lookup succeeded, and GitHub code search required authentication; forward 2020-2026 coverage was completed via arXiv, Semantic Scholar (47 citing records), Crossref (13), OpenCitations (14), Zenodo, and GitHub repository search."
+  ]
+}
