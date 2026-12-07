@@ -1,0 +1,102 @@
+{
+  "problem_id": "aouchiche_hansen_2014_wow313_distance_inertia",
+  "problem": "Conjecture 7.14 (published version of record: Mustapha Aouchiche and Pierre Hansen, 'Distance spectra of graphs: A survey', Linear Algebra and its Applications 458:301-386, 2014, DOI: 10.1016/j.laa.2014.06.010, Section 7, p. 370, citing WOW-313 as [58]; GERAD Technical Report G-2013-81, November 2013, Conjecture 7.6, p. 46, citing [57]), quoting Siemion Fajtlowicz, Written on the Wall (July 2004 compilation, Conjecture 313, p. 82; connected-graph convention on p. 2): For every connected triangle-free graph G, m(G) / alpha(G) <= p_-(D(G)), where m(G) is the number of edges, alpha(G) is the independence number, and p_-(D(G)) is the number of negative eigenvalues of the distance matrix D(G); together with Aouchiche and Hansen's accompanying AutoGraphiX extremal observation that equality holds only when n is even and G = K_{n/2, n/2} - M (for n >= 8).",
+  "verdict": "NOT_FOUND",
+  "exact_match": "no",
+  "step0_sweep_date": "2026-12-03",
+  "angles_completed": ["A", "B", "C", "D", "E"],
+  "no_exact_duplicate_found_in_searched_sources": true,
+  "pedigree_verification": {
+    "doi": "10.1016/j.laa.2014.06.010",
+    "preprint_id": "GERAD G-2013-81 (November 2013)",
+    "preprint_url": "https://www.gerad.ca/fr/papers/G-2013-81.pdf",
+    "opencitations_count": 257,
+    "opencitations_recent_2023_2026_count": 85,
+    "semantic_scholar_count": 368,
+    "verified_date": "2026-12-03",
+    "venue_tier": "Linear Algebra and its Applications (Vol. 458, pp. 301-386, 2014; 257 reproduced OpenCitations records incl. 85 in 2023-2026, 368 Semantic Scholar records)"
+  },
+  "primary_source": {
+    "authors": [
+      "Mustapha Aouchiche",
+      "Pierre Hansen"
+    ],
+    "title": "Distance spectra of graphs: A survey",
+    "venue": "Linear Algebra and its Applications, 458, 301-386",
+    "year": 2014,
+    "doi": "10.1016/j.laa.2014.06.010",
+    "original_conjecture_source": "Siemion Fajtlowicz, Written on the Wall (July 2004 compilation), Conjecture 313 (WOW-313, p. 82; connected-graph convention on p. 2)",
+    "target_claim": "Published LAA 458 (2014), Section 7, Conjecture 7.14, p. 370 (citing [58]; identical text in GERAD G-2013-81, Nov. 2013, Conjecture 7.6, p. 46, citing [57]): 'Conjecture 7.14 (WOW-313 in [58]) For a connected triangle free graph G, m/alpha <= p_-(D), where m, alpha and p_-(D) denote respectively the size, the independence number and the number of positive [sic: typo retained in both G-2013-81 and LAA 458 for negative, matching p_-(D) and WOW-313] distance eigenvalues of G. Experiments with AutoGraphiX confirm the above conjectures. It seems that equality holds only when n is even, in which case, the extremal graphs are K_{n/2,n/2} - M, where M is a perfect matching for n >= 8.'"
+  },
+  "searched_sources": [
+    "Angle A: Published version of record Aouchiche-Hansen (LAA 458:301-386, 2014, Conjecture 7.14, p. 370, Theorem 2.20, p. 311, Theorem 4.5, p. 328), official open-access GERAD technical report G-2013-81 (November 2013, Conjecture 7.6, p. 46), and Fajtlowicz Written on the Wall (July 2004 compilation, Conjecture 313, p. 82; connected-graph convention on p. 2).",
+    "Angle B: OpenCitations COCI v2 API for doi:10.1016/j.laa.2014.06.010 (257 reproduced records, including 85 with creation dates in 2023-2026), Semantic Scholar forward-citation screening (368 records), and arXiv API searches across distance-eigenvalue, distance-inertia, Fajtlowicz, Aouchiche-Hansen, and triangle-free queries (checked arXiv:1509.01196v2, 2010.02760v2, 2302.13761v1, 2411.12599v1, 2604.10785v2, 2609.11719v1; 0 hits addressing WOW-313).",
+    "Angle C: Targeted web searches for 'WOW-313', 'Conjecture 7.14' / 'Conjecture 7.6' + 'Aouchiche' + 'Hansen', '313' + 'triangle-free' + 'negative eigenvalues' + 'distance matrix', and 'negative distance eigenvalues' / 'inertia of the distance matrix' + 'triangle-free' / 'independence number' (2015-2026); 0 solutions or counterexamples found.",
+    "Angle D: Full sitemap scans of evidencepress.org/sitemap.xml (10,904 URLs; 0 relevant hits), rstation.ai/sitemap.xml (0 relevant hits), lefttosolve.com/sitemap.xml (50,000 URLs; 0 relevant hits), and aixiv.science/sitemap.xml (0 relevant hits).",
+    "Angle E: Zenodo REST API (10 explicit AND queries, HTTP 200, 0 relevant hits), GitHub REST API repository search (4 queries, 0 relevant hits), and direct inspection of the public GitLab graffiti-verification project (project ID 84939654: verify/CLAIMED_INDEX.md confirms WOW-313 is unclaimed; verify/logs/wow1_235_313 records numerical eigvalsh census for orders 4-11 with 1e-9 cutoff, heuristic annealing through n <= 17, and crown perturbations m <= 8, finding 0 violations)."
+  ],
+  "zenodo_search_log": [
+    {"query": "\"WOW-313\"", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"Written on the Wall\" AND \"313\"", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"Fajtlowicz\" AND \"distance matrix\"", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"Fajtlowicz\" AND \"distance eigenvalues\"", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"triangle-free\" AND \"distance matrix\" AND \"negative\"", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"triangle-free\" AND \"distance eigenvalues\"", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"Aouchiche\" AND \"Hansen\" AND \"313\"", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"Aouchiche\" AND \"Hansen\" AND \"independence\" AND \"distance\"", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"independence number\" AND \"negative\" AND \"distance eigenvalues\"", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"size\" AND \"independence\" AND \"distance matrix\"", "total_hits": 2, "relevant_hits": 0}
+  ],
+  "github_and_alt_venue_log": {
+    "github_repo_queries": [
+      {"query": "\"WOW-313\"", "total_count": 1, "relevant_hits": 0},
+      {"query": "\"Written on the Wall\" \"313\" distance", "total_count": 0, "relevant_hits": 0},
+      {"query": "\"Aouchiche\" \"Hansen\" \"313\"", "total_count": 0, "relevant_hits": 0},
+      {"query": "\"negative distance eigenvalues\" \"triangle-free\"", "total_count": 0, "relevant_hits": 0}
+    ],
+    "gitlab_graffiti_verification_status": "Project ID 84939654 inspected directly: WOW-313 is NOT in verify/CLAIMED_INDEX.md; verify/logs/wow1_235_313 records numerical eigvalsh census (orders 4-11, 1e-9 cutoff), heuristic simulated annealing (n <= 17), and crown perturbations (m <= 8), finding 0 violations.",
+    "evidencepress_sitemap_hits": 0,
+    "rstation_ai_sitemap_hits": 0,
+    "lefttosolve_sitemap_hits": 0,
+    "aixiv_science_hits": 0
+  },
+  "closest_prior_art": [
+    {
+      "citation": "Mustapha Aouchiche and Pierre Hansen, 'Distance spectra of graphs: A survey', Linear Algebra and its Applications 458:301-386, 2014 (DOI: 10.1016/j.laa.2014.06.010; GERAD Technical Report G-2013-81, November 2013).",
+      "relationship": "Primary survey source recording Conjecture 7.14 (p. 370; GERAD Conjecture 7.6, p. 46; WOW-313), reporting AutoGraphiX confirmation on small graphs, conjecturing that equality holds only for even-order crowns K_{n/2,n/2}-M (n >= 8), and surveying Zhang-Godsil (Theorem 2.20, p. 311) and Indulal's Cartesian-product distance spectrum formula (Theorem 4.5, p. 328)."
+    },
+    {
+      "citation": "Siemion Fajtlowicz, 'Written on the Wall: Conjectures made by Graffiti' (July 2004 compilation), Conjecture 313 (WOW-313, p. 82; connected-graph convention on p. 2).",
+      "relationship": "Original source of Conjecture 313: for a connected triangle-free graph G, size/independence <= number of negative distance eigenvalues."
+    },
+    {
+      "citation": "R. L. Graham and H. O. Pollak, 'On the addressing problem for loop switching', Bell System Technical Journal 50(8):2495-2519, 1971.",
+      "relationship": "Proves that every tree on k vertices has distance inertia (1, 0, k - 1). In particular p_-(D(K_{1,Delta})) = Delta, which our Theorem 1 also derives directly and combines with isometric star interlacing to prove p_-(D(G)) >= Delta(G) for all connected triangle-free graphs."
+    },
+    {
+      "citation": "G. Indulal, 'Distance spectrum of graph compositions', Ars Mathematica Contemporanea 2(1):93-100, 2009 (DOI: 10.26493/1855-3974.103.e09, Theorem 2.1; surveyed as Theorem 4.5 in Aouchiche-Hansen 2014, p. 328).",
+      "relationship": "Establishes the closed-form distance spectrum of the Cartesian product H box B when both H and B are transmission-regular (our Lemma 1(3)). In particular, the hypercube equality examples Q_d (d >= 4) follow directly from Indulal's spectrum and elementary values of m and alpha."
+    },
+    {
+      "citation": "X. Zhang and C. Godsil, 'The inertia of distance matrices of some graphs', Discrete Mathematics 313(16):1655-1664, 2013 (DOI: 10.1016/j.disc.2013.04.013; surveyed as Theorem 2.20 in Aouchiche-Hansen 2014, p. 311; cf. Cioaba et al., §3).",
+      "relationship": "Establishes the inertia theorem for arbitrary connected Cartesian product factors, from which negative-inertia subadditivity p_-(D(H box B)) <= p_-(D(H)) + p_-(D(B)) follows directly from the two Kronecker summands. Our Lemma 1(1)-(2) supplies an explicit one-transmission-regular block reduction p_-(D(H box B)) = p_-(b D(H) + tau_B J_h) + p_-(D(B)) <= h - 1 + p_-(D(B)) used in Theorem 4."
+    },
+    {
+      "citation": "V. G. Vizing, 'The Cartesian product of graphs', Vycisl. Sistemy 9:30-43, 1963; Bostjan Bresar and Blaz Zmazek, 'On the independence graph of a graph', Discrete Mathematics 272(2-3):263-268, 2003 (DOI: 10.1016/S0012-365X(03)00194-8).",
+      "relationship": "Vizing establishes the fiber upper bound alpha(H box B) <= |V(B)| * alpha(H), and Bresar-Zmazek already gives the exact equality criterion alpha(H box B) = |V(B)| * alpha(H) when B is bipartite and H admits two disjoint maximum independent sets, which we apply in Theorems 3 and 5."
+    },
+    {
+      "citation": "Paul Erdos, 'Graph theory and probability', Canadian Journal of Mathematics 11:34-38, 1959; and 'Graph theory and probability II', Canadian Journal of Mathematics 13:346-352, 1961.",
+      "relationship": "Classical probabilistic deletion method producing triangle-free graphs with sublinear independence number. Theorem 4 gives a self-contained elementary deletion-plus-bridging instantiation with explicit finite thresholds (N >= 10^6) and combines it with Lemma 1(2) to prove sup_{|V(G)| >= 2} (m/alpha)/p_-(D) = +infinity."
+    },
+    {
+      "citation": "Ghodratollah Aalipour et al. (including Jephian C.-H. Lin), 'On the distance spectra of graphs', arXiv:1509.01196v2 (2015); and separate WOW-404 follow-up in Discrete Applied Mathematics (DOI: 10.1016/j.dam.2018.12.031).",
+      "relationship": "Studies distance spectra and inertia of structured graph families (and the separate DAM 2019 paper treats WOW-404); neither addresses WOW-313 or triangle-free m/alpha <= p_-(D)."
+    }
+  ],
+  "novelty_assessment": "No earlier explicit refutation of Aouchiche-Hansen Conjecture 7.14 / WOW-313 or statement of the unbounded violation ratio was located in the sources checked through December 3, 2026 (including 368 Semantic Scholar records, 257 OpenCitations records, arXiv, Zenodo, GitHub, GitLab graffiti-verification, and web search). Clearly distinguishing our contributions from known Cartesian-product ingredients (Indulal 2009 Theorem 2.1, Zhang-Godsil 2013 Theorem 2.20, Vizing 1963, Bresar-Zmazek 2003, Graham-Pollak 1971), our package provides: (1) complete positive proof for all connected bipartite graphs with odd-order strictness and exact equality criterion (Theorem 2, via elementary star interlacing Theorem 1); (2) explicit infinite counterexample families refuting WOW-313 starting at order n = 80 (G_8 = C_5 box (K_{8,8}-M) and M_8 box (K_{5,5}-M)), plus C_5 box Q_d (d >= 7) and Clebsch box (K_{r,r}-M) (r >= 5) (Theorem 3); (3) unbounded violation ratio sup_{|V(G)| >= 2} (m/alpha)/p_-(D) = +infinity via the one-transmission-regular block reduction (Lemma 1(2)) and self-contained deletion-plus-bridging (Theorem 4); and (4) refutation of Aouchiche-Hansen's crown-only extremal-uniqueness conjecture via the Cartesian-closed bipartite extremal class (including K_2 box (K_{r,r}-M) for all r >= 4 alongside the hypercubes Q_d from Indulal's spectrum) and three explicit non-bipartite exact-equality graphs (M_8 box (K_{4,4}-M) at n = 64, C_5 box (K_{7,7}-M) at n = 70, C_5 box Q_6 at n = 320) (Theorem 5).",
+  "unresolved_gaps": [
+    "GitHub API code search requires authentication and sitemap tallies are point-in-time; novelty status reflects 'no earlier explicit refutation located' in the sources checked through December 3, 2026.",
+    "The public graffiti-verification census covers orders 4-11 numerically (eigvalsh with 1e-9 cutoff) plus heuristic annealing through order 17; determining the exact minimum counterexample order n_min <= 80 remains open."
+  ]
+}
