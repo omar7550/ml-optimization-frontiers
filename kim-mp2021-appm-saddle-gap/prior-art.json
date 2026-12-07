@@ -1,0 +1,148 @@
+{
+  "problem_id": "kim_2021_appm_saddle_gap",
+  "problem": "Resolution of Donghwan Kim's (Math. Program. 190(1-2):57-87, 2021; DOI 10.1007/s10107-021-01643-0; arXiv:1905.05149v4) Section 4 Eq. (32) (label eq:phi) numerical PEP conjecture via Lieder's (2021) weighted Halpern identity, together with exact fixed-step J_{lambda M} minimax lower bounds (all deterministic algorithms for monotone pairing; joint span-respecting algorithms for convex-concave saddle-point gap), complete N = 2 GPPM phase diagram, exact N = 3 Standard PPM value 27/256 and all-N >= 3 operator-pairing separation, preconditioned splitting transfers (with explicit lifted ADMM initialization correction), and exact beta-cocoercive forward bound.",
+  "verdict": "NOT_FOUND",
+  "exact_match": "no",
+  "resolution_summary": {
+    "kim_2021_eq_32_conjecture": "PROVED_TRUE_ALL_N_AS_DIRECT_COROLLARY_OF_LIEDER_2021_WEIGHTED_IDENTITY_WITH_EXACT_RANK1_RATIONAL_DUAL_AND_1D_TIGHTNESS",
+    "fixed_step_minimax_lower_bounds": "PROVED_EXACT_R2_OVER_4_LAMBDA_N_FOR_ALL_DETERMINISTIC_FIXED_LAMBDA_PAIRING_AND_JOINT_SPAN_SADDLE_GAP",
+    "n2_gppm_phase_diagram": "COMPLETELY_CHARACTERIZED_ALL_5_REGIMES_UNIQUE_MINIMIZER_h_EQ_1_AND_d_MIN_EQ_2_ON_1_2",
+    "std_ppm_separation": "EXACT_N3_VALUE_27_OVER_256_AND_STRICT_OPERATOR_PAIRING_VIOLATION_BY_RATIONAL_2D_WITNESS_FOR_ALL_N_GE_3",
+    "cocoercive_forward_exact_bound": "PROVED_EXACT_R2_OVER_BETA_FOR_N1_AND_R2_OVER_4_BETA_N_MINUS_1_FOR_ALL_N_GE_2_VIA_LIEDER_IDENTITY"
+  },
+  "step0_sweep_date": "2026-12-03",
+  "primary_source": {
+    "authors": [
+      "Donghwan Kim"
+    ],
+    "title": "Accelerated proximal point method for maximally monotone operators",
+    "venue": "Mathematical Programming, 190(1-2), 57-87",
+    "year": 2021,
+    "published_online": "2021-03-23",
+    "published_print": "2021-11",
+    "doi": "https://doi.org/10.1007/s10107-021-01643-0",
+    "arxiv_id": "1905.05149v4",
+    "arxiv_v1_date": "2019-05-13",
+    "arxiv_v4_date": "2021-03-24",
+    "semantic_scholar_id": "dabad1730afac3933262938fee43f9b9791c5a99",
+    "semantic_scholar_corpus_id": 152282399,
+    "cited_by_count_semantic_scholar": 176,
+    "cited_by_count_crossref": 82,
+    "cited_by_count_opencitations": 68,
+    "cited_by_count_verified_date": "2026-12-03",
+    "target_claim": "Section 4, Eq. (32) (TeX label eq:phi in arXiv:1905.05149v4): for convex-concave saddle-point problem min_u max_v phi(u, v) (Eq. (30)) with saddle subdifferential (Eq. (31)), APPM satisfies phi(u_i, v_*) - phi(u_*, v_i) <= (||u_0 - u_*||^2 + ||v_0 - v_*||^2) / (4 * lambda * i) for all i >= 1.",
+    "verbatim_quotes": [
+      "The proposed accelerated method applied to (31) with x_i := (u_i, v_i) and x_* := (u_*, v_*) (see Section 6.1 for details) satisfies phi(u_i, v_*) - phi(u_*, v_i) <= (||u_0 - u_*||^2 + ||v_0 - v_*||^2) / (4 * lambda * i) for any i >= 1.",
+      "This is numerically conjectured by the PEP analysis in (19) with the objective function (1/R)||x_N - y_{N-1}||^2 and the inequality <x_N - x_*, q_N> >= 0 in (19) replaced by phi(u_N, v_*) - phi(u_*, v_N) and <x_N - x_*, q_N> >= phi(u_N, v_*) - phi(u_*, v_N), respectively."
+    ]
+  },
+  "angles_completed": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "evidence": [
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/1905.05149",
+      "quote": "The proposed accelerated method applied to (31) with x_i := (u_i, v_i) and x_* := (u_*, v_*) (see Section 6.1 for details) satisfies phi(u_i, v_*) - phi(u_*, v_i) <= (||u_0 - u_*||^2 + ||v_0 - v_*||^2) / (4 * lambda * i) for any i >= 1. This is numerically conjectured by the PEP analysis in (19)...",
+      "notes": "Latest arXiv revision 1905.05149v4 (2021-03-24, post-acceptance version matching Mathematical Programming 190(1-2):57-87 published online 2021-03-23) leaves Eq. (32) as an unproved numerical PEP conjecture. Author follow-up papers (e.g., Lee & Kim, NeurIPS 2021, arXiv:2106.02326) address smooth nonconvex-nonconcave minimax problems via extragradient methods and do not revisit Eq. (32)."
+    },
+    {
+      "venue": "B",
+      "url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1007/s10107-021-01643-0/citations",
+      "quote": "Semantic Scholar returns 176 citing papers (Crossref: 82; OpenCitations: 68) as of 2026-12-03. All 176 citing titles and available abstracts were screened, and full TeX sources of the 17 most closely related 2020-2026 arXiv citing papers were inspected directly. None explicitly print Kim (2021) Eq. (32) as a proved theorem, nor prove the exact R^2/(4*lambda*N) pairing/saddle-gap minimax lower bounds, 5-branch N=2 GPPM phase diagram, or exact N=3 Standard PPM value 27/256; however, Lieder (Optim. Lett. 2021, Eqs. (6)-(12)), Diakonikolas (arXiv:2002.08872, Eq. (2.1) & Lemma 2.2), and Park & Ryu (ICML 2022, Lemmas B.2-B.3) already contain the underlying weighted Halpern dissipation identity from which Theorem 1 and Theorem 4(b) follow directly by completing the square.",
+      "notes": "Full TeX sources inspected directly: Diakonikolas (arXiv:2002.08872 — Eq. (2.1) & Lemma 2.2 recover the Halpern potential inequality), Tianyi Lin & Michael I. Jordan (arXiv:2111.08093), Park & Ryu (ICML 2022, arXiv:2201.11413 — Lemmas B.2-B.3 reproduce the exact weighted dissipation at mu = 0 and Section 4 introduces the span/resisting-oracle lower-bound framework for fixed-point residuals), Cai, Oikonomou & Zheng (arXiv:2204.09228 — EG/OGDA tangent residual), Yoon & Ryu (SIOPT 2025, arXiv:2205.11093), Cai & Zheng (arXiv:2210.03096), Gu & Yang follow-up on convex PPA subgradient norm (arXiv:2301.03175 — resolves Taylor's convex subgradient-norm Conjecture 4.2, not Kim Eq. (32)), Tran-Dinh survey (arXiv:2303.17192), Luo (arXiv:2407.20195), Halpern inexact PPA (arXiv:2511.10372), H-invariance theory (Math. Program. 2026, arXiv:2511.14915), composition/duality of extremal fixed-point algorithms (arXiv:2605.02231), optimal proximal minimization of sum of convex and strongly convex functions (arXiv:2605.08593), higher-order fixed-point lower bounds (arXiv:2607.05947), Anderson acceleration of PPA (arXiv:2607.24643), unified H-duality (arXiv:2609.03281), limited-memory H-duality (arXiv:2611.21611), accelerated reflected splitting (arXiv:2611.36293), and Liu & Hu (arXiv:2612.01305 — sharp standard DRS objective rate under smoothness)."
+    },
+    {
+      "venue": "C",
+      "url": "https://arxiv.org/pdf/1905.05149v4.pdf",
+      "quote": "Targeted web and full-text searches for '4\\lambda i', 'eq:phi', 'Accelerated proximal point method for maximally monotone operators' with 'saddle-point' / 'duality gap' / 'conjecture', and 'proximal point' 'last-iterate' 'duality gap' across 2020-2026 returned no prior proof explicitly printing Kim (2021) Eq. (32) or matching fixed-step resolvent pairing/saddle-gap lower bounds.",
+      "notes": "Verified exact numbering directly from 1905.05149v4.pdf: Remark 2.1 (Eqs. (12)-(13)), Section 3 (Eqs. (17), (19), (22)-(24), Lemma 3.1), Section 4 (Lemma 4.1, Proposition 4.1, Theorem 4.1, Eqs. (25)-(28), (30)-(32)), Section 6 (Corollaries 6.1-6.3), Section 7 (Eq. (67))."
+    },
+    {
+      "venue": "D",
+      "url": "https://raw.githubusercontent.com/PerformanceEstimation/PEPit/master/PEPit/examples/monotone_inclusions_variational_inequalities/accelerated_proximal_point.py",
+      "quote": "PEPit file tree (299 entries) contains PEPit/examples/monotone_inclusions_variational_inequalities/accelerated_proximal_point.py (6,105 bytes), which computes only the worst-case fixed-point residual ||x_n - y_n||^2 and does not implement or prove the saddle-point gap Eq. (32).",
+      "notes": "Confirmed via direct source inspection of PEPit's accelerated_proximal_point.py; the sole occurrence of the word 'gap' in that file is a docstring printout of the SDP solver duality gap."
+    },
+    {
+      "venue": "E",
+      "url": "https://zenodo.org/api/records?q=%221905.05149%22&sort=mostrecent",
+      "quote": "Zenodo API queries for \"1905.05149\" (0 hits) and \"Accelerated proximal point method for maximally monotone operators\" (0 hits); GitHub repository search for \"1905.05149\" (0 hits), \"Accelerated proximal point method for maximally monotone operators\" (0 hits), and \"APPM saddle-point gap\" (0 hits); evidencepress.org sitemap (1,029,779 bytes, 0 relevant hits); lefttosolve.com sitemap (4,414,362 bytes, 0 hits for proximal/saddle/halpern/appm/kim); rstation.ai (9,393 bytes, 0 hits).",
+      "notes": "All checks executed live on 2026-12-03."
+    }
+  ],
+  "closely_related_prior_work": [
+    {
+      "authors": [
+        "Jisun Park",
+        "Ernest K. Ryu"
+      ],
+      "title": "Exact Optimal Accelerated Complexity for Fixed-Point Iterations",
+      "venue": "ICML 2022, PMLR 162, 17420-17457",
+      "arxiv_id": "2201.11413",
+      "relation": "Proves exact optimality of Kim's APPM / Lieder's Halpern iteration for the squared fixed-point residual ||x_N - y_{N-1}||^2 <= R^2 / N^2 (Lemmas B.2-B.3 reproduce the exact weighted dissipation identity at mu = 0; Section 4 introduces the span-respecting and resisting-oracle lower-bound framework using an orthogonal cyclic-shift operator). On an orthogonal shift operator, <x_N - x_*, q_N> vanishes identically, so their construction does not yield a pairing or duality-gap lower bound; our Theorem 2 introduces a nilpotent sub-orthogonal shift contraction U_N whose Cayley transform A_N = (I - U_N)(I + U_N)^{-1} has rank-1 symmetric part w w^T and whose energy drop ||v||^2 - ||U_N v||^2 isolates the last coordinate v_N^2."
+    },
+    {
+      "authors": [
+        "Felix Lieder"
+      ],
+      "title": "On the convergence rate of the Halpern-iteration",
+      "venue": "Optimization Letters, 15, 405-418 (2021)",
+      "doi": "https://doi.org/10.1007/s11590-020-01617-9",
+      "relation": "Decisive predecessor for the upper-bound identity: under S = 2 J_{lambda M} - I, z = y_{N-1}, F = I - S = 2 lambda q_N, Kim's APPM query sequence is the Halpern iteration for S, and Lieder's Eqs. (6)-(12) at k = N-1 already identify the weighted nonexpansiveness sum with N(N-1)||F(z)||^2 + 2N<F(z), z - y_0>, from which Theorem 1 and Theorem 4(b) follow directly by completing the square (and Example 3.1 uses the same 1D reflected soft-thresholding family with a different threshold). Lieder did not print Kim's Eq. (32) or analyze the monotone pairing lower bounds or Standard PPM separation."
+    },
+    {
+      "authors": [
+        "Jelena Diakonikolas"
+      ],
+      "title": "Halpern Iteration for Near-Optimal and Parameter-Free Monotone Inclusion and Strong Solutions to Variational Inequalities",
+      "venue": "COLT 2020, PMLR 125, 1428-1451",
+      "arxiv_id": "2002.08872",
+      "relation": "Eq. (2.1) and Lemma 2.2 recover the Halpern potential inequality underlying Theorem 1; does not print Kim's Eq. (32) or the exact fixed-step pairing lower bounds / Standard PPM 5-regime analysis."
+    },
+    {
+      "authors": [
+        "Guoyong Gu",
+        "Junfeng Yang"
+      ],
+      "title": "Tight Sublinear Convergence Rate of the Proximal Point Algorithm for Maximal Monotone Inclusion Problems",
+      "venue": "SIAM Journal on Optimization, 30(3), 1905-1921 (2020)",
+      "doi": "https://doi.org/10.1137/19M1299049",
+      "relation": "Establishes the exact worst-case squared fixed-point residual of standard PPM for maximally monotone operators via a 2D skew-symmetric linear operator; their 2023 preprint (arXiv:2301.03175) treats the convex subgradient norm, and their JOTA 2024 paper treats the ergodic duality gap. None gives the 5-branch N = 2 GPPM pairing diagram or exact N = 3 Standard PPM pairing value 27/256."
+    },
+    {
+      "authors": [
+        "Adrien B. Taylor",
+        "Julien M. Hendrickx",
+        "Francois Glineur"
+      ],
+      "title": "Exact Worst-Case Performance of First-Order Methods for Composite Convex Optimization",
+      "venue": "SIAM Journal on Optimization, 27(3), 1283-1313 (2017)",
+      "arxiv_id": "1512.07516",
+      "relation": "Theorem 4.1 establishes the exact R^2/(4*lambda*N) worst-case convex objective gap of standard PPM on convex functions; Theorem 3 here shows that for general maximally monotone operators, standard PPM strictly violates R^2/(4*lambda*N) in the last-iterate monotone pairing for every N >= 3."
+    },
+    {
+      "authors": [
+        "R. Tyrrell Rockafellar"
+      ],
+      "title": "Monotone operators associated with saddle-functions and minimax problems",
+      "venue": "Nonlinear Functional Analysis, Proc. Sympos. Pure Math. 18, Part 1, 241-250 (1970)",
+      "relation": "Theorem 2 establishes maximal monotonicity of the saddle subdifferential of proper closed convex-concave functions, used in both Kim (2021) Eq. (31) and our Theorem 1 and Theorem 2(b)."
+    }
+  ],
+  "honest_scope_limits": [
+    "Theorem 1 and Theorem 4(b) are direct corollaries of the weighted Halpern identity already established in Lieder (Optim. Lett. 15:405-418, 2021, Eqs. (6)-(12)), Diakonikolas (arXiv:2002.08872, Eq. (2.1) & Lemma 2.2), and Park & Ryu (ICML 2022, Lemmas B.2-B.3); no prior source was found explicitly printing Kim's Eq. (32) as a proved theorem.",
+    "Theorem 2 establishes two distinct minimax claims, both within the fixed-step J_{lambda M} resolvent-oracle model evaluated at the designated last oracle reply (x_N, q_N) (larger resolvent step sizes such as 2*lambda halve the fixed-lambda upper bound): Parts (a) & (c) prove the exact R^2/(4*lambda*N) lower bound for the monotone pairing over all span-respecting (d >= N) and all deterministic (d >= 2N - 1) algorithms, whereas Part (b) proves the exact saddle-point gap lower bound specifically over joint span-respecting algorithms on R^N x R^N (Part (c) does not supply a convex-concave saddle function for arbitrary non-span deterministic transcripts).",
+    "In Theorem 4(a), PMM and PDHG transfer the ordinary saddle-point gap, whereas DRS and ADMM bound the lifted-variable pairing <nu_N - nu_*, q_N>; for Accelerated ADMM under Kim's Eq. (56) update order, the radius must use the actual lifted initialization nu_0 = nu_hat_0 + rho(A x_1 - c) rather than the misprinted x_0 in Kim's Corollary 6.3."
+  ],
+  "unresolved_gaps": [
+    "OpenAlex API returned HTTP 429 (rate limited) on 2026-12-03, so live citation counts and forward-citation screening relied on Semantic Scholar (176 citations), Crossref (82 citations), and OpenCitations (68 citations).",
+    "aixiv.co returned HTTP 521 and aixiv.org refused connections on 2026-12-03; their full inventories could not be queried directly.",
+    "Non-arXiv paywalled citing papers among the 176 Semantic Scholar citations were screened by title and abstract rather than full text."
+  ],
+  "recall_caveat": "NOT_FOUND means no prior proof or refutation was located in these venues through 2026-12-03; it does not mathematically guarantee novelty."
+}
