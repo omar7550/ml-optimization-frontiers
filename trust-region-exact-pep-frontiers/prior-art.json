@@ -1,0 +1,404 @@
+{
+  "schema_version": "step0-prior-art-v2",
+  "sweep_date": "2026-12-07",
+  "problem_slug": "trust_region_exact_frontiers",
+  "problem_title": "Exact Performance Estimation, Cauchy-vs-Dogleg-vs-Exact-Subproblem Ratio Frontiers, Hard-Case Eigenvalue Bifurcations, Radius-Update Phase Transitions, and Bidirectional Separations for Trust-Region Methods",
+  "exact_match": false,
+  "verdict": "PARTIAL_OVERLAP",
+  "angles_completed": ["A", "B", "C", "D", "E"],
+  "no_exact_duplicate_found_in_searched_sources": true,
+  "primary_anchors": [
+    {
+      "id": "conn_gould_toint_2000",
+      "authors": "Andrew R. Conn, Nicholas I. M. Gould, and Philippe L. Toint",
+      "year": 2000,
+      "title": "Trust Region Methods",
+      "venue": "SIAM / MPS Series on Optimization",
+      "doi": "10.1137/1.9780898719857",
+      "openalex_id": "https://openalex.org/W147998453",
+      "openalex_citations_verified_2026_12_07": 3631,
+      "opencitations_verified_2026_12_07": 2027
+    },
+    {
+      "id": "more_sorensen_1983",
+      "authors": "Jorge J. More and Danny C. Sorensen",
+      "year": 1983,
+      "title": "Computing a Trust Region Step",
+      "venue": "SIAM Journal on Scientific and Statistical Computing, Vol. 4, No. 3, pp. 553-572",
+      "doi": "10.1137/0904038",
+      "openalex_id": "https://openalex.org/W2075184363",
+      "openalex_citations_verified_2026_12_07": 1679,
+      "opencitations_verified_2026_12_07": 1105
+    },
+    {
+      "id": "sorensen_1982",
+      "authors": "Danny C. Sorensen",
+      "year": 1982,
+      "title": "Newton's Method with a Model Trust Region Modification",
+      "venue": "SIAM Journal on Numerical Analysis, Vol. 19, No. 2, pp. 409-426",
+      "doi": "10.1137/0719026",
+      "openalex_id": "https://openalex.org/W1979603710",
+      "openalex_citations_verified_2026_12_07": 678
+    },
+    {
+      "id": "gay_1981",
+      "authors": "David M. Gay",
+      "year": 1981,
+      "title": "Computing Optimal Locally Constrained Steps",
+      "venue": "SIAM Journal on Scientific and Statistical Computing, Vol. 2, No. 2, pp. 186-197",
+      "doi": "10.1137/0902016",
+      "openalex_id": "https://openalex.org/W3003775594",
+      "openalex_citations_verified_2026_12_07": 324
+    },
+    {
+      "id": "powell_1970",
+      "authors": "M. J. D. Powell",
+      "year": 1970,
+      "title": "A New Algorithm for Unconstrained Optimization",
+      "venue": "Nonlinear Programming, Academic Press, pp. 31-65",
+      "doi": "10.1016/b978-0-12-597050-1.50006-3",
+      "crossref_citations_verified_2026_12_07": 266
+    },
+    {
+      "id": "powell_1975",
+      "authors": "M. J. D. Powell",
+      "year": 1975,
+      "title": "Convergence Properties of a Class of Minimization Algorithms",
+      "venue": "Nonlinear Programming 2, Academic Press, pp. 1-27",
+      "doi": "10.1016/b978-0-12-468650-2.50005-5",
+      "crossref_citations_verified_2026_12_07": 99
+    },
+    {
+      "id": "steihaug_1983",
+      "authors": "Trond Steihaug",
+      "year": 1983,
+      "title": "The Conjugate Gradient Method and Trust Regions in Large Scale Optimization",
+      "venue": "SIAM Journal on Numerical Analysis, Vol. 20, No. 3, pp. 626-637",
+      "doi": "10.1137/0720042",
+      "openalex_id": "https://openalex.org/W2000389939",
+      "openalex_citations_verified_2026_12_07": 1014,
+      "opencitations_verified_2026_12_07": 657
+    },
+    {
+      "id": "toint_1981_chapter",
+      "authors": "Philippe L. Toint",
+      "year": 1981,
+      "title": "Towards an Efficient Sparsity Exploiting Newton Method for Minimization",
+      "venue": "Sparse Matrices and Their Uses (I. S. Duff, ed.), Academic Press, pp. 57-88"
+    },
+    {
+      "id": "toint_1981",
+      "authors": "Philippe L. Toint",
+      "year": 1981,
+      "title": "A Note About Sparsity Exploiting Quasi-Newton Updates",
+      "venue": "Mathematical Programming, Vol. 21, pp. 172-181",
+      "doi": "10.1007/bf01584238",
+      "crossref_citations_verified_2026_12_07": 16
+    },
+    {
+      "id": "gould_lucidi_roma_toint_1999",
+      "authors": "Nicholas I. M. Gould, Stefano Lucidi, Massimo Roma, and Philippe L. Toint",
+      "year": 1999,
+      "title": "Solving the Trust-Region Subproblem Using the Lanczos Method",
+      "venue": "SIAM Journal on Optimization, Vol. 9, No. 2, pp. 504-525",
+      "doi": "10.1137/S1052623497322735",
+      "openalex_id": "https://openalex.org/W2063690908",
+      "openalex_citations_verified_2026_12_07": 329
+    },
+    {
+      "id": "yuan_2000",
+      "authors": "Ya-xiang Yuan",
+      "year": 2000,
+      "title": "On the Truncated Conjugate Gradient Method",
+      "venue": "Mathematical Programming, Vol. 87, No. 3, pp. 561-573",
+      "doi": "10.1007/s101070050012",
+      "openalex_id": "https://openalex.org/W2080851285",
+      "openalex_citations_verified_2026_12_07": 97,
+      "crossref_citations_verified_2026_12_07": 69,
+      "opencitations_verified_2026_12_07": 65
+    },
+    {
+      "id": "yuan_2015",
+      "authors": "Ya-xiang Yuan",
+      "year": 2015,
+      "title": "Recent Advances in Trust Region Algorithms",
+      "venue": "Mathematical Programming, Vol. 151, pp. 249-281",
+      "doi": "10.1007/s10107-015-0893-2",
+      "openalex_id": "https://openalex.org/W2080108722",
+      "openalex_citations_verified_2026_12_07": 374,
+      "crossref_citations_verified_2026_12_07": 283
+    },
+    {
+      "id": "cartis_gould_toint_2010",
+      "authors": "Coralia Cartis, Nicholas I. M. Gould, and Philippe L. Toint",
+      "year": 2010,
+      "title": "On the Complexity of Steepest Descent, Newton's and Regularized Newton's Methods for Nonconvex Unconstrained Optimization Problems",
+      "venue": "SIAM Journal on Optimization, Vol. 20, No. 6, pp. 2833-2852",
+      "doi": "10.1137/090774100",
+      "openalex_id": "https://openalex.org/W2044207982",
+      "openalex_citations_verified_2026_12_07": 273
+    },
+    {
+      "id": "cartis_gould_toint_2012",
+      "authors": "Coralia Cartis, Nicholas I. M. Gould, and Philippe L. Toint",
+      "year": 2012,
+      "title": "Complexity Bounds for Second-Order Optimality in Unconstrained Optimization",
+      "venue": "Journal of Complexity, Vol. 28, No. 1, pp. 93-108",
+      "doi": "10.1016/j.jco.2011.06.001",
+      "crossref_citations_verified_2026_12_07": 56
+    },
+    {
+      "id": "curtis_robinson_samadi_2017",
+      "authors": "Frank E. Curtis, Daniel P. Robinson, and Mohammadreza Samadi",
+      "year": 2017,
+      "title": "A Trust Region Algorithm with a Worst-Case Iteration Complexity of O(epsilon^{-3/2}) for Nonconvex Optimization",
+      "venue": "Mathematical Programming, Vol. 162, pp. 1-32",
+      "doi": "10.1007/s10107-016-1026-2",
+      "openalex_id": "https://openalex.org/W2398500126",
+      "openalex_citations_verified_2026_12_07": 191,
+      "crossref_citations_verified_2026_12_07": 97
+    },
+    {
+      "id": "boumal_absil_cartis_2019",
+      "authors": "Nicolas Boumal, P.-A. Absil, and Coralia Cartis",
+      "year": 2019,
+      "title": "Global Rates of Convergence for Nonconvex Optimization on Manifolds",
+      "venue": "IMA Journal of Numerical Analysis, Vol. 39, No. 1, pp. 1-33",
+      "doi": "10.1093/imanum/drx080",
+      "crossref_citations_verified_2026_12_07": 193
+    },
+    {
+      "id": "nguyen_2026_trs",
+      "authors": "Binh T. Nguyen",
+      "year": 2026,
+      "title": "Certificate-Coupled DCA for the Trust-Region Subproblem: Early Structural Escape and Progressive Global Certification",
+      "venue": "arXiv preprint arXiv:2610.00172v1 (2026-09-16)",
+      "arxiv_id": "2610.00172v1",
+      "url": "https://arxiv.org/abs/2610.00172"
+    },
+    {
+      "id": "de_klerk_glineur_taylor_2017",
+      "authors": "Etienne de Klerk, Francois Glineur, and Adrien B. Taylor",
+      "year": 2017,
+      "title": "On the Worst-Case Complexity of the Gradient Method with Exact Line Search for Smooth Strongly Convex Functions",
+      "venue": "Optimization Letters, Vol. 11, No. 7, pp. 1185-1199 (arXiv:1606.09365v2)",
+      "arxiv_id": "1606.09365v2",
+      "url": "https://arxiv.org/abs/1606.09365"
+    },
+    {
+      "id": "taylor_hendrickx_glineur_2017",
+      "authors": "Adrien B. Taylor, Julien M. Hendrickx, and Francois Glineur",
+      "year": 2017,
+      "title": "Smooth Strongly Convex Interpolation and Exact Worst-Case Performance of First-Order Methods",
+      "venue": "Mathematical Programming, Vol. 161, pp. 307-345 (arXiv:1502.05666v6)",
+      "doi": "10.1007/s10107-016-1009-3",
+      "arxiv_id": "1502.05666v6",
+      "url": "https://arxiv.org/abs/1502.05666"
+    },
+    {
+      "id": "carmon_duchi_2018",
+      "authors": "Yair Carmon and John C. Duchi",
+      "year": 2018,
+      "title": "Analysis of Krylov Subspace Solutions of Regularized Nonconvex Quadratic Problems",
+      "venue": "NeurIPS 2018 (arXiv:1806.09222v2)",
+      "arxiv_id": "1806.09222v2",
+      "url": "https://arxiv.org/abs/1806.09222"
+    },
+    {
+      "id": "curtis_robinson_royer_wright_2021",
+      "authors": "Frank E. Curtis, Daniel P. Robinson, Clement W. Royer, and Stephen J. Wright",
+      "year": 2021,
+      "title": "Trust-Region Newton-CG with Strong Second-Order Complexity Guarantees for Nonconvex Optimization",
+      "venue": "SIAM Journal on Optimization, Vol. 31, No. 1, pp. 518-547",
+      "doi": "10.1137/19M130563X",
+      "url": "https://doi.org/10.1137/19M130563X"
+    },
+    {
+      "id": "oltean_2026_podium",
+      "authors": "Adi Oltean",
+      "year": 2026,
+      "title": "Exact-Rational Certificates in Podium: Constructions, Proofs, and Prior Art",
+      "venue": "Zenodo preprint (DOI 10.5281/zenodo.22234891)",
+      "doi": "10.5281/zenodo.22234891",
+      "url": "https://doi.org/10.5281/zenodo.22234891"
+    },
+    {
+      "id": "rieussec_bastin_2026a",
+      "authors": "Jeremy Rieussec and Fabian Bastin",
+      "year": 2026,
+      "title": "Structural conditions on trust-region radius updates. Part I: first-order convergence and complexity",
+      "venue": "arXiv preprint arXiv:2606.30202v2 (2026-10-19)",
+      "arxiv_id": "2606.30202v2",
+      "url": "https://arxiv.org/abs/2606.30202"
+    },
+    {
+      "id": "rieussec_bastin_2026b",
+      "authors": "Jeremy Rieussec and Fabian Bastin",
+      "year": 2026,
+      "title": "Structural conditions on trust-region radius updates. Part II: second-order convergence and asymptotic radius behaviour",
+      "venue": "arXiv preprint arXiv:2610.26137v1 (2026-10-19)",
+      "arxiv_id": "2610.26137v1",
+      "url": "https://arxiv.org/abs/2610.26137"
+    },
+    {
+      "id": "hu_xie_yuan_zhang_2026",
+      "authors": "Wei Hu, Pengcheng Xie, Ya-Xiang Yuan, and Li Zhang",
+      "year": 2026,
+      "title": "MATRO: Metric-Aware Trust-Region Optimization with Fully Quadratic Models",
+      "venue": "arXiv preprint arXiv:2605.30845v2 (v2 dated 2026-06-01)",
+      "arxiv_id": "2605.30845v2",
+      "url": "https://arxiv.org/abs/2605.30845"
+    },
+    {
+      "id": "song_xia_zheng_2022",
+      "authors": "Mengmeng Song, Yong Xia, and Jinyang Zheng",
+      "year": 2022,
+      "title": "On Globally Solving Nonconvex Trust Region Subproblem via Projected Gradient Method",
+      "venue": "arXiv preprint arXiv:2207.05597v1 (2022-07-12)",
+      "arxiv_id": "2207.05597v1",
+      "url": "https://arxiv.org/abs/2207.05597"
+    },
+    {
+      "id": "feng_wu_2022",
+      "authors": "Bo Feng and Gang Wu",
+      "year": 2023,
+      "title": "First-Order Perturbation Theory of Trust-Region Subproblems",
+      "venue": "arXiv preprint arXiv:2212.02744v3 (v3 dated 2023-08-05)",
+      "arxiv_id": "2212.02744v3",
+      "url": "https://arxiv.org/abs/2212.02744"
+    }
+  ],
+  "per_theorem_novelty": {
+    "theorem_1_exact_trs_ratio_frontiers_and_3d_dogleg_collapse": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "Powell (1970) introduced the dogleg path; Steihaug (1983) and Toint (1981) introduced truncated CG; Yuan (Math. Program. 87:561-573, 2000) proved the universal 1/2 lower bound for truncated CG versus exact TRS on convex quadratics; de Klerk, Glineur, and Taylor (2017, arXiv:1606.09365v2, shipped in PEPit) proved the sharp exact-line-search contraction ((kappa-1)/(kappa+1))^2 and extremal quadratic (the large-radius Cauchy constant in complementary form).",
+      "novel_contribution": "Establishes the condition-number-dependent ratio frontier across classical subproblem solvers on Q_{mu, L}(H): (a) extends the sharp Cauchy-point frontier 4*kappa/(kappa+1)^2 to ALL Delta > 0 via an operator Kantorovich certificate and boundary-scaling reduction; (b) derives the exact algebraic zero-gap frontier rho_bdry*(kappa) simultaneously governing the boundary-Cauchy regime Delta <= ||p_U|| in every Hilbert space and all Delta > 0 for 2D Powell Dogleg (= 2D ST-CG); and (c) brackets finite-kappa ST-CG in d >= 3 within [1/2, rho_bdry*(kappa)] while proving Powell's Dogleg breaks strictly below 1/2 for all kappa >= 1200 and collapses at rate Theta(kappa^{-1/3}) with leading constant bracketed in [3/2^{2/3}, 2^{8/3}]."
+    },
+    "theorem_2_hard_case_bifurcation_and_krylov_escape_failure": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "Gay (1981), Sorensen (1982), and More-Sorensen (1983) established the exact KKT characterization and hard-case decomposition of indefinite TRS; Gould, Lucidi, Roma, and Toint (1999) and Carmon and Duchi (2018, arXiv:1806.09222v2, Sec. 2.5) analyze Krylov hard-case failure and randomized escape; Oltean (2026, Podium, 10.5281/zenodo.22234891) documents exact-rational QCQP certificates and the trust-region hard case.",
+      "novel_contribution": "Derives exact closed-form suboptimality loss and ratio identities for Krylov/ST-CG and Cauchy Point in the exact hard case (including the strict g_perp != 0 inequality and perfect-square intermediate-radius loss (|g_2| - (L+gamma)*Delta)^2/(2(L+gamma))); proves the exact near-hard-case discontinuous bifurcation jump +(gamma/2)(Delta^2 - g_2^2/L^2) of 2-step ST-CG as epsilon -> 0^+ with persistent gap gamma^2 g_2^2/(2 L^2(L+gamma)) > 0 alongside Cauchy's exact curvature-sign threshold epsilon_crit = g_2*sqrt(L/gamma); and certifies explicit 2D/3D indefinite witnesses with pivoted LDL^T PSD certificates."
+    },
+    "theorem_3_exact_acceptance_phase_transition_and_gradient_spike": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "Conn-Gould-Toint (2000), Cartis-Gould-Toint (2010, 2012), Curtis-Robinson-Samadi (2017, TRACE), Boumal-Absil-Cartis (2019), and Curtis-Robinson-Royer-Wright (2021, SIOPT, 10.1137/19M130563X) establish trust-region acceptance bounds and complexity; Taylor, Hendrickx, and Glineur (2017, arXiv:1502.05666v6) supply the smooth strongly convex co-coercivity interpolation inequality used in Eq. (4.8).",
+      "novel_contribution": "Establishes zero-gap 1-step acceptance-ratio radius phase transitions Delta_acc^{sc} = 3(1-eta_1)*mu/M, Delta_acc^{nc} = 3(1-eta_1)*gamma/M, and Delta_acc^{grad}(eta_1, M, L, ||g_k||) with fixed-function consecutive-rejection ceiling attainment via a single fixed spline (linear term tuned to the last rejecting radius); and proves the universal Hilbert-space accepted-step gradient-norm spike ceiling ||g_1||/||g_0|| <= 1 + ((2 - rho_0)/2)*sqrt(kappa - 1) (exact sqrt((1-rho_0)*(kappa-1)) at unconstrained H_0 = mu I, lambda_0 = 0, and Theta(sqrt(kappa)) even at perfect rho_0 = 1 via a globally smooth spline)."
+    },
+    "theorem_4_radius_update_phase_transitions_and_chattering_cycles": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "Conn-Gould-Toint (2000) and Yuan (2015) treat adaptive radius updates and local superlinear convergence; Rieussec and Bastin (2026, arXiv:2606.30202v2 and arXiv:2610.26137v1) analyze structural conditions on fixed-factor trust-region radius updates, eventual constraint inactivity / superlinear convergence, and persistent radius oscillation under a different update mechanism.",
+      "novel_contribution": "Constructs an explicit two-term unbounded-below globally M-Hessian-Lipschitz function f(x, y) = -g_0 x - (gamma/2) y^2 + (M/6)|y|^3 in C^{2,1}_M(R^2) inducing an infinite exact period-2 accept/reject radius-chattering cycle (rejected-trial fraction floor(N/2)/N -> 1/2) for canonical gamma_1*gamma_2 = 1 updates; proves the exact 1-step symmetric cubic negative-curvature efficiency law (27/4)*eta_1*(1 - eta_1)^2 for eta_1 in [1/3, 1) with exact phase boundary eta_1^* = 1/3; and derives the uniform pure-Newton contraction radius r_quad = 2*mu/M (with tent-spline period-2 Newton cycle escaped by Adaptive TRM) plus the explicit permanent-Newton basin (5.5)."
+    },
+    "theorem_5_bidirectional_separations": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "De Klerk, Glineur, and Taylor (2017, arXiv:1606.09365v2, shipped in PEPit) prove the exact-line-search GD contraction ((kappa-1)/(kappa+1))^2 on the extremal quadratic used in Part (a)(1); saddle escape of exact TRM and Yuan's (2000) factor-2 comparison bound are classical.",
+      "novel_contribution": "Combines classical 1-step TRM/GD/LM contrasts with a 1-evaluation misleading-curvature converse on F_{1/10, 1}^{(2)}(R) (rho_TRM = -97/3 rejected vs. GD/LM descent and Cauchy-TRM acceptance for eta_1 <= 47/57) and an exact asymmetric bidirectional 3D separation between Powell's Dogleg and full ST-CG: ST-CG beats Dogleg by Theta(kappa^{1/3}) (while achieving > 9/10 of TRS), whereas Dogleg beats full ST-CG up to the exact tight universal ceiling 2 via H_s = diag(1, s^4, s^8), g_s = (s, 1, s), Delta_s = ||p_2||."
+    }
+  },
+  "searched_sources": [
+    "Angle A: Direct verification via OpenAlex DOI API, Crossref API, and OpenCitations COCI API on 2026-12-07 of primary anchors Conn-Gould-Toint (2000, OpenAlex W147998453, 3631 cites / OpenCitations 2027), More-Sorensen (1983, W2075184363, 1679 / 1105), Sorensen (1982, W1979603710, 678), Gay (1981, W3003775594, 324), Powell (1970, Crossref 266; 1975, Crossref 99), Steihaug (1983, W2000389939, 1014 / 657), Toint (1981, Crossref 16), Gould-Lucidi-Roma-Toint (1999, W2063690908, 329), Yuan (2000, W2080851285, 97 / Crossref 69 / OpenCitations 65; 2015, W2080108722, 374 / Crossref 283), Cartis-Gould-Toint (2010, W2044207982, 273; 2012, Crossref 56), Curtis-Robinson-Samadi (2017, W2398500126, 191 / Crossref 97), and Boumal-Absil-Cartis (2019, Crossref 193).",
+    "Angle B: Forward citation sweep of Yuan (2000, DOI 10.1007/s101070050012) via OpenCitations COCI API (HTTP 200, 65 citing DOIs retrieved and sampled via Crossref, confirming Xie-Yuan 2023 SIOPT, Calvetti-Reichel 2003, Yu 2004, Fu-Sun 2004); OpenAlex forward-citation endpoint returned HTTP 429 and Semantic Scholar returned HTTP 429.",
+    "Angle C: Live arXiv API queries (HTTP 200 on all 13 queries on 2026-12-07) covering trust-region performance estimation (0 hits), trust-region worst-case dogleg (0 hits), truncated conjugate gradient + Yuan (0 hits), trust-region + Hessian + Lipschitz + exact (0 hits), Steihaug + trust region + worst-case (1 hit), truncated conjugate gradient + trust region + ratio (1 hit), trust region + hard case + Krylov (2 hits), trust-region subproblem + hard case (10 hits), and broad title sweep (382 hits).",
+    "Angle D: GitHub repository tree audits on 2026-12-07 (HTTP 200) of PerformanceEstimation/PEPit (master branch, 299 files, 0 trust-region/dogleg/Steihaug filenames) and AutoLyap/AutoLyap (main branch, 381 files, 0 trust-region/dogleg/Steihaug filenames).",
+    "Angle E: Live Zenodo API sweep on 2026-12-07 (HTTP 200 across 3 queries: 236, 102, and 120 hits; top most-recent records inspected with 0 exact duplicates of Theorems 1-5) and arXiv 2022-2026 preprint abstract audit including Nguyen (arXiv:2610.00172v1), Hu-Xie-Yuan-Zhang (arXiv:2605.30845v2), Song-Xia-Zheng (arXiv:2207.05597v1), and Feng-Wu (arXiv:2212.02744v3)."
+  ],
+  "evidence": [
+    {
+      "venue": "A",
+      "id": "conn_gould_toint_2000_book",
+      "url": "https://doi.org/10.1137/1.9780898719857",
+      "summary": "Conn, Gould, and Toint (SIAM, 2000; OpenAlex W147998453, 3631 citations; OpenCitations 2027) establish the comprehensive monograph on trust-region algorithms, Cauchy-point sufficient decrease, adaptive radius updates, and subproblem solvers.",
+      "notes": "Foundational reference for adaptive trust-region framework and Cauchy decrease; does not contain our exact kappa-dependent boundary-Cauchy/2D-Dogleg algebraic frontier rho_bdry*(kappa), the 3D Dogleg Theta(kappa^{-1/3}) collapse, or our exact period-2 chattering construction."
+    },
+    {
+      "venue": "A",
+      "id": "more_sorensen_1983_sisc",
+      "url": "https://doi.org/10.1137/0904038",
+      "summary": "More and Sorensen (SIAM J. Sci. Stat. Comput. 4:553-572, 1983; OpenAlex W2075184363, 1679 citations; OpenCitations 1105) together with Gay (1981) and Sorensen (1982) prove the necessary and sufficient KKT conditions (H + lambda I)p* = -g, H + lambda I >= 0, lambda(||p*|| - Delta) = 0 and analyze the indefinite hard case.",
+      "notes": "Provides the exact KKT foundation used throughout Theorems 1-5; Theorem 2 extends this with exact closed-form Krylov/Cauchy suboptimality losses, the exact discontinuous near-hard-case jump of 2-step ST-CG, and pure-rational LDL^T-certified witnesses."
+    },
+    {
+      "venue": "A",
+      "id": "powell_1970_dogleg",
+      "url": "https://doi.org/10.1016/b978-0-12-597050-1.50006-3",
+      "summary": "Powell (1970, Nonlinear Programming, pp. 31-65; Crossref 266 citations) introduces the dogleg trajectory connecting 0 -> p_U -> p_N for positive-definite quadratic trust-region models and proves monotone norm growth and Cauchy-point dominance along the dogleg path.",
+      "notes": "Theorem 1(b)-(c) proves the exact zero-gap worst-case ratio rho_bdry*(kappa) > 1/2 in d = 2 alongside the sharp dimensional bifurcation to Theta(kappa^{-1/3}) -> 0 in d >= 3."
+    },
+    {
+      "venue": "A",
+      "id": "steihaug_1983_sinum",
+      "url": "https://doi.org/10.1137/0720042",
+      "summary": "Steihaug (SIAM J. Numer. Anal. 20:626-637, 1983; OpenAlex W2000389939, 1014 citations; OpenCitations 657) and Toint (1981) introduce truncated conjugate gradient for large-scale trust-region subproblems, proving strict norm growth along convex CG iterates and boundary truncation upon negative curvature.",
+      "notes": "Theorem 1 compares ST-CG directly against Powell's Dogleg and Exact TRS across d = 2 and d >= 3; Theorem 2 pins down ST-CG's exact hard-case failure and discontinuous near-hard-case jump; Theorem 5 proves the asymmetric bidirectional separation between ST-CG and Dogleg in R^3."
+    },
+    {
+      "venue": "A",
+      "id": "yuan_2000_mp_tcg",
+      "url": "https://doi.org/10.1007/s101070050012",
+      "summary": "Yuan (Math. Program. 87:561-573, 2000; OpenAlex W2080851285, 97 citations; Crossref 69; OpenCitations 65) proves that on every convex quadratic trust-region subproblem, truncated CG achieves at least 1/2 of the exact global TRS model reduction.",
+      "notes": "Explicitly credited in Theorems 1 and 5: Theorem 1(b) establishes the exact finite-kappa upper curve rho_bdry*(kappa) = 1/2 + 1/(2*sqrt(kappa)) + O(1/kappa) proving Yuan's 1/2 is asymptotically sharp as kappa -> infinity, contrasts ST-CG's universal 1/2 floor against 3D Dogleg's Theta(kappa^{-1/3}) collapse, and Theorem 5(c) proves that Yuan's implied ceiling R(p_DL)/R(p_ST-CG) <= 2 is itself tight via a 1-parameter 3D rational family."
+    },
+    {
+      "venue": "B",
+      "id": "cartis_curtis_boumal_complexity",
+      "url": "https://doi.org/10.1007/s10107-016-1026-2",
+      "summary": "Cartis, Gould, and Toint (SIOPT 2010, OpenAlex 273 cites; J. Complexity 2012, Crossref 56 cites), Curtis, Robinson, and Samadi (Math. Program. 2017, TRACE, OpenAlex 191 cites), and Boumal, Absil, and Cartis (IMA J. Numer. Anal. 2019, Crossref 193 cites) establish worst-case iteration complexity bounds for trust-region methods on nonconvex Hessian-Lipschitz objectives.",
+      "notes": "Complements Theorem 3's exact zero-gap 1-step acceptance-ratio phase transitions and exact gradient-spike ceiling, and Theorem 4's exact eta_1 = 1/3 cubic-escape efficiency phase boundary and period-2 chattering cycles."
+    },
+    {
+      "venue": "B",
+      "id": "yuan_2000_opencitations_sweep",
+      "url": "https://opencitations.net/index/coci/api/v1/citations/10.1007/s101070050012",
+      "summary": "OpenCitations COCI forward-citation query on 2026-12-07 returned 65 citing DOIs for Yuan (2000); sampled follow-ups (including Xie and Yuan 2023 SIOPT, Calvetti and Reichel 2003, Yu 2004, Fu and Sun 2004) study derivative-free models, Gauss quadrature, complementarity, and nonmonotone trust regions.",
+      "notes": "No citing paper in the inspected sample derives our exact 2D/boundary-Cauchy algebraic frontier rho_bdry*(kappa), the 3D Dogleg Theta(kappa^{-1/3}) collapse, or the tight factor-2 Dogleg-over-ST-CG separation."
+    },
+    {
+      "venue": "C",
+      "id": "arxiv_2026_targeted_sweep",
+      "url": "https://export.arxiv.org/api/query?search_query=all:trust+region+AND+all:dogleg&max_results=25",
+      "summary": "Reproducible live arXiv API queries on 2026-12-07 (including all:trust+region+AND+all:dogleg, all:trust+region+AND+all:radius+update, and id_list lookups for 1502.05666, 1606.09365, 1806.09222, 2207.05597, 2212.02744, 2605.30845, 2606.30202, 2610.00172, 2610.26137) documented direct overlaps and verified our subresult deltas.",
+      "notes": "Absence of an exact duplicate of our specific boundary-Cauchy curve and 3D separation families is qualified strictly to the inspected arXiv titles, abstracts, and sampled passages."
+    },
+    {
+      "venue": "D",
+      "id": "pepit_autolyap_tree_audit",
+      "url": "https://github.com/PerformanceEstimation/PEPit/blob/master/PEPit/examples/unconstrained_convex_minimization/gradient_exact_line_search.py",
+      "summary": "Live GitHub tree inspection on 2026-12-07 of PerformanceEstimation/PEPit (master branch, 299 files; ships de Klerk-Glineur-Taylor exact-line-search example credited in Theorems 1(a) and 5(a), with 0 trust-region/dogleg/Steihaug modules) and AutoLyap/AutoLyap (main branch, 381 files; 0 trust-region/dogleg/Steihaug modules).",
+      "notes": "Confirmed PEPit ships the exact-line-search GD benchmark while neither repository contains trust-region subproblem PEP modules as of 2026-12-07."
+    },
+    {
+      "venue": "E",
+      "id": "rieussec_bastin_2026_radius",
+      "url": "https://arxiv.org/abs/2606.30202",
+      "summary": "Rieussec and Bastin (arXiv:2606.30202v2, 2026-10-19; Part II arXiv:2610.26137v1, 2026-10-19) analyze structural conditions on fixed-factor trust-region radius updates, eventual constraint inactivity / superlinear convergence, and persistent radius oscillation under a different update mechanism.",
+      "notes": "Directly compared with Theorem 4 (now classified PARTIAL_OVERLAP); distinct from our explicit 2-term C^{2,1}_M chattering cycle for canonical gamma_1*gamma_2=1 updates, eta_1^*=1/3 1-step cubic curve, and tent-spline permanent basin."
+    },
+    {
+      "venue": "E",
+      "id": "nguyen_2026_hard_case_dca",
+      "url": "https://arxiv.org/abs/2610.00172",
+      "summary": "Binh T. Nguyen (2026-09-16, arXiv:2610.00172v1) introduces certificate-coupled DCA with a persistent randomized Krylov subspace for early structural escape and global certification of nonconvex TRS.",
+      "notes": "Algorithmic solver paper addressing hard-case escape via randomized Krylov augmentation; distinct from our exact closed-form hard-case/near-hard-case loss and discontinuous jump formulas in Theorem 2."
+    },
+    {
+      "venue": "E",
+      "id": "hu_xie_yuan_zhang_2026_matro",
+      "url": "https://arxiv.org/abs/2605.30845",
+      "summary": "Hu, Xie, Yuan, and Zhang (v2 dated 2026-06-01, arXiv:2605.30845v2) study MATRO, a metric-aware derivative-free trust-region method adapting the trust-region geometry to anisotropic objectives.",
+      "notes": "Focuses on derivative-free ellipsoidal metric design rather than exact worst-case ratio frontiers between Cauchy, Dogleg, ST-CG, and Exact TRS or adaptive radius chattering."
+    },
+    {
+      "venue": "E",
+      "id": "zenodo_datacite_podium_2026",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.22234891",
+      "summary": "DataCite Zenodo index inspection (direct Zenodo returned HTTP 403 on some probes) surfaced Oltean (2026, Podium, DOI 10.5281/zenodo.22234891), which documents exact-rational QCQP certificates and the trust-region hard case.",
+      "notes": "Explicitly credited in Theorem 2 for exact-rational hard-case certificate methodology; inspected Zenodo/DataCite records contain no duplicate of our boundary-Cauchy curve or 3D Dogleg/ST-CG separations."
+    }
+  ],
+  "unresolved_gaps": [
+    "Semantic Scholar API returned HTTP 429 (unauthenticated rate limit) on all 4 search queries on 2026-12-07, and OpenAlex search/forward-citation endpoints returned HTTP 429 after 12 DOI lookups succeeded; forward citation coverage therefore relies on OpenCitations COCI (HTTP 200), Crossref (HTTP 200), arXiv API (HTTP 200), Zenodo API (HTTP 200), and GitHub PEPit/AutoLyap audits (HTTP 200).",
+    "In Theorem 1(c), the exact worst-case ratio of Powell's Dogleg in dimension d >= 3 is pinned down to Theta(kappa^{-1/3}) within the explicit bracket [1/(2 + 2^{2/3}*kappa^{1/3}), 2^{8/3}*kappa^{-1/3}*(1 + O(kappa^{-1/3}))] (and asymptotically [3/2^{2/3}, 2^{8/3}]*kappa^{-1/3}); closing the remaining universal constant gap between 3/2^{2/3} and 2^{8/3} in arbitrary Hilbert spaces remains open.",
+    "In Theorem 1(c), for Steihaug-Toint CG in dimension d >= 3, Yuan's (2000) lower bound 1/2 and our exact 2D boundary-Cauchy upper bound rho_bdry*(kappa) = 1/2 + 1/(2*sqrt(kappa)) + O(1/kappa) match asymptotically as kappa -> infinity; proving analytically whether multi-step ST-CG in d >= 3 always satisfies R(p_ST-CG)/R(p_TRS) >= rho_bdry*(kappa) at finite kappa > 1 (supported by our numerical experiments on step-2 boundary points) remains open."
+  ],
+  "recall_caveat": "PARTIAL_OVERLAP or NOVEL means no prior exact proof of the claimed sharp theorems was located across the accessible searched sources through 2026-12-07; it does not mathematically guarantee absence from unindexed, rate-limited, or paywalled literature."
+}

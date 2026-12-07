@@ -1,6 +1,6 @@
 {
   "repository": "omar7550/ml-optimization-frontiers",
-  "module_count": 98,
+  "module_count": 99,
   "modules": [
     {
       "folder": "3block-admm-exact-convergence-frontier",
@@ -761,6 +761,12 @@
       "file_count": 6,
       "has_verify_sh": true,
       "has_checksums": false
+    },
+    {
+      "folder": "trust-region-exact-pep-frontiers",
+      "file_count": 7,
+      "has_verify_sh": true,
+      "has_checksums": true
     },
     {
       "folder": "tseng-2000-fbf-exact-contraction",
