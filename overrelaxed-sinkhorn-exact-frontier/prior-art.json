@@ -1,0 +1,163 @@
+{
+  "problem_id": "thibault_lehmann_overrelaxed_sinkhorn_exact_frontier",
+  "title": "Universal 3/2 Convergence Ceiling, Exact Convex-Smooth Period-3 Frontier, Projective Attracting Cycles, and Optimal-Parameter Failure for Over-Relaxed Sinkhorn-Knopp",
+  "date_checked": "2026-12-06",
+  "verdict": "PARTIAL_OVERLAP",
+  "exact_match": "partial",
+  "primary_landmarks": [
+    {
+      "authors": "Gabriel Peyre and Marco Cuturi",
+      "year": 2019,
+      "title": "Computational Optimal Transport: With Applications to Data Science",
+      "venue": "Foundations and Trends in Machine Learning 11(5-6):355-607",
+      "doi": "10.1561/2200000073",
+      "openalex_id": "W3039256091",
+      "openalex_citations_live": 4867
+    },
+    {
+      "authors": "Richard Sinkhorn and Paul Knopp",
+      "year": 1967,
+      "title": "Concerning nonnegative matrices and doubly stochastic matrices",
+      "venue": "Pacific Journal of Mathematics 21(2):343-348",
+      "doi": "10.2140/pjm.1967.21.343",
+      "openalex_id": "W2003447360",
+      "openalex_citations_live": 1440
+    },
+    {
+      "authors": "Philip A. Knight",
+      "year": 2008,
+      "title": "The Sinkhorn-Knopp Algorithm: Convergence and Applications",
+      "venue": "SIAM Journal on Matrix Analysis and Applications 30(1):261-275",
+      "doi": "10.1137/060659624",
+      "openalex_id": "W250209774",
+      "openalex_citations_live": 547
+    },
+    {
+      "authors": "Marco Cuturi",
+      "year": 2013,
+      "title": "Sinkhorn Distances: Lightspeed Computation of Optimal Transport",
+      "venue": "Advances in Neural Information Processing Systems 26 (NeurIPS 2013), pp. 2292-2300",
+      "arxiv_id": "1306.0895",
+      "doi": "10.48550/arXiv.1306.0895",
+      "openalex_id": "W1511358834",
+      "openalex_citations_live": 314
+    },
+    {
+      "authors": "Joel Franklin and Jens Lorenz",
+      "year": 1989,
+      "title": "On the scaling of multidimensional matrices",
+      "venue": "Linear Algebra and its Applications 114-115:717-735",
+      "doi": "10.1016/0024-3795(89)90490-4",
+      "openalex_id": "W2045361520",
+      "openalex_citations_live": 308
+    },
+    {
+      "authors": "Alexis Thibault, Lenaic Chizat, Charles Dossal, and Nicolas Papadakis",
+      "year": 2021,
+      "title": "Overrelaxed Sinkhorn-Knopp Algorithm for Regularized Optimal Transport",
+      "venue": "Algorithms 14(5):143",
+      "arxiv_id": "1711.01851v2",
+      "doi": "10.3390/a14050143",
+      "openalex_id": "W3014196033",
+      "openalex_citations_live": 58
+    },
+    {
+      "authors": "Tobias Lehmann, Max-K. von Renesse, Alexander Sambale, and Andre Uschmajew",
+      "year": 2022,
+      "title": "A note on overrelaxation in the Sinkhorn algorithm",
+      "venue": "Optimization Letters 16(8):2209-2220",
+      "arxiv_id": "2012.12562v3",
+      "doi": "10.1007/s11590-021-01830-0",
+      "openalex_id": "W3116124496",
+      "openalex_citations_live": 19
+    }
+  ],
+  "related_control_landmarks": [
+    {
+      "authors": "William P. Heath, Joaquin Carrasco, and Manuel de la Sen",
+      "year": 2015,
+      "title": "Second-order counterexamples to the discrete-time Kalman conjecture",
+      "venue": "Automatica 60:140-144",
+      "doi": "10.1016/j.automatica.2015.07.005"
+    },
+    {
+      "authors": "Peter Seiler and Joaquin Carrasco",
+      "year": 2021,
+      "title": "Construction of Periodic Counterexamples to the Discrete-Time Kalman Conjecture",
+      "venue": "IEEE Control Systems Letters 5(4):1291-1296",
+      "arxiv_id": "2009.02468v1",
+      "doi": "10.1109/LCSYS.2020.3033443"
+    }
+  ],
+  "arxiv_reproducible_query": {
+    "date_checked": "2026-12-06",
+    "query_url": "https://export.arxiv.org/api/query?search_query=all:Sinkhorn+AND+(all:overrelaxation+OR+all:overrelaxed+OR+all:%22over-relaxed%22)+AND+submittedDate:[200001010000+TO+202612062359]&start=0&max_results=50&sortBy=submittedDate&sortOrder=descending",
+    "total_results": 5,
+    "returned_arxiv_ids": [
+      "2609.33814v1",
+      "2603.12955v1",
+      "2410.14104v2",
+      "2012.12562v3",
+      "1711.01851v2"
+    ]
+  },
+  "evidence": [
+    {
+      "venue": "A",
+      "url": "https://www.mdpi.com/1999-4893/14/5/143",
+      "quote": "In the meanwhile, complementary results on the global convergence of our method presented in Section 4 have been provided in [lehmann2020note]. The authors show the existence of a parameter theta_0 such that both global convergence and local acceleration are ensured for overrelaxation parameters omega in (1, theta_0). This result is nevertheless theoretical and the numerical estimation of theta_0 is still an open question.",
+      "notes": "Thibault, Chizat, Dossal, and Papadakis (Algorithms 14(5):143, 2021; arXiv:1711.01851v2) establish the local linear convergence formula and optimal local parameter omega_opt = 2/(1 + sqrt(1 - theta^2)) in Proposition 2, prove global convergence via an adaptive KL-descent variant, and note in Remark 1 that numerical estimation of a joint global-convergence-and-acceleration parameter theta_0 remains open."
+    },
+    {
+      "venue": "A",
+      "url": "https://link.springer.com/article/10.1007/s11590-021-01830-0",
+      "quote": "Theorem 3: Let Lambda = Lambda(K) be the Birkhoff contraction ratio of K. For 0 < omega < 2/(1 + Lambda), the modified Sinkhorn algorithm converges, for any starting point, to (u*, v*) exponentially fast.",
+      "notes": "Lehmann, von Renesse, Sambale, and Uschmajew (Optimization Letters 16(8):2209-2220, 2022; arXiv:2012.12562v3) establish the local SOR convergence formula in Theorem 1, eq. (4), and prove global exponential convergence (modulo scaling gauge) for general m x n positive kernels over 0 < omega < 2/(1 + Lambda(K)) in Theorem 3 (in both Optimization Letters and arXiv v3) via the Hilbert projective metric. For entropic OT kernels K = exp(-C/eps) with a nonzero cost cross-difference (C_{ij} - C_{ij'} - C_{i'j} + C_{i'j'} != 0, i.e., non-additive/non-separable cost C, equivalently a non-rank-1 Gibbs kernel K = exp(-C/eps)), Lambda(K) -> 1^- and 2/(1 + Lambda(K)) -> 1^+ as eps -> 0^+. They do not investigate sharpness of 2/(1 + Lambda(K)), do not improve it for 2x2 or block-2x2 kernels or cocoercive 2-block SOR, and do not construct projective limit cycles for constant omega in (3/2, 2) or for omega_opt."
+    },
+    {
+      "venue": "B",
+      "url": "https://link.springer.com/article/10.1007/s10107-026-02361-1",
+      "quote": "Using the Hilbert metric on positive definite cones, we also obtain a global convergence result for a geodesic version of overrelaxation in a specific range of relaxation parameters. These techniques generalize corresponding results obtained for matrix scaling by Thibault et al. (Algorithms, 14(5):143, 2021) and Lehmann et al. (Optim. Lett., 16(8):2209--2220, 2022).",
+      "notes": "Soma and Uschmajew (Math. Program., 2026; DOI 10.1007/s10107-026-02361-1; arXiv:2410.14104v2) prove a Hilbert-metric global convergence bound 0 < omega < 2/(1 + sqrt(Lambda_1 * Lambda_2)) for geodesic overrelaxation in Operator Sinkhorn Iteration (OSI), and Eisenmann, Soma, Tang, and Uschmajew (arXiv:2603.12955v1, Mar. 2026) study numerical stability and local behavior for overrelaxed OSI; neither paper sharpens the constant-omega global convergence threshold beyond 2/(1 + Lambda), nor establishes the 3/2 universal ceiling, matching Popov/IQC upper frontier L_3(omega), or global failure of omega_opt."
+    },
+    {
+      "venue": "C",
+      "url": "https://export.arxiv.org/api/query?search_query=all:Sinkhorn+AND+(all:overrelaxation+OR+all:overrelaxed+OR+all:%22over-relaxed%22)+AND+submittedDate:[200001010000+TO+202612062359]&start=0&max_results=50&sortBy=submittedDate&sortOrder=descending",
+      "quote": "Date-bounded arXiv API query (2000-01-01 to 2026-12-06) for all:Sinkhorn AND (all:overrelaxation OR all:overrelaxed OR all:\"over-relaxed\") returned exactly 5 records: 2609.33814v1, 2603.12955v1, 2410.14104v2, 2012.12562v3, and 1711.01851v2.",
+      "notes": "None of the 5 arXiv records addresses constant-omega Popov/SOS global convergence beyond 2/(1+Lambda), the matching positive certificate up to L_3(omega) = (omega^2 - 3 omega + 3)/(omega(omega-1)), or smooth Sinkhorn attracting projective period-3 cycles beyond omega = 3/2."
+    },
+    {
+      "venue": "D",
+      "url": "https://arxiv.org/html/2009.02468v1",
+      "quote": "Seiler and Carrasco (IEEE Control Syst. Lett. 5(4):1291-1296, 2021; arXiv:2009.02468v1, Proposition 1) give a frequency-domain phase test for constructing periodic counterexamples to the discrete-time Kalman conjecture, extending second-order saturation counterexamples of Heath, Carrasco, and de la Sen (Automatica 60:140-144, 2015; DOI 10.1016/j.automatica.2015.07.005).",
+      "notes": "At z = exp(2*pi*i/3), Seiler and Carrasco's (2021, Proposition 1) period-3 phase test for G = H_omega reduces identically to Re G + 1/Lambda + |Im G|/sqrt(3) = 1/Lambda - omega*(omega - 1)/(omega^2 - 3*omega + 3) = 1/Lambda - 1/L_3(omega), so the sufficient existence direction of the scalar period-3 threshold L_3(omega) (that Lambda >= L_3(omega) suffices for a scalar period-3 cycle) is a corollary of Seiler and Carrasco (2021, Proposition 1), and Heath, Carrasco, and de la Sen (2015) construct attracting saturation cycles for other second-order systems. Our distinct contributions are: (i) explicit closed-form clipped period-3 orbit formulas (including the equality kink cycle (1/(omega-1), 1, 0) at Lambda = L_3(omega) for all omega in [3/2, 2), in particular (2, 1, 0) at omega = 3/2, Lambda = 1, alpha = 5/3) and a local exponential attraction proof on (L_3(omega), 1] for omega in (3/2, 2), (ii) matching positive global Lyapunov/Popov IQC certificates establishing omega in (0, 3/2] universally and L_3(omega) as the exact frontier for the bounded convex-smooth class on [3/2, 89/50], and (iii) smooth Sinkhorn matrix-scaling realizations (Theorem 4) with certified Banach-box attracting period-3 cycles in the true gauge quotient Q_{m,n} (and transport-plan space) in all dimensions m, n >= 2, including at omega_opt. Targeted searches across OpenReview and classical nonlinear SOR literature (Young 1971; Hageman and Porsching 1975) found no prior result establishing these Sinkhorn certificates or smooth Sinkhorn limit cycles."
+    },
+    {
+      "venue": "E",
+      "url": "https://zenodo.org/api/records?q=%22overrelaxation%22+AND+%22Sinkhorn%22&sort=mostrecent",
+      "quote": "Zenodo API returned 0 records for '\"overrelaxation\" AND \"Sinkhorn\"' and 0 records for '\"overrelaxed\" AND \"Sinkhorn\"'; GitHub and Zenodo Sinkhorn searches surfaced only Thibault et al. (2021) implementations and unrelated unregularized/Karp-Arrhenius Sinkhorn notes.",
+      "notes": "No competing 2024-2026 Zenodo preprint or GitHub repository found for our Sinkhorn global certificates or smooth Sinkhorn projective limit-cycle constructions."
+    }
+  ],
+  "novelty_summary": {
+    "established_prior_art": [
+      "Global convergence of standard Sinkhorn (omega = 1) and Birkhoff-Hopf Hilbert-metric contraction Lambda(K) (Sinkhorn & Knopp 1967; Franklin & Lorenz 1989; Knight 2008; Cuturi 2013; Peyre & Cuturi 2019).",
+      "Local linear convergence (modulo scaling gauge) of Over-Relaxed Sinkhorn for omega in (0, 2), optimal local parameter omega_opt = 2/(1 + sqrt(1 - theta^2)), and adaptive KL-descent global convergence (Thibault et al. 2021, Proposition 2 & Remark 1; Lehmann et al. 2022, Theorem 1, eq. (4)).",
+      "Global exponential convergence of constant-omega Over-Relaxed Sinkhorn for general m x n positive kernels over 0 < omega < 2/(1 + Lambda(K)) (Lehmann et al. 2022, Theorem 3) and operator-scaling generalizations 0 < omega < 2/(1 + sqrt(Lambda_1 * Lambda_2)) (Soma & Uschmajew 2026, Math. Program.; Eisenmann et al. 2026 on numerical stability and local behavior).",
+      "Discrete-time Kalman conjecture periodic counterexample phase test (Seiler & Carrasco 2021, Proposition 1, whose period-3 test at z = exp(2*pi*i/3) yields the sufficient existence direction of the scalar period-3 threshold L_3(omega) for G = H_omega) and second-order attracting saturation cycles for other plants (Heath, Carrasco & de la Sen 2015)."
+    ],
+    "new_contributions": [
+      "Theorem 1: Exact sharpness of 2/(1 + Lambda) for general Lambda-contractive Banach pairs via skew-coupled linear operators, explaining why triangle-inequality Hilbert-metric proofs cannot pass 2/(1 + Lambda).",
+      "Theorem 2: Universal parameter-free global convergence of 2x2 and block-2x2 m x n Over-Relaxed Sinkhorn (and bounded normalized convex-smooth Hilbert-space 2-block SOR with grad F_i(0) = 0) across the entire interval omega in (0, 3/2] for every Birkhoff ratio Lambda(K) in [0, 1), proved via an unconditional 2x2 Circle Criterion Lyapunov matrix on (1, 4 - 2*sqrt(2)] (handling Lambda = 0 separately and proving a direct two-step geometric bound covering the endpoint omega = 4 - 2*sqrt(2)) and a single parameter-free two-lag Popov certificate f_1 + (1/6) f_3 (2D Bernstein-certified on [1, 3/2] x [-1, 1] with an explicit 3-square exact rational time-domain SOS identity at omega = 3/2).",
+      "Theorem 3: Exact sharp period-3 convergence frontier Lambda < L_3(omega) = (omega^2 - 3 omega + 3)/(omega(omega - 1)) beyond 3/2 for the bounded convex-smooth recurrence class (slope-restricted 0 <= f_i' <= Lambda, grad F_i(0) = 0): certified pointwise with zero gap across omega in [3/2, 89/50] via the closed-form 2-term multiplier f_1 + c_{32}(omega) p_{3,2} (plus an all-(1,2) closed-form 1-term bound exceeding Lehmann et al.'s bound by the exact factor 2/sqrt(omega-1) > 2 on the second branch (4 - 2*sqrt(2), 2) of (13)), matched across all omega in [3/2, 2) by explicit closed-form clipped period-3 cycles on [L_3(omega), 1] (the exact equality boundary cycle (1/(omega-1), 1, 0) on the clipping kink at Lambda = L_3(omega), including (2, 1, 0) at (omega, Lambda, alpha) = (3/2, 1, 5/3), and exponentially attracting smooth-piece cycles on (L_3(omega), 1] for omega in (3/2, 2), complementing Seiler & Carrasco 2021, Prop. 1's sufficient scalar period-3 existence direction).",
+      "Theorem 4: Universal failure of constant-omega Over-Relaxed Sinkhorn beyond 3/2 in EVERY dimension m, n >= 2 (for smooth Sinkhorn kernels sufficiently close to Lambda = 1) via explicit certified Banach contraction boxes around the partially saturated (+1, +1, 0) cycle for all omega in (3/2, 2), together with the golden-ratio-threshold fully saturated (+1, +1, -1) tropical family for all omega in (phi, 2) and a certified smooth Banach contraction box for the finite omega_opt witness, lifted uniquely from the log-ratio quotient C^m x C^n to the true 1-parameter scaling-gauge quotient Q_{m,n} = (R_{>0}^m x R_{>0}^n)/{(t u, t^-1 v) : t > 0} via the exact (1 - omega)^2 / (1 - omega)^6 total-log-scale skew-product contraction (Lemma 1.1), yielding an explicit finite rational witness (a = 2^-16, e^{x*} = 2^8) where the exact locally optimal parameter omega_opt itself converges to an exponentially attracting period-3 cycle in Q_{m,n} (equivalently, an exponentially attracting period-3 transport-plan cycle (P^(0), P^(1), P^(2))) whose basin has the same nonempty open gauge-invariant preimage of positive Lebesgue measure in R_{>0}^m x R_{>0}^n.",
+      "Theorem 5: As an algebraic consequence of the published local SOR spectral-radius formula (Thibault et al. 2021, Prop. 2; Lehmann et al. 2022, Thm. 1, eq. (4)), exact closed-form rational speedup identity (1 - rho_SOR(omega, theta))/(1 - theta^2) = omega^2 r^2 / (r^2 - (omega - 1)^2) > omega/(2 - omega) for theta in (2*sqrt(omega-1)/omega, 1), proving a >3x spectral-gap ratio at omega = 3/2 in the high-theta regime theta in (2*sqrt(2)/3, 1) (vs. ratio 2/3 at theta = 1/2, and vanishing 1x asymptotic speedup under Lehmann et al.'s 2/(1 + Lambda) as theta -> 1^- in high-theta instances such as near-bijective / permutation-concentrated optimal plans where Lambda(K) >= theta -> 1^-; whereas a nonzero cost cross-difference alone forces Lambda(K) -> 1^- as eps -> 0^+ without necessarily forcing theta -> 1^-, e.g., C = [[0, 1], [1, 0]] with marginals (3/4, 1/4) and (1/4, 3/4) yields theta -> 1/3)."
+    ],
+    "open_scope_note": "Positive global convergence for general non-block-2x2 m x n positive kernels (m, n >= 3) across (2/(1+Lambda), 3/2] remains an open conjecture supported by numerical stress tests (zero cycles observed across 3x3 to 5x5 tropical and smooth instances for omega <= 1.49); our positive theorems are stated strictly for 2x2 kernels, block-2x2 m x n kernels, and Hilbert-space 2-block convex-smooth SOR with grad F_i(0) = 0, while our negative smooth limit-cycle theorems (Theorem 4, for Lambda(K) sufficiently close to 1) and local speedup law (Theorem 5) hold for ALL m, n >= 2."
+  },
+  "angles_completed": ["A", "B", "C", "D", "E"],
+  "unresolved_gaps": [
+    "OpenAlex filtered forward-citation list endpoint and Crossref search endpoint returned HTTP 429 rate-limit responses during automated batch polling; direct OpenAlex DOI lookups succeeded for all 7 primary landmark works (counts re-verified 2026-12-06) and related control landmarks, and reproducible date-bounded arXiv/Zenodo/web searches covered 2000-2026 literature."
+  ],
+  "recall_caveat": "PARTIAL_OVERLAP reflects documented prior work (Thibault et al. 2021; Lehmann et al. 2022; Soma & Uschmajew 2026; Seiler & Carrasco 2021; Heath, Carrasco & de la Sen 2015) and means no prior proof of our specific new theorems was located in these venues; it does not mathematically guarantee novelty."
+}
