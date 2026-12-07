@@ -1,0 +1,356 @@
+{
+  "schema_version": "step0-prior-art-v2",
+  "sweep_date": "2026-12-07",
+  "problem_slug": "polyak_stepsize_exact_frontiers",
+  "problem_title": "Exact Performance Estimation, Over-Relaxation Phase Transitions, Inexact-f* Bifurcations, Non-Monotonicity Ceilings, Two-Sided Separations, and Finite-Sum Curvature-Bias Laws for the Polyak Stepsize Method",
+  "exact_match": false,
+  "verdict": "PARTIAL_OVERLAP",
+  "angles_completed": ["A", "B", "C", "D", "E"],
+  "primary_anchors": [
+    {
+      "id": "polyak_1969_unsmooth",
+      "authors": "Boris T. Polyak",
+      "year": 1969,
+      "title": "Minimization of Unsmooth Functionals",
+      "venue": "USSR Computational Mathematics and Mathematical Physics, Vol. 9, No. 3, pp. 14-29",
+      "doi": "10.1016/0041-5553(69)90061-5",
+      "crossref_citations_verified_2026_12_07": 421
+    },
+    {
+      "id": "polyak_1987_book",
+      "authors": "Boris T. Polyak",
+      "year": 1987,
+      "title": "Introduction to Optimization",
+      "venue": "Optimization Software, Inc., Publications Division, New York (ISBN 0-911575-14-6)",
+      "url": "https://search.worldcat.org/search?q=bn:0911575146"
+    },
+    {
+      "id": "umeno_okubo_2015",
+      "authors": "Ken Umeno and Ken-ichi Okubo",
+      "year": 2015,
+      "title": "Exact Lyapunov exponents of the generalized Boole transformations",
+      "venue": "arXiv preprint",
+      "arxiv_id": "1510.08569v3",
+      "url": "https://arxiv.org/abs/1510.08569"
+    },
+    {
+      "id": "taylor_hendrickx_glineur_2017",
+      "authors": "Adrien B. Taylor, Julien M. Hendrickx, and Francois Glineur",
+      "year": 2017,
+      "title": "Smooth Strongly Convex Interpolation and Exact Worst-Case Performance of First-Order Methods",
+      "venue": "Mathematical Programming, Vol. 161, pp. 307-345",
+      "doi": "10.1007/s10107-016-1009-3",
+      "crossref_citations_verified_2026_12_07": 134
+    },
+    {
+      "id": "deklerk_glineur_taylor_2017",
+      "authors": "Etienne de Klerk, Francois Glineur, and Adrien B. Taylor",
+      "year": 2017,
+      "title": "On the Worst-Case Complexity of the Gradient Method with Exact Line Search for Smooth Strongly Convex Functions",
+      "venue": "Optimization Letters, Vol. 11, pp. 1185-1199",
+      "doi": "10.1007/s11590-016-1087-4",
+      "crossref_citations_verified_2026_12_07": 50
+    },
+    {
+      "id": "hazan_kakade_2019",
+      "authors": "Elad Hazan and Sham Kakade",
+      "year": 2019,
+      "title": "Revisiting the Polyak Step Size",
+      "venue": "arXiv preprint",
+      "arxiv_id": "1905.00313v2",
+      "url": "https://arxiv.org/abs/1905.00313"
+    },
+    {
+      "id": "barre_taylor_daspremont_2020",
+      "authors": "Mathieu Barre, Adrien Taylor, and Alexandre d'Aspremont",
+      "year": 2020,
+      "title": "Complexity Guarantees for Polyak Steps with Momentum",
+      "venue": "Conference on Learning Theory (COLT 2020), PMLR 125:452-478",
+      "arxiv_id": "2002.00915v2",
+      "url": "https://arxiv.org/abs/2002.00915"
+    },
+    {
+      "id": "loizou_vaswani_laradji_lacoste_julien_2021",
+      "authors": "Nicolas Loizou, Sharan Vaswani, Issam Laradji, and Simon Lacoste-Julien",
+      "year": 2021,
+      "title": "Stochastic Polyak Step-size for SGD: An Adaptive Learning Rate for Fast Convergence",
+      "venue": "AISTATS 2021, PMLR 130:1306-1314",
+      "arxiv_id": "2002.10542v3",
+      "url": "https://arxiv.org/abs/2002.10542"
+    },
+    {
+      "id": "orvieto_lacoste_julien_loizou_2022",
+      "authors": "Antonio Orvieto, Simon Lacoste-Julien, and Nicolas Loizou",
+      "year": 2022,
+      "title": "Dynamics of SGD with Stochastic Polyak Stepsizes: Truly Adaptive Variants and Convergence to Exact Solution",
+      "venue": "NeurIPS 2022",
+      "arxiv_id": "2205.04583v5",
+      "url": "https://arxiv.org/abs/2205.04583"
+    },
+    {
+      "id": "huang_qi_2024",
+      "authors": "Ya-Kui Huang and Hou-Duo Qi",
+      "year": 2024,
+      "title": "Analytic Analysis of the Worst-Case Complexity of the Gradient Method with Exact Line Search and the Polyak Stepsize",
+      "venue": "arXiv preprint",
+      "arxiv_id": "2407.04914v1",
+      "url": "https://arxiv.org/abs/2407.04914"
+    },
+    {
+      "id": "orabona_dorazio_2025",
+      "authors": "Francesco Orabona and Ryan D'Orazio",
+      "year": 2025,
+      "title": "New Perspectives on the Polyak Stepsize: Surrogate Functions and Negative Results",
+      "venue": "arXiv preprint",
+      "arxiv_id": "2505.20219v2",
+      "url": "https://arxiv.org/abs/2505.20219"
+    },
+    {
+      "id": "he_gao_jiang_2025",
+      "authors": "Chang He, Wenzhi Gao, and Bo Jiang",
+      "year": 2025,
+      "title": "New Results on the Polyak Stepsize: Tight Convergence Analysis and Universal Function Classes",
+      "venue": "arXiv preprint",
+      "arxiv_id": "2512.06231v3",
+      "url": "https://arxiv.org/abs/2512.06231"
+    }
+  ],
+  "per_theorem_novelty": {
+    "theorem_1_exact_overrelaxed_polyak_multimetric_pep_frontiers": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "Barre, Taylor, and d'Aspremont (COLT 2020, Proposition 1; encoded in PEPit polyak_steps_in_distance_to_optimum.py) proved the exact alpha-conditioned 1-step distance contraction (alpha*L - 1)*(1 - alpha*mu)/(alpha*(L+mu) - 1) specifically at gamma = 2 (and analyzed a modified Variant II step for function value in Proposition 2); Huang and Qi (2024, arXiv:2407.04914v1, Theorem 3, Eq. (32), Sec. 3.2) claimed the quadratic distance bound 1 - gamma*(4 - gamma)*mu*L/(L + mu)^2 over F_{mu,L} for gamma in (0, 2]; He, Gao, and Jiang (2025, arXiv:2512.06231v3, Theorem 3.1) constructed 2D quadratic lower bounds for gamma in (0, 4) when kappa > max(4/gamma - 1, gamma/(4 - gamma)).",
+      "novel_contribution": "Establishes the exact closed-form 3-regime 1-step distance PEP frontier rho_d(kappa, gamma) = max((1 - gamma/(sqrt(kappa)+1))^2, 1 - gamma*(4-gamma)*kappa/(kappa+1)^2, (gamma*sqrt(kappa)/(sqrt(kappa)+1) - 1)^2) across ALL kappa > 1 and ALL gamma > 0 in dim(H) >= 2 via a direct two-constraint piecewise-affine proof (plus rational LDL^T Gram matrices) and matching 1D C^{1,1} two-piece quadratic / 2D quadratic witnesses: (i) identifies the Tribonacci phase boundary kappa_T = s_T^2 (s_T^3 = s_T^2 + s_T + 1) and explicitly refutes Huang and Qi (2024, Theorem 3, Eq. (32), Sec. 3.2) on the entire pocket 1 < kappa < kappa_T, 0 < gamma < gamma_-(kappa), including classical Polyak gamma = 1 for 1 < kappa < kappa_1* ~ 2.2290 (with exact-rational 1D witness 1681/4900 > 1/3 at kappa = 2); (ii) establishes the exact non-quadratic stability phase transition gamma_stab(kappa) = 2 + 2/sqrt(kappa) in (2, 4); (iii) proves an exact rank-1 3x3 LDL^T alpha-conditioned function-value certificate yielding the exact zero-gap global function frontier rho_f(kappa, gamma) = 1 - gamma + (kappa+1)^2*gamma^2/(16*kappa) for all gamma in [8*kappa/(kappa+1)^2, 2] in dim(H) >= 2 and proving gamma_f*(kappa) = 8*kappa/(kappa+1)^2 uniquely minimizes worst-case 1-step function contraction at eps^2."
+    },
+    "theorem_2_inexact_fstar_bifurcation_and_clipped_polyak_transition": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "In the dynamical-systems literature, Umeno and Okubo (arXiv:1510.08569v3) analyzed the exact two-parameter generalized Boole transformation x -> A*x - B/x (matching our under-estimation map on 0 < gamma < 2 with A = 1 - gamma/2, B = gamma*Delta/a), its invariant Cauchy law, mixing, and Lyapunov exponents; Hazan and Kakade (2019) analyzed doubling schemes for unknown f*; Barre, Taylor, and d'Aspremont (2020, Lemma 3) showed under-estimated f* does not break their modified Variant II scheme; Orabona and D'Orazio (2025, arXiv:2505.20219v2, Propositions 1-3) proved instability of x*, existence of a cycle, and measure-zero good initializations for gamma = 1 on h(x) = x^2/2 + a (a > 0).",
+      "novel_contribution": "Synthesizes and extends the inexact-f* analysis across all gamma > 0 for BOTH under-estimation (f_hat = f* - Delta) and over-estimation (f_hat = f* + Delta): (i) characterizes the full 4-regime under-estimation bifurcation across gamma in (0, inf) (generalized Boole regime on (0, 2), exact involution at gamma = 2, attracting 2-cycle on (2, 4) with quadratic single map and quartic 2-step return map at gamma = 3, and global blowup for gamma >= 4); (ii) for over-estimation, characterizes safeguarded stall vs. finite-step entry (with exact boundary preimage and strict 1-step penetration Delta/M at gamma = 2) and unsafeguarded global attraction on (0, 2) vs. continuum of positive 2-cycles at gamma = 2; and (iii) for clipped Polyak on F_{mu,L}, proves a sharp phase transition at alpha_max = 2/L: exact global Q-linear convergence to x* with ZERO Delta-error floor for every alpha_max < 2/L and arbitrary Delta >= 0, contrasted with exact period-2 trapping at alpha_max = 2/L and local origin repulsion for alpha_max > 2/L (Delta > 0)."
+    },
+    "theorem_3_nonmonotonicity_ceilings_and_composite_lyapunov_restoration": {
+      "classification": "NOVEL",
+      "overlap_summary": "Qualitative non-monotonicity of Polyak function values is noted in He, Gao, and Jiang (2025) and Orabona and D'Orazio (2025), and standard O(1/K) distance-telescoping bounds on F_{0,L} are classical (Polyak 1969, Hazan and Kakade 2019, He-Gao-Jiang 2025 Theorem 4.2); our checked five-venue sweep located no prior proof of the exact closed-form objective and gradient-norm monotonicity breakdown thresholds gamma_mono(kappa) and gamma_g^{quad}(kappa) or the exact composite Lyapunov impossibility transition at gamma = 2 on F_{0,L}.",
+      "novel_contribution": "Establishes: (i) the exact objective-monotonicity breakdown threshold gamma_mono(kappa) = min(2, 16*kappa/(kappa+1)^2) over gamma in (0, 2] on F_{mu,L} (dim(H) >= 2; yielding classical-Polyak cutoff kappa = 7 + 4*sqrt(3) and gamma = 2 cutoff kappa = 3 + 2*sqrt(2)); (ii) the exact closed-form quadratic gradient-norm monotonicity threshold gamma_g^{quad}(kappa) = 4*kappa/(kappa - sqrt(kappa) + 1)^2 (reduced from arbitrary quadratic spectra to {mu, L} by convexity of lambda^{-1} and lambda^2, yielding golden-ratio fourth-power cutoff kappa = phi^4 at gamma = 1), paired with Theta(gamma^2*kappa^2) lower and LDL^T upper bounds; and (iii) composite monotone energy restoration E_lambda(x) = (f(x) - f*) + lambda*||x - x*||^2 on F_{0,L}: proved strictly monotone for every gamma in (0, 2) whenever lambda >= L*gamma/(2*(2 - gamma)) (with explicit lambda-dependent Q-linear rate on F_{mu,L}), paired with necessary lower bounds and exact impossibility for ANY finite lambda > 0 at gamma = 2 via an explicit 1D C^{1,1} asymmetric Huber-quadratic."
+    },
+    "theorem_4_exact_two_sided_separations_polyak_els_gd": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "de Klerk, Glineur, and Taylor (2017) proved the exact 1-step function-value rate eps^2 for exact line search; Taylor, Hendrickx, and Glineur (2017) proved eps^2 for optimal constant-step GD at alpha = 2/(L+mu); Huang and Qi (2024) noted that gamma = 2 Polyak and ELS share the same worst-case rate eps^2 (in distance vs. function value respectively) and analyzed asymptotic 2D zigzagging on quadratics.",
+      "novel_contribution": "Establishes exact zero-float rational two-sided quantitative separations across distance, objective value, and gradient norm between gamma = 1 Polyak, gamma = 2 Polyak, Exact Line Search (ELS), and optimal constant-step GD (alpha = 2/(L+mu)): (i) proves an exact distance-vs-objective duality between gamma = 2 Polyak and ELS on Q_{mu,L}, showing ELS is strictly worse than eps^2 in 1-step distance for every kappa > 1 with exact asymptotic speedup factor lim_{kappa->inf} (1 - rho_d^{Polyak(2)})/(1 - rho_d^{ELS}) = 2, while ELS contracts objective value by eps^2 as gamma = 2 Polyak spikes objective value by (kappa-1)^2/(4*kappa); (ii) proves 1-step finite termination of gamma = 2 Polyak (ratio 0) vs. geometric decay eps^{2K} of optimal constant GD on 1D quadratics, contrasted with strict superiority of optimal GD over classical gamma = 1 Polyak in both worst-case distance and objective value (and of ELS over gamma = 1 Polyak in worst-case objective value, whereas gamma = 1 Polyak beats ELS in worst-case distance at large kappa); and (iii) exhibits exact-rational 2D single-instance metric-reversal witnesses."
+    },
+    "theorem_5_exact_finitesum_sps_frontier_and_curvature_bias_floor": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "Theorem 5B is a direct corollary of Loizou et al. (AISTATS 2021, arXiv:2002.10542v3, Eq. (5) and the 1-step inequality preceding Eq. (18)) upon setting c = 1/gamma and gamma_b = gamma/(2*mu) (making the cap inactive on F_{mu,L}); Orvieto et al. (NeurIPS 2022, arXiv:2205.04583v5, Sec. 4 and Appendix D.1 Proposition 4) already derived curvature cancellation and convergence to the unweighted mean of component minimizers for decreasing SPS on 1D quadratics, which yields our gamma -> 0+ normalized floor on the 2-component instance; Orabona and D'Orazio (2025, Proposition 4) constructed a related 1D example with target below the component minima; Gower, Garrigos, Loizou, Oikonomou, Mishchenko, and Schaipp (2025, arXiv:2504.01898v1) analyzed idealized SPS*.",
+      "novel_contribution": "Establishes: (i) the exact interpolating finite-sum gamma-SPS contraction frontier rho_d(kappa, gamma) = max(B_1, B_2, B_3) on F_{mu,L} (dim(H) >= 2) with exact over-relaxation stability boundary gamma_stab(kappa) = 2 + 2/sqrt(kappa); and (ii) on the 2-component heterogeneous-curvature quadratic F = (1/2)(f_1 + f_2), the exact closed-form fixed-gamma stationary suboptimality law ((kappa-1)^2/kappa + gamma)/(4 - gamma) for uniform random gamma-SPS and the exact period-2 limit-cycle average ((gamma^2 - 4*gamma + 8)*(kappa-1)^2/(2*kappa) + gamma^2)/(4 - gamma)^2 for deterministic cyclic gamma-SPS across all gamma in (0, 4), explicitly bridging the gamma -> 0+ Orvieto et al. curvature-bias floor to the gamma -> 4- blowup poles and contrasting with exact constant-step SGD variance."
+    }
+  },
+  "evidence": [
+    {
+      "venue": "A",
+      "id": "polyak_1969_unsmooth_ussr",
+      "url": "https://doi.org/10.1016/0041-5553(69)90061-5",
+      "summary": "Boris T. Polyak (1969), Minimization of unsmooth functionals, USSR Comput. Math. Math. Phys. 9(3):14-29 (Crossref verified 421 citations).",
+      "notes": "Original source introducing the Polyak stepsize rule for subgradient minimization and establishing distance contraction for gamma in (0, 2) under nonsmooth convexity; does not derive exact smooth strongly convex PEP frontiers, non-quadratic stability boundaries beyond gamma = 2, or function-value monotonicity ceilings."
+    },
+    {
+      "venue": "A",
+      "id": "umeno_okubo_2015_boole",
+      "url": "https://arxiv.org/abs/1510.08569",
+      "summary": "Ken Umeno and Ken-ichi Okubo (2015), Exact Lyapunov exponents of the generalized Boole transformations, arXiv:1510.08569v3.",
+      "notes": "Analyzes the exact two-parameter generalized Boole transformation x -> A*x - B/x (invariant Cauchy law, mixing, and exact Lyapunov exponents), which coincides with our under-estimation map T_gamma^- on 0 < gamma < 2 (A = 1 - gamma/2, B = gamma*Delta/a); explicitly credited alongside Orabona-D'Orazio (2025) in Theorem 2A."
+    },
+    {
+      "venue": "A",
+      "id": "taylor_hendrickx_glineur_2017_mp",
+      "url": "https://doi.org/10.1007/s10107-016-1009-3",
+      "summary": "Adrien B. Taylor, Julien M. Hendrickx, and Francois Glineur (2017), Smooth strongly convex interpolation and exact worst-case performance of first-order methods, Math. Program. 161:307-345 (Crossref verified 134 citations).",
+      "notes": "Establishes exact F_{mu,L} interpolation inequalities (THG) and exact fixed-step GD worst-case rates max((1 - alpha*mu)^2, (1 - alpha*L)^2); provides the interpolation framework used in all our exact LDL^T proofs and rational witnesses."
+    },
+    {
+      "venue": "A",
+      "id": "deklerk_glineur_taylor_2017_ol",
+      "url": "https://doi.org/10.1007/s11590-016-1087-4",
+      "summary": "Etienne de Klerk, Francois Glineur, and Adrien B. Taylor (2017), On the worst-case complexity of the gradient method with exact line search for smooth strongly convex functions, Optim. Lett. 11:1185-1199 (Crossref verified 50 citations).",
+      "notes": "Proves the exact 1-step worst-case objective contraction rate ((L - mu)/(L + mu))^2 for exact line search on F_{mu,L}; provides the ELS objective baseline contrasted with our ELS distance inferiority and Polyak duality in Theorem 4."
+    },
+    {
+      "venue": "A",
+      "id": "hazan_kakade_2019_arxiv",
+      "url": "https://arxiv.org/abs/1905.00313",
+      "summary": "Elad Hazan and Sham Kakade (2019), Revisiting the Polyak step size, arXiv:1905.00313v2.",
+      "notes": "Proves universal convergence rates of classical Polyak stepsize across nonsmooth, smooth, and strongly convex classes plus a doubling schedule for unknown f*; does not derive tight PEP frontiers over gamma > 0, non-monotonicity thresholds, or clipped-Polyak phase transitions."
+    },
+    {
+      "venue": "A",
+      "id": "barre_taylor_daspremont_2020_colt",
+      "url": "https://arxiv.org/abs/2002.00915",
+      "summary": "Mathieu Barre, Adrien Taylor, and Alexandre d'Aspremont (2020), Complexity Guarantees for Polyak Steps with Momentum, COLT 2020 (arXiv:2002.00915v2).",
+      "notes": "Proves exact alpha-conditioned 1-step distance contraction for gamma = 2 Polyak (Proposition 1) and function contraction for a modified Variant II step (Proposition 2), plus robustness Lemma 3 for under-estimated f*; does not treat general gamma > 0 distance or function frontiers for standard gamma-Polyak, non-quadratic breakdown for gamma < 2 or gamma > 2, or inexact-f* limit-cycle bifurcations."
+    },
+    {
+      "venue": "A",
+      "id": "loizou_et_al_2021_aistats",
+      "url": "https://arxiv.org/abs/2002.10542",
+      "summary": "Nicolas Loizou, Sharan Vaswani, Issam Laradji, and Simon Lacoste-Julien (2021), Stochastic Polyak Step-size for SGD: An Adaptive Learning Rate for Fast Convergence, AISTATS 2021 (arXiv:2002.10542v3).",
+      "notes": "Introduces SPS and SPS_max for finite-sum SGD and proves convergence to an interpolation-gap neighborhood sigma_f^2; does not derive our exact over-relaxation stability boundary 2 + 2/sqrt(kappa) or our exact gamma -> 0+ irreducible curvature-bias floor (kappa-1)^2/(4*kappa)*sigma_f^2."
+    },
+    {
+      "venue": "A",
+      "id": "orvieto_et_al_2022_neurips",
+      "url": "https://arxiv.org/abs/2205.04583",
+      "summary": "Antonio Orvieto, Simon Lacoste-Julien, and Nicolas Loizou (2022), Dynamics of SGD with Stochastic Polyak Stepsizes: Truly Adaptive Variants and Convergence to Exact Solution, NeurIPS 2022 (arXiv:2205.04583v5).",
+      "notes": "Studies SPS dynamics, adaptive step caps, and decreasing-stepsize variants for convergence to the exact solution; complements our exact Theorem 2C clipped-Polyak alpha_max = 2/L phase transition and Theorem 5C non-vanishing gamma -> 0+ bias law."
+    },
+    {
+      "venue": "B",
+      "id": "barre_daspremont_2019_arxiv",
+      "url": "https://arxiv.org/abs/1906.03056",
+      "summary": "Mathieu Barre and Alexandre d'Aspremont (2019), Polyak Steps for Adaptive Fast Gradient Method, arXiv:1906.03056v1.",
+      "notes": "Earlier preprint proposing adaptive fast gradient methods using Polyak stepsize estimates of strong convexity; cites Polyak (1987) and Hazan-Kakade (2019) without general-gamma exact PEP frontiers."
+    },
+    {
+      "venue": "B",
+      "id": "gower_defazio_rabbat_2021_arxiv",
+      "url": "https://arxiv.org/abs/2106.11851",
+      "summary": "Robert M. Gower, Aaron Defazio, and Michael Rabbat (2021), Stochastic Polyak Stepsize with a Moving Target, arXiv:2106.11851v2.",
+      "notes": "Cites Loizou et al. (2021) and addresses unknown component minima via a moving target estimate; does not derive exact 1D/2D limit-cycle Floquet multipliers or clipped alpha_max = 2/L transitions."
+    },
+    {
+      "venue": "B",
+      "id": "gower_et_al_2022_slack_sps",
+      "url": "https://arxiv.org/abs/2202.12328",
+      "summary": "Robert M. Gower, Mathieu Blondel, Nidham Gazagnadou, and Fabian Pedregosa (2022), Cutting Some Slack for SGD with Adaptive Polyak Stepsizes, arXiv:2202.12328v2.",
+      "notes": "Introduces slack-variable interpretations of SPS in finite-sum optimization; does not analyze heterogeneous-curvature 2-component exact stationary bias or cyclic period-2 limit cycles."
+    },
+    {
+      "venue": "B",
+      "id": "wang_johansson_zhang_2023_icml",
+      "url": "https://arxiv.org/abs/2305.12939",
+      "summary": "Xiaoyu Wang, Mikael Johansson, and Tong Zhang (2023), Generalized Polyak Step Size for First Order Optimization with Momentum, ICML 2023 (arXiv:2305.12939).",
+      "notes": "Cites Hazan-Kakade (2019), Barre-Taylor-d'Aspremont (2020), and Loizou et al. (2021) to design generalized Polyak steps with Heavy-Ball momentum; does not derive exact PEP frontiers for gamma-Polyak or non-monotonicity phase transitions."
+    },
+    {
+      "venue": "B",
+      "id": "garrigos_gower_schaipp_2023_fvl",
+      "url": "https://arxiv.org/abs/2307.14528",
+      "summary": "Guillaume Garrigos, Robert M. Gower, and Fabian Schaipp (2023), Function Value Learning: Adaptive Learning Rates Based on the Polyak Stepsize and Function Splitting in ERM, arXiv:2307.14528v1.",
+      "notes": "Studies Polyak-based ERM splitting with learned component optima; cites Loizou et al. (2021) and Orvieto et al. (2022) without exact PEP bounds or curvature-bias asymptotics."
+    },
+    {
+      "venue": "B",
+      "id": "schaipp_gower_ulbrich_2023_prox_sps",
+      "url": "https://arxiv.org/abs/2301.04935",
+      "summary": "Fabian Schaipp, Robert M. Gower, and Michael Ulbrich (2023), A Stochastic Proximal Polyak Step Size, arXiv:2301.04935v2.",
+      "notes": "Extends SPS to composite proximal problems; does not establish exact smooth strongly convex PEP frontiers or inexact-f* bifurcation diagrams."
+    },
+    {
+      "venue": "C",
+      "id": "huang_qi_2024_analytic_pep",
+      "url": "https://arxiv.org/abs/2407.04914",
+      "summary": "Ya-Kui Huang and Hou-Duo Qi (2024), Analytic analysis of the worst-case complexity of the gradient method with exact line search and the Polyak stepsize, arXiv:2407.04914v1.",
+      "notes": "Gives an analytic proof of ELS rate eps^2 and claims the distance bound 1 - 4*tilde_gamma*(2 - tilde_gamma)*mu*L/(L + mu)^2 for alpha_k = 2*tilde_gamma*(f_k - f*)/||g_k||^2, tilde_gamma in (0, 1] in Theorem 3, Eq. (32), Sec. 3.2 (where Eq. (43) drops the factor 2*alpha_k/(2*mu*beta + zeta_1) on the function-gap term when rescaling Eq. (36)). Our Theorem 1A explicitly refutes Theorem 3, Eq. (32) on the entire low-kappa, low-gamma pocket 1 < kappa < kappa_T, 0 < gamma < gamma_-(kappa) (including classical gamma = 1 at kappa = 2)."
+    },
+    {
+      "venue": "C",
+      "id": "zamani_glineur_2024_subgrad_polyak",
+      "url": "https://arxiv.org/abs/2407.15195",
+      "summary": "Moslem Zamani and Francois Glineur (2024), Exact Convergence rate of the subgradient method by using Polyak step size, arXiv:2407.15195v1.",
+      "notes": "Establishes exact PEP convergence rates for the nonsmooth Lipschitz subgradient method with Polyak stepsize (O(1/K^{1/4}) last-iterate behavior); complementary to our smooth strongly convex F_{mu,L} and F_{0,L} frontiers."
+    },
+    {
+      "venue": "C",
+      "id": "orabona_dorazio_2025_surrogate",
+      "url": "https://arxiv.org/abs/2505.20219",
+      "summary": "Francesco Orabona and Ryan D'Orazio (2025), New Perspectives on the Polyak Stepsize: Surrogate Functions and Negative Results, arXiv:2505.20219v2.",
+      "notes": "Interprets Polyak stepsize as GD on (f - f*)^2/2 and proves negative results for f_hat = 0 < f* (Propositions 1-3 for gamma = 1 on x^2/2 + a, and Proposition 4 for a 1D non-interpolating SPS example); our Theorems 2 and 5 extend these into complete exact parameter-space bifurcation laws across all gamma > 0, clipped alpha_max = 2/L transitions, and exact heterogeneous-curvature bias floors."
+    },
+    {
+      "venue": "C",
+      "id": "he_gao_jiang_2025_tight_polyak",
+      "url": "https://arxiv.org/abs/2512.06231",
+      "summary": "Chang He, Wenzhi Gao, and Bo Jiang (2025), New Results on the Polyak Stepsize: Tight Convergence Analysis and Universal Function Classes, arXiv:2512.06231v3.",
+      "notes": "Constructs worst-case 2D quadratic lower bounds for gamma-PolyakGD (gamma in (0, 4)) when kappa > max(4/gamma - 1, gamma/(4-gamma)), analyzes floating-point escape from the 2D period-2 ray orbit, and proves Holder smoothness/growth rates; does not establish exact 1-step non-quadratic F_{mu,L} PEP frontiers for distance, function value, or gradient norm, nor monotonicity breakdown thresholds or composite Lyapunov transitions."
+    },
+    {
+      "venue": "D",
+      "id": "pepit_2022_goujaud_et_al",
+      "url": "https://arxiv.org/abs/2201.04040",
+      "summary": "Baptiste Goujaud, Celine Moucer, Francois Glineur, Julien M. Hendrickx, Adrien B. Taylor, and Aymeric Dieuleveut (2022/2024), PEPit: computer-assisted worst-case analyses of first-order optimization methods in Python, Math. Program. Comput. (arXiv:2201.04040v2).",
+      "notes": "Python PEP toolbox whose adaptive_methods directory implements exactly two Polyak examples taken from Barre-Taylor-d'Aspremont (2020) Propositions 1 and 2."
+    },
+    {
+      "venue": "D",
+      "id": "pepit_github_polyak_distance",
+      "url": "https://github.com/PerformanceEstimation/PEPit/blob/master/PEPit/examples/adaptive_methods/polyak_steps_in_distance_to_optimum.py",
+      "summary": "PEPit adaptive_methods/polyak_steps_in_distance_to_optimum.py (live inspected 2026-12-07).",
+      "notes": "Verified directly from GitHub: encodes only the gamma = 2 effective-stepsize bound (alpha*L - 1)*(1 - alpha*mu)/(alpha*(L+mu) - 1) from Barre et al. (2020, Proposition 1); contains no general-gamma frontier, no non-quadratic 1D branch, and no over-relaxation stability boundary."
+    },
+    {
+      "venue": "D",
+      "id": "pepit_github_polyak_function",
+      "url": "https://github.com/PerformanceEstimation/PEPit/blob/master/PEPit/examples/adaptive_methods/polyak_steps_in_function_value.py",
+      "summary": "PEPit adaptive_methods/polyak_steps_in_function_value.py (live inspected 2026-12-07).",
+      "notes": "Verified directly from GitHub: encodes only Barre et al. (2020, Proposition 2) for the modified step ||g_k||^2 = 2*L*(2 - L*alpha)*(f_k - f*), not the classical or over-relaxed Polyak rule alpha_k = gamma*(f_k - f*)/||g_k||^2."
+    },
+    {
+      "venue": "D",
+      "id": "autolyap_github_repo",
+      "url": "https://github.com/AutoLyap/AutoLyap",
+      "summary": "AutoLyap GitHub repository (live tree inspection 2026-12-07).",
+      "notes": "Verified directly via GitHub API recursive tree query: AutoLyap contains Chambolle-Pock and standard fixed-step Lyapunov scripts and contains zero Polyak stepsize modules or composite Lyapunov proofs."
+    },
+    {
+      "venue": "E",
+      "id": "gower_garrigos_loizou_oikonomou_2025_sps_star",
+      "url": "https://arxiv.org/abs/2504.01898",
+      "summary": "Robert M. Gower, Guillaume Garrigos, Nicolas Loizou, Dimitris Oikonomou, Konstantin Mishchenko, and Fabian Schaipp (2025), Analysis of an Idealized Stochastic Polyak Method and its Application to Black-Box Model Distillation, arXiv:2504.01898v1.",
+      "notes": "Recent 2025 preprint on idealized SPS* and momentum; does not derive exact F_{mu,L} PEP frontiers or exact fixed-gamma 2-component heterogeneous curvature bias laws."
+    },
+    {
+      "venue": "E",
+      "id": "kunstner_dorazio_portella_taylor_2026_mirror_polyak",
+      "url": "https://arxiv.org/abs/2608.17252",
+      "summary": "Frederik Kunstner, Ryan D'Orazio, Victor S. Portella, and Adrien Taylor (2026), Mirror Polyak and a Primal-Dual Lifting, arXiv:2608.17252v1.",
+      "notes": "Recent August 2026 preprint analyzing Bregman-geometry Mirror Polyak and primal-dual lifting to eliminate unknown f*; orthogonal to our Euclidean exact F_{mu,L} PEP frontiers and inexact-f* bifurcation phase diagrams."
+    },
+    {
+      "venue": "E",
+      "id": "yoon_choudhury_greenberg_loizou_2026_polyakeg",
+      "url": "https://arxiv.org/abs/2609.26581",
+      "summary": "TaeHo Yoon, Sayantan Choudhury, Ezra Greenberg, and Nicolas Loizou (2026), Polyak-Type Extragradient Methods for Monotone Root-Finding Problems, arXiv:2609.26581v1.",
+      "notes": "Recent September 2026 preprint on Polyak-type extragradient for monotone operators; disjoint from unconstrained F_{mu,L} gradient-method PEP frontiers."
+    },
+    {
+      "venue": "E",
+      "id": "zhang_shi_gu_2026_shb_polyak",
+      "url": "https://arxiv.org/abs/2609.36668",
+      "summary": "Jiawei Zhang, Qitan Shi, and Yuantao Gu (2026), Stochastic Heavy Ball with Polyak Step Size and Armijo Line Search: A General Convergence Analysis, arXiv:2609.36668v1.",
+      "notes": "Recent September 2026 preprint on stochastic Heavy-Ball with Polyak and Armijo steps; does not compute exact PEP constants, monotonicity cutoffs, or limit-cycle Floquet multipliers."
+    },
+    {
+      "venue": "E",
+      "id": "weraarchakul_zheng_2026_dcsg",
+      "url": "https://arxiv.org/abs/2611.19788",
+      "summary": "Kornpholkrit Weraarchakul and Yang Zheng (2026), Distance-Certified Polyak-type Stepsizes for Subgradient Methods under Holder Growth, arXiv:2611.19788v1.",
+      "notes": "Recent November 2026 preprint on nonsmooth subgradient methods with distance-certified Polyak-type stepsizes under Holder growth; distinct setting from smooth F_{mu,L} exact PEP."
+    },
+    {
+      "venue": "E",
+      "id": "caporali_altschuler_hanin_2026_cdp",
+      "url": "https://arxiv.org/abs/2611.26475",
+      "summary": "Francesco Caporali, Jason M. Altschuler, and Boris Hanin (2026), A new algorithmic approach for finding flat minima: critically damped Polyak stepsizes, arXiv:2611.26475v1.",
+      "notes": "Recent November 2026 preprint studying gamma near 4 critically damped Polyak stepsizes for Morse-Bott flat minima bias; interestingly aligns with our quadratic stability limit gamma = 4 while our Theorem 1A proves that over non-quadratic F_{mu,L} the exact global stability boundary drops strictly to 2 + 2/sqrt(kappa)."
+    },
+    {
+      "venue": "E",
+      "id": "zenodo_api_sweep_2026",
+      "url": "https://zenodo.org/api/records?q=%22Polyak+stepsize%22&sort=mostrecent",
+      "summary": "Live Zenodo REST API query (2026-12-07) for the exact phrase 'Polyak stepsize' (two broader phrase queries timed out on the public endpoint).",
+      "notes": "Returned 0 indexed records for 'Polyak stepsize'; because Zenodo search coverage is partial and broader queries timed out, zero results reflect only the checked query and do not prove absence from unindexed repositories."
+    }
+  ],
+  "unresolved_gaps": [
+    "Paywalled historical Russian-language editions and older conference proceedings not indexed with full text in arXiv/Crossref/Zenodo could not be inspected verbatim beyond bibliographic metadata and standard English translations.",
+    "OpenAlex broader search queries rate-limited (HTTP 429), aiXiv was unreachable, and two broader Zenodo phrase queries timed out on 2026-12-07; exact live citation counts are recorded only for DOIs directly confirmed from Crossref responses.",
+    "Private or unindexed university technical reports and unpublished course notes on Polyak step sizes are outside public search indices."
+  ],
+  "recall_caveat": "PARTIAL_OVERLAP and NOVEL tags reflect targeted live checks across arXiv, Crossref, GitHub (PEPit and AutoLyap), and Zenodo as of 2026-12-07; rate limits, timeouts, and unreachable endpoints limit recall, and absence of a located match in checked sources does not mathematically guarantee global novelty."
+}
