@@ -1,0 +1,125 @@
+{
+  "problem_id": "maiti-colt-2025-zero-sum-sample-complexity",
+  "verdict": "PARTIAL_OVERLAP",
+  "exact_match": "no",
+  "target_problem": {
+    "title": "Open Problem: Optimal Instance-Dependent Sample Complexity for finding Nash Equilibrium in Two Player Zero-Sum Matrix games",
+    "author": "Arnab Maiti",
+    "affiliation": "University of Washington",
+    "venue": "Proceedings of Thirty Eighth Conference on Learning Theory (COLT 2025)",
+    "pmlr_volume": 291,
+    "pages": "6230-6234 (manuscript pagination 1-5)",
+    "year": 2025,
+    "url": "https://proceedings.mlr.press/v291/maiti25b.html",
+    "pdf_url": "https://raw.githubusercontent.com/mlresearch/v291/main/assets/maiti25b/maiti25b.pdf",
+    "verbatim_open_problem": "Open Problem. What is the optimal instance-dependent sample complexity for identifying an ε-approximate Nash equilibrium, with probability at least 1 − δ, in a two-player zero-sum game defined by a payoff matrix A ∈ R^{n×m}? More precisely, what is the tight, instance-dependent characterization of the sample complexity\n\nΘ (H_1 log(1/δ) + H_2) ,\n\nwhere H_1 and H_2 are functions of the payoff matrix A and the approximation parameter ε, capturing the instance’s inherent difficulty.",
+    "verbatim_secondary_question": "However, even in the seemingly simple case of matrices with a strict PSNE, the regret guarantees from Ito et al. (2025) are suboptimal by a factor of √(n + m) compared to the sample complexity bounds of Maiti et al. (2024). Whether uncoupled no-regret learners can achieve optimal sample complexity in this special case remains an open question."
+  },
+  "audit_date": "2026-12-07",
+  "evidence": [
+    {
+      "venue": "A",
+      "url": "https://proceedings.mlr.press/v291/maiti25b.html",
+      "quote": "Open Problem. What is the optimal instance-dependent sample complexity for identifying an ε-approximate Nash equilibrium, with probability at least 1 − δ, in a two-player zero-sum game defined by a payoff matrix A ∈ R^{n×m}? More precisely, what is the tight, instance-dependent characterization of the sample complexity\n\nΘ (H_1 log(1/δ) + H_2) ,\n\nwhere H_1 and H_2 are functions of the payoff matrix A and the approximation parameter ε, capturing the instance’s inherent difficulty.",
+      "notes": "Posing paper (COLT 2025, PMLR 291:6230-6234). Subsequent 2025-2026 arXiv papers by Arnab Maiti (including arXiv:2504.00461, 2505.23124, 2510.17099, 2510.17103, 2602.06348, 2602.21436, 2602.21620, 2605.15663) do not resolve this open problem."
+    },
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/2505.22473",
+      "quote": "We study pure exploration problems in which the set of correct answers is possibly infinite. For example, such problems arise when regressing a continuous function on the means of the bandit or when learning Nash equilibria by querying noisy values of the payoff matrix. We derive an instance-dependent lower bound for these problems. By analyzing it, we discuss why existing methods (i.e., Sticky Track-and-Stop) for finite answer problems fail at being asymptotically optimal in this more general setting. Finally, we present a framework, Sticky-Sequence Track-and-Stop, which generalizes both Track-and-Stop and Sticky Track-and-Stop, and that enjoys asymptotic optimality.",
+      "notes": "PARTIAL_OVERLAP (PRIMARY PRIOR ART): Riccardo Poiani, Martino Bernasconi, and Andrea Celli, 'Pure Exploration with Infinite Answers', AISTATS 2026, PMLR 300:2989-2997, arXiv:2505.22473 (v1 May 28, 2025; v2 checked). Appendix A.4 (citing Maiti directly), Theorems 2-4, and Section 5.2 already establish the general infinite-answer characteristic-time lower bound (liminf_{delta->0} E_mu[tau_delta]/log(1/delta) >= 1/D(mu)) and matching Sticky-Sequence Track-and-Stop upper bound for approximate Nash equilibrium identification under the SUM-GAP criterion gap_r + gap_c <= epsilon on bounded games (with footnote 15 extending to rectangular games). By contrast, Maiti (COLT 2025) and our work use the MAX-GAP criterion max(gap_r, gap_c) <= epsilon on unbounded real matrices A in R^{n x m} with conditionally 1-subgaussian noise: on any common domain T_sum(epsilon) >= T_max(epsilon) >= T_sum(2*epsilon), giving no equality of leading constants. Furthermore, Poiani et al. (AISTATS 2026) do not derive our closed-form max-gap characteristic time / zero-weight cross-support reduction / PSNE waterfilling / universal O((n+m)/eps^2) upper bound (Thm. 1), exact Shapley-Snow stability (Thm. 2), non-asymptotic disjoint-block lower bounds (Thm. 3), structural separations (Thm. 4), Maiti's finite-confidence Theta(H_1 log(1/delta) + H_2) characterization, or Maiti's Question 2 (Thm. 6). Proposition 5.2 in proof.md explicitly credits and specializes their compact-covering method (Theorem 2 & Appendix C) to the max-gap criterion on R^{n x m}."
+    },
+    {
+      "venue": "B",
+      "url": "https://arxiv.org/abs/2505.22475",
+      "quote": "Although both methods are optimal in the asymptotic regime, their non-asymptotic guarantees remain unknown. In this work, we fill this gap and provide non-asymptotic guarantees for both algorithms.",
+      "notes": "PARTIAL_OVERLAP (COMPANION WORK): Riccardo Poiani, Martino Bernasconi, and Andrea Celli, 'Non-Asymptotic Analysis of (Sticky) Track-and-Stop', arXiv:2505.22475 (v2 checked). Provides non-asymptotic guarantees for Track-and-Stop and Sticky Track-and-Stop in finite-answer pure exploration; does NOT cover infinite-answer Nash equilibrium identification, does NOT resolve Maiti's finite-confidence Theta(H_1 log(1/delta) + H_2) characterization on matrix games, and does NOT address Maiti's Question 2."
+    },
+    {
+      "venue": "B",
+      "url": "https://arxiv.org/abs/2602.12513",
+      "quote": "Specifically, we propose a novel algorithm that repeatedly solves linear programs (LPs) to obtain an NE estimate with bias at most epsilon with a sample complexity of O(m_1 m_2 / (epsilon min{delta^2, sigma_0^2, sigma^3}) log(m_1 m_2 / epsilon)) for general m_1 x m_2 game matrices, where sigma, sigma_0, delta are some problem-dependent constants.",
+      "notes": "PARTIAL_OVERLAP: Jiashuo Jiang and Mengxiao Zhang (Feb 2026), 'An LP-Based Approach for Bilinear Saddle Point Problem with Instance-dependent Guarantee and Noisy Feedback'. Gives an instance-dependent upper bound for expected bias via uniform sampling of all m_1 m_2 entries; does not avoid m_1 m_2 dependence, does not derive any information-theoretic lower bound or characteristic time, and does not establish Theta(H_1 log(1/delta) + H_2) PAC sample complexity."
+    },
+    {
+      "venue": "B",
+      "url": "https://arxiv.org/abs/2610.18899",
+      "quote": "For every fixed zero-sum game with a unique Nash equilibrium, we show that the expected cumulative duality gap is O(sqrt(T)). The rate improves to O(log T) for pure equilibria. We then identify the exact coefficient of the sqrt(T) term, which depends only on the equilibrium strategies and the noise level.",
+      "notes": "Related regret setting: Kenshi Abe, Kaito Ariu, and Po-An Wang (Oct 2026), 'Thompson Sampling for Learning in Zero-Sum Games'. Studies cumulative duality-gap regret under centralized Thompson Sampling, not (epsilon, delta)-PAC pure-exploration sample complexity."
+    },
+    {
+      "venue": "C",
+      "url": "https://arxiv.org/abs/2602.06348",
+      "quote": "To overcome this barrier, we investigate adversarial learning in zero-sum games under bandit feedback, aiming to minimize the deficit against the maximin pure strategy -- a metric we term Pure-Strategy Maximin Regret.",
+      "notes": "Shinji Ito, Haipeng Luo, Arnab Maiti, Taira Tsuchiya, and Yue Wu (Feb 2026). Studies adversarial Pure-Strategy Maximin Regret (PSMR), distinct from (epsilon, delta)-PAC approximate Nash equilibrium identification."
+    },
+    {
+      "venue": "C",
+      "url": "https://arxiv.org/abs/2506.14518",
+      "quote": "Particularly, after T rounds, we achieve an instance-dependent regret upper bounds of O(Delta + sqrt(T)) for ETC in zero-sum game setting and O(log(T Delta^2) / Delta) for the adaptive elimination algorithm and its variant with non-uniform exploration, where Delta denotes the suboptimality gap.",
+      "notes": "Elif Yilmaz and Christos Dimitrakakis (Jun 2025, rev. Feb 2026), 'Two-Player Zero-Sum Games with Bandit Feedback'. Studies regret for pure-strategy Nash equilibria via ETC and action-pair elimination; does not characterize general n x m (epsilon, delta)-PAC sample complexity."
+    },
+    {
+      "venue": "C",
+      "url": "https://proceedings.mlr.press/v267/fiegel25a.html",
+      "quote": "The Harder Path: Last Iterate Convergence for Uncoupled Learning in Zero-Sum Games with Bandit Feedback",
+      "notes": "Come Fiegel, Pierre Menard, Tadashi Kozuno, Michal Valko, and Vianney Perchet (ICML 2025, PMLR 267). Establishes the Omega(T^{-1/4}) last-iterate lower bound and matching uncoupled bandit-feedback algorithms in zero-sum matrix games. Complemented by Arnab Maiti, Claire Jie Zhang, Kevin Jamieson, Jamie Heather Morgenstern, Ioannis Panageas, and Lillian J. Ratliff (arXiv:2602.21436, 'Efficient Uncoupled Learning Dynamics with O~(T^{-1/4}) Last-Iterate Convergence in Bilinear Saddle-Point Problems over Convex Sets under Bandit Feedback'). Relevant scope boundary for Theorem 6 (which addresses fixed-horizon empirical-average outputs, not last-iterate dynamics)."
+    },
+    {
+      "venue": "C",
+      "url": "https://arxiv.org/abs/2602.21436",
+      "quote": "Our main contribution is the design of an uncoupled learning algorithm that guarantees last-iterate convergence to the Nash equilibrium with high probability. We establish a convergence rate of O~(T^{-1/4}) up to polynomial factors in problem parameters.",
+      "notes": "Arnab Maiti, Claire Jie Zhang, Kevin Jamieson, Jamie Heather Morgenstern, Ioannis Panageas, and Lillian J. Ratliff (arXiv:2602.21436). Extends uncoupled O~(T^{-1/4}) last-iterate convergence under bandit feedback to bilinear saddle-point problems over compact convex sets; distinct from instance-dependent PAC sample complexity."
+    },
+    {
+      "venue": "D",
+      "url": "https://proceedings.mlr.press/v291/ito25a.html",
+      "quote": "Although the sample complexity of our algorithm could be sqrt(m) factor larger than that of the optimal algorithm by Maiti et al. (2024), we emphasize that their algorithm controls both players in a centralized and coupled manner, while ours is a decentralized and uncoupled learning dynamic that additionally enjoys no-regret guarantees.",
+      "notes": "Shinji Ito, Haipeng Luo, Taira Tsuchiya, and Yue Wu, 'Instance-Dependent Regret Bounds for Learning Two-Player Zero-Sum Games with Bandit Feedback', COLT 2025, PMLR 291:2858-2892, arXiv:2502.17625. Cited directly in Maiti (COLT 2025) as motivating the secondary open question on whether uncoupled no-regret learners can avoid the sqrt(n + m) factor for strict PSNE. Notably proves both an instance-dependent regret lower bound (Theorem 4) and a most-frequent-action PSNE identification guarantee (Theorem 8); Theorem 6 in proof.md explicitly scopes its barrier to fixed-horizon empirical-average outputs and does not rule out most-frequent-action outputs."
+    },
+    {
+      "venue": "D",
+      "url": "https://arxiv.org/abs/2310.16252",
+      "quote": "Zhou et al. (2017) presents an instance-dependent sample complexity lower bound that depends only on the entries in the row and column in which the PSNE lies. We design a near-optimal algorithm whose sample complexity matches the lower bound, up to log factors.",
+      "notes": "Foundational prior results: Maiti, Boczar, Jamieson, and Ratliff (AISTATS 2024, PMLR 238:2602-2610, arXiv:2310.16252) solving strict PSNE (k = 1) up to polylogarithmic factors, improving Zhou, Li, and Zhu (ICML 2017, PMLR 70:4160-4169); Maiti, Boczar, Jamieson, and Ratliff (ACM TEAC 2025, arXiv:2310.16236, DOI 10.1145/3732787, 'Query-Efficient Algorithm to Find all Nash Equilibria in a Two-Player Zero-Sum Matrix Game', noiseless O(n k^5 polylog(n/delta)) queries); Maiti, Jamieson, and Ratliff (AISTATS 2023, PMLR 206:9429-9469, arXiv:2303.10565) for n x 2 unique-NE games; Bohnenblust, Karlin, and Shapley (1950)."
+    },
+    {
+      "venue": "D",
+      "url": "https://proceedings.mlr.press/v161/o-donoghue21a.html",
+      "quote": "We study a version of the classical zero-sum matrix game with unknown payoff matrix and bandit feedback, where the players only observe each others actions and a noisy payoff.",
+      "notes": "Brendan O'Donoghue, Tor Lattimore, and Ian Osband, 'Matrix Games with Bandit Feedback', UAI 2021, PMLR 161:279-289, arXiv:2006.05145. Foundational bandit-feedback matrix-game regret analysis via UCB and K-learning."
+    },
+    {
+      "venue": "D",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2021/hash/2dffbc474aa176b6dc957938c15d0c8b-Abstract.html",
+      "quote": "Fast Pure Exploration via Frank-Wolfe",
+      "notes": "Po-An Wang, Ruo-Chun Tzeng, and Alexandre Proutiere, 'Fast Pure Exploration via Frank-Wolfe', NeurIPS 2021. General active pure-exploration framework via Frank-Wolfe optimization of the characteristic-time game."
+    },
+    {
+      "venue": "E",
+      "url": "https://zenodo.org/api/records?q=%22zero-sum%22%20AND%20%22Nash%20equilibrium%22%20AND%20%22sample%20complexity%22&sort=mostrecent",
+      "quote": "{\"hits\": {\"total\": 0, \"hits\": []}}",
+      "notes": "Exact Zenodo REST API response metadata for conjunctive query '\"zero-sum\" AND \"Nash equilibrium\" AND \"sample complexity\"' (checked 2026-12-07). Also checked GitHub repository search and arXiv API full-text queries across 2023-2026."
+    }
+  ],
+  "angles_completed": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "unresolved_gaps": [
+    "OpenAlex, Semantic Scholar, and Crossref REST endpoints returned HTTP 429 rate-limit responses from the query host during citation-count lookup; forward-citation coverage was supplemented via live web search and arXiv API queries through December 2026."
+  ],
+  "per_theorem_novelty": {
+    "theorem_1": "NEW (max-gap closed-form Cauchy-Schwarz projection, positive-value zero-weight cross-support reduction, canonical proportional within-block variance minimization, strict/weak PSNE scalar waterfilling, universal O((n+m)/eps^2) upper bound, and global 1/sqrt(2)-Lipschitz regularity).",
+    "theorem_2": "NEW (universal slack conservation laws and exact augmented-matrix Shapley-Snow sensitivity inverse yielding explicit linear l1-stability constants kappa_c(A), kappa_r(A) for unique-NE games).",
+    "theorem_3": "NEW (non-asymptotic Master Ensemble KL lower bound via joint convexity of binary KL and simultaneous disjoint-block lower bounds across I x J, I^c x J, and I x J^c for arbitrary n x m games and support size k >= 1).",
+    "theorem_4": "NEW (two exact structural separations, including direct algorithm-level comparisons at identical exact equilibrium gap vectors and identical support sizes, refuting naive exact-gap and raw-support-size formulas).",
+    "theorem_5_and_prop_5_2": "PARTIAL_OVERLAP with Poiani, Bernasconi, and Celli (AISTATS 2026, PMLR 300:2989-2997, arXiv:2505.22473). Poiani et al. already established the general infinite-answer asymptotic lower bound and Sticky-Sequence Track-and-Stop upper bound under the sum-gap criterion on bounded games. Our Theorem 5 gives a direct Burn-In + Frozen-Allocation GLR algorithm for Maiti's max-gap criterion on unbounded R^{n x m} under conditionally 1-subgaussian noise (whose leading constant T_max(eps) satisfies T_sum(eps) >= T_max(eps) >= T_sum(2*eps) on common domains and does not equal T_sum(eps)), while Proposition 5.2 explicitly specializes Poiani et al.'s compact-covering lower-bound method to max-gap Gaussian observations on R^{n x m}. Finite-confidence Theta(H_1 log(1/delta) + H_2) remains open in both works.",
+    "theorem_6": "NEW (Omega(m^{3/2} log m) = Omega(sqrt(m) * H_* * log m) lower bound inside the closed box [-1, 1]^{2 x m} for fixed-horizon empirical-average outputs of learners satisfying uniform PAC and m-independent comparator-regret constants on strict PSNE games; explicitly scoped as not ruling out most-frequent-action outputs, last-iterate dynamics, or separate recommendation rules)."
+  },
+  "novelty_summary": "PARTIAL_OVERLAP overall: Poiani, Bernasconi, and Celli (AISTATS 2026, PMLR 300:2989-2997, arXiv:2505.22473) already proved the general infinite-answer asymptotic characteristic-time lower bound and Sticky-Sequence Track-and-Stop upper bound for approximate Nash equilibria under the sum-gap criterion on bounded games, whereas our Theorem 5 and Proposition 5.2 treat Maiti's max-gap criterion on unbounded R^{n x m} under conditionally 1-subgaussian / unit-Gaussian noise (with T_sum(eps) >= T_max(eps) >= T_sum(2*eps), no equality of leading constants; Prop. 5.2 explicitly credits and specializes Poiani et al.'s compact-covering method). Theorems 1-4 (closed-form max-gap projection, zero-weight cross-support, Shapley-Snow stability, non-asymptotic disjoint-block lower bounds for general k >= 1, and identical-gap structural separations) and Theorem 6 (Omega(sqrt(m) * H_* * log m) fixed-horizon empirical-average no-regret barrier for strict PSNE) remain novel as of December 2026, while Maiti's finite-confidence Theta(H_1 log(1/delta) + H_2) characterization remains open.",
+  "recall_caveat": "PARTIAL_OVERLAP reflects verified overlap on asymptotic infinite-answer pure exploration (Poiani et al., AISTATS 2026, sum-gap on bounded games) alongside distinct structural, non-asymptotic, and uncoupled-learning results in Theorems 1-6; absence of located overlap on individual theorems does not mathematically guarantee novelty."
+}
