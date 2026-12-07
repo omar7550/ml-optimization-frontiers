@@ -1,0 +1,286 @@
+{
+  "target_problem": {
+    "pmlr_catalog_title": "Open Problem: Polynomial linearly-convergent method for g-convex optimization?",
+    "arxiv_v1_title": "Open Problem: Polynomial linearly-convergent method for geodesically convex optimization?",
+    "authors": [
+      "Christopher Criscitiello",
+      "David Martínez-Rubio",
+      "Nicolas Boumal"
+    ],
+    "affiliations": [
+      "Ecole Polytechnique Fédérale de Lausanne (EPFL), Institute of Mathematics",
+      "Zuse Institute Berlin and Technische Universität"
+    ],
+    "venue": "Proceedings of Thirty Sixth Conference on Learning Theory (COLT 2023)",
+    "year": 2023,
+    "pmlr_volume": 195,
+    "pages": "5950-5956 (PMLR proceedings pagination; internal PDF pages 1-7)",
+    "arxiv_id": "2307.12743v1",
+    "pmlr_url": "https://proceedings.mlr.press/v195/criscitiello23b.html",
+    "arxiv_url": "https://arxiv.org/abs/2307.12743",
+    "verbatim_quotes": [
+      {
+        "location": "Section 1, Open Question 1, p. 2",
+        "text": "Open Question 1 Assume M has sectional curvatures in the interval [-K, K]. Assume B_bar(x_ref, r) is g-convex. Let f : B_bar(x_ref, r) -> R be g-convex and M-Lipschitz in B_bar(x_ref, r). Define zeta_{r sqrt(K)} = (r sqrt(K)) / tanh(r sqrt(K)). Is there a deterministic first-order algorithm A with the following properties? (a) For every epsilon in (0, 1), algorithm A finds a point x such that f(x) - f* <= epsilon * M r in at most O(poly(zeta_{r sqrt(K)}, d) log(epsilon^{-1})) oracle queries, where f* = min_{x in B_bar(x_ref, r)} f(x). (b) Each iteration requires only a polynomial number of arithmetic operations, poly(zeta_{r sqrt(K)}, d), to determine the next query (in addition to the subgradient queries)."
+      },
+      {
+        "location": "Section 1, Intermediate milestones, p. 3",
+        "text": "Intermediate milestones Open Question 1 asks for a deterministic algorithm, but one may initially permit the use of random queries. For example, randomness can be helpful for computing the center of gravity in R^d (Nemirovski, 1994, Sec. 3.3). One may also focus on the Hadamard manifold of n x n positive definite matrices endowed with the affine-invariant metric (Boumal, 2023, Sec. 11.7). This is the most common manifold occurring in applications of g-convexity and possesses a well-studied structure (Bridson and Haefliger, 1999; Dolcetti and Pertici, 2018)."
+      },
+      {
+        "location": "Section 2, p. 4",
+        "text": "Can we extend this technique beyond hyperbolic spaces? Unfortunately, Beltrami's theorem states that the only Riemannian manifolds which admit geodesic maps to Euclidean space are those of constant curvature (Matveev, 2006). One could replace a geodesic map with the exponential map, i.e., solve subproblems of the form min_{T_x M} f o exp_x, and use comparison theorems (Cheeger and Ebin, 2008) to analyze this method; but it is unclear how to make this approach work."
+      },
+      {
+        "location": "Section 3, Ellipsoids in tangent spaces, p. 4",
+        "text": "Take an ellipsoid E_tilde_0 subset T_{x_0} M with center c_tilde_0 which contains this intersection and has sufficiently small volume. Define x_1 = exp_{x_0}(c_tilde_1). To repeat this process, we need a method for transferring the ellipsoid E_tilde_0 in T_{x_0} M to an ellipsoid E_1 in T_{x_1} M whose center is the origin, and such that exp_{x_1}(E_1) supseteq exp_{x_0}(E_tilde_0). Kim and Yang (2022, Lem. 1,2) implicitly introduced a way of transferring balls between tangent spaces while controlling the distortion of this transfer in order to obtain an accelerated method on manifolds. It is not clear how to generalize their results to ellipsoids."
+      },
+      {
+        "location": "Section 3, Halfspace- and volume-preserving maps, p. 4",
+        "text": "Let G be the group of halfspace-preserving and volume-preserving diffeomorphisms from M to M. Define the set of 'ellipsoids' E on M as the result of applying all elements of G to every geodesic ball. If M is a Euclidean space, E contains all ellipsoids in the usual sense. Unfortunately, even for highly symmetric spaces like hyperbolic space, it seems G is the set of isometries of M (McKay, 2019; Kajelad, 2020). In this case, E is the set of geodesic balls, which is not a sufficiently flexible family of subsets to be useful."
+      }
+    ]
+  },
+  "verdict": "PARTIAL",
+  "exact_match": "no",
+  "no_exact_duplicate_found_in_searched_sources": true,
+  "scope_classification": "polylogarithmic_in_accuracy_algorithms_for_fixed_factor_products_of_constant_curvature_hadamard_spaces_plus_all_hadamard_exponential_ellipsoid_chaining_plus_section_3_transfer_projective_group_and_disconnectedness_obstructions",
+  "theorem_novelty_classification": {
+    "Lemma_1_1": {
+      "classification": "OVERLAPPED",
+      "rationale": "One-shot Beltrami-Klein cutting-plane localization on H^d_{-kappa^2} was established by Zhang, Yang, Zhu, & Zhang (arXiv:2605.17540v4, May 2026); included in self-contained form as the hyperbolic primitive for Theorems 1-2."
+    },
+    "Theorem_1": {
+      "classification": "PARTIAL_OVERLAP",
+      "rationale": "The d_0 = 1 case R x H^d (and SPD(2) isomorphic to R x H^2_{-1/2}) was solved by Wawrzyniak (10.5281/zenodo.24876400, Dec 5, 2026) via 1D inexact ternary search; the general d_0 >= 2 algorithm via exact SOS dual-certificate Klein-ellipsoid (quadratic in log(1/epsilon) queries) is new."
+    },
+    "Theorem_2": {
+      "classification": "NOVEL",
+      "rationale": "First deterministic polylogarithmic-in-(1/epsilon) first-order algorithm on genuinely curved higher-rank products H^{d_1}_{-kappa_1^2} x H^{d_2}_{-kappa_2^2} with d_1, d_2 >= 2 (noting d_i = 1 hyperbolic factors are flat lines isometric to R) and arbitrary fixed-k-factor products R^{d_0} x prod_{i=1}^k H^{d_i}_{-kappa_i^2} (with O_k fixed-depth 4^{k(k-1)/2}-type exponent dependence), via universal cubic log-map distortion + two-stage strongly-convex localization + tangent dual certificate."
+    },
+    "Corollary_2_3": {
+      "classification": "PARTIAL_OVERLAP",
+      "rationale": "Builds on the ball-chaining reduction of Martinez-Rubio (ALT 2022) and Criscitiello-Martinez-Rubio-Boumal (COLT 2023) to answer their Section 2 exponential-map question on all Hadamard manifolds (including SPD(n), n >= 3), achieving O(d^2 zeta_{r sqrt(K)} epsilon^{-1/2} log^2(1/epsilon)) queries at sufficient radius R = min(r, (1/8) sqrt(epsilon/K))."
+    },
+    "Theorem_3": {
+      "classification": "NOVEL",
+      "rationale": "Quantitative resolution of Section 3 Obstacle 1 across all d >= 2 on H^d_{-K} and intrinsic d-dimensional totally geodesic sections: exact deflection limit 1 - zeta_{a sqrt(K)}, linear aspect-ratio blowup Omega(kappa_E), universal finite-d contraction failure for zeta_{a sqrt(K)} > 4 with certified finite-b witness, exact cardinal-point asymptotic threshold zeta_{a sqrt(K)} = 2, and mixed-point full-image necessary condition zeta_{a sqrt(K)} <= 3/2 (arbitrary-centered) and no contraction for any a > 0 (origin-centered)."
+    },
+    "Theorem_4": {
+      "classification": "PARTIAL_OVERLAP",
+      "rationale": "Hyperbolic halfspace/projective-quadric rigidity G_{hs}(H^d) = Isom(H^d) overlaps with McKay (2019), Kajelad (2020), and Wawrzyniak (Dec 5, 2026); classification of the projective-and-volume-preserving group G_{proj,vol}(SPD(n)) = Isom(SPD(n)) for all n >= 2, explicit non-isometric halfspace-preserving witness F_lambda(X) = (det X)^{(lambda-1)/n} X, and G^0_{proj,vol}(R^{d_0} x prod H^{d_i}) via Levi-Civita trace vanishing + de Rham splitting extend prior art (noting the converse G_{hs,vol} subseteq G_{proj,vol} for SPD(n) and products remains open)."
+    },
+    "Theorem_5": {
+      "classification": "PARTIAL_OVERLAP",
+      "rationale": "Non-convexity of product-Klein / Riemannian halfspaces in R x H^d and Hadamard spaces overlaps with Wawrzyniak (Dec 5, 2026) and Louzeiro, Serra, & Vieira (arXiv:2611.26873v1, Remark 7); explicit 3-halfspace topological disconnectedness on SPD(2) and H^{d_1} x H^2, bounded positive-volume disconnection in SPD(n) (ambient radius 4 sqrt(2), n(n+1)-3 cuts) and H^{d_1} x H^{d_2} (2 d_2 - 1 geodesic cuts |y_j/y_0| <= tanh a), and the homeomorphism / local-sampler obstructions extend prior art."
+    }
+  },
+  "sweep_date": "2026-12-07",
+  "angles_completed": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "search_methodology": {
+    "sources_queried": [
+      "Full 7-page PMLR v195 PDF of Criscitiello, Martínez-Rubio, & Boumal (COLT 2023, arXiv:2307.12743v1) read verbatim",
+      "arXiv API queries covering 2022-2026 submissions by Criscitiello and Martínez-Rubio and full-text searches on geodesically convex cutting-plane, ellipsoid, center-of-gravity, Klein, SPD, and Hadamard optimization",
+      "arXiv primary abstracts fetched for 2307.12743v1, 2605.17540v4, 2604.07319v1, 2610.26815v1, 2610.12184v3, 2604.27078v1, 2605.03815v1, 2608.06719v1, 2505.16970v1, 2405.01968v1, 2306.02959v2, 2303.04771, 1807.01113, 2611.26873v1",
+      "Zenodo REST API searches through 2026-12-07 (including direct metadata inspection of DOI 10.5281/zenodo.24876400)",
+      "Live web searches across PMLR, arXiv, GitHub, Zenodo, MathOverflow, and optimization venues through 2026-12-07"
+    ],
+    "keyword_queries": [
+      "\"Polynomial linearly-convergent method for g-convex optimization\" OR \"Polynomial linearly-convergent method for geodesically convex optimization\" OR \"2307.12743\"",
+      "\"geodesically convex\" (\"cutting-plane\" OR \"cutting plane\" OR \"ellipsoid method\" OR \"center of gravity\" OR \"Vaidya\" OR \"volumetric center\") 2023..2026",
+      "\"Klein\" (\"cutting-plane\" OR \"cutting plane\") \"hyperbolic\" \"geodesically convex\" 2024 2025 2026",
+      "\"geodesically convex\" \"SPD\" (\"ellipsoid\" OR \"cutting-plane\" OR \"cutting plane\" OR \"center of gravity\" OR \"random walk\" OR \"hit-and-run\") 2023..2026",
+      "\"geodesically convex\" (\"product of\" OR \"products of\" OR \"rank\" OR \"symmetric space\" OR \"SPD\") (\"ellipsoid\" OR \"cutting plane\" OR \"Beltrami\") 2023..2026",
+      "\"halfspace-preserving\" OR \"geodesic-preserving\" \"diffeomorphism\" Riemannian \"ellipsoid\" OR \"isometry\" 2023..2026"
+    ],
+    "unresolved_gaps": [
+      "OpenAlex and Semantic Scholar REST API endpoints returned HTTP 429 rate-limit responses during the automated forward-citation check; forward coverage was supplemented via direct arXiv API author/topic queries, Zenodo API queries, and live web search across PMLR, arXiv, and GitHub through 2026-12-07."
+    ]
+  },
+  "related_literature_checked": [
+    {
+      "citation": "Criscitiello, Martínez-Rubio, & Boumal (COLT 2023, PMLR 195:5950-5956; arXiv:2307.12743v1)",
+      "title": "Open Problem: Polynomial linearly-convergent method for g-convex optimization? (arXiv v1 title: Open Problem: Polynomial linearly-convergent method for geodesically convex optimization?)",
+      "venue": "A",
+      "url": "https://proceedings.mlr.press/v195/criscitiello23b.html",
+      "arxiv_url": "https://arxiv.org/abs/2307.12743",
+      "overlap_classification": "TARGET_OPEN_PROBLEM",
+      "search_summary": "Poses Open Question 1 for general bounded-curvature manifolds asking for O(poly(zeta_{r sqrt(K)}, d) log(1/epsilon)) oracle queries and poly(zeta_{r sqrt(K)}, d) arithmetic ops/iteration; gives an O(zeta_{r sqrt(K)} d^2 log^2(1/epsilon))-query, O(d^2)-ops/query geodesic-map ellipsoid algorithm for constant-curvature spaces (H^d, S^d_+); lists randomized queries and SPD(n) as intermediate milestones; and identifies tangent-space ellipsoid transfer and halfspace-/volume-preserving diffeomorphism rigidity as Section 3 obstacles."
+    },
+    {
+      "citation": "Zhang, Yang, Zhu, & Zhang (May 2026, arXiv:2605.17540v4)",
+      "title": "One-Shot Klein Cutting Planes for Lipschitz Geodesically Convex Optimization in Hyperbolic Space",
+      "venue": "B",
+      "url": "https://arxiv.org/abs/2605.17540",
+      "overlap_classification": "OVERLAPPED_FOR_LEMMA_1_1",
+      "search_summary": "Improves the constant-curvature hyperbolic-space case H^d_{-kappa^2} to O(d^2 (kappa r + log(e/epsilon))) queries and O(d^2) ops/iter using one-shot Klein central cuts without ball chaining (overlapping Lemma 1.1). Explicitly states that the general Hadamard-manifold problem remains open; does not address non-constant-curvature manifolds, Riemannian products, SPD(n), tangent-ellipsoid transfer obstructions, or halfspace-intersection topology."
+    },
+    {
+      "citation": "Caribbean Z. Wawrzyniak (Dec 5, 2026, Zenodo DOI: 10.5281/zenodo.24876400)",
+      "title": "Partial Results Toward ARXC-30124: Deterministic Polynomial-Time Geodesically Convex Optimization on R x H^d and SPD(2), Product-Chart Obstructions, and Projective-Quadric Lorentz Rigidity",
+      "venue": "E",
+      "url": "https://zenodo.org/records/24876400",
+      "overlap_classification": "PARTIAL_OVERLAP",
+      "search_summary": "Establishes deterministic polylogarithmic-in-(1/epsilon) g-convex optimization specifically on R x H^d (1D Euclidean factor only, via delta-inexact 1D ternary search over slice minima) and hence SPD(2) isomorphic to R x H^2_{-1/2}, proves product-Klein halfspace non-convexity, and proves projective-quadric Lorentz rigidity on R^{d+1}. Does not solve R^{d_0} x H^{d_1} for d_0 >= 2, does not solve higher-rank curved products H^{d_1} x H^{d_2} (d_1, d_2 >= 2) or fixed-k products, does not analyze exponential-map ball chaining on general Hadamard manifolds, does not prove quantitative tangent-ellipsoid transfer blowup / contraction failure, does not classify G_{proj,vol}(SPD(n)) for n >= 2 or products via Levi-Civita trace + de Rham splitting, and does not prove 3-halfspace topological disconnectedness on SPD(n)."
+    },
+    {
+      "citation": "Criscitiello, Nieuwboer, & Walter (Apr 2026, arXiv:2604.07319v1)",
+      "title": "Negative curvature obstructs the existence of good barriers for interior-point methods",
+      "venue": "A",
+      "url": "https://arxiv.org/abs/2604.07319",
+      "overlap_classification": "RELATED_BACKGROUND",
+      "search_summary": "Proves that natural domains (geodesic balls and triangles) in hyperbolic space, SPD(n), and symmetric Hadamard spaces have self-concordant barrier parameters growing with diameter, obstructing interior-point methods for large-diameter problems."
+    },
+    {
+      "citation": "Criscitiello (Oct 2026, arXiv:2610.26815v1)",
+      "title": "Tight lower bounds for Lipschitz geodesically convex optimization on hyperbolic space",
+      "venue": "A",
+      "url": "https://arxiv.org/abs/2610.26815",
+      "overlap_classification": "RELATED_BACKGROUND",
+      "search_summary": "Proves the tight growing-dimension lower bound Omega(zeta_r / epsilon^2) for deterministic first-order methods on Lipschitz g-convex functions on hyperbolic space H^d with growing dimension quantifier d = 2T, T = floor(c zeta_r / epsilon^2), matching Riemannian subgradient descent (Zhang & Sra, 2016) in the dimension-independent regime."
+    },
+    {
+      "citation": "Wu et al. (Oct 2026, arXiv:2610.12184v3)",
+      "title": "Geodesically Convex Optimization in Hyperbolic Space: Matching Lower Bounds",
+      "venue": "A",
+      "url": "https://arxiv.org/abs/2610.12184",
+      "overlap_classification": "RELATED_BACKGROUND",
+      "search_summary": "Establishes matching worst-case dimension-independent first-order query lower bounds Theta(zeta_{kr} / epsilon^2) for globally Lipschitz geodesically convex optimization in hyperbolic space, matching Riemannian subgradient descent."
+    },
+    {
+      "citation": "Criscitiello & Boumal (COLT 2023; arXiv:2306.02959v2)",
+      "title": "Curvature and complexity: Better lower bounds for geodesically convex optimization",
+      "venue": "A",
+      "url": "https://arxiv.org/abs/2306.02959",
+      "overlap_classification": "RELATED_BACKGROUND",
+      "search_summary": "Establishes curvature-dependent oracle complexity lower bounds for g-convex optimization in hyperbolic and Hadamard spaces, showing dependence on zeta_{r sqrt(K)} is unavoidable."
+    },
+    {
+      "citation": "Criscitiello & Kim (May 2025, arXiv:2505.16970v1)",
+      "title": "Horospherically Convex Optimization on Hadamard Manifolds Part I: Analysis and Algorithms",
+      "venue": "A",
+      "url": "https://arxiv.org/abs/2505.16970",
+      "overlap_classification": "RELATED_BACKGROUND",
+      "search_summary": "Studies horospherical convexity (h-convexity), a strictly stronger assumption than geodesic convexity, using horoballs and Busemann functions to achieve curvature-independent first-order rates; does not resolve Open Question 1 for general g-convex functions."
+    },
+    {
+      "citation": "Andi Han (Aug 2026, arXiv:2608.06719v1)",
+      "title": "The Blessing and Curse of Curvature in Higher-Order Optimization: Horospherical versus Geodesic Convexity",
+      "venue": "A",
+      "url": "https://arxiv.org/abs/2608.06719",
+      "overlap_classification": "RELATED_BACKGROUND",
+      "search_summary": "Studies deterministic p-th-order Riemannian oracle complexity (p >= 2) on Hadamard manifolds, contrasting horospherical convexity (curvature-independent rates) with geodesic convexity (curvature-induced bottlenecks)."
+    },
+    {
+      "citation": "Díaz, Grimmer, & McPherson (Apr 2026, arXiv:2604.27078v1)",
+      "title": "Nonsmooth Riemannian optimization with inexact manifold primitives via bundle methods",
+      "venue": "C",
+      "url": "https://arxiv.org/abs/2604.27078",
+      "overlap_classification": "RELATED_BACKGROUND",
+      "search_summary": "Develops Riemannian proximal bundle methods with inexact manifold primitives, obtaining sublinear O(1/epsilon^2) rates for general nonsmooth g-convex functions and linear convergence only under sharp growth."
+    },
+    {
+      "citation": "Babu, Ferreira, Prudente, Yao, & Zhao (May 2026, arXiv:2605.03815v1)",
+      "title": "Ball-proximal point method on a Hadamard Manifolds",
+      "venue": "C",
+      "url": "https://arxiv.org/abs/2605.03815",
+      "overlap_classification": "RELATED_BACKGROUND",
+      "search_summary": "Analyzes an abstract Riemannian ball-proximal point method assuming exact minimization over metric balls at each step; does not give an explicit first-order polynomial-time solver for each ball subproblem."
+    },
+    {
+      "citation": "Rusciano (Journal of Convex Analysis 2020; arXiv:1804.10738)",
+      "title": "A Riemannian corollary of Helly's theorem",
+      "venue": "D",
+      "url": "https://arxiv.org/abs/1804.10738",
+      "overlap_classification": "RELATED_BACKGROUND",
+      "search_summary": "Establishes the Riemannian centerpoint / center-of-gravity cutting-plane method achieving O(poly(zeta, d) log(1/epsilon)) subgradient queries on Hadamard manifolds under an interior-minimizer hypothesis, without a polynomial-time algorithm to compute the Riemannian centerpoint."
+    },
+    {
+      "citation": "Martínez-Rubio (ALT 2022, PMLR 167; arXiv:2012.03618)",
+      "title": "Global Riemannian acceleration in hyperbolic and spherical spaces",
+      "venue": "D",
+      "url": "https://arxiv.org/abs/2012.03618",
+      "overlap_classification": "RELATED_BACKGROUND",
+      "search_summary": "Introduces geodesic-map reductions and ball chaining for constant-curvature hyperbolic and spherical spaces."
+    },
+    {
+      "citation": "Kim & Yang (ICML 2022, PMLR 162:11255-11282)",
+      "title": "Accelerated Gradient Methods for Geodesically Convex Optimization: Tractable Algorithms and Convergence Analysis",
+      "venue": "D",
+      "url": "https://proceedings.mlr.press/v162/kim22k.html",
+      "overlap_classification": "RELATED_BACKGROUND",
+      "search_summary": "Introduces tangent-space ball-transfer distortion bounds for smooth accelerated g-convex optimization; cited in Section 3 of Criscitiello-Martínez-Rubio-Boumal (2023) as motivating the open question of generalizing ball transfers to ellipsoids."
+    },
+    {
+      "citation": "Hirai, Nieuwboer, & Walter (FOCS 2023 & Foundations of Computational Mathematics 2026; arXiv:2303.04771)",
+      "title": "Interior-point methods on manifolds: theory and applications",
+      "venue": "D",
+      "url": "https://arxiv.org/abs/2303.04771",
+      "overlap_classification": "RELATED_BACKGROUND",
+      "search_summary": "Develops Riemannian interior-point methods achieving fast convergence under self-concordance and barrier assumptions, distinct from general black-box nonsmooth Lipschitz g-convex optimization."
+    },
+    {
+      "citation": "Lai & Yoshise (Journal of Optimization Theory and Applications 2024; arXiv:2203.09762)",
+      "title": "Riemannian Interior Point Methods for Constrained Optimization on Manifolds",
+      "venue": "D",
+      "url": "https://arxiv.org/abs/2203.09762",
+      "overlap_classification": "RELATED_BACKGROUND",
+      "search_summary": "Develops Riemannian interior-point methods for constrained manifold optimization using barrier functions rather than first-order cutting-plane oracles for nonsmooth Lipschitz g-convex functions."
+    },
+    {
+      "citation": "Goodwin, Lewis, López-Acedo, & Nicolae (Advances in Applied Mathematics 165, 2025, 102849; arXiv:2405.01968)",
+      "title": "Convex optimization on CAT(0) cubical complexes",
+      "venue": "C",
+      "url": "https://arxiv.org/abs/2405.01968",
+      "overlap_classification": "RELATED_BACKGROUND",
+      "search_summary": "Studies distance-based g-convex problems on CAT(0) cubical complexes via Euclidean cutting-plane decompositions; distinct setting from smooth bounded-curvature Riemannian manifolds."
+    },
+    {
+      "citation": "Zhang & Sra (COLT 2016, PMLR 49:1617-1638)",
+      "title": "First-order methods for geodesically convex optimization",
+      "venue": "D",
+      "url": "https://proceedings.mlr.press/v49/zhang16b.html",
+      "overlap_classification": "RELATED_BACKGROUND",
+      "search_summary": "Proves O(zeta_{r sqrt(K)} / epsilon^2) query complexity for Riemannian subgradient descent on Hadamard manifolds of bounded sectional curvature."
+    },
+    {
+      "citation": "Matveev (IJGMMP 2006, 3(3):623-629)",
+      "title": "Geometric explanation of the Beltrami theorem",
+      "venue": "D",
+      "url": "https://doi.org/10.1142/S0219887806001296",
+      "overlap_classification": "RELATED_BACKGROUND",
+      "search_summary": "Gives a geometric proof of Beltrami's theorem characterizing constant-curvature spaces as the only Riemannian manifolds admitting local geodesic maps to Euclidean space."
+    },
+    {
+      "citation": "Dolcetti & Pertici (Rend. Semin. Mat. Univ. Politec. Torino 2019; arXiv:1807.01113)",
+      "title": "Differential properties of spaces of symmetric real matrices",
+      "venue": "D",
+      "url": "https://arxiv.org/abs/1807.01113",
+      "overlap_classification": "RELATED_BACKGROUND",
+      "search_summary": "Studies the differential geometry and full isometry group of SPD(n) under the affine-invariant trace metric; cited in Criscitiello-Martínez-Rubio-Boumal (2023) Intermediate Milestones and directly relevant to Theorem 4(b)."
+    },
+    {
+      "citation": "Louzeiro, Serra, & Vieira (Nov 2026, arXiv:2611.26873v1, Remark 7)",
+      "title": "Inexact Proximal Method on Hadamard Manifolds",
+      "venue": "C",
+      "url": "https://arxiv.org/abs/2611.26873",
+      "overlap_classification": "PARTIAL_OVERLAP",
+      "search_summary": "Develops an inexact proximal point method on Hadamard manifolds; Remark 7 notes non-convexity / geometric pathology of Riemannian halfspaces in non-constant-curvature Hadamard manifolds (overlapping the single-halfspace non-convexity context of Theorem 5, without proving 3-halfspace topological disconnectedness or the higher-dimensional bounded positive-volume disconnections)."
+    }
+  ],
+  "novel_contributions_beyond_all_prior_art": [
+    "Theorem 1 (d_0 >= 2): Deterministic polynomial-in-log(1/epsilon) (specifically quadratic-in-log(1/epsilon)) first-order g-convex optimization on R^{d_0} x H^{d_1}_{-kappa^2} for all d_0 >= 1, d_1 >= 1 via an exact sum-of-squares dual-certificate Klein-ellipsoid algorithm (strictly extending d_0 = 1 ternary search).",
+    "Theorem 2 (d_1, d_2 >= 2 and fixed-k curved products): Explicit black-box product closure theorem and first deterministic polynomial-in-log(1/epsilon) first-order g-convex optimization on genuinely curved higher-rank products H^{d_1}_{-kappa_1^2} x H^{d_2}_{-kappa_2^2} (d_1, d_2 >= 2) and fixed-k-factor products R^{d_0} x prod_{i=1}^k H^{d_i}_{-kappa_i^2} (O_k fixed-depth complexity with 4^{k(k-1)/2}-type exponent dependence), via the universal cubic log-map defect bound ||Gamma_{X->o}(log_X(Y)) - (v - u)|| <= (4/3) K R^3 (Lemma 3.1), two-stage strongly-convex localization, and local tangent-space Euclidean ellipsoid dual certificates with explicit Slater multiplier bounds.",
+    "Corollary 2.3: Complete self-contained analysis of the exponential-map tangent-ellipsoid ball-chaining algorithm raised in Section 2 (p. 4) on all Hadamard manifolds of curvature in [-K, 0] (including SPD(n) for all n >= 3), achieving O(d^2 zeta_{r sqrt(K)} epsilon^{-1/2} log^2(1/epsilon)) oracle queries and O(d^2 zeta_{r sqrt(K)} epsilon^{-1/2} log^2(1/epsilon)) geometry primitive calls at the sufficient radius R = min(r, (1/8) sqrt(epsilon/K)).",
+    "Theorem 3: Quantitative resolution of Section 3 Obstacle 1 (tangent-space ellipsoid transfer) in every dimension d >= 2 on H^d_{-K} and intrinsic d-dimensional totally geodesic sections (e.g., H^2_{-1/2} subset SPD(n)), proving exact deflection lim_{c->0+} xi_1(c,a)/c = 1 - zeta_{a sqrt(K)}, linear aspect-ratio blowup Omega(kappa_E) for both origin-centered and arbitrary-centered enclosing ellipsoids, universal single-step contraction failure vol_d(E_1) > vol_d(E_0) for all d >= 2 whenever zeta_{a sqrt(K)} > 4 (with certified finite-b witness), the exact cardinal-point asymptotic phase transition zeta_{a sqrt(K)} = 2, and the stronger mixed-point full-image necessary condition zeta_{a sqrt(K)} <= 3/2 (arbitrary-centered) and impossibility of contraction for any a > 0 (origin-centered) in the b -> 0 then d -> infinity limit.",
+    "Theorem 4: Classification of the projective-and-volume-preserving diffeomorphism group G_{proj,vol}(M) via Levi-Civita projective trace vanishing (d+1)psi = 0 and de Rham holonomy splitting: G_{hs}(H^d) = G_{proj,vol}(H^d) = Isom(H^d), G_{proj,vol}(SPD(n)) = Isom(SPD(n)) for all n >= 2 while G_{hs}(SPD(n)) strictly contains Isom(SPD(n)) via F_lambda(X) = (det X)^{(lambda-1)/n} X, and G^0_{proj,vol}(R^{d_0} x prod H^{d_i}) = SAff^0(R^{d_0}) x prod Isom^0(H^{d_i}) (noting explicitly that the halfspace-to-projective converse G_{hs,vol} subseteq G_{proj,vol} on SPD(n) and products remains open).",
+    "Theorem 5: Exact polar-coordinate Hessian basepoint rigidity (Hess h(r, alpha) = 0 iff r = 0) and explicit finite-halfspace topological disconnectedness (3 halfspaces on SPD(2) in rescaled radius 4 / ambient affine-invariant radius 4 sqrt(2) and on H^{d_1} x H^2; n(n+1)-3 halfspaces on SPD(n) for n >= 3 giving positive-volume disconnection inside the ambient ball of radius 4 sqrt(2); 2 d_2 - 1 genuine hyperbolic geodesic halfspaces using |y_j/y_0| <= tanh a on H^{d_1} x H^{d_2} for d_2 >= 3), obstructing local/feasible-chord Markov chain samplers on these halfspace intersections and ruling out halfspace-to-convex-set homeomorphisms on SPD(n)."
+  ],
+  "recall_caveat": "NOT_FOUND / no_exact_duplicate_found_in_searched_sources means no prior proof of our novel theorems was located in these venues through 2026-12-07; it does not mathematically guarantee novelty outside indexed sources."
+}
