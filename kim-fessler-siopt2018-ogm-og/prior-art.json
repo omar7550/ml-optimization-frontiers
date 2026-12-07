@@ -1,0 +1,206 @@
+{
+  "problem_id": "kim_fessler_2018_ogmog_pep",
+  "problem": "Complete analytical resolution of the two Section 5.4 conjectures of Kim and Fessler (SIAM J. Optim. 2018, 28(2):1920-1950, arXiv:1607.06764v4) on the gradient-norm relaxed Performance Estimation Problem (HD'') and its GOGM' constrained quadratic program (eq:quad): (Conjecture 2) whether minimizing B_{D''}(h, N, L, R) over all fixed-step methods h in R^{N(N+1)/2} is equivalent to maximizing Phi(t) = sum_{k=0}^N (T_k - t_k^2) over the GOGM' domain T_N; and (Conjecture 1) whether the global optimum for all N >= 1 is given by Kim-Fessler's OGM-OG sequence (eq:opt_t) switching from the Nesterov recursion to (N-i+1)/2 at floor(N/2).",
+  "verdict": "NOT_FOUND",
+  "exact_match": "no",
+  "resolution_summary": {
+    "conjecture_2_HDpp_equiv_quad": "PROVED_TRUE_ALL_N_WITH_UNIQUENESS_AND_STRONG_DUALITY",
+    "conjecture_1_opt_t_formula": "REFUTED_FOR_EVEN_N_GE_26_AND_ODD_N_GE_217_PROVED_FOR_REMAINING_N_AND_REPAIRED_ALL_N",
+    "exact_first_even_counterexample": 26,
+    "exact_first_odd_counterexample": 217,
+    "exact_first_drop_by_2_even": 1632,
+    "exact_repaired_switchover": "m*(N) = min { m >= 1 : 2 a_m + m > N + 1 }, with floor(N/2) - m*(N) = (1/4) ln(N) + O(1) -> +infinity"
+  },
+  "step0_sweep_date": "2026-12-03",
+  "primary_source": {
+    "authors": [
+      "Donghwan Kim",
+      "Jeffrey A. Fessler"
+    ],
+    "title": "Generalizing the Optimized Gradient Method for Smooth Convex Minimization",
+    "venue": "SIAM Journal on Optimization, 28(2), 1920-1950",
+    "year": 2018,
+    "doi": "https://doi.org/10.1137/17M112124X",
+    "arxiv_id": "1607.06764v4",
+    "arxiv_v1_date": "2016-07-22",
+    "arxiv_v4_date": "2018-04-01",
+    "openalex_id": "https://openalex.org/W2508323711",
+    "cited_by_count_openalex": 57,
+    "cited_by_count_crossref": 26,
+    "cited_by_count_opencitations": 25,
+    "cited_by_count_verified_date": "2026-12-03",
+    "target_claim": "Section 5.4 ('Optimizing step coefficients over the gradient form of PEP', label sec:opt,grad,pep): (1) Conjecture that the global minimizer hat{h}_{D''} of (HD'') (label eq:HD__) corresponds to the GOGM' step coefficients (label eq:hh_gen_ogm_) with parameter sequence t_i (label eq:opt_t) switching at floor(N/2); and (2) Conjecture that solving the constrained quadratic problem (label eq:quad) over the GOGM' domain (label eq:gen_ogm_rule_) is equivalent to solving (HD'').",
+    "verbatim_quotes": [
+      "Based on that numerical evidence, we conjecture that \\hat{h}_{D''} in (HD'') corresponds to the step coefficients (eq:hh_gen_ogm_) with the parameter t_i (eq:opt_t).",
+      "In addition, we found numerically that minimizing the gradient bound (eq:gogm_g) of GOGM', i.e., solving the following constrained quadratic problem: max_{{t_i}} sum_{k=0}^N (sum_{l=0}^k t_l - t_k^2) s.t. t_i satisfies (eq:gen_ogm_rule_) for all i, is equivalent to solving the problem (HD'').",
+      "In other words, the solution of (eq:quad) numerically appears equivalent to (eq:opt_t), the (conjectured) solution of (HD'')."
+    ]
+  },
+  "angles_completed": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "evidence": [
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/1607.06764",
+      "quote": "Based on that numerical evidence, we conjecture that \\hat{h}_{D''} in (HD'') corresponds to the step coefficients (eq:hh_gen_ogm_) with the parameter t_i (eq:opt_t). ... In other words, the solution of (eq:quad) numerically appears equivalent to (eq:opt_t), the (conjectured) solution of (HD'').",
+      "notes": "Latest arXiv revision 1607.06764v4 (updated 2018-04-01, matching published SIAM J. Optim. 28(2):1920-1950, 2018; published Theorems 4.4, 5.4, and 5.5 correspond to arXiv v4 Theorems 5, 7, and 8) leaves both conjectures in Section 5.4 unproved. Subsequent papers by the same authors address distinct settings without revisiting (HD''), (eq:quad), or (eq:opt_t): Kim & Fessler (JOTA 2021, OGM-G, arXiv:1803.06600) use a tight relaxation for the final gradient norm under an initial function-value bound, while Kim (Math. Program. 2021, APPM, arXiv:1905.05149) studies proximal-point residuals for maximally monotone operators under an initial-distance bound."
+    },
+    {
+      "venue": "B",
+      "url": "https://opencitations.net/index/api/v1/citations/10.1137/17m112124x",
+      "quote": "OpenAlex W2508323711 reports cited_by_count = 57 (2026-12-03); Crossref reports 26 citing works; OpenCitations indexes 25 citing records (23 non-empty DOIs). All 23 OpenCitations citing DOIs were resolved via Crossref metadata and screened; none address (HD''), (eq:quad), or optimality/refutation of (eq:opt_t).",
+      "notes": "Key optimization citing works checked directly: Kim & Fessler (JOTA 2021, 10.1007/s10957-020-01770-2, arXiv:1803.06600), Kim (Math. Program. 2021, 10.1007/s10107-021-01643-0, arXiv:1905.05149), Ito & Fukuda (JOTA 2021, 10.1007/s10957-020-01806-7), d'Aspremont, Scieur & Taylor (FnT Optim. 2021, 10.1561/2400000036, arXiv:2101.09545), Diakonikolas & Jordan (SIOPT 2021, 10.1137/20M1322716), Diakonikolas & Wang (SIOPT 2022, 10.1137/21M1395302, arXiv:2101.12101), Park, Park & Ryu (AMOpt 2023, 10.1007/s00245-023-10047-9), Ryu, Taylor, Bergeling & Giselsson (SIOPT 2020, 10.1137/19M1304854), Bousselmi, Hendrickx & Glineur (SIOPT 2024, 10.1137/23M1575391), and Mohammadi, Razaviyayn & Jovanovic (IEEE TAC 2025, 10.1109/TAC.2024.3453656). Note: forward-citation coverage is provisional because the OpenAlex cites list endpoint returned HTTP 429 and several non-OpenCitations citing items were not inspected in full text."
+    },
+    {
+      "venue": "C",
+      "url": "https://export.arxiv.org/api/query?search_query=all:%22OGM-OG%22",
+      "quote": "arXiv API queries for all:\"OGM-OG\" (1 hit: 1607.06764v4 itself), all:\"Generalizing the Optimized Gradient Method\" (1 hit: 1607.06764v4 itself), all:\"1607.06764\" (0 hits), and all:\"Kim\" AND all:\"Fessler\" AND all:\"conjecture\" AND all:\"gradient norm\" (1 hit: 2609.05710v1, Sept. 2026).",
+      "notes": "Full TeX source of Vernimmen & Glineur (arXiv:2609.05710v1, 'Can Acceleration in Gradient-Norm Minimization Be Anytime? Sharp Last-Iterate Limits in Smooth Convex Optimization', 2026-09-04) was inspected directly: it refutes an anytime last-iterate conjecture of Diakonikolas & Wang and cites Kim & Fessler (2018) only in the introduction for horizon-dependent gradient-norm methods without analyzing (HD''), (eq:quad), or OGM-OG."
+    },
+    {
+      "venue": "D",
+      "url": "https://api.github.com/repos/PerformanceEstimation/PEPit/git/trees/master?recursive=1",
+      "quote": "Full recursive file tree of PerformanceEstimation/PEPit (79,747 bytes) contains zero files matching OGM-OG, GOGM, or 1607.06764.",
+      "notes": "PEPit implements OGM, OGM-G, and FGM examples, but neither OGM-OG nor analytical solutions of (HD'') or (eq:quad)."
+    },
+    {
+      "venue": "E",
+      "url": "https://zenodo.org/api/records?q=%22OGM-OG%22&sort=mostrecent",
+      "quote": "Zenodo API queries for \"OGM-OG\" (0 hits), \"Generalizing the Optimized Gradient Method\" (0 hits), and \"1607.06764\" (0 hits); full sitemaps of evidencepress.org (1,029,779 bytes, 0 hits) and lefttosolve.com (4,414,365 bytes, 0 hits); full TeX source of Suh et al. (Peppy, arXiv:2609.35762, 300,759 bytes, 0 hits); web searches across github.com, evidencepress.org, lefttosolve.com, zenodo.org, and rStation returned zero prior resolutions.",
+      "notes": "Also verified distinctness from Kim & Fessler's sibling SIOPT 2018 paper 'Another Look at the Fast Iterative Shrinkage/Thresholding Algorithm (FISTA)' (SIAM J. Optim. 28(1):223-250, 2018, DOI 10.1137/16M108940X, arXiv:1608.03861), which studies composite function values and the composite gradient mapping (FPGM-OCG / (HD')) rather than smooth gradient-norm (HD'') / OGM-OG."
+    }
+  ],
+  "closely_related_prior_work": [
+    {
+      "authors": [
+        "Donghwan Kim",
+        "Jeffrey A. Fessler"
+      ],
+      "title": "Optimizing the Efficiency of First-Order Methods for Decreasing the Gradient of Smooth Convex Functions",
+      "venue": "Journal of Optimization Theory and Applications, 188(1), 192-219",
+      "year": 2021,
+      "doi": "https://doi.org/10.1007/s10957-020-01770-2",
+      "arxiv_id": "1803.06600",
+      "distinction": "Develops OGM-G using a tight relaxation for the final-gradient criterion ||nabla f(x_N)||^2 under an initial function-value bound; does not revisit or resolve (HD''), (eq:quad), or (eq:opt_t) under ||x_0 - x_*|| <= R."
+    },
+    {
+      "authors": [
+        "Donghwan Kim"
+      ],
+      "title": "Accelerated Proximal Point Method for Maximally Monotone Operators",
+      "venue": "Mathematical Programming, 190(1-2), 57-87",
+      "year": 2021,
+      "doi": "https://doi.org/10.1007/s10107-021-01643-0",
+      "arxiv_id": "1905.05149",
+      "distinction": "Studies proximal-point residuals for maximally monotone operators under an initial-distance condition ||x_0 - x_*|| <= R; distinct operator class and PEP from smooth fixed-step (HD'') / OGM-OG."
+    },
+    {
+      "authors": [
+        "Donghwan Kim",
+        "Jeffrey A. Fessler"
+      ],
+      "title": "Another Look at the Fast Iterative Shrinkage/Thresholding Algorithm (FISTA)",
+      "venue": "SIAM Journal on Optimization, 28(1), 223-250",
+      "year": 2018,
+      "doi": "https://doi.org/10.1137/16M108940X",
+      "arxiv_id": "1608.03861",
+      "distinction": "Sibling paper in the same journal/year studying composite function values ((HD) / FISTA) and the composite gradient mapping ((HD') / FPGM-OCG); distinct composite PEP formulation from the smooth gradient-norm problem (HD'') and (eq:quad) of arXiv:1607.06764v4 (though both exhibit the same underlying Nesterov switchover drift)."
+    },
+    {
+      "authors": [
+        "Adrien B. Taylor",
+        "Julien M. Hendrickx",
+        "Francois Glineur"
+      ],
+      "title": "Smooth Strongly Convex Interpolation and Exact Worst-Case Performance of First-Order Methods",
+      "venue": "Mathematical Programming, 161(1-2), 307-345",
+      "year": 2017,
+      "doi": "https://doi.org/10.1007/s10107-016-1009-3",
+      "arxiv_id": "1502.05666",
+      "distinction": "Establishes exact smooth convex interpolation conditions for full unrelaxed PEP; does not analyze Kim & Fessler's relaxed gradient-norm problem (HD'') or OGM-OG."
+    },
+    {
+      "authors": [
+        "Alexandre d'Aspremont",
+        "Damien Scieur",
+        "Adrien B. Taylor"
+      ],
+      "title": "Acceleration Methods",
+      "venue": "Foundations and Trends in Optimization, 5(1-2), 1-245",
+      "year": 2021,
+      "doi": "https://doi.org/10.1561/2400000036",
+      "arxiv_id": "2101.09545",
+      "distinction": "Surveys OGM and acceleration methods; cites Kim & Fessler (2018) in passing for smooth convex generalizations without analyzing (HD'') or OGM-OG."
+    },
+    {
+      "authors": [
+        "Jelena Diakonikolas",
+        "Puqian Wang"
+      ],
+      "title": "Potential Function-Based Framework for Minimizing Gradients in Convex and Min-Max Optimization",
+      "venue": "SIAM Journal on Optimization, 32(3), 1668-1697",
+      "year": 2022,
+      "doi": "https://doi.org/10.1137/21M1395302",
+      "arxiv_id": "2101.12101",
+      "distinction": "Constructs potential-function proofs for O(1/N^2) gradient-norm methods; does not study Kim & Fessler's (HD''), (eq:quad), or (eq:opt_t)."
+    },
+    {
+      "authors": [
+        "Chanwoo Park",
+        "Ernest K. Ryu"
+      ],
+      "title": "Optimal First-Order Algorithms as a Function of Inequalities",
+      "venue": "arXiv preprint",
+      "year": 2021,
+      "arxiv_id": "2110.11035",
+      "distinction": "Studies optimal first-order methods under different retained inequality sets and objectives; does not resolve Kim & Fessler (2018) Section 5.4."
+    },
+    {
+      "authors": [
+        "Shuvomoy Das Gupta",
+        "Bart P. G. Van Parys",
+        "Ernest K. Ryu"
+      ],
+      "title": "Branch-and-Bound Performance Estimation Programming: A Unified Methodology for Constructing Optimal Optimization Methods",
+      "venue": "Mathematical Programming, 204, 567-639",
+      "year": 2024,
+      "arxiv_id": "2203.07305",
+      "distinction": "Uses spatial branch-and-bound on nonconvex PEP problems for numerical step optimization; does not analytically prove (HD'') <-> (QP) or refute OGM-OG's floor(N/2) switchover."
+    },
+    {
+      "authors": [
+        "Marc Teboulle",
+        "Yakov Vaisbourd"
+      ],
+      "title": "An Elementary Approach to Tight Worst Case Complexity Analysis of Gradient Based Methods",
+      "venue": "Mathematical Programming, 201, 63-96",
+      "year": 2023,
+      "doi": "https://doi.org/10.1007/s10107-022-01899-0",
+      "distinction": "Provides elementary tight analyses for gradient-based methods; does not resolve Kim & Fessler's (HD'') or OGM-OG."
+    },
+    {
+      "authors": [
+        "Pierre Vernimmen",
+        "Francois Glineur"
+      ],
+      "title": "Can Acceleration in Gradient-Norm Minimization Be Anytime? Sharp Last-Iterate Limits in Smooth Convex Optimization",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "arxiv_id": "2609.05710v1",
+      "distinction": "Refutes an anytime last-iterate gradient-norm conjecture of Diakonikolas & Wang; cites Kim & Fessler (2018) only in passing without analyzing (HD'') or OGM-OG."
+    }
+  ],
+  "unresolved_gaps": [
+    "OpenAlex list endpoint (filter=cites:W2508323711) returned HTTP 429 during this sweep, so forward-citation screening combined OpenAlex single-work citation count (57), full Crossref resolution of all 23 non-empty OpenCitations citing DOIs, arXiv API full-text/metadata queries, Zenodo API queries, Evidence Press and Left to Solve sitemaps, PEPit tree inspection, and targeted web searches across 2018-2026 literature."
+  ],
+  "honest_scope_limits": [
+    "This resolution completely settles Kim & Fessler's (SIOPT 2018, Section 5.4) conjectures for the relaxed gradient-norm PEP (P2''), its dual (D''), the bilinear step-optimization problem (HD''), and the GOGM' constrained quadratic program (eq:quad) across all horizons N >= 1 and dimensions d >= N + 1.",
+    "As Kim & Fessler themselves note in Section 6.4 (and later address via OGM-G in JOTA 2021), (P2'')/(D'') is a strict relaxation of the exact unrelaxed PEP for min_{0<=i<=N} ||nabla f(x_i)||^2 under ||x_0 - x_*|| <= R (yielding Theta(N^{-1.5}) rather than the information-theoretically optimal Theta(N^{-2}) rate). Our theorems characterize the exact unique global minimizer of (HD'') and (P2''), not of the unrelaxed gradient-norm PEP."
+  ],
+  "recall_caveat": "NOT_FOUND means no prior proof or refutation was located in these venues through 2026-12-03; it does not mathematically guarantee novelty."
+}
