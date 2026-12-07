@@ -1,0 +1,483 @@
+{
+  "schema_version": "step0-prior-art-v2",
+  "problem_id": "adam_adamw_rmsprop_exact_frontiers",
+  "problem": "Exact algebraic (beta_1, beta_2, n) finite-sum non-convergence and contraction phase boundaries for RMSProp and Adam, exact AdamW vs Adam-L2 fixed-point, implicit log-barrier, and coupled 3-state Jury stability phase diagrams, exact LDL^T-certified variable-metric PEP contraction and Cauchy-Schwarz momentum overshoot ceilings for RMSProp/Adam/AMSGrad, exact local and scale-invariant period-2 unit-modulus linear stability boundaries on quadratics, and exact bidirectional non-asymptotic separations across Adam, AdamW, AMSGrad, RMSProp, SignGD, and GD.",
+  "verdict": "PARTIAL_OVERLAP",
+  "exact_match": false,
+  "step0_sweep_date": "2026-12-07",
+  "angles_completed": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "no_exact_duplicate_found_in_searched_sources": true,
+  "pedigree_verification": {
+    "anchor_1_kingma_ba_2015": {
+      "arxiv_id": "1412.6980v9",
+      "url": "https://arxiv.org/abs/1412.6980",
+      "venue_tier": "ICLR 2015 (Adam: A Method for Stochastic Optimization)",
+      "verified_date": "2026-12-07"
+    },
+    "anchor_2_tieleman_hinton_2012": {
+      "url": "https://www.cs.toronto.edu/~tijmen/csc321/slides/lecture_slides_lec6.pdf",
+      "venue_tier": "COURSERA Neural Networks for Machine Learning, Lecture 6.5, 2012 (RMSProp)",
+      "verified_date": "2026-12-07"
+    },
+    "anchor_3_reddi_kale_kumar_2018": {
+      "arxiv_id": "1904.09237v1",
+      "url": "https://arxiv.org/abs/1904.09237",
+      "venue_tier": "ICLR 2018 Best Paper Award (On the Convergence of Adam and Beyond; AMSGrad)",
+      "verified_date": "2026-12-07"
+    },
+    "anchor_4_loshchilov_hutter_2019": {
+      "arxiv_id": "1711.05101v3",
+      "url": "https://arxiv.org/abs/1711.05101",
+      "venue_tier": "ICLR 2019 (Decoupled Weight Decay Regularization; AdamW)",
+      "verified_date": "2026-12-07"
+    },
+    "anchor_5_zhang_chen_shi_sun_luo_2022": {
+      "arxiv_id": "2208.09632v5",
+      "url": "https://arxiv.org/abs/2208.09632",
+      "venue_tier": "NeurIPS 2022 (Adam Can Converge Without Any Modification On Update Rules)",
+      "verified_date": "2026-12-07"
+    },
+    "anchor_6_defossez_bottou_bach_usunier_2022": {
+      "arxiv_id": "2003.02395v3",
+      "url": "https://arxiv.org/abs/2003.02395",
+      "venue_tier": "Transactions on Machine Learning Research, 2022 (A Simple Convergence Proof of Adam and Adagrad)",
+      "verified_date": "2026-12-07"
+    },
+    "anchor_7_li_rakhlin_jadbabaie_2023": {
+      "arxiv_id": "2304.13972v3",
+      "url": "https://arxiv.org/abs/2304.13972",
+      "venue_tier": "NeurIPS 2023 (Convergence of Adam Under Relaxed Assumptions)",
+      "verified_date": "2026-12-07"
+    },
+    "anchor_8_xie_li_2024": {
+      "arxiv_id": "2404.04454v1",
+      "url": "https://arxiv.org/abs/2404.04454",
+      "venue_tier": "ICML 2024 (Implicit Bias of AdamW: l_infinity Norm Constrained Optimization)",
+      "verified_date": "2026-12-07"
+    },
+    "anchor_9_taylor_hendrickx_glineur_2017": {
+      "doi": "10.1007/s10107-016-1009-3",
+      "arxiv_id": "1502.05666v6",
+      "url": "https://arxiv.org/abs/1502.05666",
+      "crossref_cited_by_count": 134,
+      "opencitations_cited_by_count": 118,
+      "venue_tier": "Mathematical Programming, Vol. 161, pp. 307-345, 2017",
+      "verified_date": "2026-12-07"
+    },
+    "anchor_10_cohen_et_al_2023": {
+      "arxiv_id": "2207.14484v2",
+      "url": "https://arxiv.org/abs/2207.14484",
+      "venue_tier": "ICLR 2023 (Adaptive Gradient Methods at the Edge of Stability)",
+      "verified_date": "2026-12-07"
+    }
+  },
+  "primary_sources": [
+    {
+      "authors": ["George E. Forsythe", "Ernst G. Straus"],
+      "title": "On Best Conditioned Matrices",
+      "venue": "Proceedings of the American Mathematical Society, Vol. 6, No. 3, pp. 340-345",
+      "year": 1955,
+      "doi": "10.1090/S0002-9939-1955-0069585-4",
+      "crossref_cited_by_count": 92,
+      "target_claim": "Classical optimal diagonal preconditioning theory for symmetric positive-definite matrices, providing the baseline for Theorem 5(a)'s rotated-basis diagonal-preconditioning collapse."
+    },
+    {
+      "authors": ["Boris T. Polyak"],
+      "title": "Introduction to Optimization",
+      "venue": "Optimization Software, New York",
+      "year": 1987,
+      "url": "https://books.google.com/books?vid=ISBN0911575146",
+      "target_claim": "Classical fixed-step GD and Heavy-Ball quadratic spectral radii (kappa-1)/(kappa+1) and (sqrt(kappa)-1)/(sqrt(kappa)+1), recovered as exact limits in Theorems 3, 4, and 5."
+    },
+    {
+      "authors": ["Tijmen Tieleman", "Geoffrey Hinton"],
+      "title": "Lecture 6.5 - RMSProp: Divide the gradient by a running average of its recent magnitude",
+      "venue": "COURSERA: Neural Networks for Machine Learning",
+      "year": 2012,
+      "url": "https://www.cs.toronto.edu/~tijmen/csc321/slides/lecture_slides_lec6.pdf",
+      "target_claim": "Introduces the RMSProp exponential-moving-average diagonal preconditioning update analyzed throughout Theorems 1-5."
+    },
+    {
+      "authors": ["Yoel Drori", "Marc Teboulle"],
+      "title": "Performance of First-Order Methods for Smooth Convex Minimization: A Novel Approach",
+      "venue": "Mathematical Programming, Vol. 145, pp. 451-482",
+      "year": 2014,
+      "arxiv_id": "1206.3209v1",
+      "target_claim": "Introduces the Performance Estimation Problem (PEP) methodology for exact worst-case analysis of first-order optimization methods."
+    },
+    {
+      "authors": ["Diederik P. Kingma", "Jimmy Ba"],
+      "title": "Adam: A Method for Stochastic Optimization",
+      "venue": "ICLR 2015",
+      "year": 2015,
+      "arxiv_id": "1412.6980v9",
+      "target_claim": "Introduces Adam with bias-corrected first and second moment estimates and informal step-size bound heuristics refined into exact Cauchy-Schwarz ceilings in Theorem 3(c)."
+    },
+    {
+      "authors": ["Adrien B. Taylor", "Julien M. Hendrickx", "Francois Glineur"],
+      "title": "Smooth Strongly Convex Interpolation and Exact Worst-Case Performance of First-Order Methods",
+      "venue": "Mathematical Programming, Vol. 161, pp. 307-345",
+      "year": 2017,
+      "doi": "10.1007/s10107-016-1009-3",
+      "arxiv_id": "1502.05666v6",
+      "crossref_cited_by_count": 134,
+      "target_claim": "Establishes necessary and sufficient F_{mu,L} interpolation inequalities and co-coercivity Gram formulations underpinning Theorem 3(a)'s exact rank-1 LDL^T certificates."
+    },
+    {
+      "authors": ["Sashank J. Reddi", "Satyen Kale", "Sanjiv Kumar"],
+      "title": "On the Convergence of Adam and Beyond",
+      "venue": "ICLR 2018",
+      "year": 2018,
+      "arxiv_id": "1904.09237v1",
+      "target_claim": "Constructs the canonical cyclic finite-sum non-convergence counterexample for Adam and introduces AMSGrad; directly refined into exact (beta_1, beta_2, n, r) phase boundaries in Theorem 1 and bidirectional separations in Theorem 5(b)."
+    },
+    {
+      "authors": ["Jeremy Bernstein", "Yu-Xiang Wang", "Kamyar Azizzadenesheli", "Anima Anandkumar"],
+      "title": "signSGD: Compressed Optimisation for Non-Convex Problems",
+      "venue": "ICML 2018",
+      "year": 2018,
+      "arxiv_id": "1802.04434v3",
+      "target_claim": "Analyzes SignGD under coordinate-wise smoothness (L_1, ..., L_d), providing the beta_1 = beta_2 = eps = 0 baseline for Theorem 3(a), Theorem 3(c), and Theorem 5(a)."
+    },
+    {
+      "authors": ["Ilya Loshchilov", "Frank Hutter"],
+      "title": "Decoupled Weight Decay Regularization",
+      "venue": "ICLR 2019",
+      "year": 2019,
+      "arxiv_id": "1711.05101v3",
+      "target_claim": "Demonstrates the inequivalence of coupled L2 regularization and decoupled weight decay in adaptive optimizers and introduces AdamW, directly analyzed in Theorem 2 and Theorem 5."
+    },
+    {
+      "authors": ["Fangyu Zou", "Li Shen", "Zequn Jie", "Weizhong Zhang", "Wei Liu"],
+      "title": "A Sufficient Condition for Convergences of Adam and RMSProp",
+      "venue": "CVPR 2019",
+      "year": 2019,
+      "doi": "10.1109/CVPR.2019.01138",
+      "arxiv_id": "1811.09358v3",
+      "crossref_cited_by_count": 328,
+      "target_claim": "Establishes hyperparameter conditions on (beta_1, beta_2) and step-size schedules guaranteeing convergence of Adam and RMSProp in smooth nonconvex stochastic optimization."
+    },
+    {
+      "authors": ["Dongruo Zhou", "Jinghui Chen", "Yuan Cao", "Ziyan Yang", "Quanquan Gu"],
+      "title": "On the Convergence of Adaptive Gradient Methods for Nonconvex Optimization",
+      "venue": "arXiv preprint",
+      "year": 2018,
+      "arxiv_id": "1808.05671v4",
+      "target_claim": "Provides nonconvex convergence guarantees for AMSGrad and AdaGrad-type adaptive gradient methods under bounded gradients."
+    },
+    {
+      "authors": ["Alexandre Defossez", "Leon Bottou", "Francis Bach", "Nicolas Usunier"],
+      "title": "A Simple Convergence Proof of Adam and Adagrad",
+      "venue": "Transactions on Machine Learning Research",
+      "year": 2022,
+      "arxiv_id": "2003.02395v3",
+      "target_claim": "Proves clean non-asymptotic smooth convergence bounds for coordinate Adam and AdaGrad with explicit dependence on beta_1, beta_2, and dimension d."
+    },
+    {
+      "authors": ["Yushun Zhang", "Congliang Chen", "Naichen Shi", "Ruoyu Sun", "Zhi-Quan Luo"],
+      "title": "Adam Can Converge Without Any Modification On Update Rules",
+      "venue": "NeurIPS 2022",
+      "year": 2022,
+      "arxiv_id": "2208.09632v5",
+      "target_claim": "Resolves the Reddi-Kale-Kumar mismatch by fixing the finite-sum problem before choosing beta_2 large enough; Theorem 1 derives exact closed-form critical thresholds beta_{2,crit} and beta_{1,safe} on the canonical cyclic family."
+    },
+    {
+      "authors": ["Sebastian Bock", "Martin Georg Weiss"],
+      "title": "Non-Convergence and Limit Cycles in the Adam optimizer",
+      "venue": "ICANN 2019 (LNCS 11728, pp. 232-243; arXiv:2210.02070v1, 2022)",
+      "year": 2019,
+      "doi": "10.1007/978-3-030-30484-3_20",
+      "arxiv_id": "2210.02070v1",
+      "target_claim": "Eq. (4) derives the exact zero-damping period-2 limit-cycle amplitude of full-batch Adam on quadratics; credited directly in Theorem 4(b), which pairs it with the factored 3x3 half-period Floquet Jury stability boundary for all (beta_1, beta_2, rho)."
+    },
+    {
+      "authors": ["Jeremy M. Cohen", "Behrooz Ghorbani", "Shankar Krishnan", "Naman Agarwal", "Sourabh Medapati", "Michal Badura", "Daniel Suo", "David Cardoze", "Zachary Nado", "George E. Dahl", "Justin Gilmer"],
+      "title": "Adaptive Gradient Methods at the Edge of Stability",
+      "venue": "ICLR 2023",
+      "year": 2023,
+      "arxiv_id": "2207.14484v2",
+      "target_claim": "Identifies the full-batch Adam preconditioned-Hessian stability threshold 2(1+beta_1)/(eta(1-beta_1)) (= 38/eta at beta_1 = 0.9), which Theorem 4 proves is the exact period-2 orbit birth threshold and pairs with the exact secondary unit-modulus linear stability threshold 13673160/358811."
+    },
+    {
+      "authors": ["Haochuan Li", "Alexander Rakhlin", "Ali Jadbabaie"],
+      "title": "Convergence of Adam Under Relaxed Assumptions",
+      "venue": "NeurIPS 2023",
+      "year": 2023,
+      "arxiv_id": "2304.13972v3",
+      "target_claim": "Proves Adam convergence under generalized (L_0, L_1) smoothness without bounded-gradient assumptions; complementary to our exact coordinate-wise LDL^T descent and overshoot ceilings in Theorem 3."
+    },
+    {
+      "authors": ["Shuo Xie", "Zhiyuan Li"],
+      "title": "Implicit Bias of AdamW: l_infinity Norm Constrained Optimization",
+      "venue": "ICML 2024",
+      "year": 2024,
+      "arxiv_id": "2404.04454v1",
+      "target_claim": "Proves that continuous-time / small-step AdamW minimizes the objective subject to the l_infinity constraint ||x||_infinity <= 1/lambda; Theorem 2 extends this to an exact closed-form quadratic-field fixed point and exact logarithmic-barrier implicit potential for all eps > 0 plus exact coupled 3-state discrete-time Jury stability boundaries."
+    },
+    {
+      "authors": ["Frederik Kunstner", "Jacques Chen", "Jonathan Wilder Lavington", "Mark Schmidt"],
+      "title": "Noise Is Not the Main Factor Behind the Gap Between SGD and Adam on Transformers, but Sign Descent Might Be",
+      "venue": "ICLR 2023 (arXiv:2304.13960v1)",
+      "year": 2023,
+      "arxiv_id": "2304.13960v1",
+      "target_claim": "Analyzes full-batch sign descent versus GD as the driver of Adam's behavior, complemented by Kunstner et al. (2402.19449v2); credited in Theorem 5(a)."
+    },
+    {
+      "authors": ["Bohan Wang", "Huishuai Zhang", "Qi Meng", "Ruoyu Sun", "Zhi-Ming Ma", "Wei Chen"],
+      "title": "On the Convergence of Adam under Non-uniform Smoothness: Separability from SGDM and Beyond",
+      "venue": "arXiv preprint (arXiv:2403.15146v1; cf. 2310.17998v1)",
+      "year": 2024,
+      "arxiv_id": "2403.15146v1",
+      "target_claim": "Establishes stochastic Adam complexity and Adam-SGDM separations under relaxed smoothness and noise assumptions; credited in Theorem 5(a)."
+    },
+    {
+      "authors": ["Shuo Xie", "Mohamad Amin Mohamadi", "Zhiyuan Li"],
+      "title": "Adam Exploits l_infinity-geometry of Loss Landscape via Coordinate-wise Adaptivity",
+      "venue": "arXiv preprint (arXiv:2410.08198v3, v3 dated 2025-06-11)",
+      "year": 2024,
+      "arxiv_id": "2410.08198v3",
+      "target_claim": "Analyzes Adam's lack of rotation equivariance and slower optimization under basis rotation; explicitly credited in Theorem 5(a), which adds the exact same-instance rational Theta(d*kappa) frozen-mode witness."
+    },
+    {
+      "authors": ["Qi Zhang", "Yi Zhou", "Shaofeng Zou"],
+      "title": "Convergence Guarantees for RMSProp and Adam in Generalized-smooth Non-convex Optimization with Affine Noise Variance",
+      "venue": "Transactions on Machine Learning Research (Feb 2025; arXiv:2404.01436v3, 2025-03-08; initial preprint 2024)",
+      "year": 2025,
+      "arxiv_id": "2404.01436v3",
+      "target_claim": "Analyzes stochastic RMSProp and Adam under generalized smoothness and affine noise variance."
+    },
+    {
+      "authors": ["Steffen Dereich", "Robin Graeber", "Arnulf Jentzen", "Adrian Riekert"],
+      "title": "Asymptotic stability properties and a priori bounds for Adam and other gradient descent optimization methods",
+      "venue": "arXiv preprint",
+      "year": 2025,
+      "arxiv_id": "2509.10476v1",
+      "target_claim": "Studies boundedness and hyperparameter-dependent stability properties for RMSProp/Adam."
+    },
+    {
+      "authors": ["Naum Dimitrieski", "Maria Christine Honecker", "Carsten Scherer", "Christian Ebenbauer"],
+      "title": "Global Stability and Step Size Robustness of RMSProp",
+      "venue": "arXiv preprint (arXiv:2603.15823v2, v2 dated 2026-05-18)",
+      "year": 2026,
+      "arxiv_id": "2603.15823v2",
+      "target_claim": "Theorem 1 proves global asymptotic stability of deterministic RMSProp under the strict damping threshold eps > eta*L/2; credited in Theorem 3(b)(2)."
+    },
+    {
+      "authors": ["Eric Regis", "Sinho Chewi"],
+      "title": "A Rod Flow Model for Adam at the Edge of Stability",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "arxiv_id": "2605.06821v1",
+      "target_claim": "Develops continuous-time rod-flow differential models for Adam oscillating at the edge of stability; distinct from our exact discrete-time 3-state half-period Floquet cubic in Theorem 4."
+    },
+    {
+      "authors": ["Yiman Fong", "Heng Yang"],
+      "title": "Adam at the Edge of Stability: Adaptive Feedback, Provable Oscillation, and Gradient Reversal",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "arxiv_id": "2608.20638v2",
+      "target_claim": "Proposition 3.1 gives the positive-damping period-2 orbit and existence threshold in its scalar specialization; credited directly in Theorem 4(b)."
+    },
+    {
+      "authors": ["Steffen Dereich", "Arnulf Jentzen"],
+      "title": "Convergence rates for the RMSprop optimizer with full control of the hyperparameters",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "arxiv_id": "2608.30382v1",
+      "target_claim": "Studies hyperparameter-explicit convergence rates for RMSProp across eps and beta_2."
+    },
+    {
+      "authors": ["Gaoxiang Tang", "Huanran Chen", "Ziming Liu"],
+      "title": "Beyond Quadratic Loss: The Stability Phase Diagram of Adam",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "arxiv_id": "2609.18314v2",
+      "target_claim": "Maps empirical and approximate stability phase diagrams of Adam in the (beta_1, beta_2) plane; Theorem 4 derives the exact closed-form rational stability boundary beta_2 < (1 - 3*beta_1)/(beta_1*(3 - beta_1)) for the scale-invariant period-2 cycle on quadratics."
+    },
+    {
+      "authors": ["Kyle Loh", "J. D. Mireles James", "Zhenghao Xu", "Molei Tao"],
+      "title": "The Dynamics of RMSProp Beyond the Stability Threshold",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "arxiv_id": "2610.30078v1",
+      "target_claim": "Theorems 5.2-5.3 and 5.7 give the scalar RMSProp period-2 amplitude, existence threshold, and near-birth local exponential stability; credited directly in Theorem 4(b)-(d), which derives the exact factored 3x3 half-period Floquet Jury formula for all beta_1 in [0, 1)."
+    },
+    {
+      "authors": ["Baiyu Su", "Lizhang Chen", "Qiang Liu"],
+      "title": "A Stability Analysis of AdamW: Unstable Equilibria and Non-Convergence",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "arxiv_id": "2611.11526v1",
+      "target_claim": "Theorem 3.1 derives the identical log-barrier implicit potential for general C^1 objectives and Appendix A gives the same finite-step characteristic cubic and Jury conditions for AdamW; explicitly credited in Theorem 2, which contributes the exact QQuad quadratic fixed point, direct AdamW-vs-Adam-L2 comparison, single-inequality RMSPropW stability proof with explicit gap gamma_NS - gamma_flip > 0, and SignGD-W period-2 amplitude."
+    }
+  ],
+  "searched_sources": [
+    "Angle A: Live arXiv API metadata and abstract verification on 2026-12-07 for Kingma-Ba (1412.6980v9), Reddi-Kale-Kumar (1904.09237v1), Loshchilov-Hutter (1711.05101v3), Zhang-Chen-Shi-Sun-Luo (2208.09632v5), Defossez-Bottou-Bach-Usunier (2003.02395v3), Li-Rakhlin-Jadbabaie (2304.13972v3; verified against erroneous citation 2305.18246 which is Ishfaq et al.), Xie-Li (2404.04454v1), Zou-Shen-Jie-Zhang (1811.09358v3), Zhou-Chen-Cao-Yang-Gu (1808.05671v4), Bernstein et al. (1802.04434v3), Cohen et al. (2207.14484v2), and Bock-Weiss (2210.02070v1).",
+    "Angle B: Live Crossref API and OpenCitations API verification on 2026-12-07 for Taylor-Hendrickx-Glineur 2017 (DOI 10.1007/s10107-016-1009-3, Crossref cited_by_count 134, OpenCitations count 118), Zou-Shen-Jie-Zhang CVPR 2019 (DOI 10.1109/CVPR.2019.01138, Crossref cited_by_count 328), and Forsythe-Straus 1955 (DOI 10.1090/S0002-9939-1955-0069585-4, Crossref cited_by_count 92). OpenAlex API returned HTTP 429 (Too Many Requests) during the sweep.",
+    "Angle C: Targeted live arXiv API search queries across math.OC and cs.LG on 2026-12-07 combining Adam/AdamW/RMSProp/AMSGrad with performance estimation, PEPit, AutoLyap, bifurcation, limit cycle, period-2, edge of stability, convergence, stability, and weight decay.",
+    "Angle D: Live GitHub repository tree audits on 2026-12-07 of PerformanceEstimation/PEPit (master branch, 299 entries; adaptive_methods contains only polyak_steps files, 0 Adam/AdamW/RMSProp/AMSGrad/SignGD modules) and AutoLyap/AutoLyap (main branch, 381 entries; 0 Adam/AdamW/RMSProp/AMSGrad/SignGD modules).",
+    "Angle E: Live screening of 2024-2026 arXiv preprints (Zhang-Zhou-Zou 2404.01436v3, Regis-Chewi 2605.06821v1, Fong-Yang 2608.20638v2, Dereich-Jentzen 2608.30382v1, Tang-Chen-Liu 2609.18314v2, Loh-MirelesJames-Xu-Tao 2610.30078v1, Su-Chen-Liu 2611.11526v1) and live Zenodo REST API queries on 2026-12-07 for \"AdamW\" (333 records), \"AMSGrad\" (7 records), \"RMSProp\" (74 records), \"Adam\" AND \"performance estimation\" (1 unrelated record), \"AdamW\" AND \"phase diagram\" (2 records), and \"RMSProp\" AND \"bifurcation\" (2 records), finding 0 exact rational PEP/certificate packages matching our five theorems."
+  ],
+  "evidence": [
+    {
+      "id": "kingma_ba_2015_iclr",
+      "venue": "A",
+      "url": "https://arxiv.org/abs/1412.6980",
+      "summary": "Kingma and Ba (ICLR 2015, arXiv:1412.6980v9) introduce Adam with exponential moving averages (beta_1, beta_2), bias correction, and damping eps, stating informal step-size bounds of order eta.",
+      "notes": "Foundational algorithm anchor. Theorem 3(c) replaces the informal O(eta) step-size heuristic with exact attained Cauchy-Schwarz ceilings M_k(beta_1, beta_2) and bias-corrected M_hat_1^2 = 1 + (beta_2 - beta_1)^2/(beta_2*(1+beta_1)^2) > 1."
+    },
+    {
+      "id": "reddi_kale_kumar_2018_iclr",
+      "venue": "A",
+      "url": "https://arxiv.org/abs/1904.09237",
+      "summary": "Reddi, Kale, and Kumar (ICLR 2018, arXiv:1904.09237v1) construct a cyclic finite-sum convex counterexample showing Adam fails to converge for small beta_2 and propose AMSGrad using v_hat_k = max(v_hat_{k-1}, v_k).",
+      "notes": "Direct primary anchor for Theorem 1 and Theorem 5(b). Theorem 1 sharpens this into an exact n=2 vs n>=3 structural phase transition across all (beta_1, beta_2) in [0,1)^2, the exact rationalized n=3 algebraic curve Q_3(beta_2, r) = 0, exact QQuad momentum-safe threshold beta_{1,safe}(3,r), and a smooth kappa=1 quadratic realization."
+    },
+    {
+      "id": "loshchilov_hutter_2019_iclr",
+      "venue": "A",
+      "url": "https://arxiv.org/abs/1711.05101",
+      "summary": "Loshchilov and Hutter (ICLR 2019, arXiv:1711.05101v3) show L2 regularization and decoupled weight decay are inequivalent for adaptive gradient methods and introduce AdamW.",
+      "notes": "Foundational anchor for Theorem 2. Does not derive the exact eps > 0 closed-form QQuad fixed point, the exact log-barrier potential Psi_{lambda,eps}, or the coupled 3x3 discrete-time Jury stability phase diagram."
+    },
+    {
+      "id": "zhang_chen_shi_sun_luo_2022_neurips",
+      "venue": "A",
+      "url": "https://arxiv.org/abs/2208.09632",
+      "summary": "Zhang, Chen, Shi, Sun, and Luo (NeurIPS 2022, arXiv:2208.09632v5) prove vanilla Adam converges on fixed finite-sum problems when beta_2 is chosen sufficiently close to 1 after fixing the problem.",
+      "notes": "Direct primary anchor for Theorem 1's problem-first regime. Theorem 1 provides exact closed-form algebraic thresholds beta_{2,crit}(3, r), beta_{1,safe}(3, r), and explicit general-n sufficient and necessary rational bounds."
+    },
+    {
+      "id": "defossez_bottou_bach_usunier_2022_tmlr",
+      "venue": "A",
+      "url": "https://arxiv.org/abs/2003.02395",
+      "summary": "Defossez, Bottou, Bach, and Usunier (TMLR 2022, arXiv:2003.02395v3) give clean nonconvex convergence proofs for coordinate Adam and AdaGrad with explicit beta_1, beta_2, and d dependence.",
+      "notes": "Key convergence baseline complementary to Theorem 3's exact rank-1 LDL^T variable-metric contraction certificates and exact Cauchy-Schwarz step-norm ceilings."
+    },
+    {
+      "id": "li_rakhlin_jadbabaie_2023_neurips",
+      "venue": "A",
+      "url": "https://arxiv.org/abs/2304.13972",
+      "summary": "Li, Rakhlin, and Jadbabaie (NeurIPS 2023, arXiv:2304.13972v3) prove convergence of Adam under generalized smoothness without global bounded-gradient assumptions.",
+      "notes": "Verified live arXiv ID is 2304.13972v3 (not 2305.18246). Complementary to our exact deterministic coordinate-wise smoothness LDL^T certificates and exact overshoot ceilings in Theorem 3."
+    },
+    {
+      "id": "xie_li_2024_icml",
+      "venue": "A",
+      "url": "https://arxiv.org/abs/2404.04454",
+      "summary": "Xie and Li (ICML 2024, arXiv:2404.04454v1) establish that AdamW has an implicit bias toward l_infinity-norm constrained optimization ||x||_infinity <= 1/lambda.",
+      "notes": "Direct anchor for Theorem 2(a). Theorem 2 recovers clip_{[-1/lambda, 1/lambda]}(c_i) as the exact eps -> 0+ limit of an explicit QQuad fixed-point formula and derives the exact smooth convex log-barrier potential for all eps > 0 plus exact discrete-time 3-state Jury stability criteria."
+    },
+    {
+      "id": "taylor_hendrickx_glineur_2017_mp",
+      "venue": "B",
+      "url": "https://doi.org/10.1007/s10107-016-1009-3",
+      "summary": "Taylor, Hendrickx, and Glineur (Math. Program. 2017, Crossref cited_by_count 134, OpenCitations count 118) establish F_{mu,L} interpolation conditions and exact PEP Gram-matrix methodology.",
+      "notes": "Primary PEP methodology anchor for Theorem 3(a)'s exact rank-1 LDL^T variable-metric co-coercivity certificate."
+    },
+    {
+      "id": "zou_shen_jie_zhang_2019_cvpr",
+      "venue": "B",
+      "url": "https://doi.org/10.1109/CVPR.2019.01138",
+      "summary": "Zou, Shen, Jie, Zhang, and Liu (CVPR 2019, arXiv:1811.09358v3, Crossref cited_by_count 328) establish sufficient hyperparameter conditions for convergence of Adam and RMSProp.",
+      "notes": "Forward-citation and hyperparameter-regime anchor complementary to Theorem 1's exact cyclic algebraic phase boundaries and Theorem 3(b)'s deterministic Lyapunov certificates."
+    },
+    {
+      "id": "forsythe_straus_1955_pams",
+      "venue": "B",
+      "url": "https://doi.org/10.1090/S0002-9939-1955-0069585-4",
+      "summary": "Forsythe and Straus (Proc. AMS 1955, Crossref cited_by_count 92) analyze optimal diagonal preconditioning of symmetric positive-definite matrices.",
+      "notes": "Classical matrix-conditioning anchor for Theorem 5(a)'s orthogonal basis-rotation collapse where Jacobi diagonal preconditioning of H = mu*I + (L-mu)*u*u^T reduces to a scalar multiple of I_d."
+    },
+    {
+      "id": "cohen_et_al_2023_iclr",
+      "venue": "B",
+      "url": "https://arxiv.org/abs/2207.14484",
+      "summary": "Cohen et al. (ICLR 2023, arXiv:2207.14484v2) empirically and analytically study Adaptive Edge of Stability, identifying the full-batch Adam stability threshold 2(1+beta_1)/(eta(1-beta_1)) = 38/eta at beta_1 = 0.9.",
+      "notes": "Direct anchor for Theorem 4(a)-(b). Theorem 4 proves this exact threshold births the symmetric period-2 orbit A = (eta/2)(1-beta_1)/(1+beta_1) - eps/L and derives its exact secondary unit-modulus linear stability threshold tau_NS = 13673160/358811."
+    },
+    {
+      "id": "arxiv_api_adam_pep_bifurcation_sweep_2026",
+      "venue": "C",
+      "url": "https://export.arxiv.org/api/query?search_query=all:Adam+AND+all:%22performance+estimation%22",
+      "summary": "Live arXiv API metadata sweep on 2026-12-07 across math.OC and cs.LG combining Adam/AdamW/RMSProp/AMSGrad with performance estimation, PEPit, AutoLyap, bifurcation, limit cycle, period-2, and weight decay.",
+      "notes": "Found 0 exact PEP/LDL^T certificate papers for Adam/AdamW/RMSProp/AMSGrad and surfaced key 2022-2026 dynamical papers (Bock-Weiss 2022, Regis-Chewi 2026, Fong-Yang 2026, Tang-Chen-Liu 2026, Loh et al. 2026, Su-Chen-Liu 2026) explicitly contrasted below."
+    },
+    {
+      "id": "pepit_autolyap_tree_audit_2026",
+      "venue": "D",
+      "url": "https://github.com/PerformanceEstimation/PEPit",
+      "summary": "Live GitHub tree inspection on 2026-12-07 of PerformanceEstimation/PEPit (299 entries; adaptive_methods has only polyak_steps modules) and AutoLyap/AutoLyap (381 entries; 0 adaptive optimizer modules).",
+      "notes": "Confirms neither PEPit nor AutoLyap includes Adam, AdamW, RMSProp, AMSGrad, or SignGD modules by filename/path."
+    },
+    {
+      "id": "bock_weiss_2022_limit_cycles",
+      "venue": "E",
+      "url": "https://arxiv.org/abs/2210.02070",
+      "summary": "Bock and Weiss (2022, arXiv:2210.02070v1) investigate non-convergence and period-2 limit cycles of full-batch Adam on quadratic objectives.",
+      "notes": "Direct predecessor for Theorem 4. Our Theorem 4 gives the exact closed-form period-2 amplitude for all eps >= 0, exact 3x3 half-period Floquet cubic Q_P2(z), and exact closed-form Jury unit-modulus linear stability boundary 2*rho*beta_1*(1+beta_2) < (1-beta_1)*(1-beta_1*beta_2)."
+    },
+    {
+      "id": "loh_mireles_james_xu_tao_2026_rmsprop",
+      "venue": "E",
+      "url": "https://arxiv.org/abs/2610.30078",
+      "summary": "Loh, Mireles James, Xu, and Tao (October 2026, arXiv:2610.30078v1) prove instability of the minimizer, explicit compact trapping regions, and existence of nontrivial period-2 orbits for RMSProp on positive-definite quadratics beyond the stability threshold.",
+      "notes": "Direct 2026 overlap with the beta_1 = 0 slice of Theorem 4; Theorem 4 is accordingly classified PARTIAL_OVERLAP, extending the exact closed-form 3-state Floquet stability analysis to all beta_1 in [0, 1) and proving the sharp RMSProp (always stable) vs Adam (unstable for beta_1 >= 1/3 at eps = 0) linear stability separation."
+    },
+    {
+      "id": "su_chen_liu_2026_adamw_stability",
+      "venue": "E",
+      "url": "https://arxiv.org/abs/2611.11526",
+      "summary": "Su, Chen, and Liu (November 2026, arXiv:2611.11526v1) analyze AdamW fixed points via an implicit constrained objective and show equilibria can become dynamically unstable depending on curvature, weight decay, and momentum.",
+      "notes": "Direct 2026 overlap with the qualitative phenomenon of Theorem 2; Theorem 2 is classified PARTIAL_OVERLAP, contributing exact QQuad closed-form equilibria for all eps >= 0, the exact log-barrier potential Psi_{lambda,eps}, the exact coupled 3x3 cubic P_W(z), the exact single-inequality RMSPropW stability law, and direct comparison against Adam-L2."
+    },
+    {
+      "id": "tang_chen_liu_fong_yang_2026_eos",
+      "venue": "E",
+      "url": "https://arxiv.org/abs/2609.18314",
+      "summary": "Tang, Chen, and Liu (September 2026, arXiv:2609.18314v2) study the (beta_1, beta_2) stability phase diagram of Adam; Fong and Yang (August 2026, arXiv:2608.20638v2) and Regis and Chewi (May 2026, arXiv:2605.06821v1) study Adam at the edge of stability.",
+      "notes": "Complementary 2026 edge-of-stability analyses. Theorem 4 derives the exact closed-form rational quadratic-loss period-2 stability curve beta_2 < (1 - 3*beta_1)/(beta_1*(3 - beta_1)) and exact rational window tau in (38, 13673160/358811) for standard Adam."
+    },
+    {
+      "id": "zenodo_api_sweep_2026",
+      "venue": "E",
+      "url": "https://zenodo.org/api/records?q=%22Adam%22+AND+%22performance+estimation%22&sort=mostrecent",
+      "summary": "Live Zenodo REST API sweep on 2026-12-07 across six targeted queries (AdamW, AMSGrad, RMSProp, Adam + performance estimation, AdamW + phase diagram, RMSProp + bifurcation) returned HTTP 200 with 0 matching exact PEP or rational-certificate packages.",
+      "notes": "Supports absence of exact-duplicate Zenodo records under the queried phrases."
+    }
+  ],
+  "theorem_novelty": {
+    "Theorem_1_exact_finite_sum_phase_boundary_rmsprop_adam": {
+      "classification": "PARTIAL_OVERLAP",
+      "rationale": "Credits Reddi-Kale-Kumar (ICLR 2018, arXiv:1904.09237v1) for the cyclic finite-sum non-convergence counterexample and Zhang-Chen-Shi-Sun-Luo (NeurIPS 2022, arXiv:2208.09632v5) for problem-first large-beta_2 convergence. Novel contributions: (a) exact n = 2 universal convergence factorization for all (beta_1, beta_2) in [0,1)^2 \\ {(0,0)} vs exact n >= 3 Chebyshev-sum non-convergence theorem across the entire square [0,1)^2; (b) exact three-term strict monotonicity proof and exact bivariate rationalized algebraic boundary Q_3(beta_2, r) = 0 for n = 3 plus exact QQuad momentum-safe threshold beta_{1,safe}(3, r); (c) closed-form general-n sufficient and necessary algebraic thresholds; and (d) exact smooth kappa = 1 strongly convex quadratic finite-sum wrong-sign bias equilibrium witness."
+    },
+    "Theorem_2_exact_adamw_vs_adaml2_fixed_point_and_stability_phase_diagram": {
+      "classification": "PARTIAL_OVERLAP",
+      "rationale": "Explicitly credits Loshchilov-Hutter (ICLR 2019, arXiv:1711.05101v3), Xie-Li (ICML 2024, arXiv:2404.04454v1) for the l_infinity-constrained implicit bias of AdamW, and Su-Chen-Liu (November 2026, arXiv:2611.11526v1, Theorem 3.1 and Appendix A) for the identical general C^1 log-barrier potential and coupled 3x3 characteristic cubic / Jury conditions. Remaining novel subresult deltas: (a) exact closed-form QQuad quadratic fixed-point formula x_i^W(eps) for rational parameters and eps > 0 recovering clip_{[-1/lambda, 1/lambda]}(c_i) as eps -> 0+; (b) direct algebraic comparison against Adam-L2; (c) exact single-inequality linear stability proof for RMSPropW with explicit gap gamma_NS - gamma_flip >= (1-alpha)(1-beta_2)/(2*beta_2) > 0 and curvature-independent eps -> 0+ stabilization (including the separate beta_2 = 0 branch); and (d) exact eps = 0 SignGD-W period-2 existence threshold eta/(2 - eta*lambda) and anisotropic conditioning separations."
+    },
+    "Theorem_3_exact_pep_ldlt_certificates_and_momentum_overshoot_ceilings": {
+      "classification": "PARTIAL_OVERLAP",
+      "rationale": "Explicitly credits Polyak (1987), Taylor-Hendrickx-Glineur (2017, DOI 10.1007/s10107-016-1009-3), Bernstein et al. (ICML 2018, arXiv:1802.04434v3), Reddi-Kale-Kumar (2018, Lemma 1 after Eq. (11) for the geometric-sum Cauchy-Schwarz inequality), Defossez et al. (TMLR 2022, arXiv:2003.02395v3), and Dimitrieski et al. (2026, arXiv:2603.15823v2, Theorem 1 for deterministic RMSProp global stability under eps > eta*L/2). Remaining novel subresult deltas: (a) exact rank-<=1 pivoted LDL^T additive-decrement variable-metric certificate on F_{mu,L}(R^d) recovering Polyak contraction in the isotropic limit, paired with sharp coordinate-wise 1-step descent-plus-overshoot laws; (b) explicit initial-memory-aware AMSGrad/RMSProp Lyapunov bounds and steady-state periodic RMSProp weight-variation obstruction; and (c) exact attaining gradient history g_t = c*(beta_1/beta_2)^{k-t}, exact 2-step bias-corrected identity M_hat_1^2 = 1 + (beta_2 - beta_1)^2/(beta_2*(1+beta_1)^2), exact beta_1 > 2*beta_2/(1+beta_2) RMSProp-amplification threshold, and exact 1-step optimum rebound."
+    },
+    "Theorem_4_exact_local_and_scale_invariant_period2_bifurcations": {
+      "classification": "PARTIAL_OVERLAP",
+      "rationale": "Explicitly credits Cohen et al. (ICLR 2023, arXiv:2207.14484v2) for the 2(1+beta_1)/(eta*(1-beta_1)) local stability threshold, Bock-Weiss (ICANN 2019, Eq. (4); arXiv:2210.02070v1) for the zero-damping period-2 amplitude, Fong-Yang (2026, arXiv:2608.20638v2, Prop. 3.1) for the positive-damping period-2 orbit and threshold, Loh-MirelesJames-Xu-Tao (October 2026, arXiv:2610.30078v1, Thms. 5.2-5.3 and 5.7) for RMSProp period-2 amplitude and near-birth stability, and Tang-Chen-Liu (2026, arXiv:2609.18314v2) for macroscopic phase diagrams. Remaining novel subresult deltas: exact unified 3-state local spectral-radius window sqrt(beta_1), exact factored 3x3 half-period Floquet cubic Q_P2(z) and Jury identity J_4^+ = (1-beta_2)[(1-beta_1)(1-beta_1*beta_2) - 2*rho*beta_1*(1+beta_2)] (with exact identification of both neutral corners (0,0,1) and (1/3,0,1)), exact scale-invariant linear stability curve beta_2 < (1 - 3*beta_1)/(beta_1*(3 - beta_1)), and exact rational standard-Adam window tau in (38, 13673160/358811)."
+    },
+    "Theorem_5_exact_multiway_bidirectional_separations": {
+      "classification": "PARTIAL_OVERLAP",
+      "rationale": "Explicitly credits Forsythe-Straus (1955), Polyak (1987), Reddi-Kale-Kumar (2018), Loshchilov-Hutter (2019), Xie-Li (2024), Xie-Mohamadi-Li (2024, arXiv:2410.08198v3, rotation non-equivariance of Adam), Kunstner et al. (2023/2024, arXiv:2304.13960v1, 2402.19449v2), and Wang et al. (2023/2024, arXiv:2310.17998v1, 2403.15146v1). Novel contributions: unified exact zero-float rational non-asymptotic bidirectional witnesses separating all six methods: (a) axis-aligned exact coordinate-scale-invariance Theta(kappa) speedup of Adam/RMSProp over GD vs same-instance orthogonal rotation H = mu*I_d + (L-mu)*u*u^T exact Theta(d*kappa) frozen-mode suboptimality blowup; (b) AMSGrad positive epoch drift on Theorem 1's cyclic witness vs exact C^{1,1} F_{1,M}(R) transient-spike lockout separating RMSProp (O(log M) steps for all M >= 2) from AMSGrad (Omega(M) steps via Bernoulli's inequality); (c) exact two-sided Adam vs RMSProp separations (Theta(sqrt(kappa)) optimal local spectral-gap speedup under beta_2 <= (kappa-1)/(kappa+1) vs exact 1-step optimum rebound and period-2 linear destabilization); and (d) exact AdamW vs Adam-L2 anisotropic interior-recovery vs l_infinity-clipping separation."
+    }
+  },
+  "unresolved_gaps": [
+    "OpenAlex API returned HTTP 429 (Too Many Requests) during the live 2026-12-07 sweep; forward-citation counts and bibliographic metadata were verified via Crossref API, OpenCitations API, and arXiv API instead.",
+    "ArXiv API queries inspect titles, abstracts, and metadata rather than full-text PDF bodies, GitHub tree checks inspect repository paths rather than every line of internal helpers, and Zenodo queries covered six targeted phrases rather than exhaustive synonym permutations.",
+    "Recent late-2026 arXiv preprints (Loh et al. 2610.30078v1, Su-Chen-Liu 2611.11526v1, Tang-Chen-Liu 2609.18314v2) were verified via live arXiv API titles and abstracts; full PDF theorem-by-theorem comparison for those preprints was not performed."
+  ],
+  "recall_caveat": "PARTIAL_OVERLAP reflects verified partial overlap with foundational adaptive-optimizer papers (Kingma-Ba 2015, Reddi-Kale-Kumar 2018, Loshchilov-Hutter 2019, Zhang et al. 2022, Cohen et al. 2023, Xie-Li 2024) and 2026 dynamical preprints (Loh et al. 2026, Su-Chen-Liu 2026, Tang-Chen-Liu 2026); absence of an exact duplicate in these five searched venues does not mathematically guarantee novelty outside indexed or paywalled repositories."
+}

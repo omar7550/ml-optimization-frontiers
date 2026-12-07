@@ -1,6 +1,6 @@
 {
   "repository": "omar7550/ml-optimization-frontiers",
-  "module_count": 99,
+  "module_count": 100,
   "modules": [
     {
       "folder": "3block-admm-exact-convergence-frontier",
@@ -17,6 +17,12 @@
       "file_count": 6,
       "has_verify_sh": true,
       "has_checksums": false
+    },
+    {
+      "folder": "adam-adamw-rmsprop-amsgrad-exact-pep-frontiers",
+      "file_count": 7,
+      "has_verify_sh": true,
+      "has_checksums": true
     },
     {
       "folder": "adgd-exact-frontiers",
