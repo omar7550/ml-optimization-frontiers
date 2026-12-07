@@ -1,0 +1,166 @@
+{
+  "problem_id": "schmidt_leroux_bach_2017_sag_exact_stepsize_frontier",
+  "title": "Closing the Step-Size Frontier for the Stochastic Average Gradient (SAG): Exact Bregman Energy, Global O(1/K) and Linear Convergence for All alpha in (0, 1/L), Continuous Super-1/L Certification for n = 2, Tight Quadratic Frontier 2n/((2n-1)L), and Golden-Ratio Separation from SAGA",
+  "sweep_date": "2026-12-06",
+  "verdict": "PARTIAL_OVERLAP",
+  "exact_match": "no",
+  "primary_pedigree": [
+    {
+      "citation": "M. Schmidt, N. Le Roux, and F. Bach (2017), Minimizing finite sums with the stochastic average gradient, Mathematical Programming 162(1-2):83-112",
+      "doi": "10.1007/s10107-016-1030-6",
+      "arxiv": "1309.2388v2",
+      "openalex_id": "W1791038712",
+      "openalex_citations_live": 1255,
+      "role": "Primary landmark paper proving SAG convergence only up to alpha = 1/(16L) via a computer-assisted polynomial Lyapunov proof (Theorem 1), and explicitly recording in Section 4.5 of both Math. Program. 2017 (https://www.di.ens.fr/~fbach/sag_mathprog.pdf) and arXiv:1309.2388v2 ('Larger step sizes') the absence of a formal convergence analysis for alpha = 1/L."
+    },
+    {
+      "citation": "M. Morin and P. Giselsson (2022), Cocoercivity, smoothness and bias in variance-reduced stochastic gradient methods, Numerical Algorithms 91(2):749-772",
+      "doi": "10.1007/s11075-022-01280-4",
+      "url": "https://link.springer.com/article/10.1007/s11075-022-01280-4",
+      "role": "Analyzes the adjustable-bias SVAG family (which specializes to SAG at theta = 1); Theorem 3.8 with theta = 1 proves convex SAG convergence for every 0 < alpha < 1/(2L) in finite dimensions (summing expected objective gaps, so Jensen yields an ergodic O(1/K) bound on (0, 1/(2L))). Does not reach the full (0, 1/L) interval, the boundary alpha = 1/L, the strongly convex universal linear rate on (0, 1/L), or super-1/L finite-n certification."
+    },
+    {
+      "citation": "D. Driggs, J. Liang, and C.-B. Schonlieb (2022, preprint 2019), On Biased Stochastic Gradient Estimation, Journal of Machine Learning Research 23(24):1-43",
+      "arxiv": "1906.01133",
+      "role": "Develops the unified biased variance-reduction framework (B-SAGA) covering SAG as a special case alongside biased SAGA/SVRG and proximal extensions; its SAG step-size bound remains far below 1/L (well below Morin and Giselsson's 1/(2L) and the full (0, 1/L) interval) and leaves our advance intact."
+    },
+    {
+      "citation": "N. Le Roux, M. Schmidt, and F. Bach (2012), A Stochastic Gradient Method with an Exponential Convergence Rate for Finite Training Sets, Advances in Neural Information Processing Systems (NeurIPS) 25",
+      "arxiv": "1202.6258",
+      "openalex_id": "W2105875671",
+      "openalex_citations_live": 702,
+      "role": "Conference predecessor introducing SAG and establishing initial linear convergence proofs under alpha = 1/(2nL) (Proposition 1) and conditional large step sizes (Proposition 2)."
+    },
+    {
+      "citation": "A. Defazio, F. Bach, and S. Lacoste-Julien (2014), SAGA: A Fast Incremental Gradient Method With Support for Non-Strongly Convex Composite Objectives, Advances in Neural Information Processing Systems (NeurIPS) 27",
+      "arxiv": "1407.0202",
+      "openalex_id": "W2952215077",
+      "openalex_citations_live": 1076,
+      "role": "Introduces the unbiased SAGA modification of SAG; serves as the benchmark for Theorem 5(a)'s exact golden-ratio stability-window separation."
+    },
+    {
+      "citation": "R. M. Gower, M. Schmidt, F. Bach, and P. Richtarik (2020), Variance-Reduced Methods for Machine Learning, Proceedings of the IEEE 108(11):1968-1995",
+      "doi": "10.1109/JPROC.2020.3028013",
+      "arxiv": "2010.00892",
+      "openalex_id": "W3090105697",
+      "openalex_citations_live": 216,
+      "role": "Definitive variance-reduction survey by SAG's authors reiterating that SAG's convergence proof remains notoriously difficult due to gradient bias and relies on computer-verified steps."
+    },
+    {
+      "citation": "A. B. Taylor and F. Bach (2019), Stochastic First-Order Methods: Non-Asymptotic and Computer-Aided Analyses via Potential Functions, Proceedings of COLT 2019, PMLR 99:2934-2992",
+      "arxiv": "1902.00947",
+      "openalex_id": "W2912211142",
+      "openalex_citations_live": 89,
+      "role": "Computer-aided potential-function SDP framework for stochastic first-order methods (analyzing SGD, coordinate descent, and variance-reduced schemes, without proving a closed-form alpha in (0, 1/L) Lyapunov for biased SAG)."
+    },
+    {
+      "citation": "M. Gurbuzbalaban, A. Ozdaglar, and P. A. Parrilo (2017), On the Convergence Rate of Incremental Aggregated Gradient Algorithms, SIAM Journal on Optimization 27(2):1035-1048",
+      "doi": "10.1137/15M1049695",
+      "openalex_id": "W2276974598",
+      "openalex_citations_live": 152,
+      "role": "Deterministic cyclic IAG counterpart to SAG requiring O(1/(nL)) step sizes."
+    },
+    {
+      "citation": "F. Zhu, R. W. Heath Jr., and A. Mitra (2026), A Short and Unified Convergence Analysis of the SAG, SAGA, and IAG Algorithms, Proceedings of the 43rd International Conference on Machine Learning (ICML 2026), PMLR 306",
+      "url": "https://proceedings.mlr.press/v306/zhu26r.html",
+      "arxiv": "2602.05304v2",
+      "role": "Unified ICML 2026 high-probability convergence analysis of SAG, SAGA, and IAG, restricted to delay-shrunk step sizes alpha = 1/(16 L tau)."
+    }
+  ],
+  "target_open_questions_verbatim": [
+    {
+      "source": "M. Schmidt, N. Le Roux, and F. Bach (2017), Math. Program. 162:83-112, Section 4.5 (https://www.di.ens.fr/~fbach/sag_mathprog.pdf) and arXiv:1309.2388v2, Section 4.5 (Larger step sizes)",
+      "quote": "In our experiments we have observed that utilizing a step size of 1/L, as in standard FG methods, always converged and often performed better than the step size of 1/16L suggested by our analysis. Thus, in our experiments we used alpha_k = 1/L even though we do not have a formal analysis of the method under this step size."
+    },
+    {
+      "source": "R. M. Gower, M. Schmidt, F. Bach, and P. Richtarik (2020), Proc. IEEE 108(11):1968-1995, arXiv:2010.00892, Section III-A (SAG)",
+      "quote": "However, the convergence proof by [Schmidt, Le Roux, and Bach 2017] is notoriously difficult, and relies on computer verified steps. What specifically makes SAG hard to analyze is that g_bar_k is a biased estimate of the gradient."
+    }
+  ],
+  "angles_completed": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "evidence": [
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/e-print/1309.2388v2",
+      "quote": "Theorem 1: With a constant step size of alpha_k = 1/(16L), the SAG iterations satisfy E[g(x_bar^k)] - g(x*) <= (32n/k) C_0 ... Further, if g is mu-strongly convex we have E[g(x^k)] - g(x*) <= (1 - min{mu/(16L), 1/(8n)})^k C_0. Section 4.5 (both Math. Program. 2017 and arXiv:1309.2388v2): Thus, in our experiments we used alpha_k = 1/L even though we do not have a formal analysis of the method under this step size.",
+      "notes": "Read primary LaTeX source (sagMP.tex) of arXiv:1309.2388v2 and verified Math. Program. 2017 (https://www.di.ens.fr/~fbach/sag_mathprog.pdf). Confirmed 'Larger step sizes' is Section 4.5 in both the 2017 Math. Program. journal article and arXiv:1309.2388v2, and Appendix B relies on a 6-parameter shifted quadratic Lyapunov verified via computer-assisted polynomial positivity at alpha = 1/(16L)."
+    },
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/1906.01133",
+      "quote": "Driggs, Liang, and Schonlieb (JMLR 23(24):1-43, 2022; arXiv:1906.01133) introduce the B-SAGA unified biased variance-reduction framework covering SAG as a special case.",
+      "notes": "Unified biased variance-reduction analysis covering SAG and proximal variants; its SAG step-size bound stays far below 1/L (and below Morin and Giselsson's 1/(2L)), leaving our advance across (0, 1/L) and beyond intact."
+    },
+    {
+      "venue": "A",
+      "url": "https://link.springer.com/article/10.1007/s11075-022-01280-4",
+      "quote": "Morin and Giselsson (2022), Numerical Algorithms 91(2):749-772, Theorem 3.8 with theta = 1 (SAG specialization of SVAG) establishes convex SAG convergence for every 0 < alpha < 1/(2L) in finite dimensions via summability of expected objective gaps, which yields an ergodic O(1/K) rate on (0, 1/(2L)) by Jensen's inequality.",
+      "notes": "Establishes the strongest prior convex step-size ceiling for biased SAG at alpha < 1/(2L) in finite dimensions. No prior proof covers the full 0 < alpha < 1/L interval for general smooth convex SAG (nor proves energy monotonicity at alpha = 1/L, the universal mu-strongly convex linear rate across (0, 1/L), or super-1/L convergence for n = 2). Our Theorem 1 doubles the certified convex ceiling over Morin and Giselsson (2022) (1/(2L) -> 1/L, closing the entire remaining gap up to the standard gradient-descent step size 1/L and the threshold for our SAG Bregman-Lyapunov certificate, while noting that deterministic GD decreases strictly on (0, 2/L) and Theorem 3 breaks 1/L on smooth convex n = 2) and achieves a 16x improvement over Schmidt, Le Roux, and Bach (2017) (1/(16L) -> 1/L)."
+    },
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/e-print/2010.00892",
+      "quote": "However, the convergence proof by [Schmidt, Le Roux, and Bach 2017] is notoriously difficult, and relies on computer verified steps. What specifically makes SAG hard to analyze is that g_bar_k is a biased estimate of the gradient.",
+      "notes": "Read primary LaTeX source (VR_review.tex) of Gower, Schmidt, Bach, and Richtarik (2020) directly. Confirms that in 2020 no clean closed-form proof up to alpha in (0, 1/L) was known to SAG's authors."
+    },
+    {
+      "venue": "B",
+      "url": "https://api.openalex.org/works/https://doi.org/10.1007/s10107-016-1030-6",
+      "quote": "OpenAlex live citation counts verified 2026-12-04: W1791038712 (Schmidt-Le Roux-Bach 2017) = 1255; W2105875671 (Le Roux-Schmidt-Bach 2012) = 702; W2952215077 (Defazio-Bach-Lacoste-Julien 2014 SAGA) = 1076; W3090105697 (Gower et al. 2020) = 216; W2912211142 (Taylor-Bach 2019) = 89; W2276974598 (Gurbuzbalaban et al. 2017) = 152.",
+      "notes": "Inspected citing literature; Morin and Giselsson (2022) reaches alpha < 1/(2L) for convex SAG, but no prior proof covers the full 0 < alpha < 1/L interval for general smooth convex SAG, derives the exact quadratic frontier 2n/((2n-1)L), or proves the golden-ratio separation from SAGA."
+    },
+    {
+      "venue": "C",
+      "url": "https://proceedings.mlr.press/v306/zhu26r.html",
+      "quote": "Zhu, Heath, and Mitra (ICML 2026, PMLR 306; arXiv:2602.05304v2), Lemma 3.7: high-probability unified analysis of SAG, SAGA, and IAG requiring delay-shrunk step size alpha = 1/(16 L tau).",
+      "notes": "Read primary HTML of arXiv:2602.05304v2 and confirmed ICML 2026 publication in PMLR 306. Even the ICML 2026 unified high-probability SAG/SAGA/IAG paper requires alpha = 1/(16 L tau), strictly smaller than 1/(16L) by the delay factor tau. No prior publication through December 2026 covers the full 0 < alpha < 1/L interval for general smooth convex SAG, the closed-form alpha in (0, 1/L) strongly-convex proof, continuous n = 2 super-1/L certification on [1, 9/8], the tight quadratic frontier 2n/((2n-1)L), or the golden-ratio SAGA separation."
+    },
+    {
+      "venue": "D",
+      "url": "https://autolyap.github.io/concrete_algorithms/",
+      "quote": "AutoLyap concrete_algorithms counts: SAG=0, SAGA=0, average gradient=0. PEPit examples counts (pepit.readthedocs.io/en/latest/examples.html): SAG=0, SAGA=2, SVRG=0.",
+      "notes": "Verified live against AutoLyap concrete algorithms and PEPit examples documentation, plus Taylor and Bach (COLT 2019, arXiv:1902.00947) abstract/source. Neither AutoLyap nor PEPit includes a closed-form Lyapunov or step-size frontier for biased SAG."
+    },
+    {
+      "venue": "E",
+      "url": "https://zenodo.org/api/records?q=%22Stochastic+Average+Gradient%22&sort=mostrecent",
+      "quote": "Zenodo exact-phrase query returned 1 record: 18821191 (2026-03-01, stochastic-average-gradient-sag-solver-course, a course/solver repository, not a convergence proof).",
+      "notes": "Checked Zenodo REST API directly plus web searches across GitHub, OpenReview, rstation.ai, evidencepress.org, and lefttosolve.com. No matching prior proof or preprint located for alpha in (0, 1/L)."
+    },
+    {
+      "venue": "E",
+      "url": "https://github.com/omar7550/saga-lsvrg-exact-stepsize-frontiers",
+      "quote": "Theorem 3 establishes the exact 1-active quadratic stability ceiling for unbiased SAGA: u_SAGA^quad(n) = (n / (2*(n-1)))*(sqrt((10n-9)/(2n-1)) - 1) -> phi^{-1} = (sqrt(5)-1)/2, contrasted with L-SVRG.",
+      "notes": "Companion public repository (2026-12-04) establishes the SAGA 1-active quadratic ceiling t*_SAGA(n) -> phi^{-1} in isolation against L-SVRG; it does not analyze biased SAG. All biased SAG results here — Theorems 1-4 (exact Bregman energy E^k on (0, 1/L], global convex O(1/K) and mu-strongly convex linear rates across all alpha in (0, 1/L), continuous n = 2 super-1/L Bernstein-LDL^T certification on [1, 9/8], and exact heterogeneous vs. homogeneous SAG quadratic frontiers 2n/((2n-1)L) vs. 2/L), the resulting biased-SAG vs. unbiased-SAGA global-vs-divergent golden-ratio separation on (t*_SAGA(n)/L, 1/L), and Theorem 5(b)'s L^2-vs-L^1/almost-sure SAG renewal phase transition — are new."
+    }
+  ],
+  "novelty_scope_breakdown": {
+    "established_prior_art": [
+      "Le Roux, Schmidt, and Bach (NeurIPS 2012): SAG algorithm definition and initial linear convergence bounds at alpha = 1/(2nL) and conditional large-n regimes.",
+      "Schmidt, Le Roux, and Bach (Math. Program. 2017, Theorem 1; arXiv:1309.2388v2): O(1/K) convex rate and linear contraction 1 - min{mu/(16L), 1/(8n)} at constant step size alpha = 1/(16L) via computer-assisted polynomial verification.",
+      "Driggs, Liang, and Schonlieb (JMLR 2022, preprint arXiv:1906.01133): unified B-SAGA biased variance-reduction analysis covering SAG with a step-size bound staying far below 1/L.",
+      "Morin and Giselsson (Numerical Algorithms 2022, Theorem 3.8 with theta = 1): convex SAG convergence in finite dimensions for every 0 < alpha < 1/(2L) (summing expected objective gaps, yielding ergodic O(1/K) convergence on (0, 1/(2L)) via Jensen's inequality).",
+      "Defazio, Bach, and Lacoste-Julien (NeurIPS 2014): unbiased SAGA variant and its Lyapunov convergence proofs.",
+      "Zhu, Heath, and Mitra (ICML 2026, PMLR 306; arXiv:2602.05304v2): unified high-probability analysis of SAG, SAGA, and IAG at delay-scaled step size alpha = 1/(16 L tau).",
+      "Companion SAGA/L-SVRG study (https://github.com/omar7550/saga-lsvrg-exact-stepsize-frontiers, 2026-12-04, Theorem 3): exact 1-active quadratic stability ceiling t*_SAGA(n) = (n/(2(n-1)))*(sqrt((10n-9)/(2n-1)) - 1) -> phi^{-1} for unbiased SAGA (re-derived in self-contained form in Theorem 5(a) solely to pair with Theorem 1's biased SAG 1/L global convergence and establish the biased-SAG vs. unbiased-SAGA golden-ratio separation)."
+    ],
+    "new_contributions": [
+      "Theorem 1: Three-line exact Bregman energy supermartingale E^k = (1/n) sum D_{f_i}^*(x^{k-1}, y_i^k) + (n*alpha/2)||bar_y^k||^2 with exact cancellation in the conditional drift for all alpha in (0, 1/L] (including the exact boundary alpha = 1/L), coupled with the canonical unbiased shadow iterate w^k = x^k - (n-1)*alpha*bar_y^k to prove global O(1/K) ergodic and gradient-norm convergence in real Hilbert spaces for all n >= 1 and all alpha in (0, 1/L) — 2x over Morin and Giselsson (2022) (1/(2L) -> 1/L, closing the entire remaining gap up to the standard gradient-descent step size 1/L and the threshold for our SAG Bregman-Lyapunov certificate, while deterministic GD decreases strictly on (0, 2/L) and Theorem 3 breaks 1/L on smooth convex n = 2) and 16x over Schmidt, Le Roux, and Bach (2017) (1/(16L) -> 1/L), with zero computer-assisted steps.",
+      "Theorem 2: Closed-form rho-tilted Bregman-Lyapunov with an exactly diagonal 3x3 drift matrix proving global linear convergence for mu-strongly convex g = (1/n) sum f_i across all alpha in (0, 1/L) at explicit rate rho = min{alpha*mu, (1 - alpha*L)/(2n)} (and sharper rate using the exact root r*(alpha*L) of the RHS of (16)), where optimizing the simpler closed-form rate (21) yields rho* = 1/(kappa + 2n) at alpha* = 1/(L + 2*n*mu) (16x faster in kappa and 4x faster in n than Schmidt, Le Roux, and Bach 2017).",
+      "Theorem 3: Continuous super-1/L global O(1/K) convergence for n = 2 with stored-gradient initialization y_i^0 = grad f_i(phi_i^0) across the entire interval alpha in (0, 9/(8L)], certified via exact symbolic Q[s] degree-4 Bernstein polynomial arithmetic and exact rational LDL^T factorization of all 15 Bernstein matrices over Q, plus an honest scope boundary for the remaining finite-n nonlinear gap.",
+      "Theorem 4: Exact heterogeneous quadratic mean-square stability frontier alpha*_quad(n) = 2n/((2n-1)L) for the rank-1/orthonormal quadratic family (giving an upper bound for general quadratics and proving 1/L is the exact asymptotic ceiling as n -> infinity), with exact symbolic Q[p, t] determinant t(2n-(2n-1)t)/n^4, 1-line quadratic Lyapunov identity, positive-definite invariant boundary covariance domination, and cone-monotonicity exponential blowup from both cold and full-gradient starts, contrasted with the rigorously proved homogeneous frontier 2/L (exact symbolic Q[p, t] determinant 2t(2-t)/n^3 + Krein-Rutman continuity argument).",
+      "Theorem 5: Pairing Theorem 1's biased-SAG global convergence on (0, 1/L) with the self-contained 1-active SAGA quadratic ceiling t*_SAGA(n) -> phi^{-1} (previously established alongside L-SVRG in https://github.com/omar7550/saga-lsvrg-exact-stepsize-frontiers) yields the exact golden-ratio stability-window separation between biased SAG and unbiased SAGA on (t*_SAGA(n)/L, 1/L) (exact ratio -> phi = (1+sqrt(5))/2 on the displayed quadratic family and a lower bound >= phi on the universal ceiling ratio), plus the new exact L^2-vs-L^1/almost-sure SAG renewal phase transition (limiting L^1 threshold 1/ln(2) ~ 1.4427 > 1, rigorous iteration-time exponential almost-sure convergence via Markov/Borel-Cantelli and SLLN handling zero multipliers cleanly, certified for all n >= 4 at t = 7/5)."
+    ]
+  },
+  "unresolved_gaps": [
+    "OpenAlex title-search filter endpoints returned HTTP 429 on burst queries; primary and secondary pedigree counts were verified via direct OpenAlex DOI endpoints and arXiv/web searches.",
+    "Closed-access/paywalled journal PDFs without arXiv preprints were not bulk-scraped; coverage relied on arXiv primary sources (1309.2388v2, 1906.01133, 2010.00892, 1902.00947, 2602.05304v2), Springer/PMLR/JMLR records (Morin-Giselsson 2022, Driggs-Liang-Schonlieb 2022, Zhu-Heath-Mitra ICML 2026), OpenAlex citing-works metadata, AutoLyap/PEPit docs, Zenodo API, and targeted web search."
+  ],
+  "recall_caveat": "PARTIAL_OVERLAP reflects (i) Morin and Giselsson (2022, Theorem 3.8 with theta = 1), which proved convex SAG convergence for 0 < alpha < 1/(2L) in finite dimensions, and (ii) the companion SAGA/L-SVRG study establishing SAGA's standalone 1-active quadratic ceiling t*_SAGA(n) -> phi^{-1}. No prior proof was located covering the full 0 < alpha < 1/L interval for general smooth convex SAG, or any of Theorems 1-4, the SAG-vs-SAGA golden-ratio separation, or Theorem 5(b) through December 2026, though finite search does not mathematically guarantee global novelty."
+}
