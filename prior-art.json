@@ -1,0 +1,99 @@
+{
+  "problem_id": "daniely-sabato-ben-david-shalev-shwartz-jmlr-2015-open-question-19",
+  "anchor_paper": {
+    "title": "Multiclass Learnability and the ERM Principle",
+    "authors": [
+      "Amit Daniely",
+      "Sivan Sabato",
+      "Shai Ben-David",
+      "Shai Shalev-Shwartz"
+    ],
+    "venue": "Journal of Machine Learning Research (JMLR), Vol. 16, No. 72, pp. 2377-2404, 2015 (arXiv:1308.2893v2; earlier conference version: COLT 2011, PMLR 19:207-232)",
+    "url": "https://jmlr.org/papers/v16/daniely15a.html",
+    "pdf_url": "https://jmlr.org/papers/volume16/daniely15a/daniely15a.pdf",
+    "arxiv_id": "1308.2893v2",
+    "open_problem_label": "Open Question 19 (JMLR Vol. 16, 2015, Section 4.2, p. 2392)",
+    "open_problem_version_labels": {
+      "jmlr_2015": "Open Question 19 (JMLR Vol. 16, 2015, Section 4.2, p. 2392)",
+      "arxiv_1308_2893v2": "Open Question 4.14 (arXiv:1308.2893v2)",
+      "colt_2011": "Open Question 16 (COLT 2011, PMLR 19:207-232; broader question: 'How large can this gap be for symmetric hypothesis classes?')"
+    },
+    "verbatim_statement": "Are there symmetric classes such that there are two different ERM learners with a sample complexity ratio of Omega(ln(d_N)) between them?",
+    "live_citation_verification": {
+      "date_utc": "2026-12-04",
+      "source": "Semantic Scholar Graph API (/graph/v1/paper/ARXIV:1308.2893/citations?limit=100&offset=0)",
+      "verified_lower_bound": 100,
+      "notes": "Live Semantic Scholar citations batch 0..99 returned 100 citing papers with pagination cursor next=100 (including 2025-2026 citing works in STOC, COLT, NeurIPS, ALT, and arXiv), confirming strictly more than 100 live citations (above the 50-citation pedigree floor). Individual /paper metadata and OpenAlex search endpoints returned HTTP 429 rate-limit responses during the sweep."
+    }
+  },
+  "verdict": "NOT_FOUND",
+  "exact_match": "no",
+  "overlap_classification": "PARTIAL_OVERLAP",
+  "prior_art_positioning": {
+    "theorem_1a_range_bound_technique": {
+      "status": "PARTIAL_OVERLAP",
+      "credit": "Daniely, Sabato, Ben-David, and Shalev-Shwartz (JMLR 16, 2015, Lemma 16)",
+      "details": "The disjoint-label-pair shattering argument of Daniely et al. (2015, Lemma 16) already yields R(H) <= d whenever |Y| >= 2d + 2 (whereas their stated bound 2d + 1 holds uniformly for all |Y|). Theorem 1 makes this sharp threshold jump explicit alongside the tightness witness for every d >= 1, the k = 2d + 1 boundary, and the small-dimension dichotomy in Theorem 1(c)."
+    },
+    "theorem_1b_symmetric_group_boundary": {
+      "status": "PARTIAL_OVERLAP",
+      "credit": "Li (arXiv:2610.18154, 'Learning a Group Element from Its Action: Galois Correspondences, Optimal ERM, and an Abel-Ruffini Threshold for the Natarajan Dimension', Example 3.6, Theorem 3.3, and Proposition 6.4(b))",
+      "details": "Li (arXiv:2610.18154, Example 3.6, Theorem 3.3, and Proposition 6.4(b)) already establishes d_N(S_n) = floor(n/2) and d_G(S_n) = d_DS(S_n) = n - 1 for the symmetric group permutation class S_n acting on [n]. Specializing to n = 2d + 1 yields d_N(S_{2d+1}) = d and d_G(S_{2d+1}) = 2d in Theorem 1(b)."
+    },
+    "theorem_3a_bad_erm_mechanism": {
+      "status": "PARTIAL_OVERLAP",
+      "credit": "Daniely, Sabato, Ben-David, and Shalev-Shwartz (JMLR 16, 2015, Theorem 9 / Example 1)",
+      "details": "The bad-ERM rule (matching a constant label on X_S and disagreeing off X_S) and the heavy-point marginal distribution follow the mechanism of Daniely et al. (2015, Theorem 9 / Example 1). Our contribution is designing the symmetric class H_k with d_G(H_k) = Theta(d_N(H_k) ln d_N(H_k)) and pairing it with A_good achieving O((d_N + ln(1/delta))/eps) to obtain an Omega(ln d_N) ERM-vs-ERM separation on a symmetric class."
+    },
+    "open_question_19_and_theorems_2_3_4": {
+      "status": "NOT_FOUND",
+      "details": "No prior resolution of Open Question 19 (JMLR 16, 2015, Section 4.2, p. 2392 / arXiv:1308.2893v2 Open Question 4.14), no prior symmetric class achieving d_G(H) = Theta(d_N(H) ln d_N(H)), and no prior Omega(ln d_N) ERM-vs-ERM separation on symmetric classes were found in the surveyed venues."
+    }
+  },
+  "evidence": [
+    {
+      "venue": "A",
+      "url": "https://jmlr.org/papers/volume16/daniely15a/daniely15a.pdf",
+      "quote": "Open question 19 Are there symmetric classes such that there are two different ERM learners with a sample complexity ratio of Omega(ln(d_N)) between them?",
+      "notes": "Primary published JMLR Vol. 16 (2015, Section 4.2, p. 2392, following Lemma 16 and Theorems 17-18) poses this verbatim as Open Question 19. The arXiv revision 1308.2893v2 poses the same question verbatim as Open Question 4.14. Footnote 3 on JMLR p. 2392 notes the upper bound d_G = O(d_N log(d_N)) for symmetric classes; no matching lower bound or symmetric ERM-vs-ERM separation is proved."
+    },
+    {
+      "venue": "B",
+      "url": "https://api.semanticscholar.org/graph/v1/paper/ARXIV:1308.2893/citations?fields=title,year,venue&limit=100&offset=0",
+      "overlap_classification": "PARTIAL_OVERLAP",
+      "search_summary": "Summary (not a verbatim quote): 100 citing papers inspected spanning 2022-2026, including Brukhim et al. (FOCS 2022, arXiv:2203.01550), Cohen et al. (STOC 2026, 'Sample Complexity of Agnostic Multiclass Classification: Natarajan Dimension Strikes Back'), Dhanakshirur and Tewari (arXiv:2610.31890), and Li (arXiv:2610.18154, 'Learning a Group Element from Its Action: Galois Correspondences, Optimal ERM, and an Abel-Ruffini Threshold for the Natarajan Dimension').",
+      "notes": "Brukhim et al. (FOCS 2022) refuted Conjecture 29 (Section 6) of Daniely et al. (2015) using non-symmetric classes via DS dimension, without addressing symmetric classes or Open Question 19. Cohen et al. (STOC 2026) analyzed agnostic multiclass sample complexity via DS and Natarajan dimensions without resolving ERM-vs-ERM ratios on symmetric classes. Li (arXiv:2610.18154, Example 3.6, Theorem 3.3, and Proposition 6.4(b)) has direct PARTIAL_OVERLAP with our Theorem 1(b): Li establishes d_N(S_n) = floor(n/2) and d_G(S_n) = d_DS(S_n) = n - 1 for the symmetric group permutation class S_n (which specializes at n = 2d + 1 to d_N(S_{2d+1}) = d and d_G(S_{2d+1}) = 2d), while leaving Open Question 19 and Omega(ln d_N) symmetric ERM-vs-ERM separations open."
+    },
+    {
+      "venue": "C",
+      "url": "https://export.arxiv.org/api/query?search_query=all:%22Natarajan%22+AND+all:%22symmetric%22+AND+all:%22multiclass%22",
+      "search_summary": "Summary (not a verbatim quote): Zero arXiv hits for exact phrase queries combining symmetric multiclass classes, Natarajan dimension, and ERM or Graph dimension Omega(ln d_N) separations; zero hits for 'worst ERM' and 'Natarajan'.",
+      "notes": "Exact-label web and arXiv searches for 'Open Question 19' + Daniely, 'Open Question 4.14' + Daniely, 'two different ERM' + symmetric + Natarajan, and 'd_G' + 'd_N' + symmetric + log returned only the posing paper (JMLR 16, 2015 / arXiv:1308.2893v2 / COLT 2011) and general surveys citing Lemma 16 and Theorems 17-18."
+    },
+    {
+      "venue": "D",
+      "url": "https://proceedings.mlr.press/v19/daniely11a/daniely11a.pdf",
+      "quote": "Open question 16 Examples 1 and 2 show that there are (non-symmetric) hypothesis classes with a ratio of Omega(ln(|Y|)) between the sample complexities of the worst ERM learner and the best ERM learner. How large can this gap be for symmetric hypothesis classes?",
+      "notes": "Primary conference version (COLT 2011, PMLR 19:207-232) poses the broader Open Question 16 quoted verbatim above, later sharpened to Open Question 19 in JMLR Vol. 16 (2015, Section 4.2, p. 2392) and Open Question 4.14 in arXiv:1308.2893v2. Subsequent COLT, ALT, ICML, NeurIPS, JMLR, and STOC papers were surveyed; no follow-up resolving Open Question 19 or proving a tight Omega(d_N ln(d_N)) Graph-vs-Natarajan separation for symmetric classes was found. Daniely and Shalev-Shwartz (COLT 2014) constructed non-symmetric classes requiring improper learning, orthogonal to symmetric ERM-vs-ERM ratios."
+    },
+    {
+      "venue": "E",
+      "url": "https://api.github.com/search/repositories?q=%22Open+Question+19%22+Daniely",
+      "search_summary": "Summary (not a verbatim quote): GitHub repository searches returned total_count=0 for '\"Open Question 19\" Daniely' and total_count=0 for '\"symmetric\" \"Natarajan\" \"ERM\"'. Web searches across Zenodo, OpenReview, and preprint trackers found no proof or refutation of Open Question 19.",
+      "notes": "Direct Zenodo API endpoint returned HTTP 403 from this environment; web-indexed searches covering Zenodo, OpenReview, and 2024-2026 arXiv preprints through December 2026 located no prior resolution of Open Question 19."
+    }
+  ],
+  "angles_completed": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "unresolved_gaps": [
+    "Direct Zenodo REST API returned HTTP 403; covered via web-indexed search instead.",
+    "Semantic Scholar citation pagination beyond offset 100 and OpenAlex search API returned HTTP 429 rate limits; first 100 most recent citing papers (2022-2026) were retrieved live and older citing papers (2011-2021) were screened via targeted web and arXiv searches.",
+    "Paywalled or non-indexed theses and technical reports not mirrored on arXiv, PMLR, JMLR, or web search engines could not be exhaustively inspected."
+  ],
+  "recall_caveat": "NOT_FOUND for Open Question 19 means no prior resolution was located in these venues; it does not mathematically guarantee novelty. PARTIAL_OVERLAP documents explicit prior overlap on Theorem 1(a)-(b) and Section 6.1 mechanisms."
+}
