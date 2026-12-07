@@ -1,0 +1,230 @@
+{
+  "problem_id": "fritz_chaves_2013_partial_polymatroid_vorobev",
+  "audit_date": "2026-12-04",
+  "domain": "information_theory_polymatroids_marginal_problems",
+  "verdict": "PARTIAL_OVERLAP",
+  "exact_match": "partial",
+  "angles_completed": ["A", "B", "C", "D", "E"],
+  "no_exact_duplicate_found_in_searched_sources": true,
+  "novelty_scope_breakdown": {
+    "newly_proved_in_this_package": [
+      "Complete, exact resolution of Fritz & Chaves (IEEE Trans. Inf. Theory 2013; arXiv:1112.4788v2, Section 8, p. 23, Open Problem 1): proves that every partial polymatroid on a marginal scenario M subseteq 2^V is non-contextual (extends to a global polymatroid on 2^V) if and only if (C1) M is Vorob'ev / alpha-acyclic (conformal with chordal 1-skeleton, equivalently admitting a join tree on its facets F = max(M)) AND (C2) every pair of distinct facets F, F' in F satisfies |F cap F'| <= 2, and whenever |F cap F'| = 2 we have |F| = |F'| = 3. In particular, this answers the second question of Open Problem 1 ('Is the answer the same as in [Vorob]?') negatively: the polymatroid-non-contextual class is a strict subset of the Vorob'ev class for every n >= 5.",
+      "Self-contained sufficiency proof for arbitrary multi-facet marginal scenarios satisfying (C1)+(C2) over all real partial polymatroids: combines an explicit closed-form monotonization gluing operator across separators of size <= 1 (Lemma A, working directly for all real polymatroids of arbitrary facet size) with an explicit 8-ray F_2-linear decomposition on 3-element facets, an inductive F_2-subspace pushout across size-2 separators on maximal triangle-tree components, and Minkowski-Weyl rational-cone lifting from Q to R (Lemma B).",
+      "Unified necessity proof covering all four exhaustive failure modes (non-conformal minimal non-face of size k >= 3, conformal non-chordal induced cycle of length m >= 4, Vorob'ev join-tree edge separator of size >= 3, and Vorob'ev join-tree edge separator of size 2 incident to a facet of size >= 4) via explicit integer partial-polymatroid witnesses lifted across arbitrary ground sets and exact zero-slack Shannon dual certificates that algebraically cancel every unobserved subset.",
+      "Theorem 2 (Sharp Dimension Threshold & Exhaustive Classification for n <= 5): proves that the polymatroid-non-contextual and Vorob'ev classes coincide for all n <= 4 and separate strictly for all n >= 5, and provides an exhaustive machine-verified classification of all 208 unlabeled full-support marginal scenarios on n in {1, 2, 3, 4, 5} variables (n=1: 1/1/1; n=2: 2/2/2; n=3: 5/4/4; n=4: 20/10/10; n=5: 180/27/25), identifying the exact two separating Vorob'ev scenarios at n = 5: M_{2-sep} = closure({123, 1245}) and M_{3-sep} = closure({1234, 1235}).",
+      "Theorem 3 (Almost-Entropic, Constructive F_2-Entropic, and Literal Exact Real-Entropic Dichotomies on Polymatroid-Non-Contextual Scenarios — Partial Resolution of Open Problem 3): proves both sharp thresholds within the class of all polymatroid-non-contextual scenarios M (satisfying C1+C2): (1) every linear entropic inequality supported on M is Shannon-type (equivalently pi_M(Gamma_V) = pi_M(overline{Gamma}_V^*)) if and only if max_{F in F} |F| <= 3, and when max |F| <= 3 every integer-valued partial polymatroid on M is realized exactly (scale M = 1) as base-2 Shannon entropies of uniform F_2-linear functionals, while any scenario with a facet of size >= 4 admits a non-contextual Vamos-ray partial polymatroid violating the Zhang-Yeung (1998, Thm. 3, eq. (21)) inequality; and (2) literal exact real-entropic realization P(M) = pi_M(Gamma_V^*) holds if and only if max_{F in F} |F| <= 2 (i.e., M is a forest), proved via non-realizability of (1/2) U_{2,3} for |F| >= 3 and an explicit active sub-forest slab decomposition for max |F| <= 2."
+    ],
+    "prior_art_partial_overlaps_attributed": [
+      "N. N. Vorob'ev (Theory Probab. Appl. 7(2):147-163, 1962) and C. Beeri, R. Fagin, D. Maier, and M. Yannakakis (J. ACM 30(3):479-513, 1983): established the exact characterization of marginal scenarios in which all probability marginal models are non-contextual (alpha-acyclicity / conformality plus chordality / existence of a join tree / Graham's reduction). We use this classical equivalence as condition (C1).",
+      "Z. Zhang and R. W. Yeung (IEEE Trans. Inf. Theory 43(6):1982-1986, 1997, Theorem 1; IEEE Trans. Inf. Theory 44(4):1440-1452, 1998): proved that the almost-entropic region overline{Gamma}_V^* is a convex cone and discovered the first four-variable non-Shannon information inequality violated by the Vamos polymatroid v_4. Used in Theorem 3.",
+      "F. Matus (Discrete Math. 307(21):2464-2477, 2007, 'Adhesivity of polymatroids', Corollary 2, Lemma 2, and Remark 6): proved that every pair of 3-element polymatroids agreeing on a 2-element overlap is adhesive (hence has an amalgam), proved that restrictions of almost-entropic polymatroids are adhesive, and analyzed adhesivity obstructions for four-element extensions over a two-element overlap.",
+      "T. Fritz and R. Chaves (IEEE Trans. Inf. Theory 59(2):803-817, 2013; arXiv:1112.4788v2): posed Open Problems 1-3, introduced partial polymatroids and non-contextuality for marginal scenarios, proved the n-cycle inequality (Proposition 5.1) and that all entropic inequalities on C_n are Shannon-type (Corollary 5.3).",
+      "L. Csirmaz (Kybernetika 56(5):886-902, 2020; arXiv:1904.07565, 'One-adhesive polymatroids', Theorems 9, 10, 16, 17 and Example 14; see also arXiv:1911.04205, 'Sticky polymatroids on at most five elements'): established the exact facet inequalities for two-set polymatroid amalgamation on {abcx, abcy} (Theorem 10) and {abx_1x_2, aby} (Theorem 16, following Matus 2007 Remark 6), gave explicit non-1-sticky 3-element polymatroids (Example 14) and characterized 2-sticky 2-element polymatroids (Theorem 17), and reproved 1-1-stickiness of 2-element polymatroids via linear approximation (Theorem 9). Csirmaz studied local two-set amalgamation / stickiness of fixed polymatroids and did NOT state or solve Fritz & Chaves (2013) Open Problem 1 (the global characterization of arbitrary multi-facet marginal scenarios M, nor the join-tree bridge decomposition Lemma A + Lemma B, nor the four-mode global necessity lifting, nor the n <= 4 vs n >= 5 classification, nor the Open Problem 3 dichotomy). Our Failure Modes 3 and 4 directly adapt and lift Csirmaz's two 5-element two-set amalgamation obstructions and dual identities to arbitrary Vorob'ev marginal scenarios violating (C2)."
+    ]
+  },
+  "primary_source": {
+    "authors": [
+      "Tobias Fritz",
+      "Rafael Chaves"
+    ],
+    "year": 2013,
+    "title": "Entropic Inequalities and Marginal Problems",
+    "venue": "IEEE Transactions on Information Theory",
+    "volume": "59",
+    "issue": "2",
+    "pages": "803-817",
+    "doi": "10.1109/TIT.2012.2222863",
+    "arxiv_id": "1112.4788v2",
+    "url": "https://doi.org/10.1109/TIT.2012.2222863",
+    "arxiv_url": "https://arxiv.org/abs/1112.4788",
+    "exact_targets": [
+      "arXiv:1112.4788v2, Section 8 ('Open problems', p. 23), Open Problem 1 (Definitions 3.4 & 3.6): 'Vorob'ev [Vorob] has found a complete characterization of those marginal scenarios in which all marginal models are non-contextual. The analogous question in the polymatroid case is this: how can one characterize the class of all marginal scenarios in which all partial polymatroids are non-contextual? Is the answer the same as in [Vorob]?' — COMPLETELY RESOLVED globally (Theorems 1 and 2; noting Csirmaz 2020's local 5-element obstructions already implied the negative answer to the Vorob'ev comparison).",
+      "arXiv:1112.4788v2, Section 8 ('Open problems', p. 23), Open Problem 3: Asks under which conditions on M every non-contextual polymatroid is realized as an entropic polymatroid and when all entropic inequalities are Shannon-type (as in Corollary 5.3, also asking about complete graphs) — RESOLVED WITHIN THE POLYNC CLASS (C1)+(C2) for BOTH thresholds (Theorem 3: almost-entropic / Shannon-type iff max|F| <= 3 with exact GF(2) realization for integer data; literal exact real-entropic realization iff max|F| <= 2 [forests]); the general classification outside PolyNC (including non-acyclic scenarios and complete graphs K_n) is outside the scope of this work."
+    ],
+    "pedigree_gate": {
+      "verified_date": "2026-12-04",
+      "peer_reviewed_venue": "IEEE Transactions on Information Theory",
+      "openalex_id": "https://openalex.org/W1967370121",
+      "openalex_cited_by_count": 113,
+      "semantic_scholar_paper_id": "d3423a0d3397df1a02f36dd64c8b456bdd97366f",
+      "semantic_scholar_cited_by_count": 96,
+      "opencitations_coci_v2_count": 82,
+      "crossref_is_referenced_by_count": 77,
+      "meets_pedigree_gate": true,
+      "pedigree_basis": "Peer-reviewed IEEE Transactions on Information Theory article with >= 50 citations verified live across all four bibliographic APIs (OpenAlex 113, Semantic Scholar 96, OpenCitations 82, Crossref 77)."
+    }
+  },
+  "step0_five_angle_audit": {
+    "angle_a_primary_and_author_followups": {
+      "status": "checked_verbatim",
+      "sources_read": [
+        "T. Fritz and R. Chaves (2013), Entropic Inequalities and Marginal Problems, arXiv:1112.4788v2 (read verbatim: Sections 1-8, Definitions 3.4 and 3.6 for partial polymatroids and non-contextuality, Section 5 n-cycle Proposition 5.1 and Corollary 5.3, and Section 8 p. 23 Open Problems 1-6).",
+        "L. Csirmaz (2020), One-adhesive polymatroids, arXiv:1904.07565 LaTeX source / Kybernetika 56(5):886-902 (read verbatim: Proposition 1, Lemmas 2-4, Examples 5-6, Theorems 7, 9, 10, 16, 17, Corollaries 11-12, Examples 13-15; zero mention of Fritz-Chaves, marginal scenarios, Vorob'ev's theorem, or multi-facet simplicial complexes).",
+        "L. Csirmaz (2019/2020), Sticky polymatroids on at most five elements, arXiv:1911.04205 LaTeX source (read verbatim: studies stickiness of single fixed polymatroids on <= 5 elements; zero mention of Fritz-Chaves or marginal-scenario non-contextuality)."
+      ],
+      "findings": "Fritz & Chaves (2013) explicitly pose Open Problem 1 and Open Problem 3 in Section 8 (p. 23 of arXiv:1112.4788v2). Csirmaz (2020) and Matus (2007) provide two-set local amalgamation/stickiness tools on <= 5 elements, but neither addresses global marginal-scenario characterization, multi-facet join-tree decomposition, or Fritz & Chaves Open Problem 1."
+    },
+    "angle_b_live_citation_graph_and_citing_papers": {
+      "status": "checked",
+      "database_counts": {
+        "openalex": 113,
+        "semantic_scholar": 96,
+        "opencitations_coci_v2": 82,
+        "crossref": 77
+      },
+      "forward_citation_screening": {
+        "source": "OpenCitations COCI v2 + OpenCitations Meta API v1 (retrieved and audited titles/years of 72 indexed citing papers through July 2026)",
+        "api_notes": "Single-DOI lookups succeeded on OpenAlex, Semantic Scholar, Crossref, and OpenCitations. Bulk search/filter endpoints on OpenAlex and Semantic Scholar returned HTTP 429 from this IP; OpenCitations COCI v2 + Meta API v1 provided full forward-citation metadata without throttling.",
+        "key_citing_papers_audited": [
+          {
+            "authors": "R. Chaves and C. Budroni",
+            "year": 2016,
+            "title": "Entropic Nonsignaling Correlations",
+            "venue": "Physical Review Letters 116(24):240501",
+            "overlap": "Applies entropic inequalities to Bell/nonsignaling scenarios; does not address Open Problem 1."
+          },
+          {
+            "authors": "M. Weilenmann and R. Colbeck",
+            "year": 2018,
+            "title": "Non-Shannon inequalities in the entropy vector approach to causal structures",
+            "venue": "Quantum 2:57",
+            "overlap": "Studies non-Shannon inequalities in causal DAG structures; orthogonal to marginal-scenario non-contextuality characterization."
+          },
+          {
+            "authors": "E. Miranda and M. Zaffalon",
+            "year": 2020,
+            "title": "Compatibility, desirability, and the running intersection property",
+            "venue": "Artificial Intelligence 283:103274",
+            "overlap": "Studies coherent lower previsions / sets of desirable gambles under the running intersection property; does not study polymatroids or Fritz-Chaves Open Problem 1."
+          },
+          {
+            "authors": "Y. Liu and J. M. Walsh",
+            "year": 2021,
+            "title": "Linear Complexity Entropy Regions",
+            "venue": "IEEE ISIT 2021 (DOI: 10.1109/ISIT45174.2021.9518030)",
+            "overlap": "Studies linear-complexity entropy regions and Shannon-type outer bounds; does not resolve Fritz-Chaves Open Problem 1's global characterization of polymatroid-non-contextual marginal scenarios."
+          }
+        ]
+      }
+    },
+    "angle_c_targeted_phrase_and_arxiv_searches": {
+      "status": "checked",
+      "arxiv_api_queries": [
+        {
+          "query": "all:\"partial polymatroid\"",
+          "total_results": 2,
+          "relevant_resolutions": 0,
+          "notes": "Returns Fritz & Chaves (arXiv:1112.4788) and a quantum-contextuality follow-up; zero resolutions of Open Problem 1."
+        },
+        {
+          "query": "all:\"partial polymatroids\"",
+          "total_results": 1,
+          "relevant_resolutions": 0,
+          "notes": "Returns Fritz & Chaves (arXiv:1112.4788) only."
+        },
+        {
+          "query": "all:polymatroid AND all:Vorob AND all:marginal",
+          "total_results": 1,
+          "relevant_resolutions": 0,
+          "notes": "Returns Fritz & Chaves (arXiv:1112.4788) only."
+        },
+        {
+          "query": "all:Fritz AND all:Chaves AND all:polymatroid",
+          "total_results": 2,
+          "relevant_resolutions": 0,
+          "notes": "Zero resolutions of Open Problem 1."
+        },
+        {
+          "query": "all:\"marginal scenario\" AND all:polymatroid",
+          "total_results": 2,
+          "relevant_resolutions": 0,
+          "notes": "Zero resolutions of Open Problem 1."
+        }
+      ],
+      "web_searches": [
+        "Targeted searches for '\"partial polymatroid\" Vorob'ev', '\"Fritz\" \"Chaves\" \"Open Problem\" polymatroid', 'sticky polymatroid marginal scenario non-contextual', and 'all partial polymatroids are non-contextual': zero papers resolving Open Problem 1."
+      ]
+    },
+    "angle_d_alt_venues_and_trackers": {
+      "status": "checked",
+      "venues_checked": [
+        {
+          "venue": "evidencepress.org",
+          "method": "Full sitemap.xml inspection (2026-12-04)",
+          "hits": 0
+        },
+        {
+          "venue": "lefttosolve.com",
+          "method": "Full sitemap.xml inspection (2026-12-04)",
+          "hits": 0
+        },
+        {
+          "venue": "rstation.ai",
+          "method": "Direct scrape of /problems/math/papers archive (2026-12-04)",
+          "hits": 0
+        },
+        {
+          "venue": "aixiv.science",
+          "method": "Full sitemap.xml inspection (2026-12-04)",
+          "hits": 0
+        }
+      ]
+    },
+    "angle_e_zenodo_and_github": {
+      "status": "checked",
+      "zenodo_api_queries": [
+        {
+          "query": "\"partial polymatroid\" AND \"Vorob\"",
+          "total_hits": 0
+        },
+        {
+          "query": "\"partial polymatroids\" AND \"non-contextual\"",
+          "total_hits": 0
+        },
+        {
+          "query": "\"Fritz\" AND \"Chaves\" AND \"polymatroid\"",
+          "total_hits": 0
+        },
+        {
+          "query": "\"Entropic Inequalities and Marginal Problems\"",
+          "total_hits": 0
+        },
+        {
+          "query": "\"marginal scenario\" AND \"partial polymatroid\"",
+          "total_hits": 0
+        },
+        {
+          "query": "\"1112.4788\" AND \"polymatroid\"",
+          "total_hits": 0
+        },
+        {
+          "query": "\"2222863\" AND \"polymatroid\"",
+          "total_hits": 0
+        }
+      ],
+      "github_repo_queries": [
+        {
+          "query": "\"partial polymatroid\"",
+          "total_count": 0
+        },
+        {
+          "query": "\"Entropic Inequalities and Marginal Problems\"",
+          "total_count": 0
+        },
+        {
+          "query": "\"Fritz\" \"Chaves\" \"polymatroid\"",
+          "total_count": 0
+        },
+        {
+          "query": "\"1112.4788\"",
+          "total_count": 0
+        }
+      ]
+    }
+  },
+  "unresolved_gaps": [
+    "IEEE Xplore publisher PDF of Fritz & Chaves (2013) is paywalled; verbatim problem text was verified directly from the authors' accepted-final LaTeX source arXiv:1112.4788v2 (dated 2012-09-24, matching the published Feb. 2013 IEEE Trans. Inf. Theory issue).",
+    "Bulk citing-works search endpoints on OpenAlex (/works?filter=...) and Semantic Scholar (/paper/search) returned HTTP 429 rate limits during the audit; single-DOI count queries on all four databases and 72 forward-citation titles via OpenCitations COCI v2 + Meta API v1 succeeded without throttling. Roughly 41 additional citations counted by OpenAlex (113 vs. 72 OpenCitations Meta records) include non-DOI preprints, theses, or book chapters not individually enumerated through OpenAlex bulk pagination, though arXiv API, Zenodo API, GitHub, and targeted web searches covered non-DOI preprints.",
+    "Web search scoped specifically to aqora.io returned empty results during the audit; no other alt-venue tracker showed any hit."
+  ]
+}
