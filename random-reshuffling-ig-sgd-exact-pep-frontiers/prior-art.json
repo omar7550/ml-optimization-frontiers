@@ -1,0 +1,506 @@
+{
+  "schema_version": "step0-prior-art-v2",
+  "problem_id": "random_reshuffling_exact_frontiers",
+  "problem": "Exact finite-n epoch-wise homogeneous L^2 stability and divergence frontiers (including the kappa_* = 3 + 2*sqrt(2) re-entrant stability-island bifurcation and non-commuting 3-component IG/SO/SGD vs RR instability separations), exact rational stationary MSE and heterogeneity mean-bias laws (universal triple crossover at eta = 1/L, exact even/odd parity phase transitions with pole cancellation for Shuffle-Once, and heterogeneous-curvature order degradation from Theta(eta^3) to Theta(eta^2)), exact all-n static permutation-order/alternating/block-4-palindromic/FlipFlop algebraic separations and small-step/large-step global worst-order duality, exact interpolating 1-epoch PEP LDL^T certificates with four-phase ordering on a 3-matrix family, zero-gap 1-step intra-epoch objective rebound ceiling Lambda_n(h) for d >= 2, and full-epoch rebound witness 1 + h^4, plus exact globally strongly convex C^{1,1} non-quadratic finite-sum obstructions collapsing IG/SO/RR stability strictly inside the quadratic and SGD stability regions while breaking 1D permutation invariance of stability.",
+  "verdict": "PARTIAL_OVERLAP",
+  "exact_match": false,
+  "step0_sweep_date": "2026-12-07",
+  "angles_completed": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "no_exact_duplicate_found_in_searched_sources": true,
+  "pedigree_verification": {
+    "anchor_1_nedic_bertsekas_2001": {
+      "doi": "10.1137/S1052623499362111",
+      "crossref_cited_by_count": 457,
+      "venue_tier": "SIAM Journal on Optimization, Vol. 11, No. 4, pp. 1090-1122, 2001",
+      "verified_date": "2026-12-07"
+    },
+    "anchor_2_recht_re_2012": {
+      "arxiv_id": "1202.4184v1",
+      "venue_tier": "COLT 2012 (Beneath the Valley of the Noncommutative Arithmetic-Geometric Mean Inequality)",
+      "verified_date": "2026-12-07"
+    },
+    "anchor_3_gurbuzbalaban_ozdaglar_parrilo_2021": {
+      "doi": "10.1007/s10107-019-01440-w",
+      "arxiv_id": "1510.08560v4",
+      "crossref_cited_by_count": 51,
+      "venue_tier": "Mathematical Programming, Vol. 186, pp. 45-88, 2021",
+      "verified_date": "2026-12-07"
+    },
+    "anchor_4_safran_shamir_2020": {
+      "arxiv_id": "1908.00045v4",
+      "venue_tier": "COLT 2020 (How Good is SGD with Random Shuffling?)",
+      "verified_date": "2026-12-07"
+    },
+    "anchor_5_mishchenko_khaled_richtarik_2020": {
+      "arxiv_id": "2006.05988v3",
+      "venue_tier": "NeurIPS 2020 (Random Reshuffling: Simple Analysis with Vast Improvements)",
+      "verified_date": "2026-12-07"
+    },
+    "anchor_6_rajput_gupta_papailiopoulos_2020": {
+      "arxiv_id": "2002.10400v6",
+      "venue_tier": "ICML 2020 (Closing the Convergence Gap of SGD without Replacement)",
+      "verified_date": "2026-12-07"
+    },
+    "anchor_7_cha_lee_yun_2023": {
+      "arxiv_id": "2303.07160v2",
+      "venue_tier": "ICML 2023 (Tighter Lower Bounds for Shuffling SGD: Random Permutations and Beyond)",
+      "verified_date": "2026-12-07"
+    },
+    "anchor_8_liu_2026_rr_dominates_sgd": {
+      "arxiv_id": "2611.07406v1",
+      "venue_tier": "arXiv preprint 2026-11-05 (extended version of COLT 2026 arXiv:2606.32005v1)",
+      "verified_date": "2026-12-07"
+    },
+    "anchor_9_li_2026_centered_prefixes": {
+      "arxiv_id": "2609.04578v1",
+      "venue_tier": "arXiv preprint 2026-09-04",
+      "verified_date": "2026-12-07"
+    },
+    "anchor_10_mordukhovich_perez_aros_2026": {
+      "arxiv_id": "2611.15916v1",
+      "venue_tier": "arXiv preprint 2026-11-11",
+      "verified_date": "2026-12-07"
+    }
+  },
+  "primary_sources": [
+    {
+      "authors": ["Angelia Nedic", "Dimitri P. Bertsekas"],
+      "title": "Incremental Subgradient Methods for Nondifferentiable Optimization",
+      "venue": "SIAM Journal on Optimization, Vol. 11, No. 4, pp. 1090-1122",
+      "year": 2001,
+      "doi": "10.1137/S1052623499362111",
+      "target_claim": "Foundational convergence analysis of cyclic incremental subgradient and gradient methods for finite-sum convex minimization."
+    },
+    {
+      "authors": ["Dimitri P. Bertsekas"],
+      "title": "Incremental proximal methods for large scale convex optimization",
+      "venue": "Mathematical Programming, Vol. 129, pp. 163-195",
+      "year": 2011,
+      "doi": "10.1007/s10107-011-0472-0",
+      "target_claim": "Establishes convergence properties of cyclic and randomized incremental gradient and proximal methods for finite-sum convex optimization."
+    },
+    {
+      "authors": ["Benjamin Recht", "Christopher Re"],
+      "title": "Beneath the valley of the noncommutative arithmetic-geometric mean inequality: conjectures, case-studies, and consequences",
+      "venue": "COLT 2012",
+      "year": 2012,
+      "arxiv_id": "1202.4184v1",
+      "target_claim": "Formulates the noncommutative AM-GM conjecture to compare without-replacement random reshuffling against with-replacement SGD on least-squares quadratics."
+    },
+    {
+      "authors": ["Laurent Lessard", "Benjamin Recht", "Andrew Packard"],
+      "title": "Analysis and Design of Optimization Algorithms via Integral Quadratic Constraints",
+      "venue": "SIAM Journal on Optimization, Vol. 26, No. 1, pp. 57-95",
+      "year": 2016,
+      "arxiv_id": "1408.3595",
+      "target_claim": "Derives the sharp one-step gradient contraction factor max(|1 - eta*mu|, |1 - eta*L|) on F_{mu,L}, whose composition yields Eq. (5.1) for common-minimizer finite sums."
+    },
+    {
+      "authors": ["Bicheng Ying", "Kun Yuan", "Stefan Vlaski", "Ali H. Sayed"],
+      "title": "Stochastic Learning Under Random Reshuffling With Constant Step-Sizes",
+      "venue": "IEEE Transactions on Signal Processing, Vol. 67, No. 2, pp. 474-489",
+      "year": 2019,
+      "doi": "10.1109/TSP.2018.2878551",
+      "target_claim": "Derives Eq. (59), which matches our Eq. (3.2) exactly at L = 1 (with N = n and step mu = h) on normalized least-squares with arbitrary centered residuals, and identifies the cubic small-step scale."
+    },
+    {
+      "authors": ["Adrien B. Taylor", "Julien M. Hendrickx", "Francois Glineur"],
+      "title": "Smooth Strongly Convex Interpolation and Exact Worst-Case Performance of First-Order Methods",
+      "venue": "Mathematical Programming, Vol. 161, pp. 307-345",
+      "year": 2017,
+      "doi": "10.1007/s10107-016-1009-3",
+      "arxiv_id": "1502.05666",
+      "target_claim": "Establishes necessary and sufficient interpolation conditions for F_{mu,L} and the Performance Estimation Problem (PEP) framework used for our exact LDL^T certificates."
+    },
+    {
+      "authors": ["Mert Gurbuzbalaban", "Asuman Ozdaglar", "Pablo Parrilo"],
+      "title": "Why random reshuffling beats stochastic gradient descent",
+      "venue": "Mathematical Programming, Vol. 186, pp. 45-88",
+      "year": 2021,
+      "doi": "10.1007/s10107-019-01440-w",
+      "arxiv_id": "1510.08560v4",
+      "target_claim": "Proves almost-sure Theta(k^{-2s}) convergence of Random Reshuffling with iterate averaging and diminishing stepsizes s in (1/2, 1), along with a refined O(k^{-2}) rate under a distinct averaging and stepsize setting."
+    },
+    {
+      "authors": ["Itay Safran", "Ohad Shamir"],
+      "title": "How Good is SGD with Random Shuffling?",
+      "venue": "COLT 2020",
+      "year": 2020,
+      "arxiv_id": "1908.00045v4",
+      "target_claim": "Proves constant-stepsize lower bounds Omega(1/(nk)^2 + 1/(nk^3)) for RR, Omega(1/(nk^2)) for SO, and Omega(1/k^2) for IG on smooth strongly convex quadratics."
+    },
+    {
+      "authors": ["Shashank Rajput", "Anant Gupta", "Dimitris Papailiopoulos"],
+      "title": "Closing the convergence gap of SGD without replacement",
+      "venue": "ICML 2020",
+      "year": 2020,
+      "arxiv_id": "2002.10400v6",
+      "target_claim": "Proves matching O(1/T^2 + n^2/T^3) upper bound for RR on quadratics and Omega(n/T^2) lower bound for general smooth strongly convex finite sums."
+    },
+    {
+      "authors": ["Zehua Lai", "Lek-Heng Lim"],
+      "title": "Recht-Re Noncommutative Arithmetic-Geometric Mean Conjecture is False",
+      "venue": "ICML 2020",
+      "year": 2020,
+      "arxiv_id": "2006.01510v1",
+      "target_claim": "Refutes the Recht-Re noncommutative AM-GM conjecture for n >= 5 via noncommutative Positivstellensatz semidefinite programs."
+    },
+    {
+      "authors": ["Konstantin Mishchenko", "Ahmed Khaled", "Peter Richtarik"],
+      "title": "Random Reshuffling: Simple Analysis with Vast Improvements",
+      "venue": "NeurIPS 2020",
+      "year": 2020,
+      "arxiv_id": "2006.05988v3",
+      "target_claim": "Develops simplified unified convergence analysis for RR, SO, and IG using epoch-level shuffling variance without bounded-gradient assumptions."
+    },
+    {
+      "authors": ["Kwangjun Ahn", "Chulhee Yun", "Suvrit Sra"],
+      "title": "SGD with shuffling: optimal rates without component convexity and large epoch requirements",
+      "venue": "NeurIPS 2020",
+      "year": 2020,
+      "arxiv_id": "2006.06946v2",
+      "target_claim": "Proves tight O(1/(nK)^2 + 1/(nK^3)) rates for RR under PL and strong convexity without componentwise convexity."
+    },
+    {
+      "authors": ["Christopher M. De Sa"],
+      "title": "Random Reshuffling is Not Always Better",
+      "venue": "Advances in Neural Information Processing Systems (NeurIPS 2020), Vol. 33",
+      "year": 2020,
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2020/hash/42299f06ee419aa5d9d07798b56779e2-Abstract.html",
+      "target_claim": "Constructs an interpolating smooth convex finite sum where SGD reaches the optimum almost surely while RR remains strictly positive almost surely, and refutes the Recht-Re conjecture."
+    },
+    {
+      "authors": ["Shashank Rajput", "Kangwook Lee", "Dimitris Papailiopoulos"],
+      "title": "Permutation-Based SGD: Is Random Optimal?",
+      "venue": "ICLR 2022",
+      "year": 2022,
+      "arxiv_id": "2102.09718v2",
+      "target_claim": "Introduces the FlipFlop alternating forward/backward permutation scheme and shows permutation-based SGD can beat RR on quadratics."
+    },
+    {
+      "authors": ["Chulhee Yun", "Suvrit Sra", "Ali Jadbabaie"],
+      "title": "Can Single-Shuffle SGD be Better than Reshuffling SGD and GD?",
+      "venue": "COLT 2021 Open Problem",
+      "year": 2021,
+      "arxiv_id": "2103.07079v1",
+      "target_claim": "Poses the SS-RS-GD operator norm inequalities conjecture comparing expected iterates of SO, RR, and GD on quadratic finite sums."
+    },
+    {
+      "authors": ["Itay Safran", "Ohad Shamir"],
+      "title": "Random Shuffling Beats SGD Only After Many Epochs on Ill-Conditioned Problems",
+      "venue": "NeurIPS 2021",
+      "year": 2021,
+      "arxiv_id": "2106.06880v2",
+      "target_claim": "Demonstrates that RR requires K >= Omega(kappa) epochs to outperform SGD on ill-conditioned strongly convex finite sums."
+    },
+    {
+      "authors": ["Carles Domingo-Enrich"],
+      "title": "Computing the Variance of Shuffling Stochastic Gradient Algorithms via Power Spectral Density Analysis",
+      "venue": "arXiv preprint",
+      "year": 2022,
+      "arxiv_id": "2206.00632v1",
+      "target_claim": "Derives exact stationary variance representations for SGD, SO, and RR via power spectral density analysis that become exact for shared-Hessian quadratics."
+    },
+    {
+      "authors": ["Yucheng Lu", "Wentao Guo", "Christopher De Sa"],
+      "title": "GraB: Finding Provably Better Data Permutations than Random Reshuffling",
+      "venue": "NeurIPS 2022",
+      "year": 2022,
+      "arxiv_id": "2205.10733v3",
+      "target_claim": "Formulates online herding/gradient-balancing permutation selection (Algorithm 4) achieving O(T^{-2/3}) nonconvex and improved strongly convex rates over RR; distinct from Lu, Meng, and De Sa's separate example-selection paper."
+    },
+    {
+      "authors": ["Itay Evron", "Ran Levinstein", "Matan Schliserman", "Uri Sherman", "Tomer Koren", "Daniel Soudry", "Nathan Srebro"],
+      "title": "From Continual Learning to SGD and Back: Better Rates for Continual Linear Models",
+      "venue": "arXiv preprint",
+      "year": 2025,
+      "arxiv_id": "2504.04579v3",
+      "target_claim": "Analyzes cyclic versus random orderings in continual linear / Kaczmarz models; relevant context for Theorem 3(c)."
+    },
+    {
+      "authors": ["Jaeyoung Cha", "Jaewook Lee", "Chulhee Yun"],
+      "title": "Tighter Lower Bounds for Shuffling SGD: Random Permutations and Beyond",
+      "venue": "ICML 2023",
+      "year": 2023,
+      "arxiv_id": "2303.07160v2",
+      "target_claim": "Proves tight lower bounds for arbitrary weighted average iterates of RR, SO, and herding/GraB permutation-based SGD across all (n, K, kappa)."
+    },
+    {
+      "authors": ["Anastasia Koloskova", "Nikita Doikov", "Sebastian U. Stich", "Martin Jaggi"],
+      "title": "On Convergence of Incremental Gradient for Non-Convex Smooth Functions",
+      "venue": "ICML 2024",
+      "year": 2024,
+      "arxiv_id": "2305.19259v4",
+      "target_claim": "Establishes convergence bounds for arbitrary-order incremental gradient and shuffling SGD on smooth non-convex finite sums."
+    },
+    {
+      "authors": ["Yujun Kim", "Jaeyoung Cha", "Chulhee Yun"],
+      "title": "Incremental Gradient Descent with Small Epoch Counts is Surprisingly Slow on Ill-Conditioned Problems",
+      "venue": "arXiv preprint",
+      "year": 2025,
+      "arxiv_id": "2506.04126v1",
+      "target_claim": "Establishes slow small-epoch lower bounds and tight large-epoch bounds for deterministic IGD on ill-conditioned smooth strongly convex problems."
+    },
+    {
+      "authors": ["Lam M. Nguyen", "Dzung T. Phan", "Jayant Kalagnanam"],
+      "title": "Learning to Shuffle: Block Reshuffling and Reversal Schemes for Stochastic Optimization",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "arxiv_id": "2604.00260v1",
+      "target_claim": "Analyzes block reshuffling and paired reversal, showing paired reversal cancels the leading O(eta^2) order-dependent bias term as eta -> 0."
+    },
+    {
+      "authors": ["Konstantinos Emmanouilidis", "Emmanouil-Vasileios Vlatakis-Gkaragkounis", "Rene Vidal"],
+      "title": "Shuffling the Data, Stretching the Step-size: Sharper Bias in constant step-size SGD",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "arxiv_id": "2604.10373v1",
+      "target_claim": "Combines constant-stepsize RR with Richardson-Romberg extrapolation to reduce asymptotic bias in monotone and non-monotone variational inequalities."
+    },
+    {
+      "authors": ["Binghui Peng"],
+      "title": "A Resolution of the SS--RS--GD Inequalities",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "arxiv_id": "2607.22620v1",
+      "target_claim": "Refutes the SS-RS operator-norm inequality for n=3, K=2, d=4 and proves the RS-GD inequality for near-identity symmetric matrices."
+    },
+    {
+      "authors": ["Jiaxiang Li"],
+      "title": "Centered Permutation Prefixes for SGD with Random Reshuffling: Sharp Rates, Holder Geometry, and Composite Proximal Extensions",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "arxiv_id": "2609.04578v1",
+      "target_claim": "Proves sharp O_tilde(T^{-2} + n^2 T^{-3}) last-epoch RR rates under Lipschitz/Holder average Hessian and composite ProxRR splitting bounds."
+    },
+    {
+      "authors": ["Zijun Chen", "Zihan Zhang"],
+      "title": "Large-Step Last-Iterate Convergence of Random-Reshuffling Stochastic Gradient Descent",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "arxiv_id": "2610.19444v1",
+      "target_claim": "Establishes last-iterate expected objective-gap bounds for constant-stepsize RR with eta <= O(1/(L*(1 + log(nK))))."
+    },
+    {
+      "authors": ["Hai Liu", "Tiande Guo", "Congying Han"],
+      "title": "A Shadow Sequence Technique for Last-Iterate Convergence Analysis of the Random Reshuffling Method: Relaxed Stepsize Conditions and Beyond",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "arxiv_id": "2610.29166v2",
+      "target_claim": "Uses a shadow-sequence reduction to prove last-iterate RR rates for general smooth convex finite sums under eta <= O(1/(polylog(n)*L))."
+    },
+    {
+      "authors": ["Zijian Liu"],
+      "title": "Random Reshuffling for Smooth Convex Optimization: Dominates Stochastic Gradient Descent",
+      "venue": "arXiv preprint (extended version of COLT 2026 arXiv:2606.32005v1)",
+      "year": 2026,
+      "arxiv_id": "2611.07406v1",
+      "target_claim": "Proves averaged-iterate RR upper bounds dominate worst-case SGD upper bounds for all stepsizes eta < 2/L_hat after any finite number of epochs, and discusses De Sa (2020) last-iterate vs expected-rate distinctions."
+    },
+    {
+      "authors": ["Boris S. Mordukhovich", "Pedro Perez-Aros"],
+      "title": "Proximal random reshuffling with inexact gradients for nonconvex composite optimization",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "arxiv_id": "2611.15916v1",
+      "target_claim": "Establishes pathwise convergence and PLK/KL rates for proximal inexact random reshuffling on nonconvex composite finite sums."
+    }
+  ],
+  "searched_sources": [
+    "Angle A: Direct arXiv API metadata and HTML section inspection on 2026-12-07 of arXiv:2611.07406v1 (Liu 2026, Sections 3.1-3.3 and Discussion of De Sa 2020), arXiv:2609.04578v1 (Li 2026, Sections 3-6), arXiv:2611.15916v1 (Mordukhovich-Perez-Aros 2026), arXiv:2607.22620v1 (Peng 2026), plus primary arXiv records of Recht-Re (1202.4184v1), Gurbuzbalaban-Ozdaglar-Parrilo (1510.08560v4), Safran-Shamir (1908.00045v4, 2106.06880v2), Rajput-Gupta-Papailiopoulos (2002.10400v6), Lai-Lim (2006.01510v1), Mishchenko-Khaled-Richtarik (2006.05988v3), Ahn-Yun-Sra (2006.06946v2), Rajput-Lee-Papailiopoulos (2102.09718v2), Yun-Sra-Jadbabaie (2103.07079v1), Lu-Guo-De Sa (2205.10733v3), Cha-Lee-Yun (2303.07160v2), Koloskova et al. (2305.19259v4), and NeurIPS 2020 primary page for De Sa (2020).",
+    "Angle B: Crossref API citation pedigree verification on 2026-12-07 for Nedic-Bertsekas (2001, DOI 10.1137/S1052623499362111, cited_by 457), Bertsekas (2011, DOI 10.1007/s10107-011-0472-0, cited_by 232), and Gurbuzbalaban-Ozdaglar-Parrilo (2021, DOI 10.1007/s10107-019-01440-w, cited_by 51); note Taylor-Hendrickx-Glineur Crossref lookup returned HTTP 429 rate limit during the burst.",
+    "Angle C: Targeted arXiv API title/abstract metadata queries on 2026-12-07 combining random reshuffling / incremental gradient / shuffling SGD / shuffle-once with performance estimation, PEP, Lyapunov, step size, quadratic, stability, stationary, and bias.",
+    "Angle D: Live GitHub tree inspections on 2026-12-07 of PerformanceEstimation/PEPit (299 entries; stochastic_and_randomized_convex_minimization contains sgd.py, sgd_overparametrized.py, saga.py, point_saga.py, randomized_coordinate_descent_*.py; 0 random-reshuffling or incremental-gradient filenames) and AutoLyap/AutoLyap (381 entries; 0 reshuffling/incremental/shuffling filenames).",
+    "Angle E: Live screening on 2026-12-07 of 2024-2026 arXiv preprints (Kim-Cha-Yun 2506.04126v1, Nguyen-Phan-Kalagnanam 2604.00260v1, Emmanouilidis et al. 2604.10373v1, Liu 2606.32005v1 & 2611.07406v1, Peng 2607.22620v1, Li 2609.04578v1, Zhong 2610.04874v2, Chen-Zhang 2610.19444v1, Liu-Guo-Han 2610.29166v2, Mordukhovich-Perez-Aros 2611.15916v1) and Zenodo REST API queries for \"random reshuffling\" (9 records, including anonymous unrefereed 2026 packages 22037371 and 24143483) and \"incremental gradient\" \"performance estimation\" (138 records, 0 exact matches)."
+  ],
+  "evidence": [
+    {
+      "id": "liu_2026_rr_dominates_sgd",
+      "venue": "A",
+      "url": "https://arxiv.org/abs/2611.07406",
+      "summary": "Zijian Liu (2026-11-05, arXiv:2611.07406v1, extended version of COLT 2026 arXiv:2606.32005v1) proves that for smooth convex finite sums, averaged-iterate RR dominates worst-case SGD upper bounds for all stepsizes eta_k < 2/L_hat after any finite number of epochs, establishes matching asymptotic lower bounds, and notes in Section 3.3 that De Sa (2020) did not show strict expected-value dominance of SGD over RR.",
+      "notes": "Crucial 2026 anchor. Works with averaged iterates and universal O(.) / lesssim constants rather than exact finite-n rational constants; our Theorems 1-5 are strictly disjoint (exact finite-n stability islands, exact rational stationary MSE with universal h=1 reversal and odd-n SO pole cancellation, exact all-n permutation duality, a related instance-specific 3-matrix expected last-iterate L^2 reversal inside (0, 2/L) using a distinct instance, step size, and error criterion from Section 3.3's discussion of De Sa's instance, exact PEP LDL^T rebound ceiling Lambda_n(h), and non-quadratic C^{1,1} stability collapse)."
+    },
+    {
+      "id": "li_2026_centered_prefixes",
+      "venue": "A",
+      "url": "https://arxiv.org/abs/2609.04578",
+      "summary": "Jiaxiang Li (2026-09-04, arXiv:2609.04578v1) proves sharp last-epoch O_tilde(T^{-2} + n^2 T^{-3}) rates for fresh RR on smooth strongly convex finite sums with Lipschitz or Holder-continuous average Hessian, plus composite ProxRR splitting bounds with unavoidable beta_*^2/K^2 term.",
+      "notes": "Focuses on asymptotic small-step rates under third-order smoothness and composite proximal splitting; disjoint from our exact finite-n L^2 stability phase boundaries, exact all-h rational stationary MSE laws, exact permutation-order algebra, exact interpolating PEP LDL^T certificates, and C^{1,1} non-quadratic blowup obstructions."
+    },
+    {
+      "id": "mordukhovich_perez_aros_2026",
+      "venue": "A",
+      "url": "https://arxiv.org/abs/2611.15916",
+      "summary": "Mordukhovich and Perez-Aros (2026-11-11, arXiv:2611.15916v1) analyze pathwise proximal inexact random reshuffling for nonconvex composite objectives under summable stepsizes and PLK/KL desingularizing geometry.",
+      "notes": "Completely disjoint from our constant-stepsize smooth convex exact PEP, rational stationary MSE, and stability-frontier theorems."
+    },
+    {
+      "id": "mishchenko_khaled_richtarik_2020",
+      "venue": "A",
+      "url": "https://arxiv.org/abs/2006.05988",
+      "summary": "Mishchenko, Khaled, and Richtarik (NeurIPS 2020, arXiv:2006.05988v3) provide unified small-step upper bounds for RR, SO, and IG via shuffling variance without bounded-gradient assumptions.",
+      "notes": "Baseline small-step rate framework; requires eta <= O(1/(nL)) and does not obtain exact finite-n rational stationary MSE formulas, super-1/(nL) stability islands, parity-dependent SO pole cancellation, or non-quadratic C^{1,1} blowup separations."
+    },
+    {
+      "id": "safran_shamir_2020_colt",
+      "venue": "A",
+      "url": "https://arxiv.org/abs/1908.00045",
+      "summary": "Safran and Shamir (COLT 2020, arXiv:1908.00045v4) establish constant-stepsize lower bounds separating RR, SO, and IG on univariate strongly convex quadratics, showing RR beats SO and IG in the small-step regime.",
+      "notes": "Direct inspiration for our 1D quadratic models in Theorems 2 and 3; Safran-Shamir establish asymptotic lower bounds in K and n rather than exact all-h rational stationary MSE identities, exact universal h=1 reversals, odd-n SO pole cancellation at h -> 2^-, heterogeneous-curvature mean-bias order degradation, or global worst-order duality."
+    },
+    {
+      "id": "rajput_gupta_papailiopoulos_2020",
+      "venue": "A",
+      "url": "https://arxiv.org/abs/2002.10400",
+      "summary": "Rajput, Gupta, and Papailiopoulos (ICML 2020, arXiv:2002.10400v6) close the quadratic convergence gap for RR at O(1/T^2 + n^2/T^3) and prove an Omega(n/T^2) lower bound for general smooth strongly convex finite sums.",
+      "notes": "Asymptotic rate separation between quadratics and general smooth strongly convex functions; complements Theorem 5, which establishes an exact finite-step stability-boundary collapse and 1D permutation-dependent blowup on globally strongly convex C^{1,1} piecewise quadratics."
+    },
+    {
+      "id": "nedic_bertsekas_2001_siopt",
+      "venue": "B",
+      "url": "https://doi.org/10.1137/S1052623499362111",
+      "summary": "Nedic and Bertsekas (SIOPT 2001, Crossref cited_by 457) establish classical convergence and constant-stepsize error bounds for cyclic and randomized incremental subgradient/gradient methods.",
+      "notes": "Foundational pedigree anchor for cyclic IG and randomized incremental methods; does not study exact finite-n PEP certificates, stability islands, or stationary MSE parity phase transitions."
+    },
+    {
+      "id": "gurbuzbalaban_ozdaglar_parrilo_2021",
+      "venue": "B",
+      "url": "https://doi.org/10.1007/s10107-019-01440-w",
+      "summary": "Gurbuzbalaban, Ozdaglar, and Parrilo (Math. Program. 2021, arXiv:1510.08560v4, Crossref cited_by 51) prove RR achieves almost-sure Theta(k^{-2s}) convergence with iterate averaging and s in (1/2, 1), with a refined O(k^{-2}) rate under a distinct averaging and stepsize setting.",
+      "notes": "Landmark diminishing-stepsize RR anchor; complements our exact constant-stepsize finite-n stability and stationary MSE laws in Theorems 1 and 2."
+    },
+    {
+      "id": "ying_yuan_vlaski_sayed_2019",
+      "venue": "B",
+      "url": "https://doi.org/10.1109/TSP.2018.2878551",
+      "summary": "Bicheng Ying, Kun Yuan, Stefan Vlaski, and Ali H. Sayed (IEEE Trans. Signal Process. 67(2):474-489, 2019) derive Eq. (59) for constant-stepsize RR stationary variance on normalized least squares with arbitrary centered vector residuals and identify the cubic small-step scale.",
+      "notes": "Direct formula-level match to Eq. (3.2) at L = 1 (with N = n and step mu = h); credited explicitly in Theorem 2 alongside our novel even/odd parity classification, unique odd-n crossover, odd-n pole cancellation, and heterogeneous variance progression."
+    },
+    {
+      "id": "domingo_enrich_2022_psd",
+      "venue": "C",
+      "url": "https://arxiv.org/abs/2206.00632v1",
+      "summary": "Carles Domingo-Enrich (2022-06-01, arXiv:2206.00632v1) derives exact stationary variance representations for SGD, SO, and RR via power spectral density analysis that become exact for shared-Hessian quadratics.",
+      "notes": "Directly credited in Theorem 2 for shared-Hessian stationary variance representations; distinct from our closed-form parity phase diagram, odd-n pole cancellation limit, and heterogeneous variance progression."
+    },
+    {
+      "id": "lessard_recht_packard_2016",
+      "venue": "B",
+      "url": "https://arxiv.org/abs/1408.3595",
+      "summary": "Laurent Lessard, Benjamin Recht, and Andrew Packard (SIOPT 2016, arXiv:1408.3595) derive the sharp one-step gradient contraction factor max(|1 - eta*mu|, |1 - eta*L|) via Integral Quadratic Constraints.",
+      "notes": "Directly credited in Theorem 4(a), whose composition yields Eq. (5.1) for common-minimizer finite sums."
+    },
+    {
+      "id": "evron_et_al_2025_continual_kaczmarz",
+      "venue": "C",
+      "url": "https://arxiv.org/abs/2504.04579v3",
+      "summary": "Itay Evron et al. (2025-04-06, arXiv:2504.04579v3) study cyclic versus random orderings in continual linear / Kaczmarz models.",
+      "notes": "Relevant context for Theorem 3(c)'s exact four-way 2D rank-1 Kaczmarz identity at eta = 1/L."
+    },
+    {
+      "id": "mazzini_and_common_hessian_zenodo",
+      "venue": "E",
+      "url": "https://doi.org/10.5281/zenodo.22974195",
+      "summary": "Zenodo preprints: Juan Pablo Mazzini (doi:10.5281/zenodo.22974195, Eq. (3) recovering the exact L = 2, mu = 1, g = 1 case of Eq. (3.10) and Proposition 1 giving the general small-step expansion) and common-Hessian ordering note (doi:10.5281/zenodo.21757895).",
+      "notes": "Credited explicitly in Theorems 2 and 3; our Theorems 2 and 3 establish the full general-(L, mu, g) variance progression, parity classification, and h = 1 global worst-order duality switch."
+    },
+    {
+      "id": "de_sa_2020_neurips",
+      "venue": "B",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2020/hash/42299f06ee419aa5d9d07798b56779e2-Abstract.html",
+      "summary": "De Sa (NeurIPS 2020) refutes the Recht-Re conjecture and constructs an interpolating smooth convex finite sum where SGD hits the exact optimum almost surely while RR stays strictly suboptimal almost surely.",
+      "notes": "Direct inspiration for Theorem 4(b) and Theorem 5(a); whereas Liu (2026, Section 3.3) discusses the expected error of De Sa's particular instance at 1/L_hat, our Theorem 4(b) establishes an explicit instance-specific asymptotic expected L^2 contraction dominance of SGD over RR on a 3-matrix 1/2-Z interpolating quadratic at h=9/5 < 2, and Theorem 5(a) proves exponential L^2 convergence of SGD while RR blows up exponentially in L^2 on a 1D C^{1,1} finite sum."
+    },
+    {
+      "id": "rajput_lee_papailiopoulos_2022_flipflop",
+      "venue": "B",
+      "url": "https://arxiv.org/abs/2102.09718",
+      "summary": "Rajput, Lee, and Papailiopoulos (ICLR 2022, arXiv:2102.09718v2) introduce FlipFlop (alternating forward and reverse permutations) and show permutation choice can beat RR on quadratics and yield exponential rate advantages on 1D strongly convex nonquadratics.",
+      "notes": "Direct anchor for Theorems 2(c), 3, and 5; we prove exact all-h closed-form formulas showing phase-averaged FlipFlop's variance forms an exact geometric progression with RR and SO that strictly inverts whenever P(eta) < 0, and in Theorem 5 we prove exact piecewise-quadratic stability-threshold collapse and grouped-contraction vs. alternating-divergence."
+    },
+    {
+      "id": "lu_guo_de_sa_2022_grab",
+      "venue": "B",
+      "url": "https://arxiv.org/abs/2205.10733",
+      "summary": "Lu, Guo, and De Sa (NeurIPS 2022, arXiv:2205.10733v3, Algorithm 4) introduce online gradient-balancing GraB to adaptively build permutations outperforming RR, and Cha-Lee-Yun (ICML 2023, arXiv:2303.07160v2) establish matching lower bounds.",
+      "notes": "Direct anchor for Theorem 3 (note: Theorem 3 analyzes the prescribed static cyclic order (+,-)^m directly rather than online GraB Algorithm 4); our Theorem 3 proves static block-4 palindromic (+,-,-,+)^m achieves O(h^4) stationary MSE and proves exact Rearrangement-Inequality duality whereby static (+,-)^m becomes the exact global worst-case order for all h in (1, 2)."
+    },
+    {
+      "id": "arxiv_api_rr_pep_stability_sweep_2026",
+      "venue": "C",
+      "url": "https://export.arxiv.org/api/query?search_query=all:%22random+reshuffling%22+AND+all:Lyapunov",
+      "summary": "Targeted arXiv API title/abstract metadata queries on 2026-12-07 across random reshuffling, incremental gradient, shuffle-once, PEP, Lyapunov, stability, stationary bias, and quadratics.",
+      "notes": "Returned no paper deriving the kappa_* = 3 + 2*sqrt(2) re-entrant stability-island bifurcation, the exact rational even/odd parity pole-cancellation law for SO, the exact 1-step interpolating PEP rebound ceiling Lambda_n(h), or the 1D C^{1,1} three-way stability collapse with permutation-dependent blowup."
+    },
+    {
+      "id": "pepit_autolyap_tree_audit_2026",
+      "venue": "D",
+      "url": "https://github.com/PerformanceEstimation/PEPit",
+      "summary": "Live GitHub tree inspections on 2026-12-07 of PerformanceEstimation/PEPit (299 entries; tutorials/gradient_descent_contraction.py documents the powered 1-step contraction factor credited in Theorem 4(a); stochastic_and_randomized_convex_minimization has sgd.py, sgd_overparametrized.py, saga.py, point_saga.py, randomized_coordinate_descent_*.py, 0 RR/SO/IG modules) and AutoLyap/AutoLyap (381 entries; 0 RR/SO/IG modules).",
+      "notes": "Confirms PEPit includes gradient_descent_contraction.py (credited in Theorem 4(a)), while neither PEPit nor AutoLyap contains named Random Reshuffling, Shuffle-Once, or Incremental Gradient modules; tree-path inspection does not exhaustively rule out unlabeled internal helper code."
+    },
+    {
+      "id": "peng_2026_ss_rs_gd_resolution",
+      "venue": "E",
+      "url": "https://arxiv.org/abs/2607.22620",
+      "summary": "Binghui Peng (2026-06-16, arXiv:2607.22620v1) resolves Yun-Sra-Jadbabaie's COLT 2021 SS-RS-GD conjecture on expected-iterate operator norms ||W_ss||, ||W_rs||, ||W_gd||, refuting ||W_ss|| <= ||W_rs|| for n=3, K=2, d=4 and proving ||W_rs|| <= ||W_gd|| near the identity.",
+      "notes": "Directly related 2026 matrix-operator work; Peng analyzes expected-iterate operator norms (first-moment matrices), whereas our Theorems 1(c), 3(c), and 4(b) analyze exact second-moment L^2 contraction operators T_RR, T_SGD, and P_pi on small 2D rational quadratics with exact LDL^T Lyapunov certificates."
+    },
+    {
+      "id": "nguyen_phan_kalagnanam_2026_reversal",
+      "venue": "E",
+      "url": "https://arxiv.org/abs/2604.00260",
+      "summary": "Nguyen, Phan, and Kalagnanam (2026-03-31, arXiv:2604.00260v1) study block reshuffling and paired reversal, showing paired reversal cancels the leading O(eta^2) order-dependent term to O(eta^3) as eta -> 0.",
+      "notes": "Complementary asymptotic reversal analysis; our Theorems 2(c) and 3 establish exact finite-n all-h rational formulas for FlipFlop, Thue-Morse, RR, SO, and IG, revealing the exact P(eta) = 0 variance-inversion threshold and resonant FlipFlop failure for P(eta) < 0."
+    },
+    {
+      "id": "chen_zhang_and_liu_guo_han_2026_last_iterate",
+      "venue": "E",
+      "url": "https://arxiv.org/abs/2610.19444",
+      "summary": "Chen and Zhang (2026-10-14, arXiv:2610.19444v1) and Liu, Guo, and Han (2026-10-21, arXiv:2610.29166v2) establish large-step last-iterate convergence rates for RR on smooth convex finite sums under stepsizes up to O(1/(polylog(nK)*L)).",
+      "notes": "Complementary last-iterate convergence upper bounds; neither derives exact finite-n stationary MSE formulas, the exact 1-step intra-epoch non-monotonicity rebound ceiling Lambda_n(h) for d >= 2, or non-quadratic C^{1,1} stability-threshold collapses."
+    },
+    {
+      "id": "zenodo_rr_2026_packages",
+      "venue": "E",
+      "url": "https://zenodo.org/records/22037371",
+      "summary": "Zenodo REST API query on 2026-12-07 for \"random reshuffling\" returned 9 records, including anonymous unrefereed 2026 packages (records 22037371 on low-length Recht-Re inequalities through 5-6 factors and metric-dependent rankings, and 24143483 on the tuned constant-step logarithmic factor).",
+      "notes": "Logged for full Step-0 honesty; neither record duplicates our exact finite-n stability-island bifurcation, odd-n SO pole cancellation, Thue-Morse O(h^4) static ordering and h=1 worst-order duality, exact 1-step PEP rebound ceiling Lambda_n(h), or 1D C^{1,1} three-way stability collapse."
+    }
+  ],
+  "theorem_novelty": {
+    "Theorem_1_exact_l2_stability_frontiers_and_instability_separations": {
+      "classification": "PARTIAL_OVERLAP",
+      "rationale": "Credits Recht-Re (2012), Mishchenko-Khaled-Richtarik (2020), Lai-Lim (2020), De Sa (2020), Peng (2026), Liu (2026), and Zenodo record 22037371 for quadratic matrix-product comparisons and super-1/(nL) convergence theory. Novel contributions: (a) universal AM-GM homogeneous L^2-stability inclusion proving SGD's homogeneous stability interval is contained inside IG/RR/SO's stability set on every commuting quadratic (strictly at the boundary whenever every tied critical mode has heterogeneous step multipliers); (b) exact condition-number tangent bifurcation at kappa_* = 3 + 2*sqrt(2) splitting IG/RR/SO's stability set into two disjoint islands (0, h_-(kappa)) U (h_+(kappa), kappa+1) with exact identity P(h_SGD) = -1 + 8*kappa^2/(kappa^2+1)^2 and deadbeat convergence P(kappa) = 0 inside the upper island; and (c) explicit 3-component rational 2D interpolating quadratic with exact LDL^T Lyapunov certificates proving both (i) IG/SO are L^2-unstable (diverging outside the 1D contracting eigenlines of P_pi) while RR and SGD converge (eta = 21/10) and (ii) IG, SO (diverging outside the union of the three 1D contracting eigenlines and in L^2 from every x_0 != 0), and SGD (diverging from every x_0 != 0 via anti-Lyapunov V_div) are all L^2-unstable while RR alone converges exponentially in L^2 (eta = 17/8)."
+    },
+    "Theorem_2_exact_stationary_mse_parity_transitions_and_mean_bias_floors": {
+      "classification": "PARTIAL_OVERLAP",
+      "rationale": "Explicitly credits Ying, Yuan, Vlaski, and Sayed (IEEE TSP 2019, Eq. (59), matching Eq. (3.2) exactly at L=1 with N=n and step mu=h and identifying the cubic small-step scale), Domingo-Enrich (arXiv:2206.00632v1, exact shared-Hessian stationary variance representations), Mazzini (doi:10.5281/zenodo.22974195, Prop. 1, matching Eq. (3.10) at L=2, mu=1, g=1), Safran-Shamir (2020), Rajput-Gupta-Papailiopoulos (2020), Mishchenko-Khaled-Richtarik (2020), and Rajput-Lee-Papailiopoulos (2022). Novel contributions: (a) exact universal difference factorization and complete even/odd parity classification for SO showing even n has a double pole Theta((2-h)^{-2}) while odd n >= 3 has a unique second crossover 1 + u_*(n) (exact 3/2 for n=3) above which SO beats both SGD and RR and remains uniformly bounded with exact pole-cancellation limit (n+1)*sigma^2/L^2 as h -> 2^-; and (b) exact general-(L, mu, g) heterogeneous-curvature geometric variance progression for phase-averaged FlipFlop/RR/SO that inverts across P(eta) = 0 (with resonant Theta(kappa^2) FlipFlop blowup at h = 2) and exact small-step RR/IG(1,2) ratio (kappa - 1)^2/4."
+    },
+    "Theorem_3_exact_permutation_order_thue_morse_flipflop_separations_and_duality": {
+      "classification": "PARTIAL_OVERLAP",
+      "rationale": "Credits Rajput-Lee-Papailiopoulos (2022), Lu-Guo-De Sa (2022, online GraB Algorithm 4), Cha-Lee-Yun (2023), Evron et al. (arXiv:2504.04579v3), Nguyen-Phan-Kalagnanam (2026), and common-Hessian ordering (doi:10.5281/zenodo.21757895). Note that Theorem 3 analyzes the prescribed static cyclic order (+,-)^m rather than online GraB, and (+,-,-,+)^m is the repeated 2-component alternating order followed by its reverse. Novel contributions: (a) exact closed-form all-n, all-h rational stationary formulas for grouped IG, static alternating IG, FlipFlop, and static cyclic block-4 palindromic (+,-,-,+)^m; (b) exact Rearrangement-Inequality global worst-order duality switch across h = 1 proving grouped order is globally worst on (0,1) whereas static alternating (+,-)^m becomes the exact global worst order on (1,2); and (c) exact 4-way non-commuting 2D rank-1 Kaczmarz identity at eta = 1/L (including exact off-diagonal eigenvalues 2pq and -2c^2 pq) showing rho_RR = sqrt(rho_IG^2 * rho_SGD^2) and FlipFlop slower than both IG and RR."
+    },
+    "Theorem_4_exact_interpolating_pep_four_phase_ordering_and_rebound_ceilings": {
+      "classification": "PARTIAL_OVERLAP",
+      "rationale": "Credits Lessard-Recht-Packard (SIOPT 2016, arXiv:1408.3595) and PEPit's gradient_descent_contraction.py for the sharp 1-step contraction factor whose composition yields (5.1) for common-minimizer components, Taylor-Hendrickx-Glineur (2017) for the PEP framework, and De Sa (2020) / Liu (2026, Section 3.3, which discusses the expected error of De Sa's instance at 1/L_hat). Novel contributions: (a) explicit 3-matrix 1/2-Z interpolating 2D quadratic (kappa = 2) whose exact block-diagonalized operators exhibit all four distinct strict L^2 orderings of {IG/SO, RR, SGD} as h varies inside (0, 2), including an instance-specific asymptotic expected L^2 dominance of SGD over RR at h = 9/5; and (b) zero-gap exact 1-step intra-epoch objective rebound ceiling Lambda_n(h) for every dimension d >= 2 (exact integer Lambda_n(1) = n at eta = 1/L; upper bound valid for all d >= 1) proved by an exact (n-1)-rank LDL^T sum-of-squares PEP certificate with matching 2D quadratic witnesses, plus the explicit full-epoch rebound witness limit 1 + h^4 from x_0 = (0, 1) (not a universal ceiling)."
+    },
+    "Theorem_5_exact_nonquadratic_c11_stability_collapse_and_1d_permutation_breaking": {
+      "classification": "PARTIAL_OVERLAP",
+      "rationale": "Credits Rajput-Lee-Papailiopoulos (ICLR 2022, arXiv:2102.09718v2) for showing permutation choice can yield an exponential rate advantage on 1D strongly convex nonquadratics, Rajput-Gupta-Papailiopoulos (2020) for asymptotic quadratic-vs-general convergence separations, and Kim-Cha-Yun (2025, arXiv:2506.04126v1) for finite-horizon IG separations. Novel contributions: (a) explicit 1D two-component globally strongly convex C^{1,1} interpolating finite sum (f_1, f_2 in F_{mu,L}(R) with exact quadratic average F(x) = ((L+mu)/4)*x^2) exhibiting exact limit-cycle continuum behavior at eta = 2/L and proving the strict four-way L^2-stability-threshold collapse 2/L = eta_IG = eta_SO < eta_RR(mu,L) < eta_SGD(mu,L) = 2(L+mu)/(L^2+mu^2) < eta_quad(mu,L) across both h < kappa and h >= kappa regimes; and (b) 2m-component generalization proving exact grouped-contraction versus alternating-divergence 1D stability breaking for h in (2, kappa) intersect I(kappa)."
+    }
+  },
+  "unresolved_gaps": [
+    "Crossref API returned HTTP 429 on the Taylor-Hendrickx-Glineur (2017) burst lookup, OpenAlex was rate-limited, and Semantic Scholar was not exhaustively queried; citation pedigree was verified via Crossref for Nedic-Bertsekas (2001), Bertsekas (2011), Gurbuzbalaban-Ozdaglar-Parrilo (2021), and Ying-Yuan-Vlaski-Sayed (2019), plus primary arXiv, Zenodo, and NeurIPS pages.",
+    "ArXiv API queries inspect titles and abstracts rather than full PDF bodies, GitHub tree inspections check file paths and selected example files rather than every internal helper line, and anonymous Zenodo packages were audited from public metadata and available PDFs rather than exhaustive archive downloads.",
+    "Determining the exact closed-form multi-step (full-epoch, K=1) worst-case objective rebound ceiling over all interpolating F_{0,L}(R^d) finite sums for arbitrary n >= 2 (beyond our x_0 = (0, 1) lower-bound witness 1 + h^4 at n = 2 and extending our exact 1-step ceiling Lambda_n(h)) remains an open PEP problem."
+  ],
+  "recall_caveat": "PARTIAL_OVERLAP reflects verified overlap across all five theorems, including exact formula matches in Theorem 2 (Ying-Yuan-Vlaski-Sayed 2019 Eq. (59), Domingo-Enrich 2022, Mazzini doi:10.5281/zenodo.22974195), the 1-step contraction factor in Theorem 4(a) (Lessard-Recht-Packard 2016 and PEPit), and phenomenon-level nonquadratic permutation separations in Theorem 5 (Rajput-Lee-Papailiopoulos 2022), alongside 2026 preprints (Liu arXiv:2611.07406v1, Li arXiv:2609.04578v1, Peng arXiv:2607.22620v1, Nguyen-Phan-Kalagnanam arXiv:2604.00260v1). Absence of an exact duplicate of the entire package in these five searched venues does not mathematically guarantee novelty outside indexed or paywalled repositories."
+}
