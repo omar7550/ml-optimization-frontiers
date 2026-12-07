@@ -1,0 +1,224 @@
+{
+  "problem_id": "malitsky_2015_cevher_vu_2021_rfb_exact_frontier",
+  "problem": "Exact step-size frontiers for Cevher-Vu's Reflected Forward-Backward / Semi-Reflected Forward-Backward (RFB / 3-RFB, Set-Valued and Variational Analysis 29:163-174, 2021; DOI 10.1007/s11228-020-00542-4) splitting methods, convergence up to 1/(2L) and coupled relaxation for Malitsky's Projected Reflected Gradient (PRG, SIAM J. Optim. 25(1):502-520, 2015; DOI 10.1137/14097238X), three-operator simplex tightness, and strongly monotone R-linear convergence at and beyond 1/(2L) (with closed q_A = 3 phase transition) in Hilbert spaces.",
+  "verdict": "PARTIAL",
+  "exact_match": "partial",
+  "step0_sweep_date": "2026-12-07",
+  "angles_completed": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "no_exact_duplicate_found_in_searched_sources": true,
+  "pedigree_verification": {
+    "anchor_1_malitsky_2015": {
+      "doi": "10.1137/14097238X",
+      "arxiv_id": "1502.04968",
+      "openalex_id": "https://openalex.org/W2950866122",
+      "openalex_cited_by_count": 493,
+      "crossref_cited_by_count": 366,
+      "opencitations_coci_count": 326,
+      "verified_date": "2026-12-07",
+      "venue_tier": "SIAM Journal on Optimization (SIOPT), Vol. 25, No. 1, pp. 502-520, 2015"
+    },
+    "anchor_2_cevher_vu_2021": {
+      "doi": "10.1007/s11228-020-00542-4",
+      "arxiv_id": "1908.05912",
+      "openalex_id": "https://openalex.org/W2967628804",
+      "openalex_cited_by_count": 86,
+      "semantic_scholar_citation_count": 82,
+      "semantic_scholar_influential_count": 10,
+      "crossref_cited_by_count": 56,
+      "opencitations_coci_count": 49,
+      "verified_date": "2026-12-07",
+      "venue_tier": "Set-Valued and Variational Analysis, Vol. 29, pp. 163-174, 2021"
+    }
+  },
+  "primary_sources": [
+    {
+      "authors": [
+        "Yura Malitsky"
+      ],
+      "title": "Projected Reflected Gradient Methods for Monotone Variational Inequalities",
+      "venue": "SIAM Journal on Optimization, Vol. 25, No. 1, pp. 502-520",
+      "year": 2015,
+      "doi": "10.1137/14097238X",
+      "arxiv_id": "1502.04968",
+      "target_claim": "Theorem 3.2 establishes weak convergence of PRG on lambda*L in (0, sqrt(2) - 1); Theorem 3.3 establishes R-linear convergence for strongly monotone B only on lambda*L < sqrt(2) - 1."
+    },
+    {
+      "authors": [
+        "Volkan Cevher",
+        "Bang Cong Vu"
+      ],
+      "title": "A Reflected Forward-Backward Splitting Method for Monotone Inclusions Involving Lipschitzian Operators",
+      "venue": "Set-Valued and Variational Analysis, Vol. 29, pp. 163-174",
+      "year": 2021,
+      "doi": "10.1007/s11228-020-00542-4",
+      "arxiv_id": "1908.05912",
+      "target_claim": "Theorem 2.1(1) proves weak convergence of cocoercive RFB only for gamma < beta/2 (lambda*L < 1/2); Theorem 2.1(2) proves weak convergence of Lipschitz RFB only for gamma < (sqrt(2)-1)/mu; Theorem 3.3 proves weak convergence of three-operator Semi-RFB under four coupled inequalities whose exact feasible region is (sqrt(2)+1)*u1 + (5/2)*u2 < 1 of area (sqrt(2)-1)/5."
+    }
+  ],
+  "searched_sources": [
+    "Angle A: Full primary TeX inspection of Malitsky (2015, arXiv:1502.04968, Theorems 3.2 and 3.3), Cevher-Vu (2021, Set-Valued and Variational Analysis 29:163-174, Theorems 2.1 and 3.3; arXiv:1908.05912), Malitsky-Tam (arXiv:1808.04162, SIOPT 2020), and subsequent author works on reflected splitting and golden-ratio methods.",
+    "Angle B: Live citation pedigree verified via OpenAlex DOI endpoint (Malitsky 2015 count 493 dated 2026-12-07), Crossref, OpenCitations, and Semantic Scholar (all 82 Semantic Scholar citing papers of Cevher-Vu 2021 screened). Primary TeX inspection of citing/related preprints including Y. Shehu (arXiv:2609.18373, Sept. 2026), Qin-Gibali-Zhang-Tang (arXiv:2511.14050), Wang-Xia-Cai (arXiv:2509.22032), Bot-Nguyen-Zong (arXiv:2412.11505, Fast RFB), Wang-Wang (arXiv:2111.08852), arXiv:2611.36293, arXiv:2610.34975, arXiv:2607.20113, and arXiv:2509.02005.",
+    "Angle C: Exact phrase and formula searches across arXiv, OpenAlex, Semantic Scholar, and web for 'projected reflected gradient' AND ('1/(2L)' OR 'sqrt(2)-1' OR 'sharp' OR 'tight'), 'reflected forward-backward' AND ('2/3' OR 'cocoercive' OR 'semi-reflected' OR 'three-operator' OR 'strongly monotone'), and 'Cevher' AND 'Vu' AND 'step size'.",
+    "Angle D: Full GitHub tree audit of AutoLyap/AutoLyap (contains malitsky_tam_frb.py for value-reflected FRB only; 0 PRG/RFB files), PerformanceEstimation/PEPit (0 PRG/RFB files), plus checks of public mathematical-proof registries and open repositories (0 relevant hits).",
+    "Angle E: Zenodo REST API queried for projected reflected gradient and reflected forward-backward splitting step-size bounds (0 relevant records), plus recent 2025-2026 arXiv preprints and Springer journal metadata (identifying paywalled Nguyen-Hoa, 2025, DOI 10.1007/s10444-025-10265-5, whose zero-inertia bound could not be verified from the accessible preview and is logged in unresolved_gaps)."
+  ],
+  "evidence": [
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/1502.04968",
+      "quote": "Suppose that lambda in (0, (sqrt(2)-1)/L). Then the sequence (x_k) generated by Algorithm 3.1 converges to a solution of VI(F, C).",
+      "notes": "Malitsky (2015, arXiv:1502.04968, Theorem 3.2) establishes PRG convergence only up to lambda*L < sqrt(2) - 1; Theorem 3.3 proves R-linear convergence under strong monotonicity of B only on lambda*L < sqrt(2) - 1 with rate factor stalling to 1 as lambda*L approaches sqrt(2) - 1."
+    },
+    {
+      "venue": "A",
+      "url": "https://doi.org/10.1007/s11228-020-00542-4",
+      "quote": "Suppose that one of the following holds: (1) B is beta-cocoercive and gamma in (0, beta/2). (2) B is mu-Lipschitz continuous and gamma in (0, (sqrt(2)-1)/mu).",
+      "notes": "Cevher-Vu (2021, Set-Valued and Variational Analysis 29:163-174, Theorems 2.1 and 3.3; arXiv:1908.05912) stops at lambda*L < 1/2 for cocoercive B (Theorem 2.1(1); our Theorem 2 raises this to exact sharp lambda*L < 2/3) and lambda*L < sqrt(2) - 1 for Lipschitz B (Theorem 2.1(2); our Theorem 1 raises this to lambda*L < 1/2 for both PRG and RFB, exact for general RFB in dim >= 2). Theorem 3.3 gives four coupled inequalities for 3-operator Semi-RFB whose exact feasible region is (sqrt(2)+1)*u1 + (5/2)*u2 < 1 of area (sqrt(2)-1)/5, enlarged by (5/2)*(sqrt(2)+1) approx 6.0355x to the exact sharp simplex 2*u1 + (1/2)*u2 < 1 of area 1/2 in our Theorem 3."
+    },
+    {
+      "venue": "B",
+      "url": "https://arxiv.org/abs/2609.18373",
+      "quote": "Why point-reflection resists quadratic Lyapunov budgets ... pairing a_{k+1} - a_k with z_{k+1} - z_k produces the wrong sign structure",
+      "notes": "Y. Shehu ('The sharp step-size constant for one-call reflection splittings on monotone inclusions', arXiv:2609.18373, Sept. 2026, Theorem 1 & Remark (ii)) proves the linear matched-skew lower bound A = L*J, B = L*J (which lies in general RFB, A in M_0, not A = N_C) showing failure for lambda*L >= 1/2 (credited transparently in our proof.md Theorem 1(a)(3)) and explicitly observes that point-reflected RFB resists quadratic Lyapunov budgets up to 1/(2L). Our Theorem 1(a) resolves this open gap for both PRG and RFB via a parameter-free quadratic Lyapunov functional with multiplier +4 on consecutive A-monotonicity A(k+1,k), and Theorem 1(b) extends this to coupled relaxation on rho in [1/2, 2)."
+    },
+    {
+      "venue": "B",
+      "url": "https://arxiv.org/abs/2511.14050",
+      "quote": "Inertial/momentum semi-reflected splitting reducing to unmodified Semi-RFB at zero momentum",
+      "notes": "Qin, Gibali, Zhang, & Tang (arXiv:2511.14050) explicitly recover unmodified Semi-RFB at zero momentum, reproduce the older optimized Cevher-Vu simplex (sqrt(2)+1)*u1 + (5/2)*u2 < 1, and give related strongly monotone rates, without reaching our sharp simplex 2*u1 + (1/2)*u2 < 1 (Theorem 3) or our super-1/(2L) strongly monotone R-linear frontiers (Theorem 4)."
+    },
+    {
+      "venue": "B",
+      "url": "https://arxiv.org/abs/2509.22032",
+      "quote": "Cocoercive reflected forward-backward splitting step-size bound u < 2/5",
+      "notes": "Wang, Xia, & Cai (arXiv:2509.22032) recover cocoercive RFB with u < 2/5, strictly below Cevher-Vu's u < 1/2 and our exact sharp cocoercive RFB/PRG frontier u < 2/3 (Theorem 2)."
+    },
+    {
+      "venue": "C",
+      "url": "https://arxiv.org/abs/2412.11505",
+      "quote": "Fast reflected forward-backward algorithm with inertial/momentum terms",
+      "notes": "Bot-Nguyen-Zong (arXiv:2412.11505) study an inertial/accelerated modified RFB algorithm with vanishing damping rather than the exact step-size frontiers of unmodified PRG/RFB, cocoercive RFB, 3-operator Semi-RFB, or strongly monotone R-linear convergence at and beyond 1/(2L)."
+    },
+    {
+      "venue": "D",
+      "url": "https://github.com/AutoLyap/AutoLyap",
+      "quote": "malitsky_tam_frb.py (value-reflected Forward-Reflected-Backward only; zero point-reflected PRG/RFB files in repository tree)",
+      "notes": "Checked both AutoLyap/AutoLyap and PerformanceEstimation/PEPit trees; neither contains closed-form exact step-size frontiers or Lyapunov proofs for point-reflected PRG, RFB, cocoercive RFB, or three-operator Semi-RFB."
+    },
+    {
+      "venue": "E",
+      "url": "https://doi.org/10.1007/s10444-025-10265-5",
+      "quote": "An inertial reflected-forward-backward splitting method for monotone inclusions with improved step size (V. D. Nguyen and H. T. K. Hoa, Advances in Computational Mathematics 52, art. 1, published January 8, 2026)",
+      "notes": "Accessible preview inspected on SpringerLink; studies an inertial variant of RFB with improved step size, but the full theorem text is paywalled so its zero-inertia step-size bound could not be verified from the accessible preview. Logged transparently as a coverage caveat in unresolved_gaps, recall_caveat, and proof.md Section 1.2."
+    }
+  ],
+  "closely_related_prior_work": [
+    {
+      "authors": [
+        "Yekini Shehu"
+      ],
+      "title": "The sharp step-size constant for one-call reflection splittings on monotone inclusions",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "arxiv_id": "2609.18373",
+      "relationship": "Establishes the linear matched-skew 1/(2L) boundary A = L*J, B = L*J for general RFB in dim >= 2 (credited in Theorem 1(a)(3); note A = L*J is in M_0, not A = N_C) and explicitly flags in Remark (ii) why point-reflected RFB resists quadratic Lyapunov budgets up to 1/(2L). Does not prove global nonlinear convergence of PRG/RFB on [sqrt(2)-1, 1/2), coupled R-GRFB, cocoercive 2/(3L), 3-operator Semi-RFB, or strongly monotone super-1/(2L) R-linear convergence."
+    },
+    {
+      "authors": [
+        "Qin",
+        "Gibali",
+        "Zhang",
+        "Tang"
+      ],
+      "title": "Nonlinear three-operator splitting algorithms with momentum for monotone inclusions",
+      "venue": "arXiv preprint",
+      "year": 2025,
+      "arxiv_id": "2511.14050",
+      "relationship": "Explicitly recovers unmodified Semi-RFB at zero momentum, reproduces the older optimized Cevher-Vu simplex (sqrt(2)+1)*u1 + (5/2)*u2 < 1, and gives related strongly monotone rates, without reaching our sharp simplex 2*u1 + (1/2)*u2 < 1 (area 1/2, 6.0355x enlargement) or our super-1/(2L) strongly monotone R-linear frontiers."
+    },
+    {
+      "authors": [
+        "Wang",
+        "Xia",
+        "Cai"
+      ],
+      "title": "A new three-operator splitting method for the monotone inclusion problem",
+      "venue": "arXiv preprint",
+      "year": 2025,
+      "arxiv_id": "2509.22032",
+      "relationship": "Recovers cocoercive RFB under the step-size bound u < 2/5, compared with Cevher-Vu Theorem 2.1(1) (u < 1/2) and our exact sharp cocoercive RFB/PRG frontier u < 2/3 (Theorem 2)."
+    },
+    {
+      "authors": [
+        "V. D. Nguyen",
+        "H. T. K. Hoa"
+      ],
+      "title": "An inertial reflected-forward-backward splitting method for monotone inclusions with improved step size",
+      "venue": "Advances in Computational Mathematics, Vol. 52, art. 1 (published January 8, 2026)",
+      "year": 2026,
+      "doi": "10.1007/s10444-025-10265-5",
+      "relationship": "Studies an inertial RFB variant with improved step size; full theorem text is paywalled, so the zero-inertia bound could not be verified from the accessible preview (explicit coverage caveat)."
+    },
+    {
+      "authors": [
+        "Yura Malitsky",
+        "Matthew K. Tam"
+      ],
+      "title": "A Forward-Backward Splitting Method for Monotone Inclusions Without Cocoercivity",
+      "venue": "SIAM Journal on Optimization, Vol. 30, No. 2, pp. 1451-1472",
+      "year": 2020,
+      "doi": "10.1137/18M1207260",
+      "arxiv_id": "1808.04162",
+      "relationship": "Studies value-reflected FRB (x_{k+1} = J_{lambda A}(x_k - 2 lambda B x_k + lambda B x_{k-1})) rather than unmodified point-reflected PRG/RFB (y_k = 2 x_k - x_{k-1}, x_{k+1} = J_{lambda A}(x_k - lambda B y_k)); the two methods coincide on linear operators but differ fundamentally on nonlinear operators and Lyapunov structure."
+    },
+    {
+      "authors": [
+        "Wang",
+        "Wang"
+      ],
+      "title": "Malitsky-Tam forward-reflected-backward splitting method for nonconvex minimization problems",
+      "venue": "arXiv preprint",
+      "year": 2021,
+      "arxiv_id": "2111.08852",
+      "relationship": "Studies value-reflection / modified iterations or distinct assumptions rather than exact frontiers of unmodified point-reflected PRG/RFB/Semi-RFB."
+    },
+    {
+      "authors": [
+        "Radu Ioan Bot",
+        "Dang-Khoa Nguyen",
+        "Chunxiang Zong"
+      ],
+      "title": "Fast Reflected Forward-Backward algorithm: achieving fast convergence rates for convex optimization with linear cone constraints",
+      "venue": "arXiv preprint",
+      "year": 2024,
+      "arxiv_id": "2412.11505",
+      "relationship": "Studies an inertial/accelerated Fast RFB iteration with vanishing damping (modified iteration) rather than exact step-size frontiers of unmodified PRG/RFB, cocoercive RFB, Semi-RFB, or strongly monotone super-1/(2L) R-linear convergence."
+    },
+    {
+      "authors": [
+        "Ahmet Alacaoglu",
+        "Axel Bohm",
+        "Yura Malitsky"
+      ],
+      "title": "Beyond the Golden Ratio for Variational Inequality Algorithms",
+      "venue": "Journal of Machine Learning Research, Vol. 24, No. 172, pp. 1-33",
+      "year": 2023,
+      "arxiv_id": "2212.13955",
+      "relationship": "Studies golden-ratio algorithms (GRAAL) rather than point-reflected PRG/RFB or three-operator Semi-RFB."
+    }
+  ],
+  "novelty_assessment": "Partial overlap strictly limited to the linear matched-skew 1/(2L) lower bound for general RFB in Theorem 1(a)(3), which is explicitly credited to Y. Shehu ('The sharp step-size constant for one-call reflection splittings on monotone inclusions', arXiv:2609.18373, Sept. 2026). Across all five searched venues (A-E), no prior proof was located for any of the four main theoretical results: (1) resolving Shehu's Remark (ii) obstruction via a parameter-free single-square Lyapunov proof closing Malitsky (2015, Theorem 3.2) / Cevher-Vu (2021, Theorem 2.1(2))'s 11-year (sqrt(2)-1, 1/2) convergence gap for both PRG and RFB (with O(1/K) best-iterate and ergodic gap rates; exact for general RFB in dim >= 2 via A = L*J, while pure-PRG sharpness for A = N_C is scoped separately), plus the exact coupled-relaxation law theta = 1/rho with global nonlinear convergence up to (2-rho)/(2L) across rho in [1/2, 2); (2) the exact sharp lambda*L < 2/3 frontier for cocoercive RFB/PRG (+33.33% over Cevher-Vu Theorem 2.1(1) and strictly beyond Wang-Xia-Cai arXiv:2509.22032's 2/5, matched in 1D by A = 0 = N_H, B = L*I); (3) the exact sharp simplex 2*lambda*L1 + (1/2)*lambda*L2 < 1 of area 1/2 for three-operator Semi-RFB ((5/2)*(sqrt(2)+1) approx 6.0355x area enlargement over Cevher-Vu Theorem 3.3 and Qin-Gibali-Zhang-Tang arXiv:2511.14050's (sqrt(2)-1)/5 triangle, matched pointwise for general 3-RFB in dim >= 2); and (4) the exact closed q_A* = 3 phase transition (unconditional global R-linear convergence for all finite u > 0 for every q_A >= 3, including q_A = 3, vs. a finite step-size threshold bounded above by 2/(3-q_A) for 0 <= q_A < 3 via the 1D scalar witness—noting higher-dimensional witnesses can already destabilize below 2/(3-q_A), e.g., A = L((1/10)I + J), B = L*J at u = 3/5 < 20/29) and A-vs-B strong-monotonicity asymmetry together with closed-form Bernstein-certified global nonlinear R-linear convergence at and strictly beyond lambda*L = 1/2 for both Case A (all q_A > 0) and Case B (all q_B in (0, 1], breaking Malitsky 2015 Theorem 3.3's sqrt(2)-1 ceiling).",
+  "unresolved_gaps": [
+    "Coverage caveat (paywalled theorem text): V. D. Nguyen and H. T. K. Hoa, 'An inertial reflected-forward-backward splitting method for monotone inclusions with improved step size', Advances in Computational Mathematics 52, art. 1 (published January 8, 2026), DOI 10.1007/s10444-025-10265-5, is paywalled behind SpringerLink; only the bibliographic metadata and preview abstract were accessible, so its exact step-size bound in the zero-inertia limit could not be verified from the accessible preview (though Shehu, arXiv:2609.18373, Sept. 2026, subsequently still treated quadratic Lyapunov convergence of point-reflected RFB up to 1/(2L) as obstructed).",
+    "Sharpness scope for pure PRG (A = N_C): while Theorem 1's convergence guarantees (u < 1/2 and coupled R-GRFB) apply to both PRG (A = N_C) and general RFB (A in M_0), the 2D matched-skew sharpness witnesses use skew-symmetric A = L*J (not a normal cone N_C), establishing exactness for general RFB in dim >= 2 while leaving the sharp upper constant for pure PRG with general monotone L-Lipschitz B cleanly scoped.",
+    "Extending Theorem 1(b)'s full (2-rho)/(2L) nonlinear convergence proof for coupled-relaxation R-GRFB to rho in (0, 1/2) via deeper-history Lyapunov functionals remains open and is documented explicitly in proof.md.",
+    "OpenAlex batch filter=cites endpoint returned HTTP 429 during one bulk query; live citation counts were verified directly via OpenAlex DOI endpoints (Malitsky 2015 count 493 dated 2026-12-07) plus Crossref, OpenCitations, and the full 82-paper Semantic Scholar citation list for Cevher-Vu (2021)."
+  ],
+  "recall_caveat": "PARTIAL indicates that the linear 1/(2L) lower bound for general RFB of Shehu (arXiv:2609.18373) is credited as known prior art while no prior proof of our four main positive convergence/frontier theorems was located in accessible sources across venues A-E. In particular, Nguyen & Hoa (2026, published January 8, 2026, DOI 10.1007/s10444-025-10265-5) is paywalled and its zero-inertia bound could not be verified from the accessible preview; this sweep does not mathematically guarantee absence from unindexed or paywalled literature."
+}
