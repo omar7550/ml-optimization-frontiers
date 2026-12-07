@@ -1,0 +1,272 @@
+{
+  "problem_id": "barzilai_borwein_nonquadratic_frontiers",
+  "problem": "Exact condition-number phase transitions, global R-linear convergence strictly beyond kappa = 2 in Hilbert spaces, period-2 and period-3 impossibility in all dimensions d >= 1, exact 1D global convergence and period-4 cycle threshold kappa_conv(1D) = kappa_4*(1D) = 3 + sqrt(5) with open-basin attracting limit cycles, open-basin exponential divergence ||x_k|| -> infinity on globally C^{1,1} (and C^infinity-smoothable) strongly convex functions, two-sided BB1-vs-BB2 separations in R^2, and fixed-cap and fixed-damping Barzilai-Borwein 1-step weighted contraction frontiers (with O(kappa) vs Omega(kappa^2) damped BB1-vs-BB2 1-step certificate separation) on non-quadratic F_{mu,L}.",
+  "verdict": "PARTIAL",
+  "exact_match": "partial",
+  "step0_sweep_date": "2026-12-07",
+  "angles_completed": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "no_exact_duplicate_found_in_searched_sources": true,
+  "pedigree_verification": {
+    "anchor_1_barzilai_borwein_1988": {
+      "doi": "10.1093/imanum/8.1.141",
+      "openalex_id": "https://openalex.org/W2076605490",
+      "openalex_cited_by_count": 3455,
+      "crossref_cited_by_count": 2400,
+      "verified_date": "2026-12-07",
+      "venue_tier": "IMA Journal of Numerical Analysis, Vol. 8, No. 1, pp. 141-148, 1988"
+    },
+    "anchor_2_burdakov_dai_huang_2019": {
+      "doi": "10.4208/jcm.1911-m2019-0171",
+      "arxiv_id": "1907.06409",
+      "crossref_cited_by_count": 36,
+      "verified_date": "2026-12-07",
+      "venue_tier": "Journal of Computational Mathematics, Vol. 37, No. 6, pp. 916-936, 2019"
+    },
+    "anchor_3_raydan_1993": {
+      "doi": "10.1093/imanum/13.3.321",
+      "crossref_cited_by_count": 320,
+      "verified_date": "2026-12-07",
+      "venue_tier": "IMA Journal of Numerical Analysis, Vol. 13, No. 3, pp. 321-326, 1993"
+    },
+    "anchor_4_dai_liao_2002": {
+      "doi": "10.1093/imanum/22.1.1",
+      "crossref_cited_by_count": 237,
+      "verified_date": "2026-12-07",
+      "venue_tier": "IMA Journal of Numerical Analysis, Vol. 22, No. 1, pp. 1-10, 2002"
+    }
+  },
+  "primary_sources": [
+    {
+      "authors": ["Jonathan Barzilai", "Jonathan M. Borwein"],
+      "title": "Two-Point Step Size Gradient Methods",
+      "venue": "IMA Journal of Numerical Analysis, Vol. 8, No. 1, pp. 141-148",
+      "year": 1988,
+      "doi": "10.1093/imanum/8.1.141",
+      "target_claim": "Introduces the BB1 and BB2 two-point step-size rules and proves R-superlinear convergence on two-dimensional strictly convex quadratics."
+    },
+    {
+      "authors": ["Oleg Burdakov", "Yu-Hong Dai", "Na Huang"],
+      "title": "Stabilized Barzilai-Borwein Method",
+      "venue": "Journal of Computational Mathematics, Vol. 37, No. 6, pp. 916-936",
+      "year": 2019,
+      "doi": "10.4208/jcm.1911-m2019-0171",
+      "arxiv_id": "1907.06409",
+      "target_claim": "Constructs a univariate C^2 strongly convex function with kappa_BDH = (8 + 3*sqrt(5))/2 (approx 7.3541) admitting the normalized golden period-4 cycle; notes no theoretical proof of unbounded BB divergence was known; introduces step-distance stabilization."
+    },
+    {
+      "authors": ["Marcos Raydan"],
+      "title": "On the Barzilai and Borwein Choice of Steplength for the Gradient Method",
+      "venue": "IMA Journal of Numerical Analysis, Vol. 13, No. 3, pp. 321-326",
+      "year": 1993,
+      "doi": "10.1093/imanum/13.3.321",
+      "target_claim": "Proves global convergence of BB1 on n-dimensional strictly convex quadratic functions for all kappa >= 1."
+    },
+    {
+      "authors": ["Yu-Hong Dai", "Li-Zhi Liao"],
+      "title": "R-Linear Convergence of the Barzilai and Borwein Gradient Method",
+      "venue": "IMA Journal of Numerical Analysis, Vol. 22, No. 1, pp. 1-10",
+      "year": 2002,
+      "doi": "10.1093/imanum/22.1.1",
+      "target_claim": "Establishes global R-linear convergence of the BB method on strictly convex quadratic functions in arbitrary finite dimension."
+    },
+    {
+      "authors": ["Roger Fletcher"],
+      "title": "On the Barzilai-Borwein Method",
+      "venue": "Optimization and Control with Applications, Applied Optimization Vol. 96, pp. 235-256",
+      "year": 2005,
+      "doi": "10.1007/0-387-24255-4_10",
+      "target_claim": "Surveys BB behavior on quadratic and non-quadratic objectives and notes empirical divergence on non-quadratic test functions."
+    },
+    {
+      "authors": ["Yu-Hong Dai", "Roger Fletcher"],
+      "title": "Projected Barzilai-Borwein Methods for Large-Scale Box-Constrained Quadratic Programming",
+      "venue": "Numerische Mathematik, Vol. 100, pp. 21-47",
+      "year": 2005,
+      "doi": "10.1007/s00211-004-0569-y",
+      "target_claim": "Analyzes projected and alternating BB1/BB2 step rules on quadratic programs."
+    },
+    {
+      "authors": ["Yu-Hong Dai"],
+      "title": "A New Analysis on the Barzilai-Borwein Gradient Method",
+      "venue": "Journal of the Operations Research Society of China, Vol. 1, No. 2, pp. 187-198",
+      "year": 2013,
+      "doi": "10.1007/s40305-013-0007-x",
+      "target_claim": "Gives a simplified spectral analysis of BB on strictly convex quadratics."
+    },
+    {
+      "authors": ["Adrien B. Taylor", "Julien M. Hendrickx", "Francois Glineur"],
+      "title": "Smooth Strongly Convex Interpolation and Exact Worst-Case Performance of First-Order Methods",
+      "venue": "Mathematical Programming, Vol. 161, pp. 307-345",
+      "year": 2017,
+      "doi": "10.1007/s10107-016-1009-3",
+      "arxiv_id": "1502.05666",
+      "target_claim": "Establishes necessary and sufficient finite-point interpolation conditions for F_{mu,L} and exact PEP framework for fixed-step first-order methods."
+    },
+    {
+      "authors": ["Behzad Azmi", "Karl Kunisch"],
+      "title": "Analysis and Performance of the Barzilai-Borwein Step-Size Rules for Optimization Problems in Hilbert Spaces",
+      "venue": "arXiv preprint",
+      "year": 2018,
+      "arxiv_id": "1806.10974v1",
+      "target_claim": "Proves global R-linear convergence of BB rules on strictly convex Hilbert-space quadratics and local R-linear convergence for nonlinear problems."
+    },
+    {
+      "authors": ["Antonio Garijo", "Xavier Jarque"],
+      "title": "Global Dynamics of the Real Secant Method",
+      "venue": "arXiv preprint",
+      "year": 2018,
+      "arxiv_id": "1812.10954v2",
+      "target_claim": "Proves Theorem B excluding minimal period-2 and period-3 orbits for the 1D scalar secant map S and constructs an attracting scalar secant period-4 cycle."
+    },
+    {
+      "authors": ["Laura Gardini", "Antonio Garijo", "Xavier Jarque"],
+      "title": "Topological Properties of the Immediate Basins of Attraction for the Secant Method",
+      "venue": "arXiv preprint",
+      "year": 2020,
+      "arxiv_id": "2006.01528v1",
+      "target_claim": "Classifies 1D scalar secant 4-cycles and identifies their golden-ratio cross ratios and immediate basins."
+    },
+    {
+      "authors": ["Yakui Huang", "Yu-Hong Dai", "Xin-Wei Liu"],
+      "title": "Equipping Barzilai-Borwein Method with Two Dimensional Quadratic Termination Property",
+      "venue": "arXiv preprint",
+      "year": 2020,
+      "arxiv_id": "2010.12130v2",
+      "target_claim": "Obtains two-dimensional quadratic termination for a modified BB stepsize rule."
+    },
+    {
+      "authors": ["Baptiste Goujaud", "Aymeric Dieuleveut", "Adrien Taylor"],
+      "title": "Counter-Examples in First-Order Optimization: A Constructive Approach",
+      "venue": "arXiv preprint",
+      "year": 2023,
+      "arxiv_id": "2303.10503v3",
+      "target_claim": "Uses F_{mu,L} interpolation to construct limit cycles and counterexamples for first-order methods."
+    },
+    {
+      "authors": ["Danqing Zhou", "Shiqian Ma", "Junfeng Yang"],
+      "title": "AdaBB: Adaptive Barzilai-Borwein Method for Convex Optimization",
+      "venue": "arXiv preprint",
+      "year": 2024,
+      "arxiv_id": "2401.08024v1",
+      "target_claim": "Introduces the adaptive safeguarded AdaBB rule with linear convergence under local strong convexity."
+    },
+    {
+      "authors": ["Hongjia Ou", "Andreas Themelis"],
+      "title": "Safeguarding Adaptive Methods: Global Convergence of Barzilai-Borwein and Other Stepsize Choices",
+      "venue": "arXiv preprint",
+      "year": 2024,
+      "arxiv_id": "2404.09617v2",
+      "target_claim": "Globalizes long and short BB proposals with adaptive safeguarding rules."
+    },
+    {
+      "authors": ["Teodor Rotaru", "Francois Glineur", "Panagiotis Patrinos"],
+      "title": "Exact Worst-Case Convergence Rates of Gradient Descent: A Complete Analysis for All Constant Stepsizes over Nonconvex and Convex Functions",
+      "venue": "arXiv preprint",
+      "year": 2024,
+      "arxiv_id": "2406.17506v2",
+      "target_claim": "Analyzes exact worst-case rates for constant-step gradient descent."
+    },
+    {
+      "authors": ["Yan Tan", "Chenhao Ye", "Qinghai Zhang", "Shubo Zhao"],
+      "title": "On Convergence of the Secant Method",
+      "venue": "arXiv preprint",
+      "year": 2025,
+      "arxiv_id": "2510.13228v1",
+      "target_claim": "Constructs exponentially diverging 1D secant orbits via a ratio map on residuals such as x^2 (outside uniform positive-slope F_{mu,L})."
+    }
+  ],
+  "searched_sources": [
+    "Angle A: Direct TeX source inspection of Burdakov-Dai-Huang (2019, arXiv:1907.06409v3, J. Comput. Math. 37(6):916-936), plus primary metadata and abstracts of Barzilai-Borwein (1988), Raydan (1993), Dai-Liao (2002), Fletcher (2005), Dai-Fletcher (2005), Dai (2013), Azmi-Kunisch (arXiv:1806.10974v1), Garijo-Jarque (arXiv:1812.10954v2), Gardini-Garijo-Jarque (arXiv:2006.01528v1), and Malitsky-Mishchenko (arXiv:1910.09529v2, arXiv:2308.02261v2).",
+    "Angle B: Citation pedigree verified via OpenAlex DOI API (Barzilai-Borwein 1988 cited_by_count 3455 as of 2026-12-07) and Crossref API (Barzilai-Borwein 1988 count 2400; Raydan 1993 count 320; Dai-Liao 2002 count 237; Burdakov-Dai-Huang 2019 count 36; Fletcher 2005 count 132; Dai-Fletcher 2005 count 292; Dai 2013 count 31). Forward-citation screening via arXiv and web.",
+    "Angle C: Full-text and abstract searches across arXiv for Barzilai-Borwein non-quadratic convergence, condition-number thresholds past kappa = 2, period-2/period-3/period-4 limit cycles, secant method cycles and divergence, BB1-vs-BB2 separation, safeguarded/AdaBB rules, and PEP/Lyapunov analysis.",
+    "Angle D: GitHub repository tree audits of PerformanceEstimation/PEPit (299 entries; 0 Barzilai-Borwein files) and AutoLyap/AutoLyap (381 entries; 0 Barzilai-Borwein files).",
+    "Angle E: Screening of 2024-2026 arXiv preprints including Zhou-Ma-Yang (arXiv:2401.08024v1), Ou-Themelis (arXiv:2404.09617v2), Rotaru-Glineur-Patrinos (arXiv:2406.17506v2), Tan-Ye-Zhang-Zhao (arXiv:2510.13228v1), Yang-Yuan (arXiv:2608.07839v1, arXiv:2609.12084v1, arXiv:2609.12100v1), Li-Jiang-Hong (arXiv:2607.21579v1), Gu (arXiv:2610.32705v2), Xu (arXiv:2512.21972v1), and Kagawa-Yamashita (arXiv:2607.12478v1)."
+  ],
+  "evidence": [
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/1907.06409",
+      "quote": "To the best of our knowledge, no theoretical evidence of BB methods being divergent is available in the literature. ... It can be easily verified that the function f(x) is twice continuously differentiable with 1/2 <= f''(x) <= c_1, forall x in R^1. ... This clearly shows that the BB method cycles between four points.",
+      "notes": "Burdakov-Dai-Huang (2019, arXiv:1907.06409v3, Section 2) construct a univariate C^2 function with kappa_BDH = (8 + 3*sqrt(5))/2 (approx 7.3541) admitting the normalized golden 4-cycle (-b, -a, b, a) with a/b = (sqrt(5)-1)/(sqrt(5)+3) = sqrt(5)-2 and identical local return multipliers after normalization. They do not prove the sharp threshold kappa_conv(1D) = kappa_4*(1D) = 3 + sqrt(5) (approx 5.2361), do not prove global convergence below 3 + sqrt(5) in 1D or beyond 2 in Hilbert spaces, and explicitly note no theoretical proof of unbounded divergence was known."
+    },
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/1812.10954",
+      "quote": "S has no periodic orbits of minimal period either two or three.",
+      "notes": "Garijo and Jarque (arXiv:1812.10954v2, Theorem B) already exclude minimal period-2 and period-3 orbits for the 1D scalar secant map S and prove existence of an attracting scalar 4-cycle (further classified with golden-ratio cross ratios in Gardini-Garijo-Jarque, arXiv:2006.01528v1). Theorem 2 is therefore classified PARTIAL_OVERLAP, with our contribution being the higher-dimensional (d >= 2) exclusion for both BB1 and BB2."
+    },
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/1806.10974",
+      "summary": "Azmi and Kunisch (arXiv:1806.10974v1) establish global R-linear convergence of BB rules on strictly convex Hilbert-space quadratics and local R-linear convergence for nonlinear problems.",
+      "notes": "Complementary to Theorem 1, which proves global R-linear convergence on general non-quadratic F_{mu,L}(H) strictly beyond kappa = 2 up to kappa < phi^2 = (3+sqrt(5))/2 via an exact 1-step step-weighted Lyapunov certificate."
+    },
+    {
+      "venue": "E",
+      "url": "https://arxiv.org/abs/2608.07839",
+      "summary": "Yang and Yuan (arXiv:2608.07839v1, plus companion arXiv:2609.12084v1 and arXiv:2609.12100v1) establish sharp worst-case quadratic rates in R^d and Hilbert spaces and a uniform local nonlinear convergence envelope including sharp genuinely nonquadratic local examples.",
+      "notes": "Does not prove our global non-quadratic F_{mu,L}(H) contraction past kappa = 2 (Theorem 1) or our global phase transitions and unbounded divergence on F_{mu,L}."
+    },
+    {
+      "venue": "E",
+      "url": "https://arxiv.org/abs/2510.13228",
+      "summary": "Tan, Ye, Zhang, and Zhao (Oct. 2025, arXiv:2510.13228v1) construct exponentially diverging 1D secant orbits via a ratio map, including on residuals such as x^2.",
+      "notes": "Falls outside uniform positive-slope strongly convex smooth gradient class F_{mu,L}(R), whereas Theorem 4 constructs globally C^{1,1} (and C^infinity-smoothable) f in F_{mu,L}(R) with open-basin exponential divergence."
+    },
+    {
+      "venue": "E",
+      "url": "https://arxiv.org/abs/2401.08024",
+      "summary": "Zhou, Ma, and Yang (Jan. 2024, arXiv:2401.08024v1) introduce AdaBB with adaptive safeguards and linear convergence under local strong convexity; Ou and Themelis (arXiv:2404.09617v2) globalize long and short BB proposals with adaptive safeguards; Kagawa and Yamashita (arXiv:2607.12478v1) enlarge an adaptive safeguarding interval.",
+      "notes": "Distinct from Theorem 6's exact fixed-cap 1-step weighted Lyapunov frontier L*alpha_bar < 2 + 1/(kappa - 1) (BB1-specific optimal cap c*(kappa), BB2 on c >= 2*kappa/(kappa+1)) and fixed-damping O(kappa) vs Omega(kappa^2) 1-step weighted certificate separation."
+    },
+    {
+      "venue": "E",
+      "url": "https://arxiv.org/abs/2607.21579",
+      "quote": "Specifically, for every finite dimension n >= 4, we construct a nonempty open, hence positive-Lebesgue-measure, family of strictly convex quadratic problems and initial points for which the long Barzilai-Borwein method (BB1) converges but cannot converge root-superlinearly.",
+      "notes": "Li, Jiang, and Hong (July 2026, arXiv:2607.21579v1) study superlinear-rate failure of BB1 on quadratics in dimension n >= 4; trajectories still converge R-linearly to the minimizer."
+    },
+    {
+      "venue": "D",
+      "url": "https://github.com/PerformanceEstimation/PEPit",
+      "observation": "Repository tree audit of PerformanceEstimation/PEPit (299 files) and AutoLyap/AutoLyap (381 files) found 0 Barzilai-Borwein PEP or Lyapunov implementations.",
+      "notes": "Audit observation confirming neither toolbox currently contains PEP/Lyapunov certificates for BB1, BB2, fixed-cap BB, or fixed-damping BB."
+    }
+  ],
+  "theorem_novelty": {
+    "Theorem_1_hilbert_global_convergence_past_kappa_2": {
+      "classification": "NOVEL",
+      "rationale": "Credit Azmi-Kunisch (arXiv:1806.10974) for global Hilbert-space quadratics / local nonlinear convergence and Yang-Yuan (arXiv:2608.07839, 2609.12084) for sharp quadratic rates and uniform local nonlinear envelopes. Novel contribution is the global non-quadratic F_{mu,L}(H) 1-step step-weighted Lyapunov inequality alpha_{k+1}||g_{k+1}||^2 <= ((kappa - 1)^2 / kappa) * alpha_k ||g_k||^2 for both pure BB1 and pure BB2 (and operators satisfying sector inequality (1.2)), establishing global R-linear convergence past kappa = 2 up to kappa < (3 + sqrt(5))/2 = phi^2 and 1-step sharpness over all positive weights w(alpha_k) E_k via reachable piecewise-quadratic transitions."
+    },
+    "Theorem_2_universal_period_2_3_impossibility": {
+      "classification": "PARTIAL_OVERLAP",
+      "rationale": "Direct scalar overlap in d = 1 with Garijo-Jarque (arXiv:1812.10954v2, Theorem B), who proved the 1D secant map S has no minimal period-2 or period-3 orbits. Novel contribution is the higher-dimensional (d >= 2) algebraic exclusion of nontrivial period-2 and period-3 cycles for both BB1 and BB2 in arbitrary R^d."
+    },
+    "Theorem_3_exact_1d_phase_transition_and_minimum_4cycle": {
+      "classification": "PARTIAL_OVERLAP",
+      "rationale": "Burdakov-Dai-Huang (2019) constructed a C^2 1D 4-cycle at kappa_BDH = (8 + 3*sqrt(5))/2 (approx 7.3541) having the same normalized golden orbit and local return multipliers; Garijo-Jarque (arXiv:1812.10954) and Gardini-Garijo-Jarque (arXiv:2006.01528) analyzed attracting scalar secant 4-cycles and golden-ratio cross ratios. Novel contribution is proving the exact condition-number threshold kappa_conv(1D) = kappa_4*(1D) = 3 + sqrt(5) = 2*phi^2 (both global R-linear convergence for all kappa < 3 + sqrt(5) and necessity kappa >= 3 + sqrt(5) for every 1D 4-cycle) plus explicit constructions across all kappa >= 3 + sqrt(5) with cleared C^infinity-smoothable open basins."
+    },
+    "Theorem_4_open_basin_exponential_divergence": {
+      "classification": "NOVEL",
+      "rationale": "Resolves the open existence question noted by Burdakov-Dai-Huang (2019, Section 2) and goes beyond Tan-Ye-Zhang-Zhao (arXiv:2510.13228, which uses non-strongly-convex residuals such as x^2) by constructing globally C^{1,1} (and cleared-basin C^infinity-smoothable) functions in F_{mu,L}(R) on which both pure BB1 and pure BB2 diverge exponentially to infinity (|x_k| = Theta((16/5)^{k/2})) from an explicit nonempty open basin (uniform projective contraction < 1/4, signed asymptotic multiplier -1/5)."
+    },
+    "Theorem_5_two_sided_bb1_vs_bb2_separation": {
+      "classification": "NOVEL",
+      "rationale": "Establishes exact closed-form conditional 1-step worst-case gradient amplification formulas R_1(a,b) vs R_2(a,b) (attained on 2D quadratics with realizable incoming secants), weak/strict large-step BB2 dominance with unbounded Theta(kappa) separation and reverse small-step BB1 dominance, plus identical-start rational 2D non-quadratic witnesses where BB2 terminates at (0,0) in 3-4 steps while BB1 enters the golden 4-cycle or diverges exponentially, and an explicit open-set R^4 separation around ((7/10, 1/5), (6/25, 0)) on f_open."
+    },
+    "Theorem_6_safeguarded_and_damped_bb_frontiers": {
+      "classification": "NOVEL",
+      "rationale": "Positioned alongside adaptive/distance safeguards in Burdakov-Dai-Huang (2019), Zhou-Ma-Yang (AdaBB, arXiv:2401.08024), Ou-Themelis (arXiv:2404.09617), and Kagawa-Yamashita (arXiv:2607.12478). Novel contribution is the fixed-cap 1-step affine weighted Lyapunov frontier L*alpha_bar < 2 + 1/(kappa - 1) (valid for BB1 on c in [c*(kappa), kappa] with BB1-specific optimal cap c*(kappa), and for BB2 on c in [2*kappa/(kappa+1), kappa]), together with the fixed-damping 1-step weighted certificate separation: damped BB1 achieves O(kappa) rate <= 1 - 1/(kappa+2) at theta = 1/(kappa+1), whereas every 1-step weighted contraction certificate w(alpha_k)||g_k||^2 for damped BB2 suffers a universal >= 1 - 16/(kappa+1)^2 (Omega(kappa^2)) obstruction over all theta > 0 and all positive weights w."
+    }
+  },
+  "unresolved_gaps": [
+    "OpenAlex and Semantic Scholar returned HTTP 429 rate-limit responses on several secondary queries, Zenodo returned HTTP 403, and aiXiv was unreachable; novelty assessments reflect the accessible primary sources (arXiv, Crossref, OpenAlex DOI records, GitHub PEPit/AutoLyap).",
+    "Exact dimension-dependent global convergence threshold kappa_conv(d) for pure BB1 and BB2 in dimensions d >= 2 remains open in the gap [(3 + sqrt(5))/2, 3 + sqrt(5)] (approx [2.618, 5.236])."
+  ],
+  "recall_caveat": "NOT_FOUND or PARTIAL means no prior exact proof of the claimed sharp theorems was located across the accessible searched sources through 2026-12-07; it does not mathematically guarantee absence from unindexed or paywalled literature."
+}
