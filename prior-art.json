@@ -1,0 +1,108 @@
+{
+  "problem_id": "kairouz_oh_viswanath_2016_approx_ldp_extremal_mechanisms",
+  "date": "2026-12-04",
+  "target_problem": {
+    "title": "Extremal Mechanisms and Optimal Privacy-Utility Trade-Offs under (epsilon, delta)-Local Differential Privacy for Non-Binary Alphabets (|X| >= 3)",
+    "primary_source": "Peter Kairouz, Sewoong Oh, and Pramod Viswanath, 'Extremal Mechanisms for Local Differential Privacy', Journal of Machine Learning Research 17(17):1-51, 2016 (preliminary version in NeurIPS 2014; arXiv:1407.1338)",
+    "primary_section": "Section 5 (Generalizations to approximate differential privacy), p. 24 of arXiv:1407.1338 / JMLR 17(17)",
+    "primary_doi_openalex": "10.48550/arXiv.1407.1338",
+    "openalex_work_id": "https://openalex.org/W3009468551",
+    "openalex_cited_by_count_live": 321,
+    "jmlr_url": "https://jmlr.org/papers/v17/15-135.html",
+    "verbatim_open_question": "The treatment in this section, even though more general than the one in previous sections in the ways described above, holds only for binary alphabets (i.e., |X| = 2). Finding optimal privatization mechanisms under (epsilon, delta)-local differential privacy for larger input alphabets (i.e., |X| > 2) is an interesting open question. Unlike epsilon-local differential privacy, the privacy constraints under (epsilon, delta)-local differential privacy no longer decompose into separate constraints on each output y. This makes it difficult to generalize the techniques developed in previous sections of this paper.",
+    "contemporary_confirmation_2026": {
+      "citation": "Seung-Hyun Nam, Hyun-Young Park, and Si-Hyeon Lee, 'Optimal Privacy-Utility Trade-Offs in LDP: Functional and Geometric Perspectives', arXiv:2605.02319v2 (11 Nov 2026), Section VI (Future Work)",
+      "openalex_work_id": "https://openalex.org/W7160273989",
+      "verbatim_quote": "However, because (epsilon, delta)-LDP constraints couple probabilities across the entire channel matrix, our current row-wise approach cannot be directly applied. It would be interesting to explore whether a natural matrix-level extension of our approach exists for the (epsilon, delta)-LDP setup."
+    }
+  },
+  "verdict": "PARTIAL_OVERLAP",
+  "exact_match": "no",
+  "novelty_summary": "Established boundary results in prior work cover: (a) the pure-LDP (delta = 0) uniform Shannon mutual-information optimum via subset selection (k-subset mechanism: S. Wang, L. Huang, P. Wang, Y. Nie, H. Xu, W. Yang, X.-Y. Li, & C. Qiao, arXiv:1607.08025, 2016; see also Ye & Barg, IEEE TIT 2018); (b) the epsilon = 0 ((0, delta)-LDP) f-mutual information contraction bound I_f(X; Y) <= delta * I_f(X; X), attained with equality by reveal-or-erase (S. Asoodeh, M. Aliakbarpour, & F. P. Calmon, IEEE ISIT 2021 / arXiv:2102.01258), which covers the epsilon = 0 boundary cases of our single-hinge, TV, Pearson chi^2, and Shannon claims; (c) fixed-output-size (0, delta)-LDP stochastic-matrix extreme points strictly at epsilon = 0 (Elangovan & Jog ISIT 2024; Rawat, Vajha, Kurri, & Sarwate arXiv:2606.09161v2, Oct 2026); and (d) binary input alphabets |X| = 2 (Kairouz, Oh, & Viswanath 2014/2016; Holohan, Leith, & Mason IEEE TIFS 2017). Within searched sources across Angles A-E through 2026-12-04, what remains genuinely new in this package are: (1) the positive-(epsilon, delta) hyperplane-arrangement chamber-ray classification (U_{k, gamma} of exact Fubini cardinality 2 a(k) - 2^k + k for gamma > 1 and 2^k - k S_k-orbits), measurable-space divergence-preserving Blackwell reduction, and exact finite LP reduction with k^2 support ceiling (Theorem 1); (2) the exact all-k, all-L optimal L-list Bayes accuracy min(1, (L gamma + (k-1) delta)/(L gamma + k - L)) with sharp zero-error threshold delta_* = (k-L)/(k-1), Hardy-Littlewood-Polya majorization envelope v(delta) for posterior columns satisfying delta_cost(u) <= delta, and positive-epsilon universal linear-collapse characterization for all single-hinge / hockey-stick E_beta and TV f-mutual informations (Theorem 2); (3) unconditional all-k >= 3 non-existence of a Blackwell-greatest (universally Blackwell-dominant) (epsilon, delta)-LDP mechanism across all epsilon >= 0, delta in (0, 1) (noting that Blackwell-maximal channels do exist), extreme Blackwell-leakage gap for Q^{erase}_{k, k-1}, and complete 5-orbit irredundancy in the canonical k = 3 orbit LP with golden-ratio split for the two-hinge generator f_gamma over mixtures feasible at delta_5 (Theorem 3(1)-(3)); and (4) exact positive-epsilon ternary (k = 3) Pearson chi^2 and uniform Shannon linear-collapse optimality (Theorem 3(4)) together with unconditional all-k >= 10 refutation of pure-plus-leakage sufficiency for uniform Shannon mutual information I(X; Y) via the 3-level geometric staircase mechanism Q^{(1, k-2, 1)} and exact Master Identity (Theorem 4).",
+  "evidence": [
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/1407.1338",
+      "quote": "Finding optimal privatization mechanisms under (epsilon, delta)-local differential privacy for larger input alphabets (i.e., |X| > 2) is an interesting open question. Unlike epsilon-local differential privacy, the privacy constraints under (epsilon, delta)-local differential privacy no longer decompose into separate constraints on each output y.",
+      "notes": "Primary source (JMLR 17(17):1-51, 2016; NeurIPS 2014; OpenAlex W3009468551 = 321 citations). Solves binary |X| = 2 via Quaternary Mechanism (Theorem 18) and pure (epsilon, 0)-LDP for general k via staircase mechanisms; explicitly leaves (epsilon, delta)-LDP for |X| > 2 open."
+    },
+    {
+      "venue": "A",
+      "url": "https://doi.org/10.1109/TIT.2017.2685505",
+      "quote": "The Composition Theorem for Differential Privacy",
+      "notes": "Follow-up by same authors (Kairouz, Oh, & Viswanath, IEEE TIT 2017; OpenAlex W1880309113 = 530 citations). Studies adaptive composition of (epsilon, delta)-DP via hypothesis-testing regions (binary hypotheses), not multi-ary |X| >= 3 LDP mechanism design."
+    },
+    {
+      "venue": "B",
+      "url": "https://arxiv.org/abs/2605.02319",
+      "quote": "In the epsilon-LDP setup (which is equivalent to (epsilon, 0)-LDP), our geometric approach exploits the fact that the constraints can be decoupled in a row-wise manner. However, because (epsilon, delta)-LDP constraints couple probabilities across the entire channel matrix, our current row-wise approach cannot be directly applied.",
+      "notes": "Nam, Park, & Lee (arXiv:2605.02319v2, 11 Nov 2026; OpenAlex W7160273989). Unifies pure epsilon-LDP via Blackwell polytopes and transitive group actions, and explicitly confirms (epsilon, delta)-LDP remains open as of November 2026."
+    },
+    {
+      "venue": "B",
+      "url": "https://doi.org/10.1109/ISIT57864.2024.10619506",
+      "quote": "On the Extreme Points of the (0, delta) - Differential Privacy Polytope",
+      "notes": "Elangovan & Jog (IEEE ISIT 2024, pp. 3059-3064; OpenAlex 2 citations). Studies fixed-output-size stochastic-matrix extreme points ONLY at epsilon = 0 ((0, delta)-LDP) and introduces star configurations; does not address epsilon > 0 or general measurable-output Blackwell dominance."
+    },
+    {
+      "venue": "B",
+      "url": "https://arxiv.org/abs/2606.09161",
+      "quote": "While the extreme points of the (epsilon, 0)-LDP polytope are well characterized (Kairouz et al., 2014; Holohan et al., 2017), comparatively little is known for the (epsilon, delta)-LDP polytope with delta > 0. ... In this work, we provide complete characterizations of the extreme points for the low-input-alphabet regime k = 2 and k = 3 and with arbitrary output alphabet size m.",
+      "notes": "Rawat, Vajha, Kurri, & Sarwate (arXiv:2606.09161v2, 15 Oct 2026). Characterizes fixed-matrix extreme points strictly at epsilon = 0 ((0, delta)-LDP) for k = 2, 3 and star configurations for larger k; confirms general (epsilon, delta)-LDP (epsilon > 0, delta > 0) remains largely unknown."
+    },
+    {
+      "venue": "B",
+      "url": "https://doi.org/10.1016/j.laa.2017.08.011",
+      "quote": "Extreme points of the local differential privacy polytope",
+      "notes": "Holohan, Leith, & Mason (Linear Algebra Appl. 534:78-96, 2017; OpenAlex 22 citations). Studies pure (epsilon, 0)-LDP stochastic matrices only. Companion paper Holohan, Leith, & Mason (IEEE TIFS 12(11):2726-2735, 2017; DOI 10.1109/TIFS.2017.2718487; OpenAlex W2565075116 = 85 citations) treats binary-alphabet (epsilon, delta)-LDP randomized response only."
+    },
+    {
+      "venue": "B",
+      "url": "https://arxiv.org/abs/2606.07443",
+      "quote": "Sort, Partition, Randomize: Optimal Binary Hypothesis Testing under Local Differential Privacy",
+      "notes": "Ghazi, Nasser, Calmon, & Issa (arXiv:2606.07443, June 2026). Studies pure epsilon-LDP binary hypothesis testing (f-divergences between two known distributions P0, P1 over k symbols), not (epsilon, delta)-LDP multi-ary extremal mechanisms."
+    },
+    {
+      "venue": "B",
+      "url": "https://arxiv.org/abs/1607.08025",
+      "quote": "Mutual Information Optimally Local Private Discrete Distribution Estimation",
+      "notes": "S. Wang, L. Huang, P. Wang, Y. Nie, H. Xu, W. Yang, X.-Y. Li, & C. Qiao (arXiv:1607.08025, 2016). Establishes the pure-LDP (delta = 0) uniform Shannon mutual-information optimum via subset selection (k-subset mechanism); explicitly credited for the delta = 0 boundary slice."
+    },
+    {
+      "venue": "B",
+      "url": "https://arxiv.org/abs/2102.01258",
+      "quote": "Local Differential Privacy Is Equivalent to Contraction of an f-Divergence",
+      "notes": "S. Asoodeh, M. Aliakbarpour, & F. P. Calmon (IEEE ISIT 2021; arXiv:2102.01258). Proves (epsilon, delta)-LDP is equivalent to E_gamma-divergence contraction; at epsilon = 0 this yields I_f(X; Y) <= delta * I_f(X; X) attained with equality by reveal-or-erase, covering the epsilon = 0 boundary cases of our single-hinge, TV, Pearson chi^2, and Shannon mutual information claims."
+    },
+    {
+      "venue": "B",
+      "url": "https://doi.org/10.1109/TIT.2018.2809790",
+      "quote": "Optimal Schemes for Discrete Distribution Estimation Under Locally Differential Privacy",
+      "notes": "Ye & Barg (IEEE TIT 64(8):5662-5676, 2018; OpenAlex W2792817205 = 206 citations). Introduces pure epsilon-LDP m-Subset Selection (k-SS) for discrete distribution estimation; does not treat (epsilon, delta)-LDP extremal polytopes or multi-level geometric staircase rays."
+    },
+    {
+      "venue": "C",
+      "url": "https://arxiv.org/search/?query=%22local+differential+privacy%22+%22hyperplane+arrangement%22",
+      "quote": "No matching paper found combining (epsilon, delta)-LDP with likelihood-ratio hyperplane arrangement H_{k, gamma}, Fubini ray count 2 a(k) - 2^k + k, or 3-level geometric staircase rays (gamma^2, gamma, ..., gamma, 1) breaking Shannon mutual information at k >= 10.",
+      "notes": "Formula and label search across arXiv, OpenReview, and Crossref for 'hyperplane arrangement', 'Fubini', 'ordered Bell', 'quaternary mechanism' generalizations, and hockey-stick E_gamma extreme-ray decomposition."
+    },
+    {
+      "venue": "D",
+      "url": "https://zenodo.org",
+      "quote": "No indexed entries matching local differential privacy / Kairouz quaternary / (epsilon, delta)-LDP extremal mechanisms in public mathematical-proof registries.",
+      "notes": "Checked domain trackers, COLT/NeurIPS/ICML/ICLR/OpenReview 2024-2026, IEEE TIT, and JMLR."
+    },
+    {
+      "venue": "E",
+      "url": "https://zenodo.org/api/records?q=%22approximate+local+differential+privacy%22&sort=mostrecent",
+      "quote": "0 Zenodo records for exact phrases '\"approximate local differential privacy\"', '\"(epsilon, delta)-local differential privacy\"', '\"hyperplane arrangement\" AND \"local differential privacy\"', '\"Fubini\" AND \"local differential privacy\"', '\"Kairouz\" AND \"extremal mechanisms\"', '\"local differential privacy\" AND \"quaternary\"', and '\"local differential privacy\" AND \"Blackwell\" AND \"delta\"'.",
+      "notes": "Direct Zenodo API queries executed on 2026-12-04."
+    }
+  ],
+  "angles_completed": ["A", "B", "C", "D", "E"],
+  "unresolved_gaps": [
+    "Paywalled IEEE Xplore full PDF of Elangovan & Jog (ISIT 2024, DOI 10.1109/ISIT57864.2024.10619506) was inspected via its Crossref/OpenAlex metadata and the detailed summary in its direct follow-up Rawat, Vajha, Kurri, & Sarwate (arXiv:2606.09161v2, Oct 2026); both confirm Elangovan & Jog restrict strictly to epsilon = 0.",
+    "Google Scholar direct scraping and Semantic Scholar bulk citation dump were not queried due to rate limits; OpenAlex DOI endpoints, Crossref, arXiv full-text PDFs, OpenReview, Zenodo API, and web search covered 2014-2026 literature."
+  ],
+  "recall_caveat": "PARTIAL_OVERLAP reflects established boundary results in prior work: pure-LDP (delta = 0) uniform Shannon mutual-information optimality via subset selection (Wang et al., arXiv:1607.08025), the epsilon = 0 contraction bound I_f(X; Y) <= delta * I_f(X; X) attained by reveal-or-erase (Asoodeh, Aliakbarpour, & Calmon, arXiv:2102.01258), the epsilon = 0 fixed-matrix extreme-point slice (Elangovan & Jog 2024; Rawat et al. Oct 2026), and the |X| = 2 binary case (Kairouz et al. 2014/2016; Holohan et al. 2017). Within searched venues, no prior proof was located for our positive-(epsilon, delta) hyperplane-arrangement chamber-ray classification & finite LP reduction (Theorem 1), exact all-list accuracy formula & positive-epsilon single-hinge characterization (Theorem 2), unconditional all-k >= 3 non-existence of a Blackwell-greatest channel & k = 3 five-orbit irredundancy (Theorem 3(1)-(3)), or exact positive-epsilon ternary chi^2/Shannon optimality & all-k >= 10 uniform Shannon separation (Theorem 3(4), Theorem 4); absence in searched venues does not mathematically guarantee novelty."
+}
