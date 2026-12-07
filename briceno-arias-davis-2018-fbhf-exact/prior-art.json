@@ -1,0 +1,117 @@
+{
+  "problem_id": "briceno_arias_davis_2018_fbhf_exact",
+  "problem": "Exact stability and relaxation frontiers, uniqueness of the half-forward weight theta = 1, exact strongly monotone contraction factors with phase transitions, and optimal step-size dichotomy for the Briceño-Arias and Davis (SIOPT 2018) Forward-Backward-Half-Forward (FBHF) three-operator splitting algorithm.",
+  "verdict": "PARTIAL_OVERLAP",
+  "exact_match": "partial",
+  "step0_sweep_date": "2026-12-04",
+  "angles_completed": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "no_exact_duplicate_found_in_searched_sources": true,
+  "novelty_scope_breakdown": {
+    "newly_proved_in_this_package": [
+      "Matching global 2D linear divergence/rotation necessity witnesses for over-relaxation a/2 + rho*(1 + b^2) > 2 (and boundary rotation for b > 0) plus exact boundary weak convergence at b = 0, 0 < a < 2, rho = 2 - a/2 (Theorem 1(a)).",
+      "Convex composite saddle-point sharpness of classical FBHF gamma < chi (Theorem 1(b)) and enlarged under-relaxation super-step-size frontier rho*(1-b)^2 + a/2 < 2*(1-b) breaking gamma*L_C < 2 up to 4 - 2*rho with universal pairwise-PEP sharpness (Theorem 1(c)).",
+      "Exact algebraic uniqueness of half-forward weight theta = 1 under arbitrary relaxation rho in (0, 2) and b > 0 (Theorem 2).",
+      "Closed-form strongly monotone 1-step contraction factors: globally attained Phase I joint rate rho_I (Theorem 3(a)), C^1-glued Phase II SOS bound rho_II (exact optimum of the A_xy = A_yy = 0 sub-family of (18), globally attained at the Delta = 0 boundary whenever 3*b^4 + 6*b^2 - 1 >= 0 or v <= v_max(b), attained on the full pairwise PEP in the interior whenever the rank-2 triangle condition and remaining pairwise slacks hold, and strictly beaten by nonzero-(A_xy, A_yy) certificates in (18) in the complementary high-v/small-b corner; Theorem 3(b)), strongly monotone cocoercive C rate with unconditional boundary attainment (Theorem 3(c)), and strict dominance over the standard energy bound plus exact optimal step-size threshold L_C <= 2*sqrt(mu*L) for the certified bound (Theorem 4)."
+    ],
+    "prior_art_partial_overlaps_attributed": [
+      "Maulén, Roldán, & Vega (arXiv:2507.18856 / Appl. Math. Optim. 2026) directly overlap the SUFFICIENCY of strict over-relaxation a/2 + rho*(1 + b^2) < 2 at zero inertia (since rho >= 1 and a/2 + rho*(1 + b^2) < 2 automatically imply gamma < chi).",
+      "Combettes & Yamada (J. Math. Anal. Appl. 425(1):55-70, 2015; arXiv:1407.5100) cover the b = 0, a < 2 relaxed forward-backward sufficiency specialization.",
+      "Qin, Tang, & Peng (arXiv:2510.24489, 2025, Theorem 3.2) prove an R-linear convergence rate for a distinct momentum FBHF variant (not exact 1-step contraction factors for unrelaxed FBHF)."
+    ]
+  },
+  "pedigree_verification": {
+    "primary_anchor": {
+      "citation": "L. M. Briceño-Arias and D. Davis (2018), SIAM Journal on Optimization 28(4):2839-2871",
+      "doi": "10.1137/17M1120099",
+      "arxiv_id": "1703.03436",
+      "openalex_id": "https://openalex.org/W2795507584",
+      "openalex_cited_by_count": 107,
+      "semantic_scholar_paper_id": "8aea9085e156b0a1947c53797ef67af9a4771b75",
+      "semantic_scholar_citation_count": 92,
+      "semantic_scholar_influential_citation_count": 18,
+      "crossref_is_referenced_by_count": 70,
+      "opencitations_coci_count": 69,
+      "verified_date": "2026-12-04"
+    },
+    "venue_tier": "SIAM Journal on Optimization (SIOPT; 107 OpenAlex / 92 Semantic Scholar with 18 influential citations / 70 Crossref / 69 OpenCitations COCI citations, all live-verified on 2026-12-04)"
+  },
+  "primary_source": {
+    "authors": [
+      "Luis M. Briceño-Arias",
+      "Damek Davis"
+    ],
+    "title": "Forward-Backward-Half Forward Algorithm for Solving Monotone Inclusions",
+    "venue": "SIAM Journal on Optimization 28(4):2839-2871",
+    "year": 2018,
+    "doi": "10.1137/17M1120099",
+    "arxiv_id": "1703.03436",
+    "classical_condition": "gamma < chi := 4*beta / (1 + sqrt(1 + 16*beta^2*L^2)) (eq. (2.3)), equivalently gamma/(2*beta) + gamma^2*L^2 < 1, for unrelaxed FBHF (Theorem 2.3), and under-relaxation in (0, 1) under the same gamma < chi in Remark 6(2) of arXiv:1703.03436 (step-size condition eq. (4.17), unnumbered relaxed FBHF recurrence); no sharpness proof, no enlarged under-relaxation step-size frontier, no theta != 1 uniqueness theorem, and no exact strongly monotone contraction factors."
+  },
+  "searched_sources": [
+    "Angle A (Primary Paper & Key Citing Papers Verbatim TeX Audit): Downloaded and audited full LaTeX sources of Briceño-Arias & Davis (arXiv:1703.03436 / SIOPT 2018, 155,200 chars across 10 TeX files, eq. (e:chi), Theorem 2.3, and Remark 6(2)), Ryu, Taylor, Bergeling, & Giselsson (arXiv:1812.00146 / SIOPT 2020, 182,943 chars), Ryu, Hannah, & Yin (arXiv:1902.09788 / Math. Program. 2022, 298,125 chars), Maulén, Roldán, & Vega (arXiv:2507.18856 / Appl. Math. Optim. 2026, 193,360 chars, Initialization 1 and eq. (eq:algoFBHF)), and Qin, Tang, & Peng (arXiv:2510.24489, 100,529 chars).",
+    "Angle B (Live Citation Graph & 2018-2026 Forward Citation Audit): Verified live citation counts on 2026-12-04 across OpenAlex (107), Semantic Scholar (92; 18 influential), Crossref (70), and OpenCitations COCI (69). Inspected all 92 forward-citing papers returned by Semantic Scholar through 2026 for any mention of tightness, sharpness, exact contraction factors, PEP, Lyapunov optimality, or step-size frontiers for FBHF.",
+    "Angle C (Exact Phrase & Formula Searches): Executed targeted web and literature queries for '\"Forward-Backward-Half-Forward\" AND (\"tight\" OR \"sharp\" OR \"contraction\" OR \"step size\" OR \"PEP\" OR \"Lyapunov\")', '\"Briceño-Arias\" \"Davis\" \"Forward-Backward-Half-Forward\" \"linear convergence\" OR \"contraction\"', and '\"forward-backward-half-forward\" \"4/(L\" OR \"chi\"'.",
+    "Angle D (Domain Libraries & Open-Problem Trackers): Audited full GitHub trees of AutoLyap/AutoLyap (main branch: 128 algorithm/doc paths, 0 FBHF files), PerformanceEstimation/PEPit (master branch: 180 example paths, 0 FBHF files), and pepflow-lib/PEPFlow (main branch: 149 example paths, 0 FBHF files). Audited sitemaps/pages of evidencepress.org (1,029,779 bytes, 0 FBHF hits), lefttosolve.com (4,414,362 bytes, 0 FBHF hits), rstation.ai (616 bytes, 0 FBHF hits), and aixiv.science (1,027 bytes, 0 FBHF hits).",
+    "Angle E (Zenodo REST API & GitHub REST API): Executed 8 explicit Zenodo REST API AND queries ('\"forward-backward-half-forward\" AND \"tight\"', '\"forward-backward-half-forward\" AND \"contraction\"', '\"forward-backward-half-forward\" AND \"Lyapunov\"', '\"forward-backward-half-forward\" AND \"PEP\"', '\"forward-backward-half-forward\" AND \"step size\"', '\"FBHF\" AND \"contraction\" AND \"monotone\"', '\"Briceno-Arias\" AND \"half-forward\" AND \"tight\"', '\"half-forward\" AND \"splitting\" AND \"Lyapunov\"') -> 0 hits on every single query. Executed 3 GitHub repository searches ('\"forward-backward-half-forward\"', '\"FBHF\" \"contraction\" OR \"Lyapunov\" OR \"PEP\"', '\"Briceno-Arias\" \"half-forward\"') -> 0 relevant repositories."
+  ],
+  "evidence": [
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/1703.03436",
+      "quote": "chi := 4*beta / (1 + sqrt(1 + 16*beta^2*L^2)) <= min{2*beta, L^{-1}} ... where eta_k in [epsilon, 1 - epsilon], which is a relaxed version of Theorem 2.3.",
+      "notes": "Briceño-Arias & Davis (SIOPT 2018, eq. (e:chi), Theorem 2.3, Remark 6(2) / eq. (4.17)) establish weak convergence for gamma < chi (and under-relaxation in (0, 1) under the same gamma < chi); they give no sharpness proof of gamma < chi, no over-relaxation or enlarged under-relaxation frontier, no uniqueness proof for theta = 1, and no exact strongly monotone contraction factors."
+    },
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/1812.00146",
+      "quote": "FBHF [davis2018], FRB [malitsky2018], Golden ratio algorithm [malitsky2018_golden], Shadow-Douglas-Rachford [csetnek2019], and BFRB/BRFB [rieger2020]. Nevertheless, the OSPEP...",
+      "notes": "Ryu, Taylor, Bergeling, & Giselsson (SIOPT 2020, arXiv:1812.00146) explicitly cite FBHF only as an algorithm outside the scope of their OSPEP contraction factor derivations (which focus on Douglas-Rachford and forward-backward splitting)."
+    },
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/1902.09788",
+      "quote": "0 occurrences of 'half-forward', 'half forward', 'fbhf', or 'briceno' across the entire 298,125-character LaTeX source of Ryu, Hannah, & Yin (Math. Program. 2022).",
+      "notes": "Scaled relative graph (SRG) analysis in Ryu, Hannah, & Yin (2022) does not treat FBHF."
+    },
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/2507.18856",
+      "quote": "Moreover, by (eq:rtau2), the step-size tau must satisfy the condition tau in (0, 4*beta/(1+sqrt(1+16*beta^2*zeta^2))), which corresponds to the step-size condition for FBHF proposed in [BricenoDavis2018] ... psi = (2 - epsilon)/(1 + tau^2*zeta^2) ... lambda in (0, ((1-alpha)^2/(2*alpha^2-alpha+1))*psi).",
+      "notes": "DIRECT PRIOR OVERLAP ON STRICT OVER-RELAXATION SUFFICIENCY (explicitly attributed in proof.md): Maulén, Roldán, & Vega (arXiv:2507.18856 / Appl. Math. Optim. 2026) recover the strict over-relaxation region a/2 + rho*(1 + b^2) < 2 at zero inertia (choosing their slack just above a/2; for rho >= 1 this condition already implies tau < chi). They do not prove sharpness or divergence witnesses for any parameter regime, do not prove b = 0 boundary convergence, do not discover the enlarged under-relaxation super-step-size frontier beyond tau < chi (up to a < 4 - 2*rho), do not prove uniqueness of theta = 1, and do not derive exact strongly monotone contraction factors."
+    },
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/1407.5100",
+      "quote": "P. L. Combettes & I. Yamada (J. Math. Anal. Appl. 425(1):55-70, 2015; arXiv:1407.5100): averaged-operator relaxation for forward-backward splitting.",
+      "notes": "PARTIAL OVERLAP (explicitly attributed in proof.md): covers the b = 0, a < 2 relaxed forward-backward sufficiency specialization."
+    },
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/2510.24489",
+      "quote": "Theorem 3.2 proves an R-linear convergence rate for nonlinear momentum FBHF under strong monotonicity; 0 occurrences of 'tight', 'sharp', or 'PEP' across the 100,529-character LaTeX source of Qin, Tang, & Peng (2025).",
+      "notes": "Qin, Tang, & Peng (arXiv:2510.24489) prove an R-linear rate for a distinct momentum FBHF variant in Theorem 3.2; they do not derive exact 1-step contraction factors, phase transitions, sharpness witnesses, or optimal step-size dichotomies for unrelaxed FBHF."
+    },
+    {
+      "venue": "D",
+      "url": "https://github.com/AutoLyap/AutoLyap",
+      "quote": "Full GitHub tree audits of AutoLyap/AutoLyap (main), PerformanceEstimation/PEPit (master), and pepflow-lib/PEPFlow (main) return 0 FBHF / half-forward files.",
+      "notes": "Confirmed via live GitHub REST API tree inspection on 2026-12-04; all four alt-venue sitemaps (evidencepress.org, lefttosolve.com, rstation.ai, aixiv.science) also returned 0 hits."
+    },
+    {
+      "venue": "E",
+      "url": "https://zenodo.org/api/records",
+      "quote": "0 hits across all 8 explicit Zenodo REST API AND queries combining forward-backward-half-forward / FBHF / Briceno-Arias / half-forward with tight, contraction, Lyapunov, PEP, step size, and monotone splitting.",
+      "notes": "Confirmed via live Zenodo REST API and GitHub repository search on 2026-12-04."
+    }
+  ],
+  "unresolved_gaps": [
+    "OpenAlex forward-citation filter returned HTTP 429, GitHub code search required authentication (HTTP 401), several paywalled publisher texts could not be read in full, and not all 92 Semantic Scholar citing records were inspected in full text (titles/abstracts were screened alongside verbatim TeX audits of key related papers). Accordingly, novelty claims are scoped to the inspected sources and do not guarantee absolute non-existence in uninspected literature."
+  ],
+  "recall_caveat": "PARTIAL_OVERLAP reflects the explicitly attributed overlaps in Maulén-Roldán-Vega (2025/2026, over-relaxation sufficiency), Combettes-Yamada (2015, b=0 specialization), and Qin-Tang-Peng (2025, Thm. 3.2 momentum R-linear rate); no exact duplicate was located in the inspected sources for our divergence witnesses, under-relaxed a > 2 super-step-size frontier, theta = 1 uniqueness, exact 1-step contraction factors, or optimal step-size dichotomy."
+}
