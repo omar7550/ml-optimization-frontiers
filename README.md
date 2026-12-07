@@ -2,7 +2,7 @@
 
 Consolidated repository of standalone exact-arithmetic (`Fraction`, quotient-field, and symbolic `LDL^T`) Lyapunov proofs, Performance Estimation Problem (PEP) convergence frontiers, counterexamples, and COLT open-problem certificates. Each subdirectory preserves its full original Git history and standalone `./verify.sh`.
 
-**Total imported modules:** `103` · **License:** MIT · **Verification:** enter any directory and run `./verify.sh` (and `sha256sum -c --strict CHECKSUMS.sha256` where included).
+**Total imported modules:** 104
 
 | Folder | Files | `verify.sh` | Source Commit | Summary |
 | :--- | ---: | :---: | :--- | :--- |
@@ -52,6 +52,7 @@ Consolidated repository of standalone exact-arithmetic (`Fraction`, quotient-fie
 | [`grunwald-kotlowski-colt2011-individual-risk/`](./grunwald-kotlowski-colt2011-individual-risk) | 6 | yes | `10dce84d02` | Refutation of Grunwald & Kotlowski (COLT 2011, Q2) individual log-loss risk for arbitrary admissible priors + zero-float exact verifier |
 | [`hanneke-moran-waknine-colt2024-direct-sums/`](./hanneke-moran-waknine-colt2024-direct-sums) | 6 | yes | `16287f80cb` | Resolution of Hanneke-Moran-Waknine (COLT 2024) Direct Sums Open Questions 4 & 2, Prop. 3(2) refutation/repair, and Graph/DS bounds |
 | [`he-ma-yuan-2016-symmetric-admm-exact/`](./he-ma-yuan-2016-symmetric-admm-exact) | 6 | yes | `f65610c6f7` | Exact C^1-composite convergence domain, golden-ratio sharpness, harmonic-mean ceiling, and super-2 dichotomy for Symmetric ADMM (He-Ma-Yuan 2016) |
+| [`interior-point-self-concordant-exact-pep-frontiers/`](./interior-point-self-concordant-exact-pep-frontiers) | 7 | yes | `cf1351ed4e` | Exact  PEP & 1-step  frontiers, nonzero-residual curvature LMIs & complete period-2 analysis, singular-Jacobian exponent transition across all $\delta \ge 0$, period-2 damping chattering & gradient-spike ceilings, & complete 12-direction /// separations (1,012 zero-float checks; PDF-only) |
 | [`jdp-linear-contextual-bandits-colt2024/`](./jdp-linear-contextual-bandits-colt2024) | 6 | yes | `4ed871c622` | Resolution and zero-float verifier for Azize & Basu (COLT 2024): Joint Differential Privacy for Free in Adversarial Linear Contextual Bandits |
 | [`kernel-rl-order-optimal-colt2024/`](./kernel-rl-order-optimal-colt2024) | 6 | yes | `7c96a44541` | Order-optimal and universal no-regret learning for general Mercer kernel-based reinforcement learning (Vakili, COLT 2024) |
 | [`kim-fessler-siopt2018-fista-conjectures/`](./kim-fessler-siopt2018-fista-conjectures) | 6 | yes | `fa0a9e2f36` | Proof of Conjecture 1 (FISTA global uniqueness in (HD)) and refutation of Conjecture 2 (FPGM-OCG in (HD') for even N>=26, odd N>=217) in Kim & Fessler (SIOPT 2018) |

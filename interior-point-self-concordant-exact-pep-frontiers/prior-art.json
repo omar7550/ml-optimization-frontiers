@@ -1,0 +1,699 @@
+{
+  "schema_version": "step0-prior-art-v2",
+  "problem_id": "interior_point_self_concordant_exact_frontiers",
+  "problem": "Exact Performance Estimation, Dikin-Ellipsoid and Newton-Decrement Phase Transitions, Central-Path Predictor-Corrector Frontiers, Non-Self-Concordant Collapse, Inexact-Newton Breakdown Thresholds, and Multi-Way Pure-Rational Separations for Interior-Point and Self-Concordant Barrier Newton Methods.",
+  "verdict": "PARTIAL_OVERLAP",
+  "exact_match": false,
+  "step0_sweep_date": "2026-12-07",
+  "angles_completed": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "no_exact_duplicate_found_in_searched_sources": true,
+  "venue_audit_log": {
+    "arxiv_api": {
+      "url": "https://export.arxiv.org/api/query?search_query=all:%22self-concordant%22+AND+all:%22performance+estimation%22&max_results=8",
+      "http_status": 200,
+      "checked_date": "2026-12-07",
+      "summary": "Live arXiv API queries checked self-concordant + performance estimation (de Klerk-Glineur-Taylor arXiv:1709.05191v2, Rubbens et al. arXiv:2506.22764v1), optimal-control Newton step-length works (Hildebrand arXiv:2003.08650v2, Ivanova-Hildebrand arXiv:2202.06909v1), inexact self-concordant Newton works (Ferreira-Svaiter arXiv:1110.3430v1, Zhang-Xiao arXiv:1501.00263v1, Tran-Dinh-Sun-Lu arXiv:1707.07403v1), and au:Roelofs + (interior OR concordant OR Newton) (4 astronomy hits, 0 optimization hits)."
+    },
+    "crossref_api": {
+      "url": "https://api.crossref.org/works/10.1007/BF02579150",
+      "http_status": 200,
+      "checked_date": "2026-12-07",
+      "summary": "Live Crossref REST API queries verified Karmarkar (1984, 10.1007/BF02579150), Nesterov (2004, 10.1007/978-1-4419-8853-9), Drori-Teboulle (2014, 10.1007/s10107-013-0653-0), Taylor-Hendrickx-Glineur (2017, 10.1007/s10107-016-1009-3), and Dvurechensky-Nesterov (2025, 10.1007/s10208-025-09726-6)."
+    },
+    "openalex_api": {
+      "url": "https://api.openalex.org/works?search=Interior-Point+Polynomial+Algorithms+in+Convex+Programming",
+      "http_status": 429,
+      "checked_date": "2026-12-07",
+      "summary": "Live OpenAlex REST API query returned HTTP 429 Rate Limit Exceeded without an API key; recorded honestly without fabrication while canonical DOIs were verified via Crossref and OpenCitations Index v2."
+    },
+    "semantic_scholar_api": {
+      "url": "https://api.semanticscholar.org/graph/v1/paper/arXiv:1703.04599",
+      "http_status": 429,
+      "checked_date": "2026-12-07",
+      "summary": "Live Semantic Scholar Graph API query for arXiv:1703.04599 returned HTTP 429 Too Many Requests without an API key; recorded honestly without fabrication."
+    },
+    "opencitations_api": {
+      "url": "https://opencitations.net/index/api/v2/citation-count/doi:10.1137/1.9781611970791",
+      "http_status": 200,
+      "checked_date": "2026-12-07",
+      "summary": "Live OpenCitations Index v2 queries returned HTTP 200 citation counts for pedigree anchoring (not a forward-citation screening): 2904 for Nesterov-Nemirovskii (1994), 40599 for Boyd-Vandenberghe (2004), 1251 for Wright (1997), 1179 for Mehrotra (1992), 757 for Nesterov (2018), 606 for Ye (1997), 282 for Mizuno-Todd-Ye (1993), 263 for Renegar (2001), 256 for Gonzaga (1992), 79 for Tsuchiya-Muramatsu (1995), 70 for Bach (2010), and 19 for Sun-Tran-Dinh (2019)."
+    },
+    "zenodo_api": {
+      "url": "https://zenodo.org/api/records?q=%22self-concordant%22&sort=mostrecent",
+      "http_status": 200,
+      "checked_date": "2026-12-07",
+      "summary": "Live Zenodo REST API queries returned HTTP 200 with 14 records for self-concordant (screened Schubr 10.5281/zenodo.24472608 and He 10.5281/zenodo.24795981), 0 records for Dikin ellipsoid, and 282 records for interior-point + performance estimation (top hits MadNLP.jl software and unrelated ML/QP records)."
+    }
+  },
+  "pedigree_verification": {
+    "anchor_1_karmarkar_1984": {
+      "doi": "10.1007/BF02579150",
+      "url": "https://doi.org/10.1007/BF02579150",
+      "venue_tier": "Combinatorica, Vol. 4, pp. 373-395, 1984 (A new polynomial-time algorithm for linear programming)",
+      "verified_date": "2026-12-07"
+    },
+    "anchor_2_nesterov_nemirovskii_1994": {
+      "doi": "10.1137/1.9781611970791",
+      "url": "https://doi.org/10.1137/1.9781611970791",
+      "opencitations_count": 2904,
+      "venue_tier": "SIAM Studies in Applied Mathematics, Vol. 13, 1994 (Interior-Point Polynomial Algorithms in Convex Programming)",
+      "verified_date": "2026-12-07"
+    },
+    "anchor_3_nesterov_2004": {
+      "doi": "10.1007/978-1-4419-8853-9",
+      "url": "https://doi.org/10.1007/978-1-4419-8853-9",
+      "venue_tier": "Springer Applied Optimization, Vol. 87, 2004 (Introductory Lectures on Convex Optimization, 1st ed.; expanded as Nesterov 2018)",
+      "verified_date": "2026-12-07"
+    },
+    "anchor_4_nesterov_2018": {
+      "doi": "10.1007/978-3-319-91578-4",
+      "url": "https://doi.org/10.1007/978-3-319-91578-4",
+      "opencitations_count": 757,
+      "venue_tier": "Springer Optimization and Its Applications, Vol. 137, 2018 (Lectures on Convex Optimization, 2nd ed. of Nesterov 2004, Ch. 5)",
+      "verified_date": "2026-12-07"
+    },
+    "anchor_5_renegar_2001": {
+      "doi": "10.1137/1.9780898718812",
+      "url": "https://doi.org/10.1137/1.9780898718812",
+      "opencitations_count": 263,
+      "venue_tier": "MPS-SIAM Series on Optimization, 2001 (A Mathematical View of Interior-Point Methods in Convex Optimization)",
+      "verified_date": "2026-12-07"
+    },
+    "anchor_6_wright_1997": {
+      "doi": "10.1137/1.9781611971453",
+      "url": "https://doi.org/10.1137/1.9781611971453",
+      "opencitations_count": 1251,
+      "venue_tier": "SIAM, 1997 (Primal-Dual Interior-Point Methods)",
+      "verified_date": "2026-12-07"
+    },
+    "anchor_7_boyd_vandenberghe_2004": {
+      "doi": "10.1017/CBO9780511804441",
+      "url": "https://doi.org/10.1017/CBO9780511804441",
+      "opencitations_count": 40599,
+      "venue_tier": "Cambridge University Press, 2004 (Convex Optimization, Ch. 9 and Ch. 11)",
+      "verified_date": "2026-12-07"
+    },
+    "anchor_8_sun_tran_dinh_2019": {
+      "doi": "10.1007/s10107-018-1282-4",
+      "arxiv_id": "1703.04599v3",
+      "url": "https://doi.org/10.1007/s10107-018-1282-4",
+      "opencitations_count": 19,
+      "venue_tier": "Mathematical Programming, Vol. 178, pp. 145-213, 2019 (Generalized Self-Concordant Functions: A Recipe for Newton-Type Methods)",
+      "verified_date": "2026-12-07"
+    }
+  },
+  "primary_sources": [
+    {
+      "work_id": "dikin_1967",
+      "authors": [
+        "Ilya I. Dikin"
+      ],
+      "title": "Iterative solution of problems of linear and quadratic programming",
+      "venue": "Doklady Akademii Nauk SSSR, Vol. 174, No. 4, pp. 747-748 (Soviet Math. Dokl., Vol. 8, pp. 674-675)",
+      "year": 1967,
+      "target_claim": "Introduces the Dikin ellipsoid and the primal affine-scaling algorithm for linear programming, baseline for Theorems 1 and 5(c)."
+    },
+    {
+      "work_id": "karmarkar_1984",
+      "authors": [
+        "Narendra Karmarkar"
+      ],
+      "title": "A new polynomial-time algorithm for linear programming",
+      "venue": "Combinatorica, Vol. 4, pp. 373-395",
+      "year": 1984,
+      "doi": "10.1007/BF02579150",
+      "url": "https://doi.org/10.1007/BF02579150",
+      "target_claim": "Launches modern polynomial-time interior-point methods, foundational historical anchor for Theorem 2."
+    },
+    {
+      "work_id": "gonzaga_1992",
+      "authors": [
+        "Clovis C. Gonzaga"
+      ],
+      "title": "Path-Following Methods for Linear Programming",
+      "venue": "SIAM Review, Vol. 34, No. 2, pp. 167-224",
+      "year": 1992,
+      "doi": "10.1137/1034048",
+      "url": "https://doi.org/10.1137/1034048",
+      "target_claim": "Establishes unified short-step and long-step central-path complexity analysis for linear programming, foundational baseline for Theorem 2."
+    },
+    {
+      "work_id": "mehrotra_1992",
+      "authors": [
+        "Sanjay Mehrotra"
+      ],
+      "title": "On the Implementation of a Primal-Dual Interior Point Method",
+      "venue": "SIAM Journal on Optimization, Vol. 2, No. 4, pp. 575-601",
+      "year": 1992,
+      "doi": "10.1137/0802028",
+      "url": "https://doi.org/10.1137/0802028",
+      "target_claim": "Introduces practical higher-order primal-dual predictor-corrector updates, contextualizing Theorem 2(d) (where our orthant witness uses an explicit degree-2 Taylor predictor rather than claiming equivalence to Mehrotra's primal-dual step)."
+    },
+    {
+      "work_id": "mizuno_todd_ye_1993",
+      "authors": [
+        "Shinji Mizuno",
+        "Michael J. Todd",
+        "Yinyu Ye"
+      ],
+      "title": "On Adaptive-Step Primal-Dual Interior-Point Algorithms for Linear Programming",
+      "venue": "Mathematics of Operations Research, Vol. 18, No. 4, pp. 964-981",
+      "year": 1993,
+      "doi": "10.1287/moor.18.4.964",
+      "url": "https://doi.org/10.1287/moor.18.4.964",
+      "target_claim": "Establishes the Mizuno-Todd-Ye predictor-corrector O(sqrt(n) L) framework, direct predecessor to Theorem 2."
+    },
+    {
+      "work_id": "nesterov_nemirovskii_1994",
+      "authors": [
+        "Yurii Nesterov",
+        "Arkadii Nemirovskii"
+      ],
+      "title": "Interior-Point Polynomial Algorithms in Convex Programming",
+      "venue": "SIAM Studies in Applied Mathematics, Vol. 13",
+      "year": 1994,
+      "doi": "10.1137/1.9781611970791",
+      "url": "https://doi.org/10.1137/1.9781611970791",
+      "target_claim": "Introduces self-concordant functions, nu-self-concordant barriers, affine invariance, Dikin-ellipsoid inclusion, damped Newton decrease omega(lambda), and O(sqrt(nu)) path-following theory."
+    },
+    {
+      "work_id": "tsuchiya_muramatsu_1995",
+      "authors": [
+        "Takashi Tsuchiya",
+        "Masakazu Muramatsu"
+      ],
+      "title": "Global Convergence of a Long-Step Affine Scaling Algorithm for Degenerate Linear Programming Problems",
+      "venue": "SIAM Journal on Optimization, Vol. 5, No. 3, pp. 525-551",
+      "year": 1995,
+      "doi": "10.1137/0805027",
+      "url": "https://doi.org/10.1137/0805027",
+      "target_claim": "Analyzes step-length limits and degenerate boundary behavior of Dikin's affine scaling method, contextualizing Theorem 5(c)."
+    },
+    {
+      "work_id": "wright_1997",
+      "authors": [
+        "Stephen J. Wright"
+      ],
+      "title": "Primal-Dual Interior-Point Methods",
+      "venue": "SIAM, Philadelphia",
+      "year": 1997,
+      "doi": "10.1137/1.9781611971453",
+      "url": "https://doi.org/10.1137/1.9781611971453",
+      "target_claim": "Standard monograph on central-path neighborhoods, short-step vs. long-step primal-dual IPMs, and predictor-corrector methods."
+    },
+    {
+      "work_id": "ye_1997",
+      "authors": [
+        "Yinyu Ye"
+      ],
+      "title": "Interior Point Algorithms: Theory and Analysis",
+      "venue": "John Wiley & Sons",
+      "year": 1997,
+      "doi": "10.1002/9781118032701",
+      "url": "https://doi.org/10.1002/9781118032701",
+      "target_claim": "Develops potential-reduction, affine-scaling, and path-following interior-point complexity analysis."
+    },
+    {
+      "work_id": "renegar_2001",
+      "authors": [
+        "James Renegar"
+      ],
+      "title": "A Mathematical View of Interior-Point Methods in Convex Optimization",
+      "venue": "MPS-SIAM Series on Optimization",
+      "year": 2001,
+      "doi": "10.1137/1.9780898718812",
+      "url": "https://doi.org/10.1137/1.9780898718812",
+      "target_claim": "Presents geometric self-concordance, local-norm Hessian distortion, and short-step path-following analysis via Newton decrements."
+    },
+    {
+      "work_id": "boyd_vandenberghe_2004",
+      "authors": [
+        "Stephen Boyd",
+        "Lieven Vandenberghe"
+      ],
+      "title": "Convex Optimization",
+      "venue": "Cambridge University Press",
+      "year": 2004,
+      "doi": "10.1017/CBO9780511804441",
+      "url": "https://doi.org/10.1017/CBO9780511804441",
+      "target_claim": "Exposition of affine invariance of Newton's method (KNOWN baseline for Theorem 5(a)), self-concordant damped Newton, and barrier path-following (Ch. 9 and Ch. 11)."
+    },
+    {
+      "work_id": "nesterov_2004",
+      "authors": [
+        "Yurii Nesterov"
+      ],
+      "title": "Introductory Lectures on Convex Optimization: A Basic Course",
+      "venue": "Springer Applied Optimization, Vol. 87 (1st Edition; later expanded into Nesterov 2018)",
+      "year": 2004,
+      "doi": "10.1007/978-1-4419-8853-9",
+      "url": "https://doi.org/10.1007/978-1-4419-8853-9",
+      "target_claim": "First edition of Nesterov's self-concordant analysis (Ch. 4), expanded in Nesterov (2018, Ch. 5)."
+    },
+    {
+      "work_id": "bach_2010",
+      "authors": [
+        "Francis Bach"
+      ],
+      "title": "Self-concordant analysis for logistic regression",
+      "venue": "Electronic Journal of Statistics, Vol. 4, pp. 384-414",
+      "year": 2010,
+      "doi": "10.1214/09-EJS521",
+      "arxiv_id": "0910.4627v1",
+      "url": "https://doi.org/10.1214/09-EJS521",
+      "target_claim": "Introduces pseudo-self-concordance |f'''(x)| <= M f''(x) for logistic regression and exponential-family losses, baseline for Theorem 3."
+    },
+    {
+      "work_id": "ferreira_svaiter_2012",
+      "authors": [
+        "Orizon P. Ferreira",
+        "Benar F. Svaiter"
+      ],
+      "title": "A robust Kantorovich's theorem on inexact Newton method with relative residual error tolerance",
+      "venue": "Journal of Complexity, Vol. 28, pp. 346-363 / arXiv",
+      "year": 2012,
+      "arxiv_id": "1110.3430v1",
+      "url": "https://arxiv.org/abs/1110.3430v1",
+      "target_claim": "Establishes Kantorovich semi-local convergence for inexact Newton with relative residual tolerance under Lipschitz Jacobian norms; compared with Theorem 4's local-Hessian self-concordant model."
+    },
+    {
+      "work_id": "drori_teboulle_2014",
+      "authors": [
+        "Yoel Drori",
+        "Marc Teboulle"
+      ],
+      "title": "Performance of first-order methods for smooth convex minimization: a novel approach",
+      "venue": "Mathematical Programming, Vol. 145, pp. 451-482",
+      "year": 2014,
+      "doi": "10.1007/s10107-013-0653-0",
+      "url": "https://doi.org/10.1007/s10107-013-0653-0",
+      "target_claim": "Introduces the Performance Estimation Problem (PEP) methodology credited in de Klerk-Glineur-Taylor (2020)."
+    },
+    {
+      "work_id": "zhang_xiao_2015",
+      "authors": [
+        "Yuchen Zhang",
+        "Lin Xiao"
+      ],
+      "title": "Communication-Efficient Distributed Optimization of Self-Concordant Empirical Loss",
+      "venue": "ICML 2015 / arXiv",
+      "year": 2015,
+      "arxiv_id": "1501.00263v1",
+      "url": "https://arxiv.org/abs/1501.00263v1",
+      "target_claim": "Analyzes inexact damped Newton methods for self-concordant empirical loss minimization; directly compared with Theorem 4."
+    },
+    {
+      "work_id": "taylor_hendrickx_glineur_2017",
+      "authors": [
+        "Adrien B. Taylor",
+        "Julien M. Hendrickx",
+        "Francois Glineur"
+      ],
+      "title": "Smooth strongly convex interpolation and exact worst-case performance of first-order methods",
+      "venue": "Mathematical Programming, Vol. 161, pp. 307-345",
+      "year": 2017,
+      "doi": "10.1007/s10107-016-1009-3",
+      "url": "https://doi.org/10.1007/s10107-016-1009-3",
+      "target_claim": "Establishes convex interpolation conditions for exact SDP-PEP analyses credited in de Klerk-Glineur-Taylor (2020)."
+    },
+    {
+      "work_id": "tran_dinh_sun_lu_2017",
+      "authors": [
+        "Quoc Tran-Dinh",
+        "Tianxiao Sun",
+        "Shu Lu"
+      ],
+      "title": "Self-concordant inclusions: A unified framework for path-following generalized Newton-type algorithms",
+      "venue": "arXiv preprint",
+      "year": 2017,
+      "arxiv_id": "1707.07403v1",
+      "url": "https://arxiv.org/abs/1707.07403v1",
+      "target_claim": "Studies generalized inexact Newton and path-following methods for self-concordant inclusions under different residual/inclusion norms; compared with Theorem 4."
+    },
+    {
+      "work_id": "nesterov_2018",
+      "authors": [
+        "Yurii Nesterov"
+      ],
+      "title": "Lectures on Convex Optimization",
+      "venue": "Springer Optimization and Its Applications, Vol. 137 (2nd Edition of Nesterov 2004)",
+      "year": 2018,
+      "doi": "10.1007/978-3-319-91578-4",
+      "url": "https://doi.org/10.1007/978-3-319-91578-4",
+      "target_claim": "Canonical reference for standard self-concordant inequalities (M_f = 2), Hessian sandwich (Thm. 5.1.7), omega/omega_* bounds (Thm. 5.1.9), Full Newton contraction lam^2/(1-lam)^2 (Thm. 5.2.2), and nu-barrier path-following (Sec. 5.3)."
+    },
+    {
+      "work_id": "sun_tran_dinh_2019",
+      "authors": [
+        "Tianxiao Sun",
+        "Quoc Tran-Dinh"
+      ],
+      "title": "Generalized self-concordant functions: a recipe for Newton-type methods",
+      "venue": "Mathematical Programming, Vol. 178, pp. 145-213",
+      "year": 2019,
+      "doi": "10.1007/s10107-018-1282-4",
+      "arxiv_id": "1703.04599v3",
+      "url": "https://doi.org/10.1007/s10107-018-1282-4",
+      "target_claim": "Develops generalized self-concordant functions including the exact negative-power exponent 2(p+3)/(p+2) in Table 2 (KNOWN baseline in Theorem 3(a)) and pseudo-SC step ln(1+r)/r."
+    },
+    {
+      "work_id": "de_klerk_glineur_taylor_2020",
+      "authors": [
+        "Etienne de Klerk",
+        "Francois Glineur",
+        "Adrien B. Taylor"
+      ],
+      "title": "Worst-case convergence analysis of inexact gradient and Newton methods through semidefinite programming performance estimation",
+      "venue": "SIAM Journal on Optimization, Vol. 30, No. 3, pp. 2053-2082",
+      "year": 2020,
+      "arxiv_id": "1709.05191v2",
+      "url": "https://arxiv.org/abs/1709.05191v2",
+      "target_claim": "Sections 6 and 7 treat inexact Newton on self-concordant functions with the same current-Hessian relative direction-error model (different performance measure) and inexact short-step IPM complexity; directly compared with Theorem 4."
+    },
+    {
+      "work_id": "hildebrand_2020",
+      "authors": [
+        "Roland Hildebrand"
+      ],
+      "title": "Optimal step length for the Newton method near the minimum of a self-concordant function",
+      "venue": "arXiv preprint",
+      "year": 2020,
+      "arxiv_id": "2003.08650v2",
+      "url": "https://arxiv.org/abs/2003.08650v2",
+      "target_claim": "Section 2 derives the exact 1D Bellman next-decrement frontier (KNOWN for Theorem 1(c), including Full Newton 4 - lam^2 - 4*sqrt(1-lam^2), minimax step 2*(sqrt(1+lam^3)-1)/lam^3, and damped decrement by substitution); Theorem 4.1 and Sections 5-7 treat the exact multivariate ODE frontier and improved short-step path-following centrality."
+    },
+    {
+      "work_id": "doikov_nesterov_2020",
+      "authors": [
+        "Nikita Doikov",
+        "Yurii Nesterov"
+      ],
+      "title": "Affine-invariant contracting-point methods for Convex Optimization",
+      "venue": "arXiv preprint",
+      "year": 2020,
+      "arxiv_id": "2009.08894v1",
+      "url": "https://arxiv.org/abs/2009.08894v1",
+      "target_claim": "Develops affine-invariant higher-order contracting-point methods, contextualizing Theorem 5(a) affine-invariance separations."
+    },
+    {
+      "work_id": "ivanova_hildebrand_2022",
+      "authors": [
+        "Anastasia Ivanova",
+        "Roland Hildebrand"
+      ],
+      "title": "Optimal step length for the maximal decrease of a self-concordant function by the Newton method",
+      "venue": "arXiv preprint",
+      "year": 2022,
+      "arxiv_id": "2202.06909v1",
+      "url": "https://arxiv.org/abs/2202.06909v1",
+      "target_claim": "Section 3.2 derives the exact 1-step worst-case objective decrease (1+lam)*alpha*lam + ln(1 - alpha*lam) and optimal step 1/(1+lam) (KNOWN for Theorem 1(a))."
+    },
+    {
+      "work_id": "hanzely_et_al_2022",
+      "authors": [
+        "Slavomir Hanzely",
+        "Dmitry Kamzolov",
+        "Dmitry Pasechnyuk",
+        "Alexander Gasnikov",
+        "Peter Richtarik",
+        "Martin Takac"
+      ],
+      "title": "A Damped Newton Method Achieves Global O(1/k^2) and Local Quadratic Convergence Rate",
+      "venue": "NeurIPS 2022",
+      "year": 2022,
+      "arxiv_id": "2211.00140v1",
+      "url": "https://arxiv.org/abs/2211.00140v1",
+      "target_claim": "Proves global O(1/k^2) and local quadratic rates for an explicit stepsize schedule under affine-invariant smoothness assumptions closely related to self-concordance; contextualizes Theorems 1 and 5."
+    },
+    {
+      "work_id": "dvurechensky_nesterov_2024_preprint",
+      "authors": [
+        "Pavel Dvurechensky",
+        "Yurii Nesterov"
+      ],
+      "title": "Improved global performance guarantees of second-order methods in convex minimization (arXiv preprint)",
+      "venue": "arXiv preprint (preceded by 2018 CORE DP; published as 10.1007/s10208-025-09726-6)",
+      "year": 2024,
+      "arxiv_id": "2408.11022v1",
+      "url": "https://arxiv.org/abs/2408.11022v1",
+      "target_claim": "Preprint version bridging self-concordant path-following schemes with global second-order guarantees; distinct from the 2025 journal publication."
+    },
+    {
+      "work_id": "dvurechensky_nesterov_2025_journal",
+      "authors": [
+        "Pavel Dvurechensky",
+        "Yurii Nesterov"
+      ],
+      "title": "Improved global performance guarantees of second-order methods in convex minimization",
+      "venue": "Foundations of Computational Mathematics",
+      "year": 2025,
+      "doi": "10.1007/s10208-025-09726-6",
+      "url": "https://doi.org/10.1007/s10208-025-09726-6",
+      "target_claim": "Published journal version of Dvurechensky-Nesterov bridging self-concordant path-following schemes with cubic-regularized global guarantees; contextualizes Theorems 1 and 2."
+    },
+    {
+      "work_id": "goujaud_et_al_2024_pepit",
+      "authors": [
+        "Baptiste Goujaud",
+        "Celine Moucer",
+        "Francois Glineur",
+        "Julien M. Hendrickx",
+        "Adrien B. Taylor",
+        "Aymeric Dieuleveut"
+      ],
+      "title": "PEPit: computer-assisted worst-case analyses of first-order optimization methods in Python",
+      "venue": "Mathematical Programming Computation, Vol. 16, pp. 337-367",
+      "year": 2024,
+      "arxiv_id": "2201.04040v2",
+      "url": "https://arxiv.org/abs/2201.04040v2",
+      "target_claim": "Numerical PEP toolbox; commit 5a061a1b2dbe450b6bac42e2442942748f3b1f32 confirms improved_interior_algorithm.py implements Auslender-Teboulle Bregman IGA with zero self-concordant barrier Newton modules."
+    },
+    {
+      "work_id": "rubbens_et_al_2025",
+      "authors": [
+        "Anne Rubbens",
+        "Nizar Bousselmi",
+        "Julien M. Hendrickx",
+        "Francois Glineur"
+      ],
+      "title": "Performance Estimation of second-order optimization methods on classes of univariate functions",
+      "venue": "arXiv preprint",
+      "year": 2025,
+      "arxiv_id": "2506.22764v1",
+      "url": "https://arxiv.org/abs/2506.22764v1",
+      "target_claim": "Numerical univariate PEP for second-order methods explicitly handling both generalized self-concordant interpolation and Lipschitz-Hessian classes; complementary to our closed-form exact rational witnesses and central-path exit barriers."
+    },
+    {
+      "work_id": "upadhyaya_et_al_2025_autolyap",
+      "authors": [
+        "Manu Upadhyaya",
+        "Shuvomoy Das Gupta",
+        "Adrien B. Taylor",
+        "Sebastian Banert",
+        "Pontus Giselsson"
+      ],
+      "title": "The AutoLyap software suite for computer-assisted Lyapunov analyses of first-order methods",
+      "venue": "arXiv preprint",
+      "year": 2025,
+      "arxiv_id": "2506.24076v2",
+      "url": "https://arxiv.org/abs/2506.24076v2",
+      "target_claim": "Automated Lyapunov SDP suite; repository audit confirms zero self-concordant, Dikin-ellipsoid, or interior-point modules."
+    },
+    {
+      "work_id": "goldfarb_et_al_2025",
+      "authors": [
+        "Donald Goldfarb",
+        "Lexiao Lai",
+        "Tianyi Lin",
+        "Jiayu Zhang"
+      ],
+      "title": "Non-Convex Self-Concordant Functions: Practical Algorithms and Complexity Analysis",
+      "venue": "arXiv preprint",
+      "year": 2025,
+      "arxiv_id": "2511.15019v2",
+      "url": "https://arxiv.org/abs/2511.15019v2",
+      "target_claim": "Extends self-concordance to non-convex settings; disjoint from our convex self-concordant phase diagrams, central-path exit thresholds, and inexact-Newton breakdown frontiers."
+    },
+    {
+      "work_id": "shestakov_et_al_2025",
+      "authors": [
+        "Alexander Shestakov",
+        "Sushil Bohara",
+        "Samuel Horvath",
+        "Martin Takac",
+        "Slavomir Hanzely"
+      ],
+      "title": "Loss-Transformation Invariance in the Damped Newton Method",
+      "venue": "arXiv preprint",
+      "year": 2025,
+      "arxiv_id": "2509.25782v1",
+      "url": "https://arxiv.org/abs/2509.25782v1",
+      "target_claim": "Studies invariance of damped Newton under monotone scalar loss transformations; distinct from our affine-invariance vs. Euclidean-GD collapse and exact self-concordant decrement frontiers."
+    },
+    {
+      "work_id": "schubr_2026_zenodo",
+      "authors": [
+        "Scott Schubr"
+      ],
+      "title": "Self-concordance and allocation for spatial power sums",
+      "venue": "Zenodo Preprint",
+      "year": 2026,
+      "doi": "10.5281/zenodo.24472608",
+      "url": "https://doi.org/10.5281/zenodo.24472608",
+      "target_claim": "Analyzes self-concordance scaling for spatial power-sum utilities; screened in Step-0 Zenodo sweep and disjoint from Theorems 1-5."
+    },
+    {
+      "work_id": "he_2026_zenodo",
+      "authors": [
+        "Zixuan He"
+      ],
+      "title": "Global convergence of the clipped secant line search and its eventual classical rate",
+      "venue": "Zenodo Preprint",
+      "year": 2026,
+      "doi": "10.5281/zenodo.24795981",
+      "url": "https://doi.org/10.5281/zenodo.24795981",
+      "target_claim": "Analyzes clipped 1D secant line search under third-derivative conditions; screened in Step-0 Zenodo sweep and disjoint from self-concordant Newton frontiers."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "hildebrand_and_ivanova_optimal_control_overlap",
+      "venue": "A",
+      "source_ref": "hildebrand_2020",
+      "url": "https://arxiv.org/abs/2003.08650v2",
+      "summary": "Hildebrand (arXiv:2003.08650v2, Sec. 2, Thm. 4.1, Secs. 5-7) and Ivanova-Hildebrand (arXiv:2202.06909v1, Sec. 3.2) establish the exact 1-step objective decrease (1+lam)*alpha*lam + ln(1 - alpha*lam), optimal step 1/(1+lam), the exact 1D next-decrement Bellman frontier including Full Newton 4 - lam^2 - 4*sqrt(1-lam^2) and minimax step 2*(sqrt(1+lam^3)-1)/lam^3, the multivariate ODE optimal-control frontier, and tightened short-step path-following centrality.",
+      "notes": "Direct overlap explicitly marked KNOWN in Theorems 1(a) and 1(c); our contributions refine these with the gap identity omega_*(lam^2), Full-Newton interior monotonicity threshold, ODE-free closed-form multivariate bound lam^2*(2+(8/3)*lam+lam^2)/(1+lam)^2, fixed-decrement smooth coercive attaining sequences, and exact cubic/quartic contraction/crossover roots."
+    },
+    {
+      "id": "nesterov_nemirovskii_karmarkar_foundations",
+      "venue": "A",
+      "source_ref": "nesterov_nemirovskii_1994",
+      "url": "https://doi.org/10.1137/1.9781611970791",
+      "summary": "Karmarkar (1984, 10.1007/BF02579150), Nesterov-Nemirovskii (1994, 10.1137/1.9781611970791), and Nesterov (2004, 1st ed. 10.1007/978-1-4419-8853-9; 2018, 2nd ed. 10.1007/978-3-319-91578-4) establish standard self-concordant functions (M_f = 2), affine invariance, Dikin-ellipsoid inclusion, Hessian sandwich, damped Newton decrease omega(lambda), Full Newton contraction lam^2/(1-lam)^2, and O(sqrt(nu)) path-following.",
+      "notes": "Foundational anchor explicitly credited across Theorems 1, 2, 4, and 5; affine invariance in Theorem 5(a) is marked KNOWN."
+    },
+    {
+      "id": "sun_tran_dinh_2019_and_bach_2010",
+      "venue": "A",
+      "source_ref": "sun_tran_dinh_2019",
+      "url": "https://doi.org/10.1007/s10107-018-1282-4",
+      "summary": "Bach (EJS 2010, 10.1214/09-EJS521) and Sun-Tran-Dinh (Math. Program. 2019, 10.1007/s10107-018-1282-4, arXiv:1703.04599v3) establish pseudo-self-concordance, the generalized negative-power exponent 2(p+3)/(p+2) (Table 2, KNOWN in Theorem 3(a)), and the pseudo-SC damped step alpha = ln(1 + r_E)/r_E.",
+      "notes": "Direct baseline for Theorem 3; complemented by scale-invariance uniqueness of p = 0, pure-rational Dikin-radius collapse at lam = 3/8 < phi^{-2}, single-step exponential blow-up, and the logistic damped-Newton period-2 / alternating divergence bifurcation |x_crit| ~ 4.859491."
+    },
+    {
+      "id": "inexact_sc_newton_literature_cluster",
+      "venue": "B",
+      "source_ref": "de_klerk_glineur_taylor_2020",
+      "url": "https://arxiv.org/abs/1709.05191v2",
+      "summary": "Direct comparison across de Klerk-Glineur-Taylor (arXiv:1709.05191v2, Secs. 6-7, building on Drori-Teboulle 2014 and Taylor-Hendrickx-Glineur 2017), Zhang-Xiao (arXiv:1501.00263v1), Ferreira-Svaiter (arXiv:1110.3430v1), and Tran-Dinh-Sun-Lu (arXiv:1707.07403v1) for inexact self-concordant Newton and path-following methods.",
+      "notes": "de Klerk-Glineur-Taylor Sec. 6 uses the same current-Hessian relative direction-error model with a different performance measure and Sec. 7 treats inexact short-step IPM complexity; complemented in Theorem 4 by the closed-form universal contraction certificate threshold eta_crit^univ(lam) with discriminant 1+6*lam+lam^2, exact 1D joint threshold eta_crit^1D(lam), and exact polarization damped decrease omega(sqrt(1-eta^2)*lam)."
+    },
+    {
+      "id": "classical_ipm_monographs_and_roelofs_check",
+      "venue": "B",
+      "source_ref": "renegar_2001",
+      "url": "https://doi.org/10.1137/1.9780898718812",
+      "summary": "Classical interior-point monographs and papers (Gonzaga 1992, Mehrotra 1992, Mizuno-Todd-Ye 1993, Wright 1997, Ye 1997, Renegar 2001, Tsuchiya-Muramatsu 1995, Boyd-Vandenberghe 2004). Live arXiv query au:Roelofs AND (interior OR concordant OR Newton) returned 4 unrelated astronomy papers and 0 optimization papers.",
+      "notes": "OpenCitations counts establish pedigree only and do not constitute an exhaustive forward-citation screening; no relevant Roelofs primary optimization source was identified in searched arXiv metadata."
+    },
+    {
+      "id": "arxiv_second_order_pep_and_global_rates",
+      "venue": "C",
+      "source_ref": "rubbens_et_al_2025",
+      "url": "https://arxiv.org/abs/2506.22764v1",
+      "summary": "Screened Rubbens-Bousselmi-Hendrickx-Glineur (arXiv:2506.22764v1, univariate second-order PEP explicitly covering both generalized self-concordant interpolation and Lipschitz-Hessian classes), Dvurechensky-Nesterov (arXiv:2408.11022v1 and FoCM 2025 10.1007/s10208-025-09726-6), Doikov-Nesterov (arXiv:2009.08894v1), and Hanzely et al. (arXiv:2211.00140v1, affine-invariant smoothness closely related to self-concordance).",
+      "notes": "Complementary computer-aided univariate PEP and global-rate analyses; none establishes our 2D paraboloid-cap O(1/sqrt(nu)) central-path exit barrier, exact logistic damped-Newton period-2 bifurcation, or Babylonian GD vs. Damped Barrier Newton exponential separation."
+    },
+    {
+      "id": "pepit_autolyap_repository_audit_2026",
+      "venue": "D",
+      "source_ref": "goujaud_et_al_2024_pepit",
+      "url": "https://github.com/PerformanceEstimation/PEPit/blob/5a061a1b2dbe450b6bac42e2442942748f3b1f32/PEPit/examples/composite_convex_minimization/improved_interior_algorithm.py",
+      "summary": "Pinned GitHub audit of PerformanceEstimation/PEPit (commit 5a061a1b2dbe450b6bac42e2442942748f3b1f32, confirming improved_interior_algorithm.py implements Auslender-Teboulle Bregman IGA) and AutoLyap/AutoLyap (main) found 0 self-concordant Newton, Dikin-ellipsoid, or central-path IPM modules.",
+      "notes": "Exact pinned commit URL verified directly on GitHub."
+    },
+    {
+      "id": "recent_2025_2026_arxiv_self_concordant_screen",
+      "venue": "E",
+      "source_ref": "goldfarb_et_al_2025",
+      "url": "https://arxiv.org/abs/2511.15019v2",
+      "summary": "Screened 2025-2026 arXiv preprints including Goldfarb-Lai-Lin-Zhang (arXiv:2511.15019v2, non-convex self-concordance) and Shestakov-Bohara-Horvath-Takac-Hanzely (arXiv:2509.25782v1, scalar loss-transformation invariance of damped Newton).",
+      "notes": "Disjoint from our convex self-concordant phase diagrams, 2D paraboloid-cap central-path exit barrier, and multi-way rational separations."
+    },
+    {
+      "id": "zenodo_2026_self_concordant_screen",
+      "venue": "E",
+      "source_ref": "schubr_2026_zenodo",
+      "url": "https://doi.org/10.5281/zenodo.24472608",
+      "summary": "Live Zenodo REST API sweep on 2026-12-07 screened Schubr (10.5281/zenodo.24472608, spatial power-sum self-concordance) and He (10.5281/zenodo.24795981, clipped secant line search), with 0 records for Dikin ellipsoid.",
+      "notes": "Neither Zenodo record overlaps Theorems 1-5."
+    }
+  ],
+  "theorem_novelty": {
+    "Theorem_1_exact_sc_decrement_frontiers_and_phase_diagram": {
+      "classification": "PARTIAL_OVERLAP",
+      "claim_breakdown": {
+        "Part_a_decrease_formula_and_optimal_step": "KNOWN",
+        "Part_a_gap_identity_and_fn_monotonicity_threshold": "PARTIAL_OVERLAP",
+        "Part_b_elementary_closed_form_multivariate_bound": "PARTIAL_OVERLAP",
+        "Part_c_1d_bellman_frontier_and_minimax_step": "KNOWN",
+        "Part_c_fixed_decrement_coercive_realization_and_thresholds": "PARTIAL_OVERLAP"
+      },
+      "rationale": "Explicitly marks Part (a)'s worst-case decrease (1+lam)*alpha*lam + ln(1 - alpha*lam) and optimal step 1/(1+lam) as KNOWN (Ivanova & Hildebrand 2022, arXiv:2202.06909v1, Sec. 3.2; Nesterov 2018) and Part (c)'s 1D Bellman frontier, Full Newton 4 - lam^2 - 4*sqrt(1-lam^2), minimax step 2*(sqrt(1+lam^3)-1)/lam^3, and classical damped decrement as KNOWN (Hildebrand 2020, arXiv:2003.08650v2, Sec. 2). Remaining contributions: the gap identity omega_*(lam^2) and Full-Newton monotonicity root ~ 0.683803 as consequences, universal zero-directional-overshoot and an elementary ODE-free closed-form multivariate bound lam^2*(2+(8/3)*lam+lam^2)/(1+lam)^2 (basin ~ 0.656136, compared against Hildebrand 2020 Thm. 4.1 & Secs. 5-7), full feasible range elementary 1-Lipschitz proof with exact fixed-decrement smooth coercive attaining sequences, and exact cubic/quartic contraction (0.728163201332) and crossover (0.616097233019) thresholds."
+    },
+    "Theorem_2_exact_central_path_pc_and_finite_nu_exit_transitions": {
+      "classification": "PARTIAL_OVERLAP",
+      "claim_breakdown": {
+        "Part_a_centrality_jump_and_unit_norm_test": "PARTIAL_OVERLAP",
+        "Part_b_classical_certificate_limiting_and_finite_nu_beta_star": "PARTIAL_OVERLAP",
+        "Part_c_homogeneous_protection_vs_2d_paraboloid_cap_exit": "NEW",
+        "Part_d_2step_certificate_and_orthant_taylor_predictor": "PARTIAL_OVERLAP"
+      },
+      "rationale": "Credits Karmarkar (1984), Gonzaga (1992), Mehrotra (1992), Mizuno-Todd-Ye (1993), Nesterov-Nemirovskii (1994), Wright (1997), Ye (1997), Renegar (2001), Nesterov (2004/2018), and Hildebrand (2020, Sec. 7, which improves short-step centrality via tighter decrement estimates). Contributions: real-nu >= 1 exact attainment of the centrality jump on -nu*ln(x) and exact unit local-norm test threshold gamma_Dikin; classical-certificate limiting optimal centrality beta* ~ 0.088302 and finite-m optimality equation m*(2u^3+4u^2+2u-1)+2u^3+u^2=0; explicit 2D paraboloid-cap nu-SC barrier F_nu(x,y) = -ln(y-x^2)-(nu-1)*ln(1-y) proving unprotected Full Newton exits dom(F_nu) from exact centrality at gamma_exit = 1 + 4/(1+sqrt(1+2*nu)) (pure-rational 1 + 5/(1+m) along nu = (m^2-1)/3); and exact 2-step classical certificate and orthant degree-2 Taylor predictor factors."
+    },
+    "Theorem_3_exact_generalized_sc_and_non_sc_collapse_transitions": {
+      "classification": "PARTIAL_OVERLAP",
+      "claim_breakdown": {
+        "Part_a_negative_power_gsc_exponent": "KNOWN",
+        "Part_a_scale_invariance_uniqueness_and_rational_dikin_collapse": "NEW",
+        "Part_b_exponential_single_step_blowup_vs_alpha_psc": "PARTIAL_OVERLAP",
+        "Part_c_logistic_damped_newton_period2_divergence_bifurcation": "NEW"
+      },
+      "rationale": "Explicitly marks the negative-power generalized SC exponent q(p) = 2(p+3)/(p+2) (Sun & Tran-Dinh 2019, Table 2) and pseudo-SC step alpha_psc = ln(1+r_E)/r_E (Bach 2010; Sun & Tran-Dinh 2019) as KNOWN. Contributions: scale-invariance uniqueness of p = 0 across F_p(x) = x^{-p}/p (p > -1), pure-rational Dikin collapse witness at lam = 3/8 < phi^{-2} where both Full and Damped Newton exit (0, infinity) in 1 step, single-step exponential objective blow-up on e^x - c*x for all s >= 4 and lam_0 <= 1/10, and the exact period-2 / alternating super-exponential divergence bifurcation |x_crit^DN| ~ 4.859491 of standard Damped Newton on symmetric logistic loss ln(2*cosh(x/2))."
+    },
+    "Theorem_4_exact_inexact_newton_sc_contraction_and_breakdown": {
+      "classification": "PARTIAL_OVERLAP",
+      "claim_breakdown": {
+        "Part_a_inexact_domain_exit_boundary": "PARTIAL_OVERLAP",
+        "Part_b_universal_contraction_certificate_and_discriminant": "PARTIAL_OVERLAP",
+        "Part_c_exact_1d_joint_feasibility_contraction_threshold": "NEW",
+        "Part_d_exact_polarization_damped_decrease_and_eta1_breakdown": "NEW"
+      },
+      "rationale": "Directly compared against de Klerk-Glineur-Taylor (2020, arXiv:1709.05191v2, Secs. 6-7, same current-Hessian relative direction-error model with a different performance measure), Zhang-Xiao (2015, arXiv:1501.00263v1), Ferreira-Svaiter (2012, arXiv:1110.3430v1), and Tran-Dinh-Sun-Lu (2017, arXiv:1707.07403v1). Contributions: exact domain-exit boundary lam*(1+eta)=1, closed-form universal contraction certificate threshold eta_crit^univ(lam) with exact degree-3/4 cancellation yielding discriminant 1+6*lam+lam^2, exact 1D joint feasibility-and-contraction threshold eta_crit^1D(lam) = 4/((1+lam)*(sqrt(1+lam)+1)) - 1, and exact polarization observable-norm damped decrease omega(sqrt(1-eta^2)*lam) (attained toward the log boundary on 2D Pythagorean log-barriers) vs. a-priori damping and eta=1 breakdown."
+    },
+    "Theorem_5_exact_affine_invariance_and_multiway_rational_separations": {
+      "classification": "PARTIAL_OVERLAP",
+      "claim_breakdown": {
+        "Part_a_affine_invariance": "KNOWN",
+        "Part_a_anisotropic_omega_kappa_gd_collapse": "PARTIAL_OVERLAP",
+        "Part_b_damped_vs_full_newton_bidirectional": "PARTIAL_OVERLAP",
+        "Part_c_pythagorean_lp_damped_vs_affine_scaling": "NEW",
+        "Part_d_babylonian_gd_vs_damped_newton_theta_m_over_log_m": "NEW"
+      },
+      "rationale": "Explicitly marks affine invariance of self-concordant Newton as KNOWN (Nesterov-Nemirovskii 1994; Boyd-Vandenberghe 2004, Ch. 9) and credits Dikin (1967), Tsuchiya-Muramatsu (1995), and Doikov-Nesterov (2020). Contributions: explicit pure-rational sheared-matrix invariance certificates and four bidirectional pure-rational separation families, including uniform Omega(M^2) Barrier GD vs. 1-step Barrier Newton, Pythagorean LP separation of Damped Barrier Newton vs. Dikin Primal Affine Scaling, and the reverse exact Theta(M/log M) separation where fixed-step Euclidean GD (exact Babylonian iteration) beats Damped Barrier Newton on -ln(x) + x^2/2 for M >= 4."
+    }
+  },
+  "unresolved_gaps": [
+    "OpenAlex and Semantic Scholar REST APIs returned HTTP 429 rate-limit responses without API keys during the 2026-12-07 sweep; canonical DOIs and metadata were verified directly via Crossref API, arXiv API, and OpenCitations Index v2 (HTTP 200). OpenCitations counts measure pedigree and are not a complete forward-citation screen.",
+    "Live arXiv author/topic search for Roelofs + interior-point/self-concordant/Newton returned only unrelated astronomy papers; no relevant Roelofs primary optimization source was identified in searched sources.",
+    "In Theorem 1(b), closing the gap between our elementary closed-form multivariate Damped-Newton bound lam^2*(2 + (8/3)*lam + lam^2)/(1+lam)^2 (basin ~ 0.656136) and Hildebrand's (2020) non-elementary ODE multivariate frontier remains an explicit trade-off between closed-form elementary simplicity and exact ODE tightness.",
+    "In Theorem 2(c), determining whether the constant 2*sqrt(2) in our 2D paraboloid-cap central-path exit threshold 1 + 4/(1 + sqrt(1 + 2*nu)) can be lowered closer to 1/sqrt(nu) on higher-dimensional non-homogeneous nu-self-concordant barriers remains open."
+  ],
+  "recall_caveat": "PARTIAL_OVERLAP reflects verified overlap with foundational self-concordance, optimal-control Newton step-length (Hildebrand 2020; Ivanova-Hildebrand 2022), interior-point path-following, generalized self-concordance (Sun-Tran-Dinh 2019), inexact Newton (de Klerk-Glineur-Taylor 2020; Zhang-Xiao 2015), and affine-scaling literature; absence of an exact duplicate of the remaining new theorems across the audited venues through 2026-12-07 does not mathematically guarantee novelty outside unindexed or paywalled sources."
+}
