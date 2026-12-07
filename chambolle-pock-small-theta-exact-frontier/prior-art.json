@@ -1,0 +1,135 @@
+{
+  "problem": "Exact small-theta (0 < theta <= 1/2) weak-convergence frontiers, longer-memory 3-cycle Lyapunov functions, 2D period-3 convex obstructions, and the maximally monotone phase transition for the Chambolle-Pock primal-dual method",
+  "anchor_paper": {
+    "title": "A First-Order Primal-Dual Algorithm for Convex Problems with Applications to Imaging",
+    "authors": [
+      "Antonin Chambolle",
+      "Thomas Pock"
+    ],
+    "venue": "Journal of Mathematical Imaging and Vision, Vol. 40, No. 1, pp. 120-145",
+    "year": 2011,
+    "doi": "10.1007/s10851-010-0251-1",
+    "openalex_id": "W2092663520",
+    "openalex_citations_verified": 5406,
+    "verified_date": "2026-12-06"
+  },
+  "verdict": "PARTIAL_OVERLAP",
+  "verdict_rationale": "Prior work proved weak convergence for theta > 1/2 under beta < 4/(1+2*theta) (Banert-Upadhyaya-Giselsson 2026), ergodic rates (Theorem 3.1, beta <= beta_U26(theta)) and weak convergence (Theorem 3.2, beta < beta_U26(theta)) for 0 < theta <= 1 in Upadhyaya (2026, arXiv:2604.06423v1) and weak convergence for 0 < theta <= 1/2 in arXiv:2604.06423v2 under beta < 4*theta*(2-theta)/(1 - 2*theta + 9*theta^2 - 4*theta^3), theta = 1 convergence under beta < 4/3 (Ma-Cai-Jiang-Han 2023, arXiv:2301.02984 Section 3; Yan-Li 2024), and AutoLyap numerical residual-summability plots with L = I (Upadhyaya et al. 2025/2026, arXiv:2506.24076v2 Fig. 2). Based on our literature search through December 6, 2026, none of the following four results appear in prior work: (1) closed-form zero-extra-memory (h=0) purely quadratic Lyapunov proof reaching the sharp bound beta < 4/(1+2*theta) on [3/7, 1/2] (resolving weak convergence at theta = 1/2 up to beta < 2); (2) closed-form 1-step-memory (h=1) 3-cycle Lyapunov proofs reaching beta < 4/(1+2*theta) on [8/25, 1/2] and beta <= 20/(7+4*theta) on [1/4, 8/25] (directly addressing the explicit open problem in Section 5 of arXiv:2604.06423v2); (3) the exact 2D period-3 polyhedral convex cycle at beta_T3(theta), 2-homogeneous convex exponential divergence for all beta > beta_T3(theta), exact crossing theta_{2,3} = (4*sqrt(5)-5)/22 refuting 4/(1+2*theta) on (0, theta_{2,3}), and Hilbert-space spectral localization with finite-dimensional geometric convergence for bounded PSD quadratic forms below 4/(1+2*theta); and (4) the exact universal maximally monotone convergence region (R x {0}) U ({1} x (0, 4/3)), combining an infinite-dimensional parameter-free 1-digit rational purely monotone Lyapunov proof at theta = 1, beta < 4/3 with failure of universal convergence outside that region (including positive-theta != 1 skew-adjoint exponential divergence for every beta > 0).",
+  "angles_searched": [
+    {
+      "angle": "A_direct_formulation_and_recent_preprints",
+      "queries": [
+        "Chambolle-Pock theta 4/(1+2*theta) weak convergence 0 < theta <= 1/2",
+        "arXiv:2309.03998 Banert Upadhyaya Giselsson Chambolle-Pock",
+        "arXiv:2604.06423 Upadhyaya Chambolle-Pock 0 < theta <= 1/2",
+        "arXiv:2506.24076 AutoLyap sublinear Chambolle-Pock"
+      ],
+      "findings": [
+        "Direct inspection of arXiv:2309.03998 (published in Optimization Letters 20(3):503-520, 2026, DOI 10.1007/s11590-025-02250-0, 20 OpenAlex citations): proves weak convergence for theta > 1/2 and beta < 4/(1+2*theta), plus O(1/K) ergodic gap for theta >= 1/2 and beta <= 4/(1+2*theta); leaves weak convergence at theta = 1/2 and all 0 < theta < 1/2 open.",
+        "Direct inspection of Upadhyaya (2026): arXiv:2604.06423v1 ('The Chambolle-Pock method also converges weakly with 0 < theta <= 1 and tau*sigma*||L||^2 < 4*theta*(2-theta)/(1 - 2*theta + 9*theta^2 - 4*theta^3)') proves an ergodic rate at beta <= beta_U26(theta) (Theorem 3.1) and weak convergence at strict inequality beta < beta_U26(theta) (Theorem 3.2), both for 0 < theta <= 1; arXiv:2604.06423v2 ('The Chambolle-Pock method converges weakly with 0 < theta <= 1/2 and tau*sigma*||L||^2 < 4*theta*(2-theta)/(1 - 2*theta + 9*theta^2 - 4*theta^3)') proves weak convergence for 0 < theta <= 1/2 under the same curve (reaching 12/7 at theta = 1/2 and 7/4 at theta = 1/4) using a Lyapunov function with a nonzero duality-gap term for theta < 1 (Def. 3.1), and explicitly identifies longer-memory Lyapunov certificates as future work in Section 5.",
+        "Direct inspection of arXiv:2506.24076v2 (AutoLyap, Upadhyaya-Das Gupta-Taylor-Banert-Giselsson, plus Math. Program. 209:133-170, 2025, DOI 10.1007/s10107-024-02061-8, 40 OpenAlex citations): Figure 2 presents numerical SDP residual-summability evidence on 0 < theta <= 1/2 with L = I, without closed-form symbolic proofs or exact rational certificates."
+      ]
+    },
+    {
+      "angle": "B_classical_primal_dual_and_pdhg_step_size_literature",
+      "queries": [
+        "He Yuan 2012 Convergence analysis of primal-dual algorithms for a saddle-point problem",
+        "He Ma Xu Yuan 2022 Chambolle-Pock",
+        "Ma Cai Jiang Han 2023 Understanding the Convergence of the Preconditioned PDHG Method",
+        "Yan Li 2024 On the Improved Conditions for Some Primal-Dual Algorithms 4/3"
+      ],
+      "findings": [
+        "Chambolle & Pock (J. Math. Imaging Vis. 40(1):120-145, 2011, DOI 10.1007/s10851-010-0251-1, 5,406 OpenAlex citations) proved finite-dimensional convergence and ergodic O(1/K) rates for theta = 1, beta < 1; He & Yuan (SIAM J. Imaging Sci. 5(1):119-149, 2012, DOI 10.1137/100814494, 454 OpenAlex citations) subsequently gave the preconditioned proximal point interpretation for theta = 1, beta < 1.",
+        "He, Ma, Xu, & Yuan (SIAM J. Imaging Sci. 15(3):1157-1183, 2022, DOI 10.1137/21M1453463, 50 OpenAlex citations): generalized/relaxed primal-dual variants, not unmodified (CP) for 0 < theta <= 1/2.",
+        "Yumin Ma, Xingju Cai, Bo Jiang, & Deren Han (Understanding the Convergence of the Preconditioned PDHG Method: A View of Indefinite Proximal ADMM, J. Sci. Comput. 94(3), Article 60, 2023, DOI 10.1007/s10915-023-02105-9, arXiv:2301.02984 Section 3, 26 OpenAlex citations) and Ming Yan & Yao Li (On the Improved Conditions for Some Primal-Dual Algorithms, J. Sci. Comput. 99(3), Article 74, 2024, DOI 10.1007/s10915-024-02537-x, 25 OpenAlex citations): improved the theta = 1 step-size bound for (CP) to beta < 4/3."
+      ]
+    },
+    {
+      "angle": "C_counterexamples_cycles_and_monotone_inclusions",
+      "queries": [
+        "Chambolle-Pock period-3 OR 3-cycle OR counterexample theta convex",
+        "Chambolle-Pock maximally monotone theta divergence OR theta = 1 OR skew"
+      ],
+      "findings": [
+        "Only 1D quadratic period-2 counterexamples giving the upper bound beta < 4/(1+2*theta) appear in Banert-Upadhyaya-Giselsson (2026) and prior primal-dual papers.",
+        "Through December 6, 2026, no prior paper was found that proves a 2D period-3 polyhedral convex cycle or 2-homogeneous convex exponential spiral strictly below 4/(1+2*theta) on (0, theta_{2,3}), nor establishes Hilbert-space spectral localization and finite-dimensional geometric convergence for bounded PSD quadratic forms below 4/(1+2*theta) for all theta > 0.",
+        "Through December 6, 2026, no prior paper was found that characterizes the universal maximally monotone convergence region (R x {0}) U ({1} x (0, 4/3)) or proves positive-theta != 1 skew-adjoint exponential divergence for every beta > 0."
+      ]
+    },
+    {
+      "angle": "D_software_repositories_pepit_autolyap",
+      "queries": [
+        "site:github.com Chambolle-Pock AutoLyap OR PEPit theta 0.5 OR 1/2"
+      ],
+      "findings": [
+        "Checked PEPit and AutoLyap ecosystems; AutoLyap includes numerical SDP examples for Chambolle-Pock matching arXiv:2506.24076v2, with no closed-form rational Bernstein certificates, no 2D period-3 convex counterexample, and no maximally monotone phase-transition proof."
+      ]
+    },
+    {
+      "angle": "E_independent_venues_and_2025_2026_archives",
+      "queries": [
+        "(zenodo.org OR openreview.net OR evidence.press OR lefttosolve) Chambolle-Pock theta",
+        "Upadhyaya Chambolle-Pock 1/2 OR 0.5 OR 4/(1+2 2025 OR 2026"
+      ],
+      "findings": [
+        "Through December 6, 2026, no independent preprints, OpenReview submissions, or Zenodo/Evidence Press notes were found that resolve weak convergence at theta = 1/2 up to beta < 2, closed-form h=1 3-cycle Lyapunov bounds on [1/4, 1/2], the period-3 convex refutation of 4/(1+2*theta) on (0, theta_{2,3}), or the maximally monotone theta = 1 phase transition."
+      ]
+    }
+  ],
+  "related_works": [
+    {
+      "citation": "A. Chambolle and T. Pock, A First-Order Primal-Dual Algorithm for Convex Problems with Applications to Imaging, J. Math. Imaging Vis. 40(1):120-145, 2011",
+      "doi": "10.1007/s10851-010-0251-1",
+      "openalex_id": "W2092663520",
+      "openalex_citations": 5406
+    },
+    {
+      "citation": "B. He and X. Yuan, Convergence Analysis of Primal-Dual Algorithms for a Saddle-Point Problem: From Contraction Perspective, SIAM J. Imaging Sci. 5(1):119-149, 2012",
+      "doi": "10.1137/100814494",
+      "openalex_id": "W2021548137",
+      "openalex_citations": 454
+    },
+    {
+      "citation": "B. He, F. Ma, S. Xu, and X. Yuan, A Generalized Primal-Dual Algorithm with Improved Convergence Condition for Saddle Point Problems, SIAM J. Imaging Sci. 15(3):1157-1183, 2022",
+      "doi": "10.1137/21M1453463",
+      "openalex_id": "W4226369898",
+      "openalex_citations": 50
+    },
+    {
+      "citation": "M. Upadhyaya, S. Banert, A. B. Taylor, and P. Giselsson, Automated Tight Lyapunov Analysis for First-Order Methods, Math. Program. 209(1-2):133-170, 2025",
+      "doi": "10.1007/s10107-024-02061-8",
+      "openalex_id": "W4392168753",
+      "openalex_citations": 40
+    },
+    {
+      "citation": "Y. Ma, X. Cai, B. Jiang, and D. Han, Understanding the Convergence of the Preconditioned PDHG Method: A View of Indefinite Proximal ADMM, J. Sci. Comput. 94(3), Article 60, 2023 (arXiv:2301.02984)",
+      "doi": "10.1007/s10915-023-02105-9",
+      "openalex_id": "W4318828200",
+      "openalex_citations": 26
+    },
+    {
+      "citation": "M. Yan and Y. Li, On the Improved Conditions for Some Primal-Dual Algorithms, J. Sci. Comput. 99(3), Article 74, 2024",
+      "doi": "10.1007/s10915-024-02537-x",
+      "openalex_id": "W4396588573",
+      "openalex_citations": 25
+    },
+    {
+      "citation": "S. Banert, M. Upadhyaya, and P. Giselsson, The Chambolle-Pock method converges weakly with theta > 1/2 and tau*sigma*||L||^2 < 4/(1+2*theta), Optim. Lett. 20(3):503-520, 2026 (arXiv:2309.03998)",
+      "doi": "10.1007/s11590-025-02250-0",
+      "openalex_id": "W4415455617",
+      "openalex_citations": 20
+    },
+    {
+      "citation": "M. Upadhyaya, S. Das Gupta, A. B. Taylor, S. Banert, and P. Giselsson, The AutoLyap software suite for computer-assisted Lyapunov analyses of first-order methods, arXiv:2506.24076v2, 2026",
+      "arxiv": "2506.24076v2"
+    },
+    {
+      "citation": "M. Upadhyaya, The Chambolle-Pock method also converges weakly with 0 < theta <= 1 and tau*sigma*||L||^2 < 4*theta*(2-theta)/(1 - 2*theta + 9*theta^2 - 4*theta^3), arXiv:2604.06423v1, 2026",
+      "arxiv": "2604.06423v1"
+    },
+    {
+      "citation": "M. Upadhyaya, The Chambolle-Pock method converges weakly with 0 < theta <= 1/2 and tau*sigma*||L||^2 < 4*theta*(2-theta)/(1 - 2*theta + 9*theta^2 - 4*theta^3), arXiv:2604.06423v2, 2026",
+      "arxiv": "2604.06423v2"
+    }
+  ]
+}
