@@ -1,0 +1,177 @@
+{
+  "open_problem": {
+    "title": "Open Problem: Learning Quantum Circuits with Queries",
+    "authors": [
+      "Jeremy Kun",
+      "Lev Reyzin"
+    ],
+    "venue": "Proceedings of The 28th Conference on Learning Theory (COLT 2015)",
+    "series": "JMLR: Workshop and Conference Proceedings (PMLR)",
+    "volume": 40,
+    "pages": "1767-1769",
+    "year": 2015,
+    "url": "https://proceedings.mlr.press/v40/Kun15.html",
+    "pdf_url": "http://proceedings.mlr.press/v40/Kun15.pdf",
+    "verbatim_problem_statement": "Open Problem: Determine the query complexity of learning quantum circuits with VIQs.",
+    "open_cells_in_table_1": [
+      "VIQ observing full state vector (unmeasured): marked 'open' in Table 1",
+      "VIQ with measurements: marked 'open (fails test-path lemma)' in Table 1"
+    ]
+  },
+  "step0_sweep_metadata": {
+    "sweep_date": "2026-11-29",
+    "venues_checked": [
+      "PMLR COLT (2014-2025)",
+      "COLT (2024-2026)",
+      "AISTATS (2025-2026)",
+      "ICML (2024-2026)",
+      "NeurIPS (2024-2026)",
+      "ALT (2024-2026)",
+      "STOC/FOCS/SODA (2024-2026)",
+      "QIP/TQC",
+      "OpenReview (2025-2026)",
+      "arXiv (2015-2026)",
+      "OpenAlex citation graph"
+    ],
+    "search_queries_executed": [
+      "\"Learning Quantum Circuits with Queries\" Kun Reyzin COLT 2015 solved OR resolved 2015..2026",
+      "\"value injection\" \"quantum circuit\" learning query complexity 2015..2026 arXiv OR COLT OR STOC OR FOCS OR QIP",
+      "\"value injection queries\" quantum circuit learning 2015..2026 arXiv OR COLT OR NeurIPS OR ICML OR AISTATS OR ALT OR STOC OR FOCS",
+      "\"function injection\" \"value injection\" quantum circuit 2015..2026",
+      "\"behavioral equivalence\" \"quantum circuit\" \"injection\" 2015..2026",
+      "\"Angluin\" \"quantum circuit\" learning query complexity \"value injection\" OR \"wire\" 2015..2026",
+      "\"test-path lemma\" OR \"test path lemma\" quantum circuit learning 2015..2026",
+      "\"learning quantum circuits\" query complexity 2024..2026 STOC OR FOCS OR COLT OR NeurIPS OR ICML OR AISTATS OR arXiv",
+      "OpenAlex works & citations query for W801794628"
+    ],
+    "status_verdict": "NO_MATCHING_RESOLUTION_LOCATED — No prior paper resolving either the unmeasured VIQ cell or the measured VIQ cell of Kun & Reyzin (COLT 2015, Table 1) was located across all checked 2015-2026 sources (OpenAlex W801794628 reports 0 indexed citers)."
+  },
+  "checked_prior_art": [
+    {
+      "authors": [
+        "Jeremy Kun",
+        "Lev Reyzin"
+      ],
+      "title": "Open Problem: Learning Quantum Circuits with Queries",
+      "venue": "COLT 2015 (PMLR 40:1767-1769)",
+      "year": 2015,
+      "summary": "Defined the FIQ and VIQ learning models (measured and unmeasured) for n-qubit, size-k quantum circuits of 3-qubit unitaries under an unknown gate permutation sigma. Proved O(nk + k log k) unmeasured FIQ upper bound (Prop. 1), poly(n, k, 1/epsilon) measured FIQ sketch, and 3-qubit Lemma 2 showing test paths fail for measured VIQs. Left both VIQ cells (unmeasured and measured) open.",
+      "our_delta": "Under query-label ancilla order and exact vector access, we resolve the unmeasured VIQ cell with tight bounds 7k + 1 <= Q_VIQ^{unmeas}(n,k) <= 7k + O(log k) (exact leading constant 7, independent of n, beating Prop. 1's O(nk + k log k) FIQ bound). For measured VIQs, we prove an adaptive Omega(k log k / epsilon^2) lower bound via telescoping rational rotations, generalize Lemma 2 to arbitrary m>=2 middle-layer full n-qubit reduced-density-matrix indistinguishability under legal 3-wire padding, and prove a 2m-qubit GHZ phase-erasure barrier."
+    },
+    {
+      "authors": [
+        "Dana Angluin",
+        "James Aspnes",
+        "Jiang Chen",
+        "Yinghua Wu"
+      ],
+      "title": "Learning a circuit by injecting values",
+      "venue": "Journal of Computer and System Sciences, 75(1):60-77",
+      "year": 2009,
+      "summary": "Introduced classical value injection queries (VIQs) and showed polynomial query complexity for deterministic acyclic Boolean circuits via test paths.",
+      "our_delta": "Classical deterministic setting only; does not address quantum circuits, unitary swap-ancilla value injections, global/relative phases, or quantum decoherence."
+    },
+    {
+      "authors": [
+        "Dana Angluin",
+        "James Aspnes",
+        "Jiang Chen",
+        "David Eisenstat",
+        "Lev Reyzin"
+      ],
+      "title": "Learning acyclic probabilistic circuits using test paths",
+      "venue": "Journal of Machine Learning Research, 10:1881-1911",
+      "year": 2009,
+      "summary": "Extended VIQ test paths to probabilistic Boolean circuits and proved Lemma 8 showing test paths fail for alphabet size >= 3, motivating function injection queries (FIQs).",
+      "our_delta": "Classical probabilistic circuits only; our results address Kun & Reyzin's quantum circuit VIQ model directly, resolving unmeasured VIQs to 7k + O(log k) and extending Lemma 2 to full n-qubit reduced density matrices for all m >= 2."
+    },
+    {
+      "authors": [
+        "Hsin-Yuan Huang",
+        "Yunchao Liu",
+        "Michael Broughton",
+        "Isaac Kim",
+        "Anurag Anshu",
+        "Zeph Landau",
+        "Jarrod R. McClean"
+      ],
+      "title": "Learning Shallow Quantum Circuits",
+      "venue": "STOC 2024 (arXiv:2401.10095)",
+      "year": 2024,
+      "summary": "Polynomial-time algorithm to learn constant-depth (shallow) quantum circuits in diamond distance from black-box unitary/state queries.",
+      "our_delta": "Different access model (black-box input-output / Choi-state queries without internal wire VIQs) and restricted to constant depth; does not study Kun & Reyzin's VIQ model or arbitrary-depth size-k circuits with unknown gate permutation sigma."
+    },
+    {
+      "authors": [
+        "Zeph Landau",
+        "Yunchao Liu"
+      ],
+      "title": "Learning Quantum States Prepared by Shallow Circuits in Polynomial Time",
+      "venue": "STOC 2025 (arXiv:2410.23618)",
+      "year": 2025,
+      "summary": "Learns quantum states prepared by constant-depth circuits from copies of the output state.",
+      "our_delta": "State-copy learning model for shallow circuits; orthogonal to Kun & Reyzin's VIQ circuit-intervention model."
+    },
+    {
+      "authors": [
+        "Srinivasan Arunachalam",
+        "Alex B. Grilo",
+        "Henry Yuen"
+      ],
+      "title": "Quantum Statistical Query Learning",
+      "venue": "arXiv:2002.08240 (and follow-up 2024-2025 QSQ/QPStat circuit learning papers)",
+      "year": 2020,
+      "summary": "Studies learning quantum states and processes from expectation-value statistical queries (QSQ/QPStat) rather than wire-level value injections.",
+      "our_delta": "Statistical query model without internal value injection queries; does not address Kun & Reyzin's COLT 2015 VIQ open problem."
+    },
+    {
+      "authors": [
+        "William H. Kautz",
+        "Roy C. Singleton"
+      ],
+      "title": "Nonrandom Binary Superimposed Codes",
+      "venue": "IEEE Transactions on Information Theory, 10(4):363-377",
+      "year": 1964,
+      "summary": "Constructed explicit deterministic d-disjunct binary matrices of size O(d^2 log^2 N) from Reed-Solomon codes.",
+      "our_delta": "Used as a standard explicit instantiation (for d=3, T(N)=O(log^2 k)) alongside our self-contained exact-integer probabilistic proof (T(N) <= 25 ceil(log_2 N)) in Phase 2 of our unmeasured VIQ algorithm."
+    }
+  ],
+  "shortlisted_and_screened_candidates": [
+    {
+      "paper": "Frongillo, Kash, Becker (COLT 2016, PMLR 49)",
+      "status": "SKIPPED — central-moment elicitation complexity conjecture resolved Oct 2026 by Jingyi Jia (arXiv:2610.24009)."
+    },
+    {
+      "paper": "Kégl (COLT 2014, PMLR 35)",
+      "status": "SKIPPED — resolved by Zou, Zhou, Xu, Liu (NeurIPS)."
+    },
+    {
+      "paper": "Christiano (COLT 2014, PMLR 35)",
+      "status": "SKIPPED — resolved by Awasthi, Charikar, Lai, Risteski (COLT 2015)."
+    },
+    {
+      "paper": "Banerjee, Chen, Sivakumar (COLT 2015, PMLR 40)",
+      "status": "SKIPPED — resolved negatively (arXiv:2609.11795)."
+    },
+    {
+      "paper": "Sanyal, Ramponi (COLT 2022, PMLR 178)",
+      "status": "SKIPPED — resolved by Dmitriev, Szabó, Sanyal (COLT 2024)."
+    },
+    {
+      "paper": "Awasthi, Haghtalab, Zhao (COLT 2023, PMLR 195)",
+      "status": "SKIPPED — resolved by Binghui Peng (COLT 2024)."
+    },
+    {
+      "paper": "Agarwal, Ananthakrishnan, Ben-David, Lechner, Urner (COLT 2021, PMLR 134)",
+      "status": "SKIPPED — resolved negatively by Tom Sterkenburg (2022)."
+    },
+    {
+      "paper": "Hanneke (COLT 2021, PMLR 134)",
+      "status": "SKIPPED — resolved affirmatively by Hanneke & Wang (2024)."
+    },
+    {
+      "paper": "Criscitiello, Martínez-Rubio, Boumal (COLT 2023, PMLR 195)",
+      "status": "OPEN — retained as backup; Kun & Reyzin (COLT 2015) selected for sharper, exact, self-contained resolution with zero-float certification."
+    }
+  ]
+}
