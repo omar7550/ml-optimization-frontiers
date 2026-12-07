@@ -1,0 +1,115 @@
+{
+  "target_problem": {
+    "title": "Open Problem: Finite-Time Instance Dependent Optimality for Stochastic Online Learning with Feedback Graphs",
+    "authors": [
+      "Teodor V. Marinov",
+      "Mehryar Mohri",
+      "Julian Zimmert"
+    ],
+    "venue": "Proceedings of the 35th Conference on Learning Theory (COLT 2022), PMLR 178:5644-5649",
+    "year": 2022,
+    "pmlr_url": "https://proceedings.mlr.press/v178/open-problem-marinov22a.html",
+    "pdf_url": "https://proceedings.mlr.press/v178/open-problem-marinov22a/open-problem-marinov22a.pdf",
+    "companion_paper": {
+      "title": "Stochastic Online Learning with Feedback Graphs: Finite-Time and Asymptotic Optimality",
+      "venue": "NeurIPS 2022",
+      "arxiv_id": "2206.10022",
+      "pdf_url": "https://cs.nyu.edu/~mohri/pub/sfg.pdf"
+    },
+    "verbatim_open_problems": [
+      "Open problem (Section 3, p. 3): Characterize the functions d in R^{D x G} for which the following holds. For any graph G in G, gap vector Delta in D, and algorithm A, there exists a stochastic online learning problem instance with feedback graph G and rewards with means consistent with Delta so that the regret of A is lower bounded by Reg(T) / (c*(Delta, G) log(T) + 1/Delta_min) >= min(d(G, Delta), T^alpha) [printed as d(G, Delta) \\wedge T^\\alpha, where \\wedge denotes the minimum operator] for all alpha > 0, T in N. We are also interested in algorithms which admit regret bounds of the order Reg(T) = O(c* log(T) + d(Delta, G)).",
+      "Open problem (Section 3.1, p. 4): What is a necessary and sufficient condition on G for which we can guarantee d = O(c*)?"
+    ],
+    "verification_date": "2026-11-29",
+    "status": "open"
+  },
+  "openness_verification_queries": [
+    "OpenAlex works & citing-works search for W7238606862 (COLT 2022 Open Problem, 2 citations) and W7133228385 (NeurIPS 2022 companion paper, 7 citations)",
+    "Web & arXiv search (2022-2026): 'Finite-Time Instance Dependent Optimality for Stochastic Online Learning with Feedback Graphs' Marinov Mohri Zimmert",
+    "Web & PMLR search (2023-2026): 'feedback graphs' 'instance-dependent' 'finite-time' regret",
+    "Web search: 'feedback graphs' ('cograph' OR 'P4-free' OR 'interval graph' OR 'subdivided star') regret bandit",
+    "Web search: 'Marinov' 'Zimmert' ('K^{1/8}' OR 'K^{1/4}' OR 'reinforced wheel' OR 'd^*')"
+  ],
+  "prior_art_checked": [
+    {
+      "authors": "Teodor V. Marinov, Mehryar Mohri, Julian Zimmert",
+      "year": 2022,
+      "title": "Stochastic Online Learning with Feedback Graphs: Finite-Time and Asymptotic Optimality",
+      "id": "NeurIPS 2022 / arXiv:2206.10022",
+      "relevance": "Companion paper to the COLT 2022 Open Problem. Proves K^{1/8} finite-time separation on a non-planar reinforced wheel (Theorem 4.1), defines phase-LP proxy d* (LP2) and algorithm achieving O(log^2(1/Delta_min) d* + c* log T + gamma(G) K log K) (Theorem 5.2), and proves d* <= c* + |I*|/Delta_min when the twin-quotient C(G) has no path of length > 2 (Lemma 7.2, i.e., disjoint unions of generalized stars).",
+      "delta_vs_our_work": "Our Theorem 1 improves K^{1/8} on non-planar reinforced wheels to K^{1/4} on planar low-treewidth graphs G_{q,b}: series-parallel graphs of treewidth 2 for b=1 (Delta_min = eps on base, delta on alternatives) and planar graphs of treewidth 3 for b=2 (identical Delta_min = eps = lambda/(4q^5) <= 1/(4q^5) across all q^4+1 instances). Our Theorem 2 determines the exact worst-case order of d*/B = Theta(sqrt(alpha(G))). Our Theorem 3 proves a uniform tilde{O}(c* log T + 1/Delta_min) regret algorithm A_sub on subdivided stars S_m^(2), yielding an tilde{Omega}(sqrt(K)) pointwise separation at polynomial horizons (and asymptotic Theta(K) ratio against A_sub at T=q) between d*(S_{q^2}^(2), mu) and Reg_{A_sub, mu}(T) on the fixed instance of Theorem 2 while leaving MMZ Lemma 6.1's nearby-instance lower bound intact, and proving bounded rho(G) is not necessary for uniform tilde{O}(c* log T + 1/Delta_min) regret. Our Theorem 4 proves hereditarity for the buffered proxy rho(G) = sup d*/B, extends Lemma 7.2 from generalized star-unions to all cographs (P4-free, ratio <= 8), all interval graphs (ratio <= 320), and all bounded-degree graphs (ratio <= 32(Delta_max + 1), sharp on rooted b-ary trees), while proving chordal/split/P5-free/2K2-free coronas already incur Omega(sqrt(K)) blowup."
+    },
+    {
+      "authors": "Andrew Wagenmaker, Dylan J. Foster",
+      "year": 2023,
+      "title": "Instance-Optimality in Interactive Decision Making: Toward a Non-Asymptotic Theory",
+      "id": "COLT 2023 / arXiv:2304.12466",
+      "relevance": "Cites both COLT 2022 and NeurIPS 2022 MMZ papers. Develops general non-asymptotic instance-optimality via Allocation-Estimation Coefficient (AEC) for interactive decision making and tabular RL.",
+      "delta_vs_our_work": "General interactive decision-making framework; does not improve the K^{1/8} feedback-graph lower bound, does not separate d* from true optimal regret on trees, and does not characterize graph classes where d* = O(c* + 1/Delta_min)."
+    },
+    {
+      "authors": "Tomas Kocak, Alexandra Carpentier",
+      "year": 2023,
+      "title": "Online Learning with Feedback Graphs: The True Shape of Regret",
+      "id": "ICML 2023 / PMLR 202:17260-17282 / arXiv:2306.02971",
+      "relevance": "Studies minimax (worst-case over instances) regret for feedback graphs in the small-horizon regime T <= alpha^3.",
+      "delta_vs_our_work": "Minimax regret only; does not address instance-dependent LP1/LP2 ratios c* vs d* or instance-dependent finite-time lower bounds."
+    },
+    {
+      "authors": "Khaled Eldowa, Emmanuel Esposito, Tommaso Cesari, Nicolò Cesa-Bianchi",
+      "year": 2023,
+      "title": "On the Minimax Regret for Online Learning with Feedback Graphs",
+      "id": "NeurIPS 2023 / arXiv:2305.15383",
+      "relevance": "Refines minimax regret bounds for strongly observable undirected feedback graphs via q-Tsallis entropy.",
+      "delta_vs_our_work": "Minimax regret only; no instance-dependent LP1/LP2 or graph-class characterization."
+    },
+    {
+      "authors": "Yutian Gou, Jinfeng Yi, Lijun Zhang",
+      "year": 2023,
+      "title": "Stochastic Graphical Bandits with Heavy-Tailed Rewards",
+      "id": "UAI 2023 / PMLR 216:734-744 / OpenAlex:W7238557092",
+      "relevance": "Cites COLT 2022 MMZ paper; studies heavy-tailed reward distributions under graph feedback.",
+      "delta_vs_our_work": "Heavy-tailed bandit extension; does not address the Gaussian finite-time instance-dependent open problems."
+    },
+    {
+      "authors": "Khashayar Gatmiry, Jon Schneider",
+      "year": 2024,
+      "title": "Adversarial Online Learning with Temporal Feedback Graphs",
+      "id": "COLT 2024 / PMLR 247:4548-4572",
+      "relevance": "Studies adversarial online learning with time-varying/temporal feedback graphs.",
+      "delta_vs_our_work": "Adversarial setting with temporal graphs; orthogonal to stochastic instance-dependent finite-time optimality."
+    },
+    {
+      "authors": "Mengxiao Zhang, Yuheng Zhang, Haipeng Luo, Paul Mineiro",
+      "year": 2024,
+      "title": "Efficient Contextual Bandits with Uninformed Feedback Graphs",
+      "id": "ICML 2024 / PMLR 235:60336-60358 / arXiv:2402.08127",
+      "relevance": "Studies contextual bandits with uninformed feedback graphs.",
+      "delta_vs_our_work": "Contextual/uninformed minimax setting; does not address the COLT 2022 open problems."
+    },
+    {
+      "authors": "Alessio Russo, Yichen Song, Aldo Pacchiano",
+      "year": 2025,
+      "title": "Pure Exploration with Feedback Graphs",
+      "id": "arXiv:2503.07824",
+      "relevance": "Cites NeurIPS 2022 MMZ paper; studies fixed-confidence best-arm identification (pure exploration) with feedback graphs.",
+      "delta_vs_our_work": "Pure exploration / sample complexity objective rather than cumulative finite-time regret vs LP1/LP2."
+    },
+    {
+      "authors": "Mengxiao Zhang, Yuheng Zhang, Haipeng Luo, Paul Mineiro",
+      "year": 2026,
+      "title": "Near-Optimal First-Order Regret for Bandits with Feedback Graphs",
+      "id": "arXiv:2610.40861",
+      "relevance": "Cites NeurIPS 2022 MMZ paper; studies first-order (small-loss) regret bounds for feedback graphs.",
+      "delta_vs_our_work": "First-order small-loss bounds rather than instance-dependent gap LP1/LP2 finite-time optimality."
+    },
+    {
+      "authors": "Swapna Buccapatnam, Atilla Eryilmaz, Ness B. Shroff; Yifan Wu, Andras Gyorgy, Csaba Szepesvari; Shuai Li et al.",
+      "year": 2014,
+      "title": "Asymptotic LP1 lower bounds and algorithms for stochastic bandits with side observations (SIGMETRICS 2014; arXiv:1510.08108; AAAI 2020)",
+      "id": "SIGMETRICS 2014 / arXiv:1510.08108 / AAAI 2020",
+      "relevance": "Established the asymptotic lower bound c*(Delta, G) log T via LP1 and asymptotically optimal algorithms with Omega(K / Delta_min^2) finite-time burn-in.",
+      "delta_vs_our_work": "Asymptotic optimality only; the COLT 2022 open problem explicitly starts from these results and asks about finite-time optimality."
+    }
+  ]
+}
