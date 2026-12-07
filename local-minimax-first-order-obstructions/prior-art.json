@@ -1,0 +1,161 @@
+{
+  "target_problem": {
+    "title": "Open Problem: Is There a First-Order Method that Only Converges to Local Minimax Optima?",
+    "authors": [
+      "Jiseok Chae",
+      "Kyuwon Kim",
+      "Donghwan Kim"
+    ],
+    "affiliation": "Korea Advanced Institute of Science and Technology (KAIST)",
+    "venue": "Proceedings of Thirty Sixth Conference on Learning Theory (COLT 2023)",
+    "year": 2023,
+    "pmlr_volume": 195,
+    "pages": "5957-5964 (PMLR proceedings pagination; PDF internal pages 1-8)",
+    "pmlr_url": "https://proceedings.mlr.press/v195/chae23a.html",
+    "pdf_url": "https://proceedings.mlr.press/v195/chae23a/chae23a.pdf",
+    "verbatim_quotes": [
+      {
+        "location": "Abstract, p. 1",
+        "text": "Due to the nature of GAN, the mode-collapse is likely to occur when we accidentally find an optimal point for the maximin problem, rather than the original minimax problem (Goodfellow, 2016)."
+      },
+      {
+        "location": "Section 2.1.2, Theorem 3 (Informal version of Theorem 6.8 (Chae et al., 2023)), p. 4",
+        "text": "A stationary point z* satisfies S_res(DF(z*)) >= 0, nabla^2_{yy} f(z*) <= 0, and s_0(z*) < 1/2L if and only if there exists 0 < eta* < 1/L such that two-timescale EG with sufficiently large tau locally converges to z* for any eta in (eta*, 1/L)."
+      },
+      {
+        "location": "Section 2.2.1, p. 4",
+        "text": "So, one may consider choosing, for example, {y' in y* + R(nabla^2_{yy} f(x*, y*)) : ||y' - y*|| <= h(delta)} rather than {y' : ||y' - y*|| <= h(delta)} in the original definition. We call the resulting notion of local optimum the local restricted minimax point, as we restricted the neighborhood in the range of the Hessian of the maximization player."
+      },
+      {
+        "location": "Section 2.2.2, Example 1, p. 4 (note: proof in Appendix C establishes the result for a > 0; the text contains a typographical slip 'a < 0')",
+        "text": "A function f(x, y) = -(a/2) x^2 + cxy with constants a > 0 and c != 0 does not have a global minimax point in general, but has a local minimax point (0, 0) for any a < 0. On the other hand, the unique stationary point (0, 0) is not a local restricted minimax point."
+      }
+    ]
+  },
+  "no_exact_duplicate_found_in_searched_sources": true,
+  "scope_classification": "negative_resolution_for_autonomous_fixed_parameter_gradient_methods_plus_sharp_non_asymptotic_degenerate_barriers_plus_comparative_resolution_of_section_2_2_2_local_optimality_taxonomy",
+  "sweep_date": "2026-12-07",
+  "search_methodology": {
+    "sources_queried": [
+      "Official PMLR v195 PDF of Chae, Kim, & Kim (COLT 2023, PDF pp. 1-8) read verbatim",
+      "Full PDF of Chae, Kim, & Kim (ICLR 2024, arXiv:2305.16242v2) read verbatim around Sections 3-6 (Definition 4, Proposition 3.1, Assumption 2', eq. (5) hemicurvature, Theorems 5.2-5.7)",
+      "Full PDF of Kim & Kim (ICML 2024, PMLR 235:24059-24093) read verbatim around Sections 4-6 (Algorithm 1 Alt2-EG-TS, Theorems 5.3-5.5, Theorem 6.1, open problem statement on Alt2-EG-ITS avoidance)",
+      "Zhang, Poupart, & Yu (JMLR 23(35):1-71, 2022) Theorems 4.1, 4.4, 5.2, 5.3, and Appendix C eqs. (C.8)-(C.14)",
+      "Ma, Yao, Ye, & Zhang (arXiv:2306.17443v1) Definition 3.5, Proposition 3.1, and Example 3.1",
+      "Hu & Simchi-Levi (arXiv:2611.38362v1) Theorems 5.1-5.2 on CLM convergence with gradient and comparison oracles",
+      "Web search across PMLR, arXiv, OpenReview, ICLR, ICML, COLT, JMLR, and Set-Valued and Variational Analysis through 2026-12-07",
+      "OpenAlex API title search for forward citations to Chae, Kim, & Kim (COLT 2023)"
+    ],
+    "keyword_queries": [
+      "\"Two-timescale Extragradient for Finding Local Minimax Points\" \"s_0\" \"S_res\" OR \"restricted Schur complement\" 2305.16242",
+      "\"Double-Step Alternating Extragradient with Increasing Timescale Separation for Finding Local Minimax Points\" Kim ICML 2024",
+      "\"Is There a First-Order Method that Only Converges to Local Minimax Optima\" 2024 OR 2025 OR 2026",
+      "\"local restricted minimax\" OR \"restricted Schur complement\" minimax 2024 OR 2025 OR 2026",
+      "\"Calm local optimality for nonconvex-nonconcave minimax problems\" Ma Yao Ye Zhang 2306.17443",
+      "\"calm local minimax\" \"2611.38362\" OR \"Hu\" \"Simchi-Levi\""
+    ],
+    "unresolved_gaps": [
+      "OpenAlex did not return an indexed record for the COLT 2023 open-problem short paper title, and forward-citation coverage across late 2025-2026 preprints without a complete live citation graph index is necessarily incomplete; coverage was supplemented by targeted arXiv/PMLR/JMLR inspection including Hu & Simchi-Levi (arXiv:2611.38362v1)."
+    ]
+  },
+  "related_literature_checked": [
+    {
+      "citation": "Chae, Kim, & Kim (COLT 2023, PMLR 195:5957-5964)",
+      "title": "Open Problem: Is There a First-Order Method that Only Converges to Local Minimax Optima?",
+      "overlap_classification": "TARGET_OPEN_PROBLEM",
+      "search_summary": "Poses the open question of whether a first-order method exists that converges only to local minimax optima (including non-strict points), highlights the s_0 < 1/(2L) restriction of two-timescale EG (Theorem 3), introduces local restricted minimax points (§2.2.1), establishes Appendix A Proposition 4 (restricted response y' = -B^+ C^T x + o(||x||) and S(DF) >= 0) and Appendix B Proposition 6 (SLM subseteq LRM), and asks what an appropriate notion of local minimax optimality is (§2.2.2, Example 1)."
+    },
+    {
+      "citation": "Jin, Netrapalli, & Jordan (ICML 2020, PMLR 119:4880-4889)",
+      "title": "What is Local Optimality in Nonconvex-Nonconcave Minimax Optimization?",
+      "overlap_classification": "PARTIAL_OVERLAP",
+      "search_summary": "Introduces Definition 14 of local minimax points (with radius function h(delta) -> 0), establishes second-order necessary and sufficient conditions when nabla^2_{yy} f is nondegenerate, proves infinity-timescale GDA converges locally to strict local minimax points, notes spurious non-minimax stability for finite-timescale GDA, and shows in Proposition 21 that global minimax points need not be local minimax when global inner maximizers jump discontinuously."
+    },
+    {
+      "citation": "Daskalakis & Panageas (NeurIPS 2018)",
+      "title": "The Limit Points of (Optimistic) Gradient Descent in Min-Max Optimization",
+      "overlap_classification": "RELATED_BACKGROUND",
+      "search_summary": "Exhibits spurious stable non-Nash/non-minimax limit points for GDA and OGDA in smooth min-max games."
+    },
+    {
+      "citation": "Mazumdar, Jordan, & Sastry (arXiv:1901.00838, 2019)",
+      "title": "On Finding Local Nash Equilibria (and Only Local Nash Equilibria) in Zero-Sum Games",
+      "overlap_classification": "PARTIAL_OVERLAP",
+      "search_summary": "Appendix B Example 2 and Propositions 12-13 exhibit strict global maximin quadratic attractors for Consensus Optimization and Symplectic Gradient Adjustment. Our Theorem 1C(3)-(4) complements these with exact closed-form Schur-Cohn trace/determinant identities on the L-smooth family M(eps) across all gamma, lambda > 0, alongside our all-tau rational similarity Theorem 1A and Alt2-EG-FTS comparison."
+    },
+    {
+      "citation": "Wang, Zhang, & Ba (ICLR 2020; arXiv:1910.07512)",
+      "title": "On Solving Minimax Optimization Locally: A Follow-the-Ridge Approach",
+      "overlap_classification": "PARTIAL_OVERLAP",
+      "search_summary": "Section 3 exhibits a strict global maximin quadratic attractor for GDA and proposes Follow-the-Ridge (a second-order/Hessian-preconditioned method) to avoid non-minimax stationary points. Our Theorem 1A extends GDA's spurious maximin example to an unconditional Q(tau)-similarity covering every fixed tau > 0 and every operator-function first-order method T(H_tau)."
+    },
+    {
+      "citation": "Fiez, Chasnov, & Ratliff (ICML 2020, PMLR 119:3133-3144)",
+      "title": "Implicit Learning Dynamics in Stackelberg Games: Equilibria Characterization, Convergence Analysis, and Empirical Study",
+      "overlap_classification": "RELATED_BACKGROUND",
+      "search_summary": "Studies differential Stackelberg equilibria (equivalent to strict local minimax points under nondegenerate follower Hessian)."
+    },
+    {
+      "citation": "Fiez & Ratliff (ICLR 2021; arXiv:2009.14820)",
+      "title": "Local Convergence Analysis of Gradient Descent Ascent with Finite Timescale Separation",
+      "overlap_classification": "PARTIAL_OVERLAP",
+      "search_summary": "Derives a game-dependent finite timescale separation lower bound tau > tau*(z*) from a guard-map generalized eigenproblem (which can be zero on uncoupled diagonal strict Nash games) for two-timescale GDA to locally converge to strict local minimax points. Our Corollary 1A.1 proves the exact trace-invariance curvature-ratio lower bound ||M_2||_2 / nabla^2_{yy} f_2 > tau and constructs an optimal Theta(tau)-conditioned isospectral pair on the complementary worst-case impossibility side."
+    },
+    {
+      "citation": "Zhang, Poupart, & Yu (JMLR 23(35):1-71, 2022)",
+      "title": "Optimality and Stability in Non-Convex Smooth Games",
+      "overlap_classification": "PARTIAL_OVERLAP",
+      "search_summary": "Proves Theorems 4.1 and 4.4 (quadratic LM / unconstrained global minimax classification and restricted PSD condition), Appendix C eqs. (C.8)-(C.14) (proportional radius and range/null-space response construction underlying Theorem 3A(3)), Theorem 5.2 (stability regions for unequal-stepsize EG and general k-step OGDA, whose k=2 case specializes to the complex-eigenvalue condition in Theorem 2B), and Theorem 5.3 (monotonicity of stability regions). Our distinct contributions are: exact epsilon-quadratic beta-EG determinant identity, non-asymptotic all-(eta, tau) barriers in terms of the COLT 2023 hemicurvature s_0 (1/(3L), 1/(2L), (2*beta-1)/(2*beta*L) up to 1/L), explicit closed-form critical thresholds tau_beta*(eta) and tau_OGDA*(eta), integer/rational separation witnesses, Part I Q(tau)-similarity and Alt2-EG-FTS comparison, and Part III LRM refutation (f_glob, automatic calmness, exact invariance group R_{>0} * O(d_y))."
+    },
+    {
+      "citation": "Chae, Kim, & Kim (ICLR 2024; arXiv:2305.16242v2)",
+      "title": "Two-timescale Extragradient for Finding Local Minimax Points",
+      "overlap_classification": "PARTIAL_OVERLAP",
+      "search_summary": "Introduces the restricted Schur complement S_res(DF) (Definition 4), hemicurvature iota_j and s_0 := max_j (-iota_j) (eq. (5)), and proves under Assumption 2' the asymptotic infinity-EG stability thresholds s_0 < 1/L (continuous time, Theorem 5.2) and s_0 < 1/(2L) (discrete time, Theorem 5.6; numbered Theorem 6.8 in the 2023 preprint cited by COLT 2023). Our Theorem 2A strengthens the discrete necessity to an exact non-asymptotic all-(eta, tau) impossibility, extends it to the simultaneous beta-EG family with ceiling 1/L, and provides exact closed-form tau_beta*(eta)."
+    },
+    {
+      "citation": "Kim & Kim (ICML 2024, PMLR 235:24059-24093)",
+      "title": "Double-Step Alternating Extragradient with Increasing Timescale Separation for Finding Local Minimax Points: Provable Improvements",
+      "overlap_classification": "PARTIAL_OVERLAP",
+      "search_summary": "Proposes Double-Step Alternating EG with fixed timescale separation (Alt2-EG-FTS, tau > 1, gamma = sqrt(tau), Algorithm 1 & Theorems 5.4-5.5) and increasing timescale separation (Alt2-EG-ITS, Theorem 6.1), removing the s_0 < 1/(2L) barrier for asymptotic tau > tau*(z*). Explicitly leaves instability/avoidance of strict non-minimax points for Alt2-EG-ITS open (§6). Our Theorem 1C(2) proves that at fixed normalized step size eta*L = Theta(1), Alt2-EG-FTS admits strict global maximin attractors of curvature Omega(L/sqrt(tau)) (expanding by Theta(sqrt(tau)) over tau-GDA's O(L/tau) ceiling; open-right-half-plane trace positivity yields the conditional small-eta envelope b < L/tau + eta*L^2/sqrt(tau)), and our Theorem 2A(4) exhibits an explicit L=5/2 witness strictly beyond s_0 = 1/L where Alt2-EG-FTS succeeds."
+    },
+    {
+      "citation": "Ma, Yao, Ye, & Zhang (Set-Valued and Variational Analysis, 2025; arXiv:2306.17443v1, 2023)",
+      "title": "Calm Local Optimality for Nonconvex-Nonconcave Minimax Problems",
+      "overlap_classification": "PARTIAL_OVERLAP",
+      "search_summary": "Formalizes calm local minimax points (Definition 3.5 & Proposition 3.1), develops nonsmooth first- and second-order optimality theory, and gives Example 3.1 (-x^2 + 2xy^3 - y^6) as a local witness separating CLM from LM. Our Theorems 3B-3C upgrade Example 3.1 to the globally minimax polynomial f_nc = -x^2 + x^4 + 2xy^3 - y^8, prove automatic calmness LRM subseteq CLM, refute LRM via the globally-concave-in-y separately coercive unique strict global minimax witness f_glob, and prove LRM's exact linear invariance group is R_{>0} * O(d_y) versus full player-separated diffeomorphism invariance of LM, CLM, and S_res >= 0."
+    },
+    {
+      "citation": "Hu & Simchi-Levi (arXiv:2611.38362v1, 2026)",
+      "title": "Beyond Second-Order Stationarity: Finding Local Minimax Points with Gradient and Comparison Oracles",
+      "overlap_classification": "PARTIAL_OVERLAP",
+      "search_summary": "Theorem 5.1 establishes local convergence to a nondegenerate CLM point (requiring nondegeneracy at the target), and Theorem 5.2 establishes almost-sure global convergence from nonstationary starts when every stationary point is nondegenerate and a CLM point exists, using gradients together with zeroth-order function-value comparisons and randomized restarts. Clearly distinct from our autonomous fixed-parameter gradient-only setting (Theorems 1A-1C), and complementary to the open problem for purely gradient-based non-autonomous methods without function comparisons or restarts."
+    },
+    {
+      "citation": "Mescheder, Nowozin, & Geiger (NeurIPS 2017)",
+      "title": "The Numerics of GANs",
+      "overlap_classification": "RELATED_BACKGROUND",
+      "search_summary": "Introduces Consensus Optimization (adding gamma * ||F||^2/2 gradient regularization) to stabilize bilinear games. Our Theorem 1C(3) derives exact symbolic trace/determinant identities proving Theta(L)-curvature spurious strict global maximin attractors."
+    },
+    {
+      "citation": "Balduzzi, Racaniere, Martens, Foerster, Tuyls, & Graepel (ICML 2018, PMLR 80:354-363)",
+      "title": "The Mechanics of n-Player Differentiable Games",
+      "overlap_classification": "RELATED_BACKGROUND",
+      "search_summary": "Introduces Symplectic Gradient Adjustment (SGA). Our Theorem 1C(4) derives exact symbolic trace/determinant identities proving Theta(L)-curvature spurious strict global maximin attractors under the fixed positive alignment weight convention lambda > 0."
+    }
+  ],
+  "conclusions": {
+    "novel_contributions": [
+      "Theorem 1A & Corollary 1A.1: Universal exact rational tau-isospectral similarity P(tau) over Q(tau) (and optimal Theta(tau)-conditioned companion P_opt(r) matching the trace-invariance lower bound ||M_2||_2/b > tau) between L-smooth strict global Nash/minimax and strict global maximin games (nabla^2_{yy} f > 0), proving unconditional full-trajectory impossibility on quadratic games for all autonomous fixed-timescale operator-function methods T(H_tau).",
+      "Theorem 1B: Universal continuity/boundary obstruction for all fixed-parameter autonomous methods with continuous linearization T(M) on Q_L, obstructing exponential attraction at bilinear games and uniform contraction / strict boundary stability along diag(a, t) (while noting case rho = 1 at t = 0 is realized by simultaneous GDA at tau = 1, eta = 1/(2L)).",
+      "Theorem 1C: Exact closed-form Schur-Cohn proofs of spurious strict global maximin attractors for Alternating tau-GDA (both orders, O(L/tau)), Kim-Kim Alt2-EG-FTS (revealing a Theta(sqrt(tau)) expansion to Omega(L/sqrt(tau)) at fixed normalized step size eta*L = Theta(1), with conditional open-right-half-plane trace envelope b < L/tau + eta*L^2/sqrt(tau)), Consensus Optimization, fixed-weight Symplectic Gradient Adjustment, and simultaneous tau-EG/tau-OGDA.",
+      "Theorem 2A: Exact symbolic epsilon-quadratic determinant identity for simultaneous unequal-stepsize beta-EG, non-asymptotic all-(eta, tau) impossibility for s_0 >= (2*beta-1)/(2*beta*L), exact closed-form critical tau_beta*(eta), strict separation between beta=4 and beta=1, ceiling s_0 < 1/L for the simultaneous beta-EG family, and strict beyond-1/L Alt2-EG-FTS witness at L = 5/2 (s_0 = 1/2 > 2/5).",
+      "Theorem 2B: Exact necessary-and-sufficient all-(eta, tau) barrier s_0 < 1/(3L) and closed-form critical threshold tau_OGDA*(eta) = eta^2*c^2*(3*eta*c^2 - 2*a)/(eta*c^2 - a) for two-timescale OGDA via the exact Cohn-Jury factorization -(r-2)^2(r+3)/r^2 <= 0, sharpness witness at a=1, c=3, L=4, and integer separation from tau-EG on a=1, c=2, L=3.",
+      "Theorems 3A-3C: Complete comparative resolution of COLT 2023 §2.2.2 among SLM, LRM, CLM, and LM via exact quadratic classification, universal inclusion LRM subsetneq CLM subsetneq LM on C^2/C^infty games, globally-concave-in-y separately coercive strict global minimax refutation f_glob of LRM, exact SL_2(Z) non-invariance of LRM and exact linear invariance group R_{>0} * O(d_y), versus full player-separated C^1-diffeomorphism invariance of LM, CLM, and S_res >= 0."
+    ],
+    "remaining_open_problems": [
+      "Almost-sure avoidance of strict non-minimax stationary points for purely gradient-based non-autonomous increasing-timescale first-order methods such as Alt2-EG-ITS without function-value comparisons or randomized restarts (explicitly left open by Kim & Kim, ICML 2024, §6; contrast Hu & Simchi-Levi, arXiv:2611.38362v1, which uses gradient and comparison oracles plus randomized restarts under target nondegeneracy in Theorem 5.1 and all-stationary-point nondegeneracy in Theorem 5.2).",
+      "Global convergence without Minty variational inequality (avoiding non-stationary limit cycles globally in general nonconvex-nonconcave smooth games using purely gradient-based methods)."
+    ]
+  }
+}
