@@ -1,0 +1,102 @@
+{
+  "problem_id": "sra_2016_s_divergence_hilbertianity",
+  "problem": "Open Problem 1 of Suvrit Sra, 'Positive definite matrices and the S-divergence' (Proceedings of the American Mathematical Society 144(7):2787-2797, 2016; DOI: 10.1090/proc/12953; arXiv:1110.1773v4, Section 3.1, p. 10, echoed in Section 7, bullet 3): Determine necessary and sufficient conditions on a subset X of the positive definite cone P_n so that exp(-beta * delta_S^2(X, Y)) is a positive definite kernel on X x X for all beta > 0 (equivalently, by Schoenberg's theorem, delta_S^2 is conditionally negative definite on X, i.e., (X, delta_S) embeds isometrically into a real Hilbert space).",
+  "verdict": "PARTIAL_OVERLAP_SCOPED",
+  "exact_match": "no",
+  "step0_sweep_date": "2026-12-03",
+  "angles_completed": ["A", "B", "C", "D", "E"],
+  "no_exact_duplicate_found_in_searched_sources": true,
+  "pedigree_verification": {
+    "doi": "10.1090/proc/12953",
+    "arxiv_id": "1110.1773v4",
+    "openalex_id": "https://openalex.org/W2158225132",
+    "openalex_cited_by_count": 192,
+    "semantic_scholar_paper_id": "e4bad5b78fd5b24a2976bcba7074d58b6dbf89ad",
+    "semantic_scholar_citation_count_initial_pass": 142,
+    "semantic_scholar_recheck_note": "HTTP 429 during independent re-verification; OpenAlex (192) and OpenCitations (69) reproduced.",
+    "opencitations_count": 69,
+    "verified_date": "2026-12-03",
+    "venue_tier": "Proceedings of the American Mathematical Society (192 reproduced OpenAlex citations, 69 reproduced OpenCitations citations)"
+  },
+  "primary_source": {
+    "authors": [
+      "Suvrit Sra"
+    ],
+    "title": "Positive definite matrices and the S-divergence",
+    "venue": "Proceedings of the American Mathematical Society, 144(7), 2787-2797",
+    "year": 2016,
+    "doi": "10.1090/proc/12953",
+    "arxiv_id": "1110.1773v4",
+    "arxiv_updated": "2013-12-27",
+    "target_claim": "arXiv:1110.1773v4, Section 3.1, p. 10 (echoed in Section 7, bullet 3): 'Open problem 1. Determine necessary and sufficient conditions on a set X subset P_n, so that e^{-beta delta_S^2(X,Y)} is a kernel function on X x X for all beta > 0.'"
+  },
+  "searched_sources": [
+    "Angle A: Primary manuscript arXiv:1110.1773v4 (read verbatim: Eq. (1.3), Proposition 2.3, Theorem 3.1, Lemma 3.4, Theorem 3.10, Remark 3.11, Section 3.1 Open Problem 1 and 5-point example, Section 7), Sra (Linear Algebra Appl. 616:125-138, 2021), and Sra's follow-up arXiv:2112.00056v2 (2026-09-29, Corollary 3.3).",
+    "Angle B: OpenAlex single-work record W2158225132 (192 citations reproduced), OpenCitations COCI API for doi:10.1090/proc/12953 (69 citations reproduced), and initial Semantic Scholar pass (142 citations; subsequent independent re-check hit HTTP 429, so Semantic Scholar totals are provisional). Targeted full-text inspection of key related works: Neeb & Olafsson (J. Funct. Anal. 2014, arXiv:1206.2039), Frank & Lieb (Calc. Var. PDE 2010, arXiv:0904.4275v2), Virosztek (Adv. Math. 2021, arXiv:1910.10447), Le & Nguyen (arXiv:2007.14034), Faraut & Harzallah (Ann. Inst. Fourier 1974), Faraut & Koranyi (1994), Zhang (arXiv:2602.08164v1, Feb 2026), Sra (arXiv:2608.29595, Aug 2026), arXiv:2603.28917 (Mar 2026), arXiv:2603.02483 (Mar 2026), arXiv:2611.28046 (submitted 2026-10-29), and Da Costa, Mostajeran, Ortega & Said (SIAM J. Math. Data Sci. 7(2):752-776, 2025, DOI: 10.1137/23M1613566).",
+    "Angle C: Targeted web searches for 'Positive definite matrices and the S-divergence', 'Open problem 1', 'S-divergence' + 'conditionally negative definite', 'S-divergence' + 'Poincare disk', 'S-divergence' + 'Hilbert', and 'Wallach set' + 'S-divergence'.",
+    "Angle D: Full sitemap scans of evidencepress.org/sitemap.xml (0 relevant hits), rstation.ai/sitemap.xml (0 hits), and lefttosolve.com/sitemap.xml (0 relevant hits).",
+    "Angle E: Zenodo REST API explicit AND queries, GitHub repository search, and aixiv.science search (0 relevant hits across all venues)."
+  ],
+  "zenodo_search_log": [
+    {"query": "\"Sra\" AND \"S-divergence\"", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"S-divergence\" AND \"Hilbert\"", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"S-divergence\" AND \"negative definite\"", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"S-divergence\" AND \"kernel\"", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"S-divergence\" AND \"hyperbolic\"", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"S-divergence\" AND \"conditionally\"", "total_hits": 0, "relevant_hits": 0}
+  ],
+  "github_and_alt_venue_log": {
+    "github_repo_queries": [
+      {"query": "\"S-divergence\" Hilbert", "total_count": 0},
+      {"query": "\"S-divergence\" \"negative definite\"", "total_count": 0},
+      {"query": "\"1110.1773\" kernel", "total_count": 0}
+    ],
+    "evidencepress_sitemap_hits": 0,
+    "rstation_ai_sitemap_hits": 0,
+    "lefttosolve_sitemap_hits": 0,
+    "aixiv_science_hits": 0
+  },
+  "closest_prior_art": [
+    {
+      "citation": "Suvrit Sra, 'Positive definite matrices and the S-divergence', Proc. AMS 144(7):2787-2797, 2016 (arXiv:1110.1773v4).",
+      "relationship": "Primary source. Defines delta_S^2 (Eq. (1.3)), proves congruence and inversion invariance (Proposition 2.3), metricity (Theorem 3.1), scalar/diagonal CND (proof of Lemma 3.4), the full real-cone Wallach set {1/2, 1, ..., (n-1)/2} U ((n-1)/2, inf) (Theorem 3.10; complex range follows from Faraut & Koranyi 1994, Ch. VII), commuting-subset Hilbertianity (Remark 3.11), and a 5-point full-cone CND failure example (§3.1). Explicitly poses Open Problem 1 (§3.1, p. 10; §7 bullet 3)."
+    },
+    {
+      "citation": "Karl-Hermann Neeb and Gestur Olafsson, 'Reflection positivity and conformal symmetry', J. Funct. Anal. 266(4):2174-2224, 2014 (arXiv:1206.2039, Section 6, Propositions 6.1-6.2); Rupert L. Frank and Elliott H. Lieb, 'Inversion positivity and the sharp Hardy-Littlewood-Sobolev inequality', Calc. Var. PDE 39:85-99, 2010 (arXiv:0904.4275v2, Lemma 2.1 and Remark 2.4).",
+      "relationship": "Direct prior proof of the exact threshold in Theorem 3(c). Neeb & Olafsson Proposition 6.1 proves that f_s(p + q^sharp) = ((y+y')^2 + ||x-x'||_2^2)^{-s/2} on R^2 x (0, inf) is positive definite iff s in {0} U [1, inf) (with Proposition 6.2 giving the ball model), and Frank & Lieb establish the sharp reflection-positivity boundary in the Riesz range. Setting s = 2*beta yields exactly {0} U [1/2, inf). Our Theorem 3(c) transfers this threshold to S_c P_2(C) via the explicit upper-half-space determinant identification and supplies a self-contained elementary two-height proof."
+    },
+    {
+      "citation": "Eric A. Carlen, Elliott H. Lieb, and Robert Seiringer, in Daniel Virosztek, 'The metric property of the quantum Jensen-Shannon divergence', Adv. Math. 380:107595, 2021 (arXiv:1910.10447, Theorem 2).",
+      "relationship": "Direct prior proof implying the n = 2 constant-trace case of Theorem 3(a) and the positive-definite-normal (W > 0) subcase of Theorem 2(b): applying Virosztek's Theorem 2 to f_eta(x) = -log(x + eta) and letting eta -> 0+ yields CND of delta_S^2 on positive-definite 2x2 density matrices, and congruence plus scaling extends this to {tr(WX) = c} for W > 0."
+    },
+    {
+      "citation": "Teng Zhang, 'Metric Properties: From S-Divergence to Quantum Jensen Divergence', arXiv:2602.08164v1 (Feb 2026, Theorem 1.6 and Sections 8-9).",
+      "relationship": "Direct prior implication for the n >= 3 failure in Theorem 3(a). Zhang's Theorem 1.6 gives a QJSD CND violation on real trace-1 3x3 matrices; combined with his shifted-S integral representation (§§8-9), this implies that some shifted tuple {X_i + t*I_3} (preserving common trace) violates S-divergence CND, which by padding and rescaling yields failure for all n >= 3. Our separate contribution in Theorem 3(a) is the explicit exact integer trace-30 witness (det in {28, 1000, 198}) and the 12-point constant-trace/constant-determinant witness."
+    },
+    {
+      "citation": "Jacques Faraut and Khelifa Harzallah, 'Distances hilbertiennes invariantes sur un espace homogene', Ann. Inst. Fourier 24(3):171-217, 1974 (Theorem 7.5); Jacques Faraut and Adam Koranyi, 'Analysis on Symmetric Cones', Oxford Univ. Press, 1994 (Chapter VII).",
+      "relationship": "Direct prior proof of the n = 2 real constant-determinant Hilbertianity in Theorem 3(b) and background for complex symmetric-cone Wallach sets. Faraut & Harzallah Theorem 7.5 proves that the invariant kernel 2*log(cosh(r/2)) on H^2 (curvature -1) is of negative type, which coincides exactly with delta_S^2 on S_1 P_2(R) cong H^2. Our Theorem 3(b) presents an explicit elementary l^2 realization Phi(z) = (z^k / sqrt(k))_{k>=1} of that kernel alongside explicit exact integer/Gaussian-integer refutations for n >= 3 (real) and n >= 2 (complex)."
+    },
+    {
+      "citation": "Suvrit Sra, 'Positive definite functions of noncommuting contractions, Hua-Bellman matrices, and a new distance metric', arXiv:2112.00056v2 (Sep 2026, Corollary 3.3).",
+      "relationship": "Gives the Poincare-disk determinant formula for S_1 P_2(R) up to a factor of 2 in the context of Hua-Bellman kernels on noncommuting contractions."
+    },
+    {
+      "citation": "Thanh Hieu Le and Thi Ngan Nguyen, 'Simultaneous diagonalization via congruence of Hermitian matrices: some equivalent conditions and a numerical solution', arXiv:2007.14034 (Theorems 3-4).",
+      "relationship": "Establishes simultaneous-diagonalization-via-congruence criteria for finite families of Hermitian matrices, which our Theorem 1 applies alongside Sra's Proposition 2.3 and Remark 3.11."
+    },
+    {
+      "citation": "Suvrit Sra, 'GPT, the Counterexample Machine', arXiv:2608.29595 (Aug 2026).",
+      "relationship": "Cites Sra (2016) only for convex-body volume divergence (Sra 2013) and Lorentzian Jensen-Bregman triangle-inequality counterexamples (items 14-15). Does not address Open Problem 1."
+    },
+    {
+      "citation": "N. Da Costa, C. Mostajeran, J.-P. Ortega, and Salem Said, 'Invariant kernels on Riemannian symmetric spaces: a harmonic-analytic approach', SIAM Journal on Mathematics of Data Science 7(2):752-776, 2025 (DOI: 10.1137/23M1613566; arXiv:2310.19270).",
+      "relationship": "Studies Gaussian kernels of the affine-invariant Riemannian geodesic distance on symmetric spaces (showing they fail to be PD on non-flat spaces), distinct from the non-geodesic log-det S-divergence delta_S^2."
+    }
+  ],
+  "novelty_assessment": "Targeted prior-art checks (provisional to the sources screened) found no exact predecessor for: (1) the complete dimension-by-dimension classification of all affine subspace slices of P_2(R) and P_2(C) (Theorem 2, crediting Carlen-Lieb-Seiringer / Virosztek Theorem 2 for the W > 0 subcase); (2) the explicit closed-form delta_S^2 formula and (2n-2)-dimensional non-commuting delta_S-Hilbertian manifolds O_{A,alpha} for alpha in (-1, inf) \\ {0} (Theorem 4); (3) the exact translation-invariant 4th-order local CND obstruction Q_4, unconditional local non-positivity on all 2D affine and all 4-point balanced stencils, and 5-point violation in every open ball of P_n(F) for n >= 2 (Theorem 5); and (4) six explicit exact integer / Gaussian-integer CND witnesses (exact integer counterpart to Sra's §3.1 5-point full-cone example, indefinite complex 3D hyperplane witness, trace-30 3x3 witness, 12-point det=46656/tr=189 real orthogonal-orbit witness, 5-point det=1 complex regular-tetrahedron witness with exact value 4*log(256/243), and local eps=1/100 witness at operator-norm radius 1/20). By contrast, Theorem 1 applies Sra (Prop. 2.3, Lemma 3.4, Rem. 3.11) and Le-Nguyen (Thms. 3-4); Theorem 3(a)'s n <= 2 vs. n >= 3 dichotomy follows from Carlen-Lieb-Seiringer/Virosztek (Thm. 2) and Zhang (arXiv:2602.08164v1, Thm. 1.6 & §§8-9); Hilbertianity of S_c P_2(R) in Theorem 3(b) follows from Faraut-Harzallah (1974, Thm. 7.5) and Sra (arXiv:2112.00056v2, Cor. 3.3); and the sharp Wallach threshold {0} U [1/2, inf) in Theorem 3(c) is Neeb-Olafsson (2014, Props. 6.1-6.2) / Frank-Lieb (2010, Lemma 2.1 & Rem. 2.4) transferred to S_c P_2(C) via the upper-half-space determinant identification.",
+  "unresolved_gaps": [
+    "The published Proc. AMS PDF (10.1090/proc/12953) is paywalled on ams.org; verbatim citations to Sra (2016) are cross-checked against the open-access final preprint arXiv:1110.1773v4 (27 Dec 2013).",
+    "Semantic Scholar returned HTTP 429 during independent re-verification, so its citation counts and screening totals remain unverified; novelty judgments for Theorems 2, 4, 5 and the explicit witnesses are provisional to the targeted sources checked."
+  ]
+}
