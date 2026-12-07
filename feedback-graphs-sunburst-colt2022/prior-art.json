@@ -1,0 +1,241 @@
+{
+  "problem_id": "marinov_2022_feedback_graphs_finite_time",
+  "verdict": "PARTIAL_OVERLAP",
+  "exact_match": "no",
+  "target_problem": {
+    "title": "Open Problem: Finite-Time Instance Dependent Optimality for Stochastic Online Learning with Feedback Graphs",
+    "authors": [
+      "Teodor Vanislavov Marinov",
+      "Mehryar Mohri",
+      "Julian Zimmert"
+    ],
+    "venue": "Proceedings of the 35th Conference on Learning Theory (COLT 2022), PMLR 178:5644-5649",
+    "year": 2022,
+    "pmlr_url": "https://proceedings.mlr.press/v178/open-problem-marinov22a.html",
+    "pdf_url": "https://proceedings.mlr.press/v178/open-problem-marinov22a/open-problem-marinov22a.pdf",
+    "companion_paper": {
+      "title": "Stochastic Online Learning with Feedback Graphs: Finite-Time and Asymptotic Optimality",
+      "authors": [
+        "Teodor Vanislavov Marinov",
+        "Mehryar Mohri",
+        "Julian Zimmert"
+      ],
+      "venue": "Advances in Neural Information Processing Systems (NeurIPS 2022)",
+      "arxiv_id": "2206.10022",
+      "arxiv_url": "https://arxiv.org/abs/2206.10022"
+    },
+    "verbatim_statements": {
+      "lp1": "c*(Delta, G) := min_{x in R_+^K} <x, Delta> s.t. sum_{j in N_i} x_j >= 1 / Delta_i^2, forall i in [K] \\ I*. (LP1)",
+      "open_problem_1": "Characterize the functions d in R^{D x G} for which the following holds. For any graph G in G, gap vector Delta in D, and algorithm A, there exists a stochastic online learning problem instance with feedback graph G and rewards with means consistent with Delta so that the regret of A is lower bounded by Reg(T) / (c*(Delta, G) log(T) + 1/Delta_min) >= min(d(G, Delta), T^alpha) for all alpha > 0, T in N. (COLT 2022, Section 3, p. 3; printed as d(G, Delta) \\wedge T^alpha)",
+      "theorem_1": "For any Delta_min and K, there exists a graph G such that for any algorithm, there exists an instance with a unique optimal arm, such that the regret of the algorithm satisfies Reg(T) / (c* log(T) + 1/Delta_min) = Omega_tilde(K^{1/8}), for any T s.t. O(exp(K^{1/8})) >= T >= Omega(K^{3/4} / Delta_min). (COLT 2022, Section 3.1, p. 4)",
+      "lemma_2_lp2_colt_printed": "Fix any instance with rewards vector mu in [0, 1/2]^K and arbitrary feedback graph G. Let Lambda_s(mu) be the set of problem instances with means mu' in mu + [0, 1/2^{s-1}]^K. Then for any algorithm and all s in R_+, there exists an instance in Lambda_s(mu) such that the regret of the algorithm is bounded by the following LP: min_{x in R^[K]} <Delta^s, x> s.t. sum_{j in N_i} x_j >= 1 / 2^{2s}, forall i in Gamma_s, (LP2_COLT) where Gamma_s = {i in [K] : Delta_i <= 1/2^{s-1}}. (COLT 2022, Section 3.1, p. 4; printed display omits nonnegativity x >= 0 and explicit max(2^{-s}, Delta_j) weights)",
+      "lp2_companion_nonnegative": "The NeurIPS 2022 companion paper (arXiv:2206.10022, Section 5) supplies the explicit clipped gap weights max(t, Delta_j) and defines d*(G, mu), while its printed LP2 display likewise writes x in R^[K]; our proof explicitly enforces nonnegativity x in R_+^K to make the phase LP well-posed: D_LP2(G, Delta, t) := min_{x in R_+^K} sum_{j in V} max(t, Delta_j) x_j s.t. sum_{j in N_G[i]} x_j >= 1 / t^2 for all i in Gamma_G(t) = {i in V : Delta_i <= 2t}, with d*(G, mu) = max_{s >= 0, 2^{-s} >= Delta_min} D_LP2(G, Delta, 2^{-s}).",
+      "open_problem_2": "What is a necessary and sufficient condition on G for which we can guarantee d = O(c*)? (COLT 2022, Section 3.1, p. 4)"
+    },
+    "verification_date": "2026-12-07"
+  },
+  "angles_completed": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "evidence": [
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/2206.10022",
+      "title": "Stochastic Online Learning with Feedback Graphs: Finite-Time and Asymptotic Optimality",
+      "authors": [
+        "Teodor Vanislavov Marinov",
+        "Mehryar Mohri",
+        "Julian Zimmert"
+      ],
+      "publication": "NeurIPS 2022 (arXiv:2206.10022)",
+      "quote": "If the graph G is such that C(G) has no path of length greater than two between any two vertices, then, for any instance mu, c* + |I*|/Delta_min >= d*.",
+      "notes": "Primary partial-overlap companion paper. Supplies the clipped gap weights max(t, Delta_j) in LP2 and defines d* (its printed LP2 display still writes x in R^[K]; our proof adds explicit nonnegativity x in R_+^K), proves the reinforced-wheel Omega_tilde(K^{1/8}) separation (Theorem 4.1), proves Reg(T) <= O(log^2(1/Delta_min) d* + c* log T + gamma(G) K log K) (Theorem 5.2), and proves Lemma 7.2 only for disjoint unions of generalized stars (twin-quotient C(G) having no path of length > 2). Leaves open: (i) full combinatorial characterization of bounded rho(G) = sup_mu d*/(c* + 1/Delta_min), (ii) removing the additive gamma(G) K log K burn-in, (iii) general supergraph lower bounds beyond the reinforced wheel, and (iv) uniform tilde{O}(c* log T + 1/Delta_min) algorithms when rho(G) diverges."
+    },
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/1510.08108",
+      "title": "Online Learning with Gaussian Payoffs and Side Observations",
+      "authors": [
+        "Yifan Wu",
+        "Andras Gyorgy",
+        "Csaba Szepesvari"
+      ],
+      "publication": "NeurIPS 2015 (arXiv:1510.08108)",
+      "notes": "Foundational paper on Gaussian side-observation bandits establishing non-asymptotic problem-dependent lower bounds and matching upper bounds in the asymptotic / finite-time minimax regimes; does not study the COLT 2022 phase-LP proxy d* or sunburst/hubbed-sunburst graph characterizations."
+    },
+    {
+      "venue": "A",
+      "url": "https://jmlr.org/papers/v18/16-340.html",
+      "title": "Reward Maximization Under Uncertainty: Leveraging Side-Observations on Networks",
+      "authors": [
+        "Swapna Buccapatnam",
+        "Fang Liu",
+        "Atilla Eryilmaz",
+        "Ness B. Shroff"
+      ],
+      "publication": "Journal of Machine Learning Research (JMLR), 18(216):1-34, 2018",
+      "notes": "Journal extension of Buccapatnam et al. (SIGMETRICS 2014) establishing the asymptotic LP1 benchmark c*(Delta, G) and asymptotically optimal policies for stochastic bandits with side observations; does not analyze finite-time LP2 proxy ratios rho(G) or non-asymptotic graph barriers."
+    },
+    {
+      "venue": "A",
+      "url": "https://jmlr.org/papers/v20/18-869.html",
+      "title": "On the Optimality of the Hedge Algorithm in the Stochastic Regime",
+      "authors": [
+        "Jaouad Mourtada",
+        "Stephane Gaiffas"
+      ],
+      "publication": "Journal of Machine Learning Research (JMLR), 20(83):1-28, 2019",
+      "notes": "Full-information (complete-graph) stochastic regret analysis of Hedge showing O(log K / Delta_min) finite-time bounds without a log T term; does not treat general undirected feedback graphs or LP1/LP2 ratios."
+    },
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/1903.01083",
+      "title": "Stochastic Online Learning with Probabilistic Graph Feedback",
+      "authors": [
+        "Shuai Li",
+        "Wei Chen",
+        "Zheng Wen",
+        "Kwong-Sak Leung"
+      ],
+      "publication": "AAAI 2020, 34(4):4675-4682 (arXiv:1903.01083)",
+      "notes": "Studies stochastic bandits with probabilistic edge-activation feedback graphs via UCB/Thompson-sampling variants; does not address LP1/LP2 instance-dependent finite-time optimality."
+    },
+    {
+      "venue": "B",
+      "url": "https://arxiv.org/abs/2304.12466",
+      "title": "Instance-Optimality in Interactive Decision Making: Toward a Non-Asymptotic Theory",
+      "authors": [
+        "Andrew Wagenmaker",
+        "Dylan J. Foster"
+      ],
+      "publication": "COLT 2023, PMLR 195:1322-1472 (arXiv:2304.12466)",
+      "notes": "Cites Marinov, Mohri, and Zimmert (2022). Develops a general non-asymptotic instance-optimality theory (Allocation-Estimation Coefficient) for interactive decision making and RL; does not resolve the combinatorial characterization of feedback graphs with bounded rho(G) or the sunburst/hubbed-sunburst frontier."
+    },
+    {
+      "venue": "B",
+      "url": "https://proceedings.mlr.press/v216/gou23a.html",
+      "title": "Stochastic Graphical Bandits with Heavy-Tailed Rewards",
+      "authors": [
+        "Yutian Gou",
+        "Jinfeng Yi",
+        "Lijun Zhang"
+      ],
+      "publication": "UAI 2023, PMLR 216:734-744",
+      "notes": "Cites both COLT 2022 and NeurIPS 2022 Marinov et al. papers. Studies heavy-tailed reward distributions under feedback graphs rather than Gaussian finite-time LP1/LP2 optimality."
+    },
+    {
+      "venue": "B",
+      "url": "https://arxiv.org/abs/2503.07824",
+      "title": "Pure Exploration with Feedback Graphs",
+      "authors": [
+        "Alessio Russo",
+        "Yichen Song",
+        "Aldo Pacchiano"
+      ],
+      "publication": "AISTATS 2025, PMLR 258:1810-1818 (arXiv:2503.07824)",
+      "notes": "Cites Marinov et al. (NeurIPS 2022). Studies fixed-confidence best-arm identification sample complexity rather than cumulative finite-time regret vs LP1/LP2."
+    },
+    {
+      "venue": "B",
+      "url": "https://arxiv.org/abs/2610.40861",
+      "title": "Near-Optimal First-Order Regret for Bandits with Feedback Graphs",
+      "authors": [
+        "Mengxiao Zhang",
+        "Yuheng Zhang",
+        "Haipeng Luo",
+        "Paul Mineiro"
+      ],
+      "publication": "arXiv:2610.40861 (Oct 2026)",
+      "notes": "Cites Marinov et al. (NeurIPS 2022). Studies first-order (small-loss) regret bounds rather than gap-dependent LP1/LP2 finite-time optimality."
+    },
+    {
+      "venue": "C",
+      "url": "https://arxiv.org/abs/2306.02971",
+      "title": "Online Learning with Feedback Graphs: The True Shape of Regret",
+      "authors": [
+        "Tomas Kocak",
+        "Alexandra Carpentier"
+      ],
+      "publication": "ICML 2023, PMLR 202:17260-17282 (arXiv:2306.02971)",
+      "notes": "Characterizes minimax (worst-case over instances) regret for feedback graphs in the small-T regime (T <= alpha^3). Does not study the instance-dependent LP1/LP2 ratio rho(G) or sunburst graph characterizations."
+    },
+    {
+      "venue": "D",
+      "url": "https://arxiv.org/abs/2305.15383",
+      "title": "On the Minimax Regret for Online Learning with Feedback Graphs",
+      "authors": [
+        "Khaled Eldowa",
+        "Emmanuel Esposito",
+        "Tommaso Cesari",
+        "Nicolo Cesa-Bianchi"
+      ],
+      "publication": "NeurIPS 2023 (arXiv:2305.15383)",
+      "notes": "Refines minimax regret via q-Tsallis entropy for strongly observable undirected feedback graphs; does not address instance-dependent LP1/LP2 bounds."
+    },
+    {
+      "venue": "D",
+      "url": "https://arxiv.org/abs/2206.00557",
+      "title": "A Near-Optimal Best-of-Both-Worlds Algorithm for Online Learning with Feedback Graphs",
+      "authors": [
+        "Chloe Rouyer",
+        "Dirk van der Hoeven",
+        "Nicolo Cesa-Bianchi",
+        "Yevgeny Seldin"
+      ],
+      "publication": "NeurIPS 2022 (arXiv:2206.00557)",
+      "notes": "Best-of-both-worlds algorithm for feedback graphs achieving adversarial plus stochastic independence-number bounds; does not achieve LP1 instance-dependent c* optimality or resolve the COLT 2022 finite-time open problems."
+    },
+    {
+      "venue": "D",
+      "url": "https://arxiv.org/abs/2206.00873",
+      "title": "Nearly Optimal Best-of-Both-Worlds Algorithms for Online Learning with Feedback Graphs",
+      "authors": [
+        "Shinji Ito",
+        "Taira Tsuchiya",
+        "Junya Honda"
+      ],
+      "publication": "NeurIPS 2022 (arXiv:2206.00873)",
+      "notes": "Best-of-both-worlds algorithms for strongly and weakly observable feedback graphs via FTRL; does not target LP1 c* instance-dependent finite-time optimality or characterize rho(G)."
+    },
+    {
+      "venue": "E",
+      "url": "https://arxiv.org/abs/2611.04307",
+      "title": "Nearly Linear-Time Follow-the-Perturbed-Leader for Weakly Observable Graph Bandits",
+      "authors": [
+        "Jongyeong Lee",
+        "Hyundam Yoo"
+      ],
+      "publication": "arXiv:2611.04307 (Nov 2026)",
+      "notes": "Proposes a nearly linear-time FTPL best-of-both-worlds policy for directed weakly observable feedback graphs with O_tilde(delta_*^{1/3} T^{2/3}) adversarial and O_tilde(delta_* log T / Delta_min^2) stochastic bounds; does not address undirected LP1/LP2 instance-dependent optimality or sunburst characterizations."
+    },
+    {
+      "venue": "E",
+      "url": "https://arxiv.org/abs/2606.03851",
+      "title": "The Price of Partial Information with Switching Costs: A Complete Characterization for Feedback Graphs",
+      "authors": [
+        "Nicolò Cesa-Bianchi",
+        "Tommaso Cesari",
+        "Roberto Colomboni",
+        "Emmanuel Esposito",
+        "Federico Fusco",
+        "Tomer Koren"
+      ],
+      "publication": "arXiv:2606.03851 (Jun 2026)",
+      "notes": "Recent 2026 arXiv preprints on feedback graphs focus on switching costs, temporal graphs (Gatmiry & Schneider COLT 2024, arXiv:2407.00571), contextual uninformed graphs (Zhang et al. ICML 2024, arXiv:2402.08127), first-order bounds (arXiv:2610.40861), and weakly observable FTPL (arXiv:2611.04307); Zenodo query for 'Finite-Time Instance Dependent Optimality' returned 0 records. No published or preprint paper through December 2026 resolves the sunburst characterization of rho(G), eliminates the gamma(G) K log K burn-in of Marinov et al. Theorem 5.2, establishes the universal hubbed-sunburst lower bound hsb(G)^{1/4}, or proves uniform tilde{O}(c* log T + 1/Delta_min) regret on all generalized pendant-leaf extensions H o L."
+    }
+  ],
+  "novelty_delta_summary": {
+    "theorem_1": "Novel uniform combinatorial characterization of the local phase-LP proxy ratio rho(G) = sup_mu d*(G, mu) / (c*(Delta, G) + 1/Delta_min) via the sunburst number sb(G): (4/5) sqrt(sb(G)) <= rho(G) <= 540 sb(G) + 180 for every undirected graph G (|V(G)| >= 2), with exact empty-graph formula rho(K_{p+1}_bar) = 4p/(p+3), exact zero-sunburst threshold sup{rho(G) : sb(G) = 0} = 4, universal upper bound rho(G) <= 1 + sqrt(2 alpha(G)), sharp exponents 1/2 (subdivided stars S_m^(2) and split coronas K_m o K_1) and 1 (complete rooted b-ary trees T_{b,r+2}), exact family equivalence sup rho(G) < infinity iff sup sb(G) < infinity, and unifying O(1) corollaries for AT-free, circular-arc, P_5-free bipartite, cograph, and bounded-degree graphs (strictly generalizing Marinov et al. NeurIPS 2022 Lemma 7.2). Fixed-gap Open Problem 1 and the exact graph characterization for actual regret remain open.",
+    "theorem_2": "Novel burn-in-free randomized phase-LP algorithm A_rand eliminating the additive gamma(G) K log K burn-in of Marinov, Mohri, & Zimmert (NeurIPS 2022, Theorem 5.2), proving Reg(T) <= 2 + 983040 (1 + ceil(log_2(12/Delta_min))) ln(2KT) d*(G, mu) for every graph G, unique-optimum mu in [0,1]^K, and T >= 1. Preserves the trade-off that ln(2KT) multiplies d* (unlike Theorem 5.2's additive log^2(1/Delta_min) d* + c* log T + gamma(G) K log K), while combining with Theorem 1 to prove that bounded sb(G) (equivalently bounded rho(G)) is sufficient for uniform tilde{O}(c* ln T + 1/Delta_min) finite-time regret.",
+    "theorem_3": "Novel universal hubbed-sunburst lower bound extending Marinov et al.'s Omega_tilde(K^{1/8}) reinforced-wheel separation to every supergraph G with hsb(G) >= 16 (q = floor(hsb(G)^{1/4}) >= 2, arbitrary edges among intermediates, between hub and root/intermediates, and external vertices): Reg(T)/B >= q/768 = Omega(hsb(G)^{1/4}) and Reg(T)/B_T >= q/(768 ln T) for all T >= T_0, and at lambda = q^2/K (T_0 = floor(q^6 K^2 / 16)) Reg(T_0)/B_{T_0} >= q/(2688 ln K) = Omega(hsb(G)^{1/4} / ln K). Proves that unbounded hsb(G) rules out uniform O(B) regret and super-polylogarithmic growth hsb(G) = omega(polylog(K)) (in particular hsb(G) = Omega(K^alpha), alpha > 0) rules out any uniform polylog(K, T, 1/Delta_min) B_T guarantee, while noting that logarithmic growth hsb(G) = Theta(ln K) on padded-isolate graphs still admits polylog(K, T, 1/Delta_min) B_T regret.",
+    "theorem_4": "Novel LP1 Core-Projection Lemma (c*(Delta|_{V(H^+)}, H^+) <= 2 c*(Delta, G), sb(H^+) <= sb(H) + 1) and hybrid polynomial-time algorithm A_cor (with explicit |W_s| >= 2 and |W_s| = 1 Step B analysis) proving Reg(T) <= O((sb(H) + 1) ln(2KT) log_2(24/Delta_min) (c* + 1/Delta_min)) on every generalized pendant-leaf extension G = H o L of any base graph H. For every base graph H with bounded sb(H) = O(1) (including cliques, stars, AT-free, circular-arc, cograph, P_5-free bipartite, and bounded-degree bases), this yields uniform tilde{O}(c* ln T + 1/Delta_min) regret with hsb(G) <= max{1, hsb(H)} = O(1), strictly separating true finite-time optimality from bounded sb(G) on witness families with nonempty leaf attachments such as full split coronas K_m o K_1 and subdivided stars S_m^{(2)} where sb(G) = Theta(m) and rho(G) = Theta(sqrt(m)) diverge."
+  },
+  "unresolved_gaps": [
+    "OpenAlex anonymous API returned HTTP 429 during live query; Semantic Scholar API (ARXIV:2206.10022 and CorpusId:253443839), arXiv API, Zenodo API, and live web search were queried successfully."
+  ],
+  "recall_caveat": "PARTIAL_OVERLAP reflects that Marinov, Mohri, and Zimmert (NeurIPS 2022, arXiv:2206.10022) already introduce the clipped-weight phase-LP proxy d* (our proof adds explicit nonnegativity x >= 0), prove Lemma 7.2 for generalized-star unions, prove Theorem 5.2 with additive gamma(G) K log K burn-in, and prove an Omega_tilde(K^{1/8}) reinforced-wheel lower bound; no prior proof of our four main theorems (full sunburst characterization of rho(G), burn-in-free A_rand, universal hubbed-sunburst hsb(G)^{1/4} lower bound, and generalized corona algorithm A_cor) was located across these venues through December 2026."
+}
