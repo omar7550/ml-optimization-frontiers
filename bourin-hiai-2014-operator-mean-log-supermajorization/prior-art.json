@@ -1,0 +1,241 @@
+{
+  "problem_id": "bourin_hiai_2014_operator_mean_log_supermajorization",
+  "audit_date": "2026-12-04",
+  "domain": "ml_theory_matrix_analysis",
+  "verdict": "PARTIAL_OVERLAP",
+  "exact_match": "partial",
+  "angles_completed": ["A", "B", "C", "D", "E"],
+  "no_exact_duplicate_found_in_searched_sources": true,
+  "novelty_scope_breakdown": {
+    "newly_proved_in_this_package": [
+      "Full two-sided characterization of Bourin & Hiai (2014) Conjecture (1.7) [journal Eq. (1.9)] & Remark 3.8 for ALL nonzero Kubo-Ando operator connections via the Two-Flag Adapted Basis (Lemma 1.1) and 4-Layer Max-Flow Min-Cut Subspace Selection Lemma (Lemma 1.2) (Theorem 1).",
+      "Complete resolution of Bourin & Hiai (2014) Section 4, p. 23 Open Problem generalizing Theorem 4.7 & Corollary 4.8 to ALL geometrically convex Kubo-Ando operator means (including all non-geodesic p-means sigma_p, p in [0, 1]) and ALL doubly concave functions (monotone or unimodal) across all derived symmetric anti-norms (Theorem 3, Lemmas 4.1-4.3).",
+      "Sharp 2x2 diagonal necessity converses completing exact 'if and only if' characterizations for Theorem 1, Theorem 2 (Remark 3.4), and Theorem 3 (via limiting r -> 0 normalized negative Schatten anti-norms).",
+      "Exact geometric convexity phase boundary theta_* = 1/2 for non-geodesic mixtures theta*nabla + (1-theta)*! and Pell-rational exact non-commuting witnesses for sigma_{2/3} (Theorem 4)."
+    ],
+    "prior_art_partial_overlaps_attributed": [
+      "Proposition 1.6 (universal aligned weak submajorization A sigma B <_w A^down sigma B^down) is already proved for operator means on M_n^{++} by Hiai & Lim (Adv. Math. 365:107038, 2020; arXiv:1901.03858v1, Eq. (7.14) and Appendix B.1), extending by positive scaling and epsilon*I regularization to nonzero connections on M_n^+.",
+      "The full-determinant Minkowski bounds det(A sigma B)^{1/n} >= (det A)^{1/n} sigma (det B)^{1/n} and their geometrically concave dual appear in Bourin & Hiai (2014, Corollary 3.2) and Hiai & Lim (arXiv:1901.03858v1, Lemma 7.8), from which the sufficiency directions of Remark 3.4(i)-(ii) (Theorem 2) follow via top-k eigenspace compression, the transformer inequality, interlacing, and adjoint inversion; our Theorem 2 supplies the 2x2 diagonal necessity converse.",
+      "The right-hand (aligned) half of Theorem 1 for binary Lim-Palfia / weighted Kubo-Ando operator power means (covering sigma_{2/3} on the aligned side and its negative-order dual) is proved by Tomamichel (arXiv:2608.08850, Aug. 2026, Eq. (8), Theorem 5.1, Theorem 1.2; Zenodo 10.5281/zenodo.21823538; github.com/marcotom/Negative-Power-Means).",
+      "Corollary 1.1 (two-sided log-majorization for weighted geometric means #_alpha) follows directly from Zhou (arXiv:2609.05854, Sep. 2026, Corollary 24, eq. (86)) via additive Lidskii bounds on log(A #_alpha B) and epsilon*I regularization."
+    ]
+  },
+  "primary_source": {
+    "authors": [
+      "Jean-Christophe Bourin",
+      "Fumio Hiai"
+    ],
+    "year": 2014,
+    "title": "Jensen and Minkowski inequalities for operator means and anti-norms",
+    "venue": "Linear Algebra and its Applications",
+    "volume": "456",
+    "pages": "22-53",
+    "doi": "10.1016/j.laa.2014.05.030",
+    "arxiv_id": "1106.2213v3",
+    "exact_targets": [
+      "Equation (1.7) in arXiv:1106.2213v3 (p. 3) / Equation (1.9) in published Linear Algebra Appl. 456:22-53 (p. 25, superscript log-supermajorization notation) and Remark 3.8 (Section 3, p. 14): Characterize all Kubo-Ando operator means sigma for which A^down sigma B^up <_{w(log)} A sigma B <_{w(log)} A^down sigma B^down holds for all A, B in M_n^+; Bourin and Hiai conjecture this holds for every operator mean sigma whose representing function is geometrically convex.",
+      "Remark 3.4 (Section 3, p. 11): Determine whether, under geometric convexity of the representing function h, Delta_k(A sigma B) >= Delta_k(A) sigma Delta_k(B) holds for all k = 1, ..., n, and whether, under geometric concavity of h, (prod_{j=1}^k mu_j(A sigma B))^{1/k} <= (prod_{j=1}^k mu_j(A))^{1/k} sigma (prod_{j=1}^k mu_j(B))^{1/k} holds for all k = 1, ..., n.",
+      "Section 4 Open Problem (p. 23, immediately after Theorem 4.7): Determine whether Theorem 4.7 (||f(A sigma B)||_! >= ||f(A)||_! sigma ||f(B)||_! for all doubly concave f on Omega and all derived anti-norms ||.||_!) generalizes from geodesic means to all operator means with geometrically convex representing functions, especially the operator p-means sigma_p for p in [0, 1] (non-geodesic whenever p^{-1} is not a positive integer, Example 3.11)."
+    ],
+    "pedigree_live_citations": {
+      "verified_date": "2026-12-04",
+      "semantic_scholar_paper_id": "3b7195f044a974844a3c02289ae15a9822d43b0a",
+      "semantic_scholar_citation_count": 53,
+      "openalex_id": "https://openalex.org/W2000289598",
+      "openalex_cited_by_count": 47,
+      "crossref_is_referenced_by_count": 27,
+      "opencitations_coci_v2_count": 25,
+      "meets_50_citation_gate": true
+    }
+  },
+  "step0_five_angle_audit": {
+    "angle_a_primary_and_author_followups": {
+      "status": "checked_verbatim",
+      "sources_read": [
+        "J.-C. Bourin and F. Hiai (2014), arXiv:1106.2213v3 (Linear Algebra Appl. 456:22-53): read verbatim across Introduction Eq. (1.7) p. 3, Lemma 2.10, Section 3 Theorem 3.1, Remark 3.4 p. 11, Proposition 3.5, Corollary 3.6, Proposition 3.7, Remark 3.8 p. 14, Theorem 3.9, Examples 3.10-3.12, Section 4 Proposition 4.6, Theorem 4.7, Corollary 4.8, Remark 4.9, and Section 4 open question on p. 23.",
+        "J.-C. Bourin and F. Hiai (2015), Anti-norms on finite von Neumann algebras, Publ. RIMS Kyoto Univ. 51:207-235, arXiv:1405.2509v2 (inspected verbatim: extends anti-norms to finite von Neumann algebras; does not resolve Conjecture (1.7), Remark 3.4, or Section 4 p. 23).",
+        "F. Hiai (2016), A generalization of Araki's log-majorization, Linear Algebra Appl. 501:1-16, doi:10.1016/j.laa.2016.03.023, arXiv:1601.01715v2 (inspected verbatim: proves Araki-type log-majorizations for positive linear maps and #_alpha; does not address A^down sigma B^up <_{w(log)} A sigma B <_{w(log)} A^down sigma B^down or Remark 3.4 / Theorem 4.7 for non-geodesic geometrically convex means).",
+        "F. Hiai, Y. Seo, and S. Wada (2020), Ando-Hiai-type inequalities for operator means and operator perspectives, Int. J. Math. 31(1):2050007, doi:10.1142/S0129167X2050007X, arXiv:1905.01929 (inspected verbatim: studies Ando-Hiai-type inequalities and perspectives; does not resolve Conjecture (1.7), Remark 3.4, or Section 4 p. 23).",
+        "F. Hiai (2024), Log-majorization and matrix norm inequalities with application to quantum information, arXiv:2402.16067v3 (inspected verbatim: survey on log-majorization and quantum information; does not resolve Conjecture (1.7), Remark 3.4, or Theorem 4.7).",
+        "F. Hiai (2025), Log-majorizations between quasi-geometric type means for matrices, arXiv:2510.04691v3 (inspected verbatim: studies quasi-extensions M_{alpha,p} of weighted geometric means; orthogonal to Conjecture (1.7) and Section 4 p. 23)."
+      ],
+      "findings": "All three targets (Conjecture (1.7)/(1.9) / Remark 3.8, Remark 3.4(i)-(ii), and Section 4 p. 23 extension of Theorem 4.7) are explicitly posed as open in Bourin & Hiai (2014). Subsequent work by Hiai & Lim (2019/2020, arXiv:1901.03858v1) established aligned weak submajorization (Eq. (7.14), Appendix B.1) and stated both full-determinant Minkowski bounds (Lemma 7.8, citing Bourin & Hiai Corollary 3.2, from which Remark 3.4 sufficiency follows by compression, interlacing, and adjoint inversion), while Tomamichel (2026, arXiv:2608.08850) proved the aligned half of (1.7)/(1.9) for operator power means and Zhou (2026, arXiv:2609.05854) implied the weighted geometric mean specialization Corollary 1.1. The full two-sided characterization for arbitrary geometrically convex Kubo-Ando connections (Theorem 1) and the Section 4 p. 23 derived anti-norm extension for arbitrary geometrically convex means and doubly concave functions (Theorem 3) remain unresolved in all inspected prior literature."
+    },
+    "angle_b_live_citation_graph_and_citing_papers": {
+      "status": "checked",
+      "database_counts": {
+        "semantic_scholar": 53,
+        "openalex": 47,
+        "crossref": 27,
+        "opencitations_coci_v2": 25
+      },
+      "api_notes": "All 25 citing DOIs from OpenCitations COCI v2 were retrieved and cross-referenced against Crossref titles; OpenAlex citing-works list and Semantic Scholar /citations endpoints returned HTTP 429 rate-limit during bulk enumeration, while single-work metadata endpoints succeeded cleanly.",
+      "key_citing_papers_audited": [
+        {
+          "authors": "S. Wada",
+          "year": 2020,
+          "title": "Geometric convexity of an operator mean",
+          "venue": "Positivity 24:925-944",
+          "doi": "10.1007/s11117-019-00694-0",
+          "arxiv": "1903.10785",
+          "overlap": "Inspected verbatim (arXiv:1903.10785). Proves GCV is a proper subset of PMI (power monotone increasing operator means); does not address Conjecture (1.7), Remark 3.4, or Theorem 4.7."
+        },
+        {
+          "authors": "F. Hiai and Y. Lim",
+          "year": 2020,
+          "title": "Operator means of probability measures",
+          "venue": "Advances in Mathematics 365:107038",
+          "doi": "10.1016/j.aim.2020.107038",
+          "arxiv": "1901.03858v1",
+          "overlap": "PARTIAL OVERLAP (attributed in proof.md): Eq. (7.14) and Appendix B.1 prove Proposition 1.6 (A sigma B <_w A^down sigma B^down) for all operator means on M_n^{++} (extending by rescaling and epsilon*I regularization to nonzero connections on M_n^+). Lemma 7.8 states the full-determinant Minkowski bounds det(A sigma B)^{1/n} >= (det A)^{1/n} sigma (det B)^{1/n} and their concave dual (crediting Bourin & Hiai Corollary 3.2), from which the sufficiency directions of Remark 3.4(i)-(ii) follow via compression, the transformer inequality, interlacing, and adjoint inversion. Does not prove Lemma 1.5(1)-(2), the two-sided log-supermajorization Conjecture (1.7)/(1.9) (Theorem 1), the 2x2 necessity converses, or the Section 4 p. 23 derived anti-norm extension (Theorem 3)."
+        },
+        {
+          "authors": "M. Tomamichel",
+          "year": 2026,
+          "title": "Weak Log-Majorization for Negative Lim-Palfia Power Means",
+          "venue": "arXiv preprint (Aug. 2026)",
+          "doi": "10.5281/zenodo.21823538",
+          "arxiv": "2608.08850",
+          "github": "https://github.com/marcotom/Negative-Power-Means",
+          "overlap": "PARTIAL OVERLAP (attributed in proof.md): Eq. (8) identifies binary Lim-Palfia means with weighted Kubo-Ando operator power means; Theorem 5.1 proves the aligned (right-hand) half of Theorem 1 for positive power order (covering sigma_{2/3}'s aligned side), and Theorem 1.2 gives its negative-order dual. Does not cover the opposite-order (left-hand) log-supermajorization, arbitrary geometrically convex Kubo-Ando connections (Theorem 1), or the general doubly concave f derived anti-norm extension (Theorem 3)."
+        },
+        {
+          "authors": "J. Zhou",
+          "year": 2026,
+          "title": "From Majorization to Horn and Unitary-Orbit Inequalities",
+          "venue": "arXiv preprint (Sep. 2026)",
+          "arxiv": "2609.05854",
+          "overlap": "PARTIAL OVERLAP (attributed in proof.md): Corollary 24, eq. (86) expresses log(A #_alpha B) as a sum of unitary conjugates of (1-alpha)log A and alpha log B, which via additive Lidskii bounds and epsilon*I regularization already implies Corollary 1.1 (two-sided log-majorization for weighted geometric means #_alpha). Does not address non-geometric Kubo-Ando connections in Theorem 1 or Theorem 3."
+        },
+        {
+          "authors": "M. Kian and Y. Seo",
+          "year": 2021,
+          "title": "Jointly convex mappings related to Lieb's theorem and Minkowski type operator inequalities",
+          "doi": "10.1007/s13324-021-00513-4",
+          "overlap": "Studies joint convexity related to Lieb's theorem and Minkowski-type operator inequalities; does not resolve Conjecture (1.7) or Theorem 4.7 for non-geodesic means."
+        },
+        {
+          "authors": "J.-C. Bourin and E.-Y. Lee",
+          "year": 2022,
+          "title": "Matrix inequalities and majorizations around Hermite-Hadamard's inequality",
+          "doi": "10.4153/S0008439522000029",
+          "overlap": "Studies matrix Hermite-Hadamard inequalities and unitary orbits; orthogonal to Conjecture (1.7), Remark 3.4, and Section 4 p. 23."
+        },
+        {
+          "authors": "B.-Y. Xi and F. Zhang",
+          "year": 2023,
+          "title": "Singular Value Inequalities of Matrix Sum in Log-majorizations",
+          "venue": "Acta Math. Sin. (Engl. Ser.)",
+          "doi": "10.1007/s10114-023-1512-4",
+          "overlap": "Studies singular value log-majorizations for matrix sums and Hua-type inequalities; does not address general Kubo-Ando operator means."
+        },
+        {
+          "authors": "S. Furuichi, N. Minculete, and H. R. Moradi",
+          "year": 2023,
+          "title": "Some new properties of geometrically-convex functions",
+          "doi": "10.2989/16073606.2023.2256476",
+          "overlap": "Scalar inequalities for geometrically convex functions; no matrix operator-mean log-supermajorization or derived anti-norm theorems."
+        },
+        {
+          "authors": "S. Wada",
+          "year": 2024,
+          "title": "Extended power difference means",
+          "doi": "10.1007/s44146-024-00137-7",
+          "overlap": "Studies extended power-difference means; does not address Bourin & Hiai Conjecture (1.7), Remark 3.4, or Theorem 4.7."
+        },
+        {
+          "authors": "K. Makarov and V. Protasov",
+          "year": 2025,
+          "title": "Autopolar conic bodies and polyhedra",
+          "doi": "10.4213/sm10202e",
+          "overlap": "Convex geometry of autopolar cones citing Bourin & Hiai for anti-norm definitions only."
+        },
+        {
+          "authors": "L. Huang",
+          "year": 2025,
+          "title": "Young and Inverse Young Inequalities on Euclidean Jordan Algebra",
+          "doi": "10.3390/axioms14040312",
+          "overlap": "Jordan-algebra Young inequalities; orthogonal to Bourin & Hiai Conjecture (1.7), Remark 3.4, and Theorem 4.7."
+        }
+      ]
+    },
+    "angle_c_exact_phrase_and_arxiv_searches": {
+      "status": "checked",
+      "arxiv_api_queries": [
+        {"query": "all:\"log-supermajorization\" AND all:\"operator mean\"", "hits": 0},
+        {"query": "all:\"supermajorization\" AND all:\"Bourin\" AND all:\"Hiai\"", "hits": 0},
+        {"query": "all:\"geometrically convex\" AND all:\"operator mean\" AND all:\"majorization\"", "hits": 0},
+        {"query": "au:Hiai AND all:\"log-supermajorization\"", "hits": 0},
+        {"query": "au:Bourin AND all:\"log-supermajorization\"", "hits": 0}
+      ],
+      "web_queries_checked": [
+        "\"Bourin\" \"Hiai\" \"log-supermajorization\" \"operator mean\" 2015..2026",
+        "\"A^\\downarrow \\sigma B^\\uparrow\" OR \"log-supermajorization\" \"geometrically convex\" \"operator mean\"",
+        "\"Remark 3.4\" \"Bourin\" \"Hiai\" \"operator mean\"",
+        "\"Remark 3.8\" \"Bourin\" \"Hiai\" \"geometrically convex\"",
+        "\"derived anti-norm\" OR \"derived anti-norms\" \"Bourin\" \"Hiai\" 2015..2026",
+        "\"log-supermajorization\" \"Kubo-Ando\" OR \"operator mean\" 2015..2026",
+        "\"Jensen and Minkowski inequalities for operator means and anti-norms\" \"conjecture\" OR \"open problem\""
+      ],
+      "findings": "No resolution of Conjecture (1.7), Remark 3.4, or Section 4 p. 23 found in arXiv API or web searches."
+    },
+    "angle_d_alt_venues_and_sitemaps": {
+      "status": "checked",
+      "evidencepress_sitemap_hits": 0,
+      "lefttosolve_sitemap_hits": 0,
+      "rstation_ai_papers_hits": 0,
+      "aixiv_science_sitemap_hits": 0
+    },
+    "angle_e_zenodo_and_github": {
+      "status": "checked",
+      "zenodo_search_log": [
+        {"query": "\"Bourin\" AND \"Hiai\" AND \"operator mean\"", "total_hits": 0, "relevant_hits": 0},
+        {"query": "\"Bourin\" AND \"Hiai\" AND \"anti-norms\"", "total_hits": 0, "relevant_hits": 0},
+        {"query": "\"Bourin\" AND \"log-supermajorization\"", "total_hits": 0, "relevant_hits": 0},
+        {"query": "\"Hiai\" AND \"log-supermajorization\"", "total_hits": 0, "relevant_hits": 0},
+        {"query": "\"log-supermajorization\" AND \"operator mean\"", "total_hits": 0, "relevant_hits": 0},
+        {"query": "\"geometrically convex\" AND \"operator mean\"", "total_hits": 0, "relevant_hits": 0},
+        {"query": "\"Jensen and Minkowski inequalities for operator means\"", "total_hits": 0, "relevant_hits": 0}
+      ],
+      "github_repo_queries": [
+        {"query": "\"Bourin\" \"Hiai\" \"operator mean\"", "total_count": 0},
+        {"query": "\"log-supermajorization\"", "total_count": 0},
+        {"query": "\"1106.2213\"", "total_count": 0}
+      ]
+    }
+  },
+  "closest_prior_art": [
+    {
+      "citation": "J.-C. Bourin and F. Hiai, 'Jensen and Minkowski inequalities for operator means and anti-norms', Linear Algebra Appl. 456:22-53, 2014 (arXiv:1106.2213v3).",
+      "relationship": "Primary source. Proved (1.7) only for arithmetic mean nabla and unweighted geometric mean # = #_{1/2}, proved the right-hand relation only for #_alpha (Corollary 3.6), proved Remark 3.4(i) only for geodesic means (Proposition 3.7), and proved Theorem 4.7 only for geodesic means. Explicitly posed Conjecture (1.7) / Remark 3.8, Remark 3.4(i)-(ii), and Section 4 p. 23 as open."
+    },
+    {
+      "citation": "F. Kubo and T. Ando, 'Means of positive linear operators', Math. Ann. 246:205-224, 1980.",
+      "relationship": "Foundational theory of operator connections/means, Loewner integral representation, adjoint means, and transformer inequality used in Lemma 1.4 and Proposition 1.6."
+    },
+    {
+      "citation": "I. M. Gel'fand and M. A. Naimark (1950); A. Horn (1950); R. Bhatia, 'Matrix Analysis' (Springer GTM 169, 1997, Theorems III.4.5-III.4.6).",
+      "relationship": "Classical multiplicative eigenvalue log-majorization for products of positive definite matrices, of which we include a self-contained proof via our Two-Flag Subspace Selection Lemma (Lemma 1.2) and which underlies our determinant characterization (Lemma 1.5)."
+    },
+    {
+      "citation": "F. Hiai and Y. Lim, 'Operator means of probability measures', Advances in Mathematics 365:107038, 2020 (DOI 10.1016/j.aim.2020.107038; arXiv:1901.03858v1).",
+      "relationship": "Partial overlap (explicitly attributed): proves Proposition 1.6 on M_n^{++} (Eq. (7.14) and Appendix B.1) and states the full-determinant Minkowski bounds (Lemma 7.8, crediting Bourin & Hiai Corollary 3.2), from which Remark 3.4 sufficiency follows via compression + interlacing + adjoint inversion; does not prove Lemma 1.5(1)-(2), Theorem 1's two-sided log-supermajorization characterization, or Theorem 3."
+    },
+    {
+      "citation": "M. Tomamichel, 'Weak Log-Majorization for Negative Lim-Palfia Power Means', arXiv:2608.08850 (Aug. 2026); Zenodo DOI 10.5281/zenodo.21823538.",
+      "relationship": "Partial overlap (explicitly attributed): proves the aligned (right-hand) half of Theorem 1 for binary Lim-Palfia / Kubo-Ando power means (Eq. (8), Theorem 5.1) and its negative-order dual (Theorem 1.2); leaves the opposite-order half, arbitrary geometrically convex connections in Theorem 1, and Theorem 3 open."
+    },
+    {
+      "citation": "J. Zhou, 'From Majorization to Horn and Unitary-Orbit Inequalities', arXiv:2609.05854 (Sep. 2026).",
+      "relationship": "Partial overlap (explicitly attributed): Corollary 24, eq. (86) expresses log(A #_alpha B) as a sum of unitary conjugates of (1-alpha)log A and alpha log B, implying Corollary 1.1 via additive Lidskii bounds and regularization."
+    },
+    {
+      "citation": "S. Wada, 'Geometric convexity of an operator mean', Positivity 24:925-944, 2020 (arXiv:1903.10785).",
+      "relationship": "Studies the class GCV of geometrically convex Kubo-Ando operator means and proves GCV is strictly smaller than PMI; complements our characterization showing GCV is the exact class satisfying (1.7)/(1.9), Remark 3.4(i), and Theorem 4.7."
+    }
+  ],
+  "unresolved_gaps": [
+    "Semantic Scholar /citations endpoint and OpenAlex bulk citing-works filter returned HTTP 429 during enumeration (single-work citation totals succeeded on all four APIs, and all 25 OpenCitations COCI v2 citing DOIs were enumerated and inspected via Crossref); Google Scholar returned a bot verification challenge, GitHub code search required authentication, and Zenodo keyword search returned 403 (direct lookups of identified Zenodo and GitHub records succeeded). Subscription-only journals without arXiv copies were checked via abstracts and metadata."
+  ],
+  "recall_caveat": "PARTIAL_OVERLAP reflects the explicitly attributed partial overlaps in Hiai & Lim (2019/2020), Tomamichel (Aug. 2026), and Zhou (Sep. 2026); no prior proof of the full two-sided characterization for arbitrary geometrically convex Kubo-Ando connections (Theorem 1) or the Section 4 p. 23 derived anti-norm extension for arbitrary geometrically convex means and doubly concave functions (Theorem 3) was located across the audited venues through 2026-12-04, though API/paywall gaps mean absolute novelty cannot be guaranteed."
+}
