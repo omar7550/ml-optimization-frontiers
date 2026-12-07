@@ -1,0 +1,135 @@
+{
+  "problem_id": "geng_viswanath_2015_mismatched_staircase_dp",
+  "title": "Exact Geometric Phase Transition, Global Optimality, and All-Dimension Refutation of Geng-Viswanath's Mismatched-Norm Staircase Conjecture in Differential Privacy",
+  "primary_anchors": [
+    {
+      "authors": "Quan Geng, Pramod Viswanath",
+      "title": "The Optimal Noise-Adding Mechanism in Differential Privacy",
+      "venue": "IEEE Transactions on Information Theory, vol. 62, no. 2, pp. 925-951 (Feb. 2016)",
+      "doi": "10.1109/TIT.2015.2504967",
+      "arxiv": "arXiv:1212.1186v3",
+      "url": "https://doi.org/10.1109/TIT.2015.2504967",
+      "scope_note": "Scalar (d = 1) staircase mechanism paper: proves d = 1 optimality for general symmetric monotone costs (including l1 and l2^2). Does NOT contain the multidimensional d = 2 MSE conjecture (which appears in the multidimensional preprint arXiv:1312.0655v1).",
+      "openalex_id": "https://openalex.org/W2248469562",
+      "citation_counts_live": {
+        "openalex": 245,
+        "opencitations": 134,
+        "checked_date": "2026-12-04"
+      }
+    },
+    {
+      "authors": "Quan Geng, Peter Kairouz, Sewoong Oh, Pramod Viswanath",
+      "title": "The Staircase Mechanism in Differential Privacy",
+      "venue": "IEEE Journal of Selected Topics in Signal Processing, vol. 9, no. 7, pp. 1176-1184 (Oct. 2015)",
+      "doi": "10.1109/JSTSP.2015.2425831",
+      "url": "https://doi.org/10.1109/JSTSP.2015.2425831",
+      "scope_note": "Journal paper presenting scalar and multidimensional staircase mechanisms; builds on the multidimensional preprint arXiv:1312.0655v1.",
+      "openalex_id": "https://openalex.org/W1966072539",
+      "citation_counts_live": {
+        "openalex": 185,
+        "semantic_scholar": 180,
+        "opencitations": 115,
+        "checked_date": "2026-12-04"
+      }
+    },
+    {
+      "authors": "Quan Geng, Pramod Viswanath",
+      "title": "The Optimal Mechanism in Differential Privacy: Multidimensional Setting",
+      "venue": "arXiv preprint (Dec. 2013)",
+      "arxiv": "arXiv:1312.0655v1",
+      "url": "https://arxiv.org/abs/1312.0655v1",
+      "scope_note": "Multidimensional preprint proving d = 2 l1-cost optimality and explicitly posing both Conjecture 1 (same-norm arbitrary d) and Conjecture 2 (two-dimensional MSE L(x) = ||x||_2^2).",
+      "verbatim_conjecture": "We also conjecture that Theorem 1 holds for other classes of cost functions, which may not be a function only depending on the l^1-norm of the noise. Numeric simulations suggest that for d=2, the correlated multidimensional staircase mechanism is optimal for L(x) = ||x||_2^2."
+    }
+  ],
+  "verdict": "NOT_FOUND",
+  "exact_match": "no",
+  "prior_partial_resolutions_credited": [
+    {
+      "authors": "Fragkiskos Koufogiannis, Shuo Han, George J. Pappas",
+      "title": "Optimality of the Laplace Mechanism in Differential Privacy",
+      "venue": "arXiv preprint (Apr. 2015)",
+      "arxiv": "arXiv:1504.00065",
+      "url": "https://arxiv.org/abs/1504.00065",
+      "relation": "Theorem 7 already proved all-dimensional MSE (L(y) = ||y||_2^2) optimality of the independent Laplace mechanism under the continuous l1-Lipschitz privacy constraint ||nabla(-ln f)||_inf <= 1 (the eps -> 0+ limit of pure eps-DP). Our Proposition 1.3 explicitly credits Theorem 7 and extends it via a short Harris-FKG correlation proof to arbitrary symmetric coordinate-wise nondecreasing cost functions L(y) = Psi(|y_1|, ..., |y_d|); it does not address finite-eps staircase optimality, the cubic phase transition eps_crit, or clipped-core mechanisms."
+    },
+    {
+      "authors": "Alex Kulesza, Ananda Theertha Suresh, Yuyan Wang",
+      "title": "General Staircase Mechanisms for Optimal Differential Privacy",
+      "venue": "AISTATS 2025, PMLR vol. 258, pp. 4564-4572",
+      "url": "https://proceedings.mlr.press/v258/kulesza25a.html",
+      "relation": "Resolved Geng & Viswanath's Conjecture 1 (same-norm, arbitrary-dimension) when both query sensitivity and first-moment error E[||X||_K] share the same norm ||.||_K (where level sets align radially with K). Evaluated staircase empirically against K-norm/Laplace on mismatched norms in Appendix B, but did not establish non-optimality of the l1-staircase for l2^2 cost, the finite-budget cubic threshold eps_crit, or the shifted-disk-clipped diamond optimizer."
+    },
+    {
+      "authors": "James Melbourne, Mario Diaz, Shahab Asoodeh",
+      "title": "Staircase Mechanisms: Optimal Additive Noise for Differential Privacy in Any Dimension",
+      "venue": "ISIT 2026 / arXiv:2601.14597v2 (Jan. 2026; v1 titled 'Optimality of Staircase Mechanisms for Vector Queries under Differential Privacy')",
+      "arxiv": "arXiv:2601.14597v2",
+      "url": "https://arxiv.org/abs/2601.14597v2",
+      "relation": "Resolved Geng & Viswanath's Conjecture 1 for any dimension n, any norm ||.||, and any norm-monotone cost phi(||x||) sharing the same sensitivity norm via convex rearrangement. Because rearrangement requires aligned privacy and utility norms, it does not cover mismatched sensitivity vs. utility norms (explicitly flagged as the principal unresolved open problem in Section 'Discussion and Limitations'), nor our finite-budget cubic threshold eps_crit and hybrid flat-facet/circular-arc clipped-core optimizer."
+    }
+  ],
+  "evidence": [
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/1312.0655v1",
+      "quote": "We also conjecture that Theorem \\ref{thm:main} holds for other classes of cost functions, which may not be a function only depending on the \\ell^1-norm of the noise. Numeric simulations suggest that for d=2, the correlated multidimensional staircase mechanism is optimal for \\loss(\\bx) = \\|\\bx\\|_2^2.",
+      "notes": "Verified verbatim in arXiv:1312.0655v1 source (mainresult.tex). Distinct from the first conjecture in the same section (arbitrary dimension d for l1-norm cost), which was resolved in 2025-2026."
+    },
+    {
+      "venue": "B",
+      "url": "https://arxiv.org/abs/2601.14597v2",
+      "quote": "This distinction also identifies a principal limitation of our framework: the privacy and utility geometries must be aligned through the same prescribed norm. ... Characterizing optimal additive mechanisms when the sensitivity and utility geometries are mismatched is a natural direction for future work.",
+      "notes": "Latest forward citation (Jan. 2026 / ISIT 2026) explicitly confirms that mismatched sensitivity vs. utility geometry remains open after the same-norm conjecture was resolved."
+    },
+    {
+      "venue": "B",
+      "url": "https://proceedings.mlr.press/v258/kulesza25a.html",
+      "quote": "We derive the optimal differentially private additive noise mechanism for queries in R^d when sensitivity and error are defined by an arbitrary norm ||.||_K.",
+      "notes": "AISTATS 2025 PDF verified directly; proves optimality only when sensitivity and error use the same norm ||.||_K, and does not refute or solve the mismatched l1-sensitivity / l2^2-cost problem."
+    },
+    {
+      "venue": "B",
+      "url": "https://arxiv.org/abs/1504.00065",
+      "quote": "We prove that the Laplace mechanism is optimal for identity queries minimizing mean-squared error under l1-Lipschitz privacy (Theorem 7).",
+      "notes": "Koufogiannis, Han, and Pappas (Apr. 2015) already established the all-dimensional MSE case of the continuous eps -> 0+ limit (our Proposition 1.3 extends Theorem 7 to general symmetric coordinate-wise nondecreasing costs via Harris-FKG); it does not address finite-budget eps-DP staircase mechanisms or the supercritical phase transition at eps_crit = 3.7550176...."
+    },
+    {
+      "venue": "B",
+      "url": "https://arxiv.org/abs/2504.14730",
+      "quote": "Additionally, in [staircase], it was shown that the Staircase distribution is optimal for eps-DP in the single composition regime. In this paper, we focus on designing optimal noise distributions tailored to a fixed number of compositions.",
+      "notes": "Gilani et al. (ICML 2025) studies multi-composition 1D (eps, delta)-DP / RDP noise optimization, orthogonal to single-release multidimensional mismatched-norm pure eps-DP."
+    },
+    {
+      "venue": "B",
+      "url": "https://arxiv.org/abs/1801.09236",
+      "quote": "We address the problem of releasing a noisy real-valued statistic vector T, a function of sensitive data under DP, via the class of K-norm mechanisms with the goal of minimizing the noise added to achieve privacy.",
+      "notes": "Awan and Slavkovic (JASA 2021) compares continuous K-norm exponential mechanisms (not piecewise-constant staircase mechanisms) and does not characterize exact pure-DP optima or phase transitions."
+    },
+    {
+      "venue": "C",
+      "url": "https://arxiv.org/abs/2601.14597v2",
+      "quote": "No matches for exact critical threshold eps_crit = 3.7550176..., cubic 12 y^3 + 24 y^2 + 3 y - 1 = 0, shifted-disk-clipped diamond staircase, or all-dimension corner-clipped cross-polytope refutation of Geng-Viswanath's l2^2 staircase conjecture.",
+      "notes": "Web and arXiv searches for exact numerical constants, cubic threshold, clipped-diamond/octagonal cores, and mismatched-norm staircase suboptimality returned no prior proof or refutation."
+    },
+    {
+      "venue": "D",
+      "url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1109/JSTSP.2015.2425831/citations",
+      "quote": "Reviewed top 100 forward citations of IEEE JSTSP 2015 and top 100 forward citations of arXiv:1312.0655 through December 2026 (including ISIT 2026, ICML 2025, FORC 2025, AISTATS 2025, CSF 2026, LICS 2021, CCS 2020).",
+      "notes": "No citing paper through Dec. 2026 resolves the mismatched l1-sensitivity / l2^2-cost optimality problem or refutes Geng-Viswanath's l2^2 staircase conjecture."
+    },
+    {
+      "venue": "E",
+      "url": "https://zenodo.org/api/records?q=%22staircase+mechanism%22+%22differential+privacy%22&sort=mostrecent",
+      "quote": "Queried Zenodo API (zero relevant mathematical preprints), arXiv API (most recent 20 staircase+DP preprints through Nov. 2026 including 2611.30812, 2610.07993, 2608.27782, 2603.27572, 2601.14597v2), and web trackers.",
+      "notes": "No preprint on arXiv or Zenodo through Dec. 2026 contains the exact eps_crit phase transition, shifted-disk-clipped diamond global optimality, or all-dimension mismatched-norm refutation."
+    }
+  ],
+  "angles_completed": ["A", "B", "C", "D", "E"],
+  "unresolved_gaps": [
+    "IEEE Xplore paywall prevented full-text download of the final published IEEE JSTSP 2015 PDF (10.1109/JSTSP.2015.2425831) and IEEE TIT 2016 PDF (10.1109/TIT.2015.2504967); verbatim conjecture text is verified directly from the authors' arXiv:1312.0655v1 and arXiv:1212.1186v3 TeX sources, and forward citation status is verified directly via OpenAlex, Semantic Scholar, OpenCitations, AISTATS 2025 (PMLR v258), and arXiv:2601.14597v2.",
+    "Semantic Scholar API returned HTTP 429 on two individual arXiv stub lookups (ARXIV:1312.0655 and ARXIV:1212.1186), while returning 180 citations for DOI:10.1109/JSTSP.2015.2425831 and the top-100 citation lists for both DOI:10.1109/JSTSP.2015.2425831 and ARXIV:1312.0655.",
+    "One combined site-restricted web search across OpenReview, GitHub, and public mathematical-proof registries returned an empty tool summary; covered via direct arXiv API, Zenodo API, Semantic Scholar citation graph, and unrestricted web queries."
+  ],
+  "recall_caveat": "NOT_FOUND applies to the finite-budget mismatched-norm l1-sensitivity / l2^2-cost staircase phase transition (eps_crit = 3.7550176..., cubic 12 y^3 + 24 y^2 + 3 y - 1 = 0), global optimality and uniqueness of the unclipped Geng-Viswanath diamond staircase on [eps_0, eps_crit] and of the hybrid shifted-disk-clipped diamond staircase on (eps_crit, inf), and all-dimension mismatched-norm refutation in these venues through December 2026 (while explicitly crediting Koufogiannis-Han-Pappas arXiv:1504.00065 Theorem 7 for the continuous l1-Lipschitz MSE limit and Kulesza et al. AISTATS 2025 / Melbourne et al. arXiv:2601.14597v2 for matched-norm Conjecture 1; note also that unrestricted multi-shell optimality on the finite high-privacy band (0, eps_0) remains open). It does not mathematically guarantee absolute novelty across unindexed manuscripts."
+}
