@@ -1,0 +1,221 @@
+{
+  "schema_version": "step0-prior-art-v2",
+  "problem_id": "frank_wolfe_exact_frontiers",
+  "problem": "Exact performance estimation (PEP), open-loop step-size frontiers, duality-gap non-monotonicity and monotone composite energy restoration, polytope contraction separations for Away-Step Frank-Wolfe (AFW) and Pairwise Frank-Wolfe (PFW), consecutive swap-step/drop-step cascade bounds, and interior-vs-face-vs-vertex boundary transitions for Frank-Wolfe methods on smooth convex and strongly convex objectives.",
+  "verdict": "PARTIAL_OVERLAP",
+  "overlap_classification": "PARTIAL_OVERLAP",
+  "exact_match": "partial",
+  "step0_sweep_date": "2026-12-07",
+  "angles_completed": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "per_theorem_novelty": {
+    "theorem_1": {
+      "classification": "PARTIAL_OVERLAP",
+      "baseline_attribution": "The standard one-step descent recursion (1 - gamma_t) h_t + (L D^2 / 2) gamma_t^2 and O(L D^2 / t) upper bound for open-loop Frank-Wolfe with gamma_t = 2/(t+2) are classical results of Frank and Wolfe (1956), Jaggi (ICML 2013, Theorem 1), and Freund and Grigas (Math. Program. 2016); Jaggi's simplex sparsity lower bound (reproduced in Wirth, Kerdreux, and Pokutta, AISTATS 2023, arXiv:2205.12838v10, Lemma 3.7 and Remark 3.8) already yields the uniform-weight 1/T - 1/n simplex law; THG interpolation is due to Taylor, Hendrickx, and Glineur (Math. Program. 2017, doi:10.1007/s10107-016-1009-3), and numerical PEP formulations for open-loop Frank-Wolfe appear in Taylor, Hendrickx, and Glineur (SIOPT 2017, arXiv:1512.07516v4), PEPit (frank_wolfe.py), and Luner and Grimmer (Math. Program. 2026, doi:10.1007/s10107-026-02373-x, arXiv:2410.14811v3, Section 5, for smooth/strongly convex sets).",
+      "novel_contributions": "NOVEL exact closed-form analytical certificates: (1) necessity that some step by horizon T satisfies gamma_t = 1 (prod_{t=0}^{T-1}(1 - gamma_t) = 0) and exact zero-gap d >= 2 1-step minimax frontier (1 - gamma_0) Delta_0 + (L D^2 / 2) gamma_0^2 with rank-2 LDL^T dual certificate (including nonzero g*) and matching 2D witness; (2) exact closed-form 4-point THG cocoercivity LDL^T PEP upper certificate (rank 3 for gamma_1 in (0, 1), rank 2 at gamma_1 = 1) f(x_2) - f* <= (L D^2 / 2)((1 - gamma_1)/(1 + gamma_1) + gamma_1^2) strictly improving the classical descent-lemma recursion for every gamma_1 in (0, 1) (e.g., 29/90 vs. 7/18 at gamma_1 = 2/3, 7/24 vs. 3/8 at gamma_1 = 1/2), paired with the 2D quadratic-with-tilt lower bound (L D^2 / 2)((1 - gamma_1)^2 + gamma_1^2) bracketing the exact minimax value on (0, 1); (3) exact arbitrary-schedule finite-T fresh-vertex binomial weight law on the equilateral simplex establishing the asymptotic ratio ell^2/(2*ell - 1) on the simplex versus ell^2/(ell - 1) in the descent-lemma upper bound (uniquely minimized at ell = 2); and (4) exact sharp primal non-monotonicity ratio (+infinity in 1D) and exact additive jump ceiling (L D^2 / 2) gamma_t^2."
+    },
+    "theorem_2": {
+      "classification": "NOVEL",
+      "baseline_attribution": "Qualitative non-monotonicity of the Frank-Wolfe duality gap is widely noted empirically, and classical O(1/T) minimum-gap guarantees bound the current-step progress via the clipped inequality min(g(x_t)^2 / (2 L D^2), g(x_t) / 2) <= f(x_t) - f(x_{t+1}) (Jaggi 2013; Freund and Grigas 2016; Braun et al. 2022; Zhao, arXiv:2608.23767v1 under weak growth).",
+      "novel_contributions": "NOVEL exact quantitative characterization: (1) exact dimensional separation showing strict 1-step gap monotonicity in d = 1 for exact line search (g(x_1) = 0) and short-step FW (g(x_1) <= (1 - gamma_0) g(x_0)), versus unbounded 1-step spike g(x_1)/g(x_0) -> +infinity already in d = 1 for open-loop FW and in d = 2 (on [0, 1]^2 and Delta_3, with exact Delta_3 limit 1/eta = 2M > M for all M >= 1) even on isotropic kappa = 1 quadratics with strictly unique LMO vertices for both exact line search and short-step FW; (2) exact piecewise Thales-ball 1-step gap envelope Phi(r, gamma; D) with sharp collinear-to-oblique transition at (1 - gamma) r = D/2 (proved via a single perfect-square identity) yielding the zero-gap short-step spike ratio g(x_1)/g(x_0) <= D/r for (1 - gamma) r <= D/2; (3) impossibility of any monotone linear composite potential (f(x) - f*) + alpha g(x) for alpha > 0 on both [0, 1]^2 and Delta_3; and (4) exact universal monotone composite energy E_beta(x_t) = (f(x_t) - f*) + beta g(x_t)^2 / (2 L D^2) for all beta in [0, 1] under both exact line search (4-line cocoercivity proof giving g(x_{t+1})^2 / (2 L D^2) <= f(x_t) - f(x_{t+1})) and short-step FW (universal descent coefficient 7*beta/16 from the scalar relaxation P(c, u^2), without claiming trajectory sharpness of 7/16), with exact sharp breakdown for every beta > 1 on an obtuse triangle of exact diameter 1."
+    },
+    "theorem_3_pfw_rate": {
+      "classification": "OVERLAPPED",
+      "baseline_attribution": "Lacoste-Julien and Jaggi (NeurIPS 2015, arXiv:1511.05932v1, Appendix B.1) compute the exact parity-dependent pyramidal width of the probability simplex Delta_n whose square divided by D^2 equals c_PFW(Delta_n) = 2/n (even n) or 2n/(n^2 - 1) (odd n), and Rinaldi and Zeffiro (arXiv:2012.12737v5, Propositions 3.1-3.2) establish the angle and good-step linear contraction rate that specializes directly to equation (20).",
+      "novel_contributions": "Rate (20) is classified OVERLAPPED; our companion contribution here is limited to the elementary full-hypercube [0, 1]^n vertex proof of (19) (paired with our unconditional active-set truncation lemma (17)) and explicit balanced two-level kappa = 1 witnesses verifying zero-gap attainment of 1 - c_PFW(Delta_n) for every n >= 2."
+    },
+    "theorem_3_afw_and_truncation": {
+      "classification": "PARTIAL_OVERLAP",
+      "baseline_attribution": "Global linear convergence of AFW on polytopes via pyramidal width delta(P) with Theorem 1 contraction rate 1 - (mu / (4 L)) (delta / D)^2 (giving 1 - 3*mu/(16 L) on Delta_3) is due to Lacoste-Julien and Jaggi (NeurIPS 2015, arXiv:1511.05932v1), with facial distance refinements in Pena and Rodriguez (Math. Program. 2019, arXiv:1512.06142v3), angle/good-step bounds in Rinaldi and Zeffiro (arXiv:2012.12737v5), affine-invariant templates in Gutman and Pena (SIOPT 2021, arXiv:1901.08359v4) and Wirth, Pena, and Pokutta (arXiv:2406.18789v4), and bi-sparse simplex pyramidal width delta_bi(s, s*, d) in Eriksson (Zenodo 24669125, Nov. 2026).",
+      "novel_contributions": "NOVEL exact truncation and Delta_3 AFW sharpening: (1) unconditional active-set gradient truncation lemma (17) handling all non-optimal interior, face, and vertex iterates and optima simultaneously; and (2) exact integer sum-of-squares proof that AFW on Delta_3 satisfies cos^2(theta) >= 1/4 for every non-optimal iterate (g_tilde_T != 0), yielding good-step contraction 1 - mu/(4 L) via the feasible short-step trial (strictly sharpening Lacoste-Julien and Jaggi's 1 - 3*mu/(16 L) by 4/3x, with explicit kappa = 1 zero-gap attainment)."
+    },
+    "theorem_4": {
+      "classification": "NOVEL",
+      "baseline_attribution": "Lacoste-Julien and Jaggi (NeurIPS 2015, arXiv:1511.05932v1) prove the combinatorial upper bound |A|!/(|A| - |S_t|)! on consecutive PFW swap steps; Braun, Pokutta, and Zink (ICML 2017 / JMLR 2019, arXiv:1610.05120v4) introduce lazy conditional gradients; Rinaldi and Zeffiro (arXiv:2012.12737v5) introduce Short Step Chains (SSC) to bypass bad steps; Tsuji, Tanaka, and Pokutta (ICML 2022, arXiv:2110.12650v3) design Blended Pairwise Conditional Gradients (BPCG) to eliminate swap steps.",
+      "novel_contributions": "NOVEL exact two-sided separation and tight cascade bounds: (1) explicit exact rational quadratics on Delta_3 where PFW terminates in 1 exact step while AFW contracts at worst-case 3/4 - eps (kappa = 1) or 1 - 4/(5 + 2*kappa) (anisotropic); (2) reverse constructive separation on Delta_{2k+1} (k >= 1) via an explicit isotropic kappa = 1 rational quadratic with strictly unique LMO and away vertices at every step, where PFW performs k consecutive tiny-mass swap steps with total progress O(k eps) -> 0 while AFW from the exact same x_0 achieves Theta(1) progress (>= 1/4 - O(k eps)) in 1 step; and (3) exact consecutive swap-step ceiling on Delta_3 under exact line search with strict boundary swaps (or active-vertex tie-breaking): at most 1 from any 2-sparse iterate (6x tighter than 3!/1! = 6, exact) and at most 2 from any 1-sparse vertex (exact), paired with the exact n - 1 consecutive drop-step ceiling and exact-inequality inductive witness for AFW on Delta_n (all n >= 2)."
+    },
+    "theorem_5": {
+      "classification": "PARTIAL_OVERLAP",
+      "baseline_attribution": "Qualitative linear convergence of standard FW at interior optima goes back to Guelat and Marcotte (Math. Program. 1986); Omega(1/t) boundary zig-zagging lower bounds go back to Canon and Cullum (SIAM J. Control 1968) and Wolfe (1970); faster open-loop FW rates O(1/t^2) and O(t^{-ell}) under growth conditions are established in Wirth, Kerdreux, and Pokutta (AISTATS 2023, arXiv:2205.12838v10), Wirth, Pena, and Pokutta (Math. Program. 2025, arXiv:2310.04096v3; arXiv:2505.09886v1); adjacent-iterate O(gamma_t) oscillation on a strongly convex quadratic appears in Harks (arXiv:2610.17127v1, Theorem 2 and eq. (18)); and strongly-convex-set lower bounds appear in Garber and Hazan (ICML 2015, arXiv:1406.1305v2), Halbey et al. (arXiv:2602.04378v3; arXiv:2605.10595v2), and Pokutta (arXiv:2604.28006v3).",
+      "novel_contributions": "NOVEL exact quantitative boundary-transition laws: (1) exact two-term interior contraction upper bound h_{t+1} <= h_t (1 - (sqrt(h_t) + r sqrt(2 mu))^2 / (2 L D^2)) whose two bound terms cross at h_crit = 2 mu r^2; (2) exact-constant all-t 2-step vertex-LMO open-loop lower bound max(h_t, h_{t+1}) >= (mu r^2 / 2) (gamma_t / (2 - gamma_t))^2 valid for EVERY open-loop schedule (gamma_t) and every x_0 on the inradius-r interior interval [x* - r, x* + r] (refining Harks 2026's adjacent-iterate oscillation mechanism to an exact constant and all-t scope); and (3) exact vertex-LMO phase transition at M z_0 = 1/2 on Delta_3 for exact-line-search FW at a boundary-edge optimum with strict complementarity margin M > 0, separating exact 2-step finite termination (M z_0 >= 1/2, under either initial tie vertex e_1 or e_2) from infinite Omega(1/t) zig-zagging governed by exact algebraic Riccati identities r_{t+1} = (1 + 2 r_t u_t + (3/2) z_t/M)/(1 + 2(r_t - 1) u_t) and 1/(M z_{t+1}) - 1/(M z_t) = 2(r_t + r_{t+1}), yielding (for M >= 1 and 0 < M z_0 <= 1/12) the all-t lower bound h_t >= 1/(8 t + 1/(M z_0)) and universal asymptotic lim_{t->inf} t h_t = 1/4, while AFW terminates in 1 exact step."
+    }
+  },
+  "anchor_papers": [
+    {
+      "authors": ["Marguerite Frank", "Philip Wolfe"],
+      "title": "An algorithm for quadratic programming",
+      "venue": "Naval Research Logistics Quarterly, Vol. 3, No. 1-2, pp. 95-110",
+      "year": 1956,
+      "doi": "10.1002/nav.3800030109",
+      "openalex_id": "https://openalex.org/W2136885855",
+      "openalex_cited_by_count": 4156
+    },
+    {
+      "authors": ["Michael D. Canon", "Clifton D. Cullum"],
+      "title": "A Tight Upper Bound on the Rate of Convergence of Frank-Wolfe Algorithm",
+      "venue": "SIAM Journal on Control, Vol. 6, No. 4, pp. 509-516",
+      "year": 1968,
+      "doi": "10.1137/0306032",
+      "openalex_id": "https://openalex.org/W2078735805",
+      "openalex_cited_by_count": 122
+    },
+    {
+      "authors": ["Jacques Guelat", "Patrice Marcotte"],
+      "title": "Some comments on Wolfe's 'away step'",
+      "venue": "Mathematical Programming, Vol. 35, No. 1, pp. 110-119",
+      "year": 1986,
+      "doi": "10.1007/BF01589445",
+      "openalex_id": "https://openalex.org/W2028355641",
+      "openalex_cited_by_count": 261
+    },
+    {
+      "authors": ["Martin Jaggi"],
+      "title": "Revisiting Frank-Wolfe: Projection-Free Sparse Convex Optimization",
+      "venue": "Proceedings of the 30th International Conference on Machine Learning (ICML 2013), PMLR 28(1):427-435",
+      "year": 2013,
+      "url": "https://proceedings.mlr.press/v28/jaggi13.html"
+    },
+    {
+      "authors": ["Simon Lacoste-Julien", "Martin Jaggi"],
+      "title": "On the Global Linear Convergence of Frank-Wolfe Optimization Variants",
+      "venue": "Advances in Neural Information Processing Systems 28 (NeurIPS 2015)",
+      "year": 2015,
+      "arxiv_id": "1511.05932v1",
+      "arxiv_published": "2015-11-18"
+    },
+    {
+      "authors": ["Dan Garber", "Elad Hazan"],
+      "title": "Faster Rates for the Frank-Wolfe Method over Strongly-Convex Sets",
+      "venue": "Proceedings of the 32nd International Conference on Machine Learning (ICML 2015), PMLR 37:541-549",
+      "year": 2015,
+      "arxiv_id": "1406.1305v2",
+      "arxiv_published": "2014-06-05",
+      "arxiv_updated": "2015-08-14"
+    },
+    {
+      "authors": ["Robert M. Freund", "Paul Grigas"],
+      "title": "New Analysis and Results for the Frank-Wolfe Method",
+      "venue": "Mathematical Programming, Vol. 155, pp. 199-230",
+      "year": 2016,
+      "doi": "10.1007/s10107-014-0841-6",
+      "arxiv_id": "1307.0873v2",
+      "openalex_id": "https://openalex.org/W2076095618",
+      "openalex_cited_by_count": 171
+    },
+    {
+      "authors": ["Adrien B. Taylor", "Julien M. Hendrickx", "Francois Glineur"],
+      "title": "Smooth strongly convex interpolation and exact worst-case performance of first-order methods",
+      "venue": "Mathematical Programming, Vol. 161, pp. 307-345",
+      "year": 2017,
+      "doi": "10.1007/s10107-016-1009-3"
+    }
+  ],
+  "evidence": [
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/1511.05932",
+      "summary": "Lacoste-Julien and Jaggi (NeurIPS 2015, arXiv:1511.05932v1) introduce the pyramidal width delta(P), compute the exact parity-dependent simplex pyramidal width in Appendix B.1 (matching our c_PFW(Delta_n) directly), and prove global linear convergence of AFW and PFW with Theorem 1 contraction factor 1 - (mu/(4 L))(delta/D)^2 (1 - 3*mu/(16 L) on Delta_3) and combinatorial consecutive swap-step bound |A|!/(|A| - |S_t|)!. Does not derive exact Delta_3 AFW directional-cosine floor 1/4, exact Delta_3 swap-step ceiling 1, or two-sided kappa = 1 AFW-vs-PFW separations.",
+      "notes": "Foundational anchor for Theorems 3 and 4; direct OVERLAPPED attribution on PFW rate (20) and PARTIAL_OVERLAP on AFW."
+    },
+    {
+      "venue": "A",
+      "url": "https://doi.org/10.1007/s10107-016-1009-3",
+      "summary": "Taylor, Hendrickx, and Glineur (Math. Program. 2017, doi:10.1007/s10107-016-1009-3) establish the exact smooth strongly convex interpolation conditions (eq. (1)) underlying our PEP certificates; companion paper Taylor, Hendrickx, and Glineur (SIOPT 2017, doi:10.1137/16M108104X, arXiv:1512.07516v4) formulates numerical SDP PEPs for composite convex optimization including open-loop Frank-Wolfe, without deriving closed-form analytical 2-step cocoercivity LDL^T bounds, exact d >= 2 1-step Delta_0-minimax frontiers, or monotone quadratic gap-augmented energies.",
+      "notes": "Foundational THG interpolation and composite PEP anchor for Theorems 1 and 2."
+    },
+    {
+      "venue": "B",
+      "url": "https://arxiv.org/abs/1610.05120",
+      "summary": "Braun, Pokutta, and Zink (ICML 2017 / JMLR 2019, arXiv:1610.05120v4) introduce lazy conditional gradient algorithms replacing exact LMO calls with weak separation oracles; Braun, Carderera, Combettes, Hassani, Karbasi, Mokhtari, and Pokutta (arXiv:2211.14103v5, 2022/2025) survey conditional gradient methods including standard FW, AFW, PFW, and clipped duality-gap progress bounds. Neither derives our closed-form 2-step THG PEP certificate, exact beta* = 1 monotone composite energy E_beta, Delta_3 AFW SOS floor 1/4, two-sided kappa = 1 AFW-vs-PFW separation, or M z_0 = 1/2 Riccati phase transition.",
+      "notes": "Major conditional-gradient monograph and lazy-LMO comparison."
+    },
+    {
+      "venue": "B",
+      "url": "https://arxiv.org/abs/1512.06142",
+      "summary": "Pena and Rodriguez (Math. Program. 2019, arXiv:1512.06142v3) characterize linear convergence of AFW and PFW via facial distance, equivalent to pyramidal width on polytopes; Gutman and Pena (SIOPT 2021, arXiv:1901.08359v4) and Wirth, Pena, and Pokutta (arXiv:2406.18789v4) unify polytope rates via affine-invariant error bounds and extended curvature. None prove the exact Delta_3 AFW cosine floor 1/4, two-sided kappa = 1 AFW-vs-PFW separation, or exact E_beta(x_t) beta* = 1 monotonicity threshold.",
+      "notes": "Forward-citation cluster on polytope conditioning."
+    },
+    {
+      "venue": "B",
+      "url": "https://arxiv.org/abs/2012.12737",
+      "summary": "Rinaldi and Zeffiro (arXiv:2012.12737v5, 2020/2022) prove angle and good-step linear contraction bounds in Propositions 3.1-3.2 (specializing directly to our PFW rate (20) on Delta_n) and propose Short Step Chains (SSC) to skip gradient calls across consecutive bad/drop/swap steps; Tsuji, Tanaka, and Pokutta (ICML 2022, arXiv:2110.12650v3) introduce Blended Pairwise Conditional Gradients (BPCG) to avoid swap steps. Neither proves the exact Delta_3 AFW cosine floor 1/4, the exact Delta_3 consecutive swap-step ceiling 1 for standard ELS PFW, or the two-sided kappa = 1 AFW-vs-PFW separation on Delta_{2k+1}.",
+      "notes": "Forward-citation cluster on good-step rates, swap steps, and bad steps; explicit OVERLAPPED credit on PFW rate (20)."
+    },
+    {
+      "venue": "B",
+      "url": "https://arxiv.org/abs/2505.09886",
+      "summary": "Wirth, Kerdreux, and Pokutta (AISTATS 2023, arXiv:2205.12838v10, reproducing Jaggi's uniform-weight 1/T - 1/n simplex lower bound in Lemma 3.7 and Remark 3.8), Wirth, Pena, and Pokutta (Math. Program. 2025, doi:10.1007/s10107-024-02180-2, arXiv:2310.04096v3), and Wirth, Pena, and Pokutta (arXiv:2505.09886v1, May 2025) establish O(1/t^2) and O(t^{-ell}) accelerated upper bounds for open-loop FW under growth conditions. They do not prove our arbitrary-schedule binomial simplex weight identity (7), the exact 2-step cocoercivity PEP bound, or the exact-constant all-t 2-step interior lower bound (24).",
+      "notes": "Modern open-loop FW cluster; explicitly credited in Theorems 1 and 5."
+    },
+    {
+      "venue": "C",
+      "url": "https://arxiv.org/abs/2610.17127",
+      "summary": "Recent 2025-2026 arXiv preprints inspected via arXiv API XML and HTML: Wang, Qi, and Zhang (arXiv:2509.24279v1, Simplex FW); Halbey et al. (arXiv:2602.04378v3, Omega(1/sqrt(eps)) lower bound on strongly convex sets); Pokutta (arXiv:2604.28006v3, o(1/t) under Local Dual Sharpness); Halbey, Roux, and Pokutta (arXiv:2605.10595v2, Omega(T^{-p/(p-1)}) lower bounds on p-uniformly convex sets); Garber (arXiv:2608.01243v3, decomposition-invariant CG on polytopes); Chen (arXiv:2608.21598v1, Riemannian open-loop FW); Zhao (arXiv:2608.23767v1, duality gap rate under weak growth); and Harks (arXiv:2610.17127v1, Theorem 2 and eq. (18), which uses adjacent-iterate O(gamma_t) oscillation on a strongly convex quadratic, credited for Theorem 5(1)(b)). None establish our exact 2-step PEP LDL^T bound, beta* = 1 quadratic gap-augmented monotone energy E_beta, Delta_3 AFW cosine floor 1/4, two-sided kappa = 1 AFW-vs-PFW separation, or M z_0 = 1/2 Riccati phase transition.",
+      "notes": "Comprehensive 2025-2026 arXiv sweep across named preprints and keyword queries."
+    },
+    {
+      "venue": "C",
+      "url": "https://doi.org/10.1007/s10107-026-02373-x",
+      "summary": "Luner and Grimmer (Math. Program. 2026, doi:10.1007/s10107-026-02373-x, arXiv:2410.14811v3, Oct. 2024 / rev. June 2026, Section 5) develop set-interpolation QCQP/SDP PEP formulations for Frank-Wolfe over smooth and strongly convex sets (alpha-strongly convex, beta-smooth), focusing on computational PEP over curved sets rather than closed-form analytical LDL^T certificates on general diameter-D convex sets or polytopes.",
+      "notes": "Directly inspected Section 5 via arXiv HTML; distinct scope from our closed-form analytical certificates."
+    },
+    {
+      "venue": "D",
+      "url": "https://github.com/PerformanceEstimation/PEPit/blob/master/PEPit/examples/composite_convex_minimization/frank_wolfe.py",
+      "summary": "PEPit repository tree audit (299 files) found 3 Frank-Wolfe files: composite_convex_minimization/frank_wolfe.py and low_dimensional_worst_cases_scenarios/frank_wolfe.py compute numerical SDP values for standard open-loop gamma_t = 2/(t+2), while online_learning/online_frank_wolfe.py implements online Frank-Wolfe using cumulative online gradients and an online update. PEPFlow tree audit (333 files) found 0 Frank-Wolfe files. Neither contains AFW/PFW PEP certificates, closed-form 2-step LDL^T proofs, or monotone gap-augmented energies.",
+      "notes": "Domain software and PEP benchmark audit."
+    },
+    {
+      "venue": "D",
+      "url": "https://arxiv.org/abs/2506.24076",
+      "summary": "Upadhyaya, Das Gupta, Taylor, Banert, and Giselsson (arXiv:2506.24076v2, v1 June 2025, v2 March 2026) introduce the AutoLyap software suite for computer-assisted Lyapunov analyses of first-order methods and discuss Frank-Wolfe-type linear minimization oracle support as a future extension; AutoLyap does not include our closed-form exact rational 2-step PEP certificates, beta* = 1 gap-augmented monotone energy, Delta_3 AFW SOS floor, or Riccati phase transition.",
+      "notes": "Computer-assisted Lyapunov framework audit."
+    },
+    {
+      "venue": "E",
+      "url": "https://zenodo.org/api/records/24669125",
+      "summary": "Zenodo REST API sweep across 5 Frank-Wolfe queries found two relevant Nov-Dec 2026 records: Eriksson (Zenodo 24669125, 2026-11-30) deriving bi-sparse simplex pyramidal width delta_bi(s, s*, d) = sqrt(1/s + 1/s*) for s + s* <= d, and He (Zenodo 24808690, 2026-12-04) proving arbitrarily small polynomial gap exponents t^{-p} for nonconvex abs-smooth open-loop FW on the unit disk. Both are strictly disjoint from our convex smooth/strongly-convex theorems (we do not claim bi-sparse pyramidal widths or nonconvex abs-smooth rates).",
+      "notes": "Zenodo API sweep confirmed zero overlap with our novel contributions."
+    }
+  ],
+  "zenodo_search_log": [
+    {
+      "query": "\"Frank-Wolfe\" AND (\"performance estimation\" OR \"PEP\" OR \"exact rate\")",
+      "total_hits": 0,
+      "relevant_hits": 0
+    },
+    {
+      "query": "\"Away-step Frank-Wolfe\" OR \"Pairwise Frank-Wolfe\"",
+      "total_hits": 2,
+      "relevant_hits": 1,
+      "notes": "Record 22900224 is code/data for affine-invariant line-search AFW; record 24669125 (Eriksson, 2026-11-30) derives bi-sparse simplex pyramidal width, disjoint from our Theorem 3 exact Delta_3 SOS floor and Theorem 4 separations."
+    },
+    {
+      "query": "\"Frank-Wolfe\" AND \"duality gap\" AND (\"non-monotone\" OR \"non-monotonicity\" OR \"ratio\")",
+      "total_hits": 0,
+      "relevant_hits": 0
+    },
+    {
+      "query": "\"Frank-Wolfe\" AND \"open-loop\" AND (\"optimal\" OR \"tight\" OR \"exact\")",
+      "total_hits": 2,
+      "relevant_hits": 1,
+      "notes": "Record 24808690 (He, 2026-12-04) treats nonconvex abs-smooth open-loop FW on the unit disk; record 24660041 treats inexact-gradient PL noise floors."
+    },
+    {
+      "query": "\"pyramidal width\" AND (\"Frank-Wolfe\" OR \"contraction\")",
+      "total_hits": 1,
+      "relevant_hits": 1,
+      "notes": "Record 24669125 (Eriksson, 2026-11-30), disjoint from our theorems as noted above."
+    }
+  ],
+  "unresolved_gaps": [
+    "OpenAlex title-search endpoint and Crossref query-search endpoint returned HTTP 429 rate limits after initial DOI lookups; individual OpenAlex DOI lookups for Frank-Wolfe (1956), Canon-Cullum (1968), Guelat-Marcotte (1986), and Freund-Grigas (2016) succeeded, alongside full arXiv API XML metadata queries, arXiv HTML inspection, GitHub PEPit/PEPFlow tree audits, Zenodo API queries, and web searches.",
+    "Paywalled closed-access journal articles without public arXiv mirrors or OpenAlex full text could not be inspected verbatim."
+  ],
+  "recall_caveat": "Qualified literature verdict: PARTIAL_OVERLAP overall (with PFW rate (20) explicitly classified OVERLAPPED with Lacoste-Julien and Jaggi 2015 App. B.1 and Rinaldi and Zeffiro 2020/2022 Props. 3.1-3.2, uniform simplex lower bound credited to Jaggi 2013 / Wirth-Kerdreux-Pokutta Lemma 3.7, and adjacent-iterate oscillation credited to Harks 2026 Thm. 2); absence of located prior art for our novel closed-form 2-step LDL^T certificate, beta* = 1 monotone energy E_beta, Delta_3 AFW SOS floor 1/4, two-sided kappa = 1 separations, and M z_0 = 1/2 Riccati phase transition across the surveyed venues does not mathematically guarantee global novelty."
+}
