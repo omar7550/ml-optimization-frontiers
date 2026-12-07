@@ -1,0 +1,195 @@
+{
+  "problem_id": "alvarez_attouch_2001_inertial_ppa_exact",
+  "problem": "Complete exact (alpha, rho)-plane stability and weak-convergence classification (including negative-inertia super-over-relaxation up to rho <= 16/7 > 2 and exact critical-curve convergence at alpha = 1/3, rho = 1), exact tight worst-case contraction factor and optimal inertia alpha*(tau) = 1/(3 + 4*tau) for unrelaxed Inertial Proximal Point Algorithm (iPPA) on strongly monotone maximally monotone operators M_mu, Schwarz-Lemma minimax uniqueness of memoryless over-relaxed PPA among all causal finite-memory stationary linear-feedback single-resolvent methods on M_mu, and exact cyclic-monotonicity dichotomy between subdifferentials partial F_{mu,infty} and M_mu, anchored to Felipe Alvarez and Hedy Attouch (Set-Valued Analysis, Vol. 9, Issue 1-2, pp. 3-11, 2001; DOI 10.1023/A:1011253113155) and its relaxed inertial extensions (Alvarez SIOPT 2004; Iutzeler-Hendrickx OMS 2019; Attouch-Cabot Math. Program. 2020; Maulen-Fierro-Peypouquet SVVA 2024).",
+  "verdict": "NOT_FOUND",
+  "exact_match": "no",
+  "step0_sweep_date": "2026-12-04",
+  "angles_completed": ["A", "B", "C", "D", "E"],
+  "no_exact_duplicate_found_in_searched_sources": true,
+  "pedigree_verification": {
+    "doi": "10.1023/A:1011253113155",
+    "openalex_id": "https://openalex.org/W199410564",
+    "openalex_cited_by_count": 1015,
+    "semantic_scholar_citation_count": 845,
+    "semantic_scholar_influential_count": 96,
+    "crossref_cited_by_count": 748,
+    "opencitations_coci_count": 661,
+    "verified_date": "2026-12-04",
+    "venue_tier": "Set-Valued Analysis, Vol. 9, Issue 1-2, pp. 3-11, 2001 (1,015 live OpenAlex citations; 845 live Semantic Scholar citations [96 influential]; 748 live Crossref citations; 661 live OpenCitations citations)"
+  },
+  "primary_source": {
+    "authors": [
+      "Felipe Alvarez",
+      "Hedy Attouch"
+    ],
+    "title": "An Inertial Proximal Method for Maximal Monotone Operators via Discretization of a Nonlinear Oscillator with Damping",
+    "venue": "Set-Valued Analysis, Vol. 9, Issue 1-2, pp. 3-11",
+    "year": 2001,
+    "doi": "10.1023/A:1011253113155",
+    "target_claim": "Weak convergence of the inertial proximal point algorithm x_{k+1} = J_{gamma A}(x_k + alpha_k (x_k - x_{k-1})) for maximal monotone operators A in M_0 under the classical constant-inertia condition 0 <= alpha < 1/3, together with its relaxed extensions (RIPA / iKM) under 0 < rho < 2(1-alpha)^2/(1 - alpha + 2 alpha^2) and strongly monotone linear contraction rates on M_mu."
+  },
+  "searched_sources": [
+    "Angle A: Bibliographic and metadata verification of Alvarez-Attouch (Set-Valued Anal. 2001, DOI 10.1023/A:1011253113155; Springer publisher PDF paywalled and author DIM mirror returned HTTP 404), Alvarez (SIOPT 2004, DOI 10.1137/S1052623403427859, 384 OpenAlex / 344 S2 citations), Attouch-Cabot (Math. Program. 184:243-287, 2020, DOI 10.1007/s10107-019-01412-0, 107 OpenAlex / 105 S2 / 58 OC citations; Springer PDF paywalled), plus full verbatim TeX inspection of primary relaxed-inertial and complexity follow-ups: Iutzeler-Hendrickx (OMS 2019, arXiv:1603.05398v3, acceleration.tex Lemma 2 / lem:cvacc and real-eigenvalue analysis), Lorenz-Pock (JMIV 2015, arXiv:1403.3522v2, iPDFB_jmiv.tex), Maulen-Fierro-Peypouquet (SVVA 2024, arXiv:2210.03791v4, introduction.tex & convergence_analysis.tex Remark 1 eq. E:H2_constant and Section 3), Park-Ryu (ICML 2022, arXiv:2201.11413v2, Lemma 2.1, Theorem 3.2 & Corollary D.1), and Upadhyaya-Banert-Taylor-Giselsson (Math. Program. 209:133-170, 2025, arXiv:2302.06713v3, numerical_examples.tex).",
+    "Angle B: Live citation counts reproduced for Alvarez-Attouch (2001) across all four registries: OpenAlex W199410564 (1,015 citations), Semantic Scholar (845 citations, 96 influential), Crossref (748 citations; subsequent batch Crossref/OpenAlex queries hit HTTP 429 rate limits on 2026-12-04), and OpenCitations COCI (661 citations). Direct inspection of 100 recent (2022-2026) Semantic Scholar citing works of Alvarez-Attouch (2001) and 62 recent (2022-2026) citing works of Attouch-Cabot (2020), plus arXiv 2022-2026 sweeps.",
+    "Angle C: Exact phrase and formula web and arXiv API searches for 'inertial proximal' AND ('1/3' OR 'sharp' OR 'counterexample' OR 'tight' OR 'contraction'), '2(1-alpha)^2' / '1 - alpha + 2alpha^2', 'negative inertia' AND ('proximal' OR 'Krasnoselskii'), '16/7' AND ('inertial' OR 'proximal' OR 'relaxation'), 'Alvarez' AND 'Attouch' AND ('alpha = 1/3' OR 'cannot be improved' OR 'skew-symmetric'), and 'inertial proximal' AND ('IQC' OR 'KYP' OR 'performance estimation' OR '1/(3+4').",
+    "Angle D: Full GitHub tree audit of PerformanceEstimation/PEPit (branch master: 111 example files, 0 inertial PPA / RIPA / inertial KM examples; checked optimal_strongly_monotone_proximal_point.py verbatim), full tree audit of pepflow-lib/PEPFlow (branch main: 333 files, 0 matching files), evidencepress.org/sitemap.xml (1,029,779 bytes, 0 relevant hits), lefttosolve.com/sitemap.xml (4,414,362 bytes, 0 relevant hits), rstation.ai/problems/math/papers (28,663 bytes, 0 relevant hits).",
+    "Angle E: Zenodo REST API queried with 6 explicit AND queries (0 total hits across all 6 queries), GitHub repository search for 'inertial proximal' (7 repos, 0 relevant), 'Alvarez Attouch' (0 repos), and 'inertial Krasnoselskii' (0 repos), aixiv.science/sitemap.xml (138,993 bytes, 0 relevant hits)."
+  ],
+  "zenodo_search_log": [
+    {"query": "\"inertial proximal\" AND (\"1/3\" OR \"sharp\" OR \"tight\" OR \"contraction\")", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"Alvarez\" AND \"Attouch\" AND (\"1/3\" OR \"tight\" OR \"sharp\" OR \"exact\")", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"relaxed inertial proximal\" AND (\"sharp\" OR \"tight\" OR \"optimal\" OR \"contraction\")", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"inertial Krasnoselskii-Mann\" AND (\"sharp\" OR \"tight\" OR \"counterexample\")", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"inertial proximal point\" AND \"strongly monotone\" AND (\"contraction\" OR \"optimal\")", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"inertial proximal\" AND \"performance estimation\"", "total_hits": 0, "relevant_hits": 0}
+  ],
+  "github_and_alt_venue_log": {
+    "github_repo_queries": [
+      {"query": "\"inertial proximal\"", "total_count": 7, "relevant_hits": 0, "notes": "Repos cover iPALM, NiPALM, iPiano, iPGM, fractional optimization; none treat exact iPPA/RIPA stability frontier or contraction on M_mu."},
+      {"query": "\"Alvarez\" \"Attouch\"", "total_count": 0, "relevant_hits": 0},
+      {"query": "\"inertial Krasnoselskii\"", "total_count": 0, "relevant_hits": 0}
+    ],
+    "pepit_audit": {
+      "repo": "PerformanceEstimation/PEPit (branch master)",
+      "total_examples": 111,
+      "matching_files": [],
+      "relevant_hits": 0,
+      "notes": "Inspected full tree and read optimal_strongly_monotone_proximal_point.py verbatim (Park-Ryu ICML 2022 non-stationary OS-PPM); 0 inertial PPA, RIPA, or inertial KM examples exist in PEPit."
+    },
+    "pepflow_audit": {
+      "repo": "pepflow-lib/PEPFlow (branch main)",
+      "files_scanned": 333,
+      "matching_files": [],
+      "relevant_hits": 0
+    },
+    "evidencepress_sitemap": {"bytes_scanned": 1029779, "relevant_hits": 0},
+    "lefttosolve_sitemap": {"bytes_scanned": 4414362, "relevant_hits": 0},
+    "rstation_ai": {"url": "https://rstation.ai/problems/math/papers", "bytes_scanned": 28663, "relevant_hits": 0},
+    "aixiv_sitemap": {"bytes_scanned": 138993, "relevant_hits": 0}
+  },
+  "evidence": [
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/2210.03791",
+      "quote": "Notice that, picking lambda and alpha satisfying (E:H2_constant) can be read as picking lambda < S(alpha), with S(alpha) = (1-alpha)^2 / (1-alpha+2alpha^2). Calling P(alpha) = (1+alpha)/(1+2alpha), it is easy to see that lambda < S(alpha) < P(alpha) <= 2/(1+q) P(alpha).",
+      "notes": "Maulen-Fierro-Peypouquet (arXiv:2210.03791v4, SVVA 2024) establish sufficiency of lambda < (1-alpha)^2/(1-alpha+2alpha^2) (i.e. rho < 2(1-alpha)^2/(1-alpha+2alpha^2)) for alpha in [0, 1) and lambda in (0, 1) (rho < 2), and exhibit only a 1D non-convergence example at P(alpha) = (1+alpha)/(1+2alpha) > S(alpha), leaving open sharpness of S(alpha), boundary convergence at rho = rho_crit(alpha), negative-inertia super-over-relaxation rho in [2, 16/7], and exact contraction on M_mu."
+    },
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/1603.05398",
+      "quote": "as a particular case of ii), when gamma_k = gamma for all k > 1, (1 - gamma)^2 > (alpha / (1 - alpha)) * gamma * (1 + gamma).",
+      "notes": "Iutzeler-Hendrickx (OMS 2019, arXiv:1603.05398v3, Lemma 2 / lem:cvacc) derive the same sufficient condition for averaged operators with nonnegative inertia and optimize parameters only for linear operators with real eigenvalues (Section 'Optimal parameters for real eigenvalues'), without skew-symmetric sharpness, negative inertia, boundary convergence, or M_mu contraction analysis."
+    },
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/2201.11413",
+      "quote": "For any deterministic proximal point method and arbitrary initial point y_0 in R^n (n >= 2N - 2), there exists a mu-strongly monotone operator A: R^n -> R^n with a zero x_* in zer A such that ||A~ x_N||^2 >= (1 / (1 + gamma + ... + gamma^{N-1}))^2 ||y_0 - x_*||^2.",
+      "notes": "Park-Ryu (ICML 2022, arXiv:2201.11413v2, Lemma 2.1, Theorem 3.2 & Corollary D.1) use the same resolvent-to-contraction geometry and prove the growing-dimension deterministic oracle bound Omega((1+2*tau)^{-2N}) for squared residuals (Omega((1+2*tau)^{-N}) for residual norms) in dimension n >= 2N-2, achieved asymptotically by non-stationary Halpern anchoring (OS-PPM). Meanwhile Azizian et al. (AISTATS 2020, Section 4.3) already yield the disk-minimax numerical bound r/c = 1/(1+2*tau) and optimal step 1/c = 2(1+tau)/(1+2*tau) when applied to B = I - J_{gamma A}. Credited transparently; the distinct contribution of Theorem 3 is the Schwarz-Lemma transfer-function equality characterization (uniquely H = H* for minimal realizations, and uniquely memoryless OR-PPA within m-RIPA)."
+    }
+  ],
+  "closely_related_prior_work": [
+    {
+      "authors": ["Felipe Alvarez", "Hedy Attouch"],
+      "title": "An Inertial Proximal Method for Maximal Monotone Operators via Discretization of a Nonlinear Oscillator with Damping",
+      "venue": "Set-Valued Analysis, Vol. 9, Issue 1-2, pp. 3-11",
+      "year": 2001,
+      "doi": "10.1023/A:1011253113155",
+      "relationship": "Introduces iPPA for maximal monotone operators and proves weak convergence under 0 <= alpha < 1/3; does not prove sharpness of 1/3, convergence at alpha = 1/3, negative-inertia super-over-relaxation, or exact contraction factors on M_mu."
+    },
+    {
+      "authors": ["Felipe Alvarez"],
+      "title": "Weak Convergence of a Relaxed and Inertial Hybrid Projection-Proximal Point Algorithm for Maximal Monotone Operators in Hilbert Space",
+      "venue": "SIAM Journal on Optimization, Vol. 14, No. 3, pp. 773-782",
+      "year": 2004,
+      "doi": "10.1137/S1052623403427859",
+      "relationship": "Combines relaxation and inertia with hybrid projection-proximal steps for maximal monotone operators (384 OpenAlex / 344 S2 citations); does not establish sharpness of the (alpha, rho) frontier or exact M_mu contraction factors."
+    },
+    {
+      "authors": ["Franck Iutzeler", "Julien M. Hendrickx"],
+      "title": "A Generic Online Acceleration Scheme for Optimization Algorithms via Relaxation and Inertia",
+      "venue": "Optimization Methods and Software, Vol. 34, No. 2, pp. 383-405",
+      "year": 2019,
+      "doi": "10.1080/10556788.2017.1396601",
+      "arxiv_id": "1603.05398v3",
+      "relationship": "Proves sufficient convergence under (1-gamma)^2 > (alpha/(1-alpha)) gamma(1+gamma) for alpha-averaged operators and optimizes inertia only for linear operators with real eigenvalues (symmetric/potential case); does not treat skew-symmetric sharpness, critical-boundary convergence, negative-inertia rho > 2, or M_mu contraction."
+    },
+    {
+      "authors": ["Hedy Attouch", "Alexandre Cabot"],
+      "title": "Convergence of a Relaxed Inertial Proximal Algorithm for Maximally Monotone Operators",
+      "venue": "Mathematical Programming, Vol. 184, Issue 1-2, pp. 243-287",
+      "year": 2020,
+      "doi": "10.1007/s10107-019-01412-0",
+      "relationship": "Analyzes weak convergence of relaxed inertial proximal algorithms with nondecreasing alpha_k in [0, 1) and relaxation rho_k in (0, 2); does not prove sharpness of the boundary curve, critical-curve convergence at rho = rho_crit(alpha), super-over-relaxation rho in [2, 16/7], or exact M_mu contraction factors."
+    },
+    {
+      "authors": ["Juan Jose Maulen", "Ignacio Fierro", "Juan Peypouquet"],
+      "title": "Inertial Krasnoselskii-Mann Iterations",
+      "venue": "Set-Valued and Variational Analysis, Vol. 32, Article 10",
+      "year": 2024,
+      "arxiv_id": "2210.03791v4",
+      "relationship": "Proves weak convergence for quasi-nonexpansive operators under lambda(1 - alpha + 2*alpha^2) < (1 - alpha)^2 (alpha in [0, 1), lambda in (0, 1)) and linear convergence bounds for q-quasi-contractive operators (non-tight for M_mu resolvents); only gives a 1D counterexample at lambda = (1+alpha)/(1+2alpha)."
+    },
+    {
+      "authors": ["Jisun Park", "Ernest K. Ryu"],
+      "title": "Exact Optimal Accelerated Complexity for Fixed-Point Iterations",
+      "venue": "Proceedings of the 39th International Conference on Machine Learning (ICML), PMLR 162",
+      "year": 2022,
+      "arxiv_id": "2201.11413v2",
+      "relationship": "Lemma 2.1 establishes the resolvent-to-contraction map, and Theorem 3.2 / Corollary D.1 establish the exact finite-horizon growing-dimension deterministic oracle complexity (exponent 2N for squared residuals, N for residual norms) on M_mu in dimension n >= 2N-2 via non-stationary Halpern anchoring (OS-PPM); does not analyze Alvarez-Attouch iPPA, the RIPA stability frontier, or stationary Schwarz-Lemma transfer-function uniqueness."
+    },
+    {
+      "authors": ["Daniel Cortild", "Juan Peypouquet"],
+      "title": "Krasnoselskii-Mann Iterations: Inertia, Perturbations and Approximation",
+      "venue": "Journal of Optimization Theory and Applications, Vol. 204",
+      "year": 2025,
+      "doi": "10.1007/s10957-024-02600-5",
+      "relationship": "Sections 3.1-3.2 give the same positive-inertia sufficient frontier and test sharpness numerically via planar rotations (equivalent to reflected skew resolvents); leaves open the analytic exterior Schur-Cohn divergence proof, exact critical-curve weak convergence, negative-inertia super-over-relaxation (rho <= 16/7), and exact M_mu contraction factors."
+    },
+    {
+      "authors": ["Waiss Azizian", "Damien Scieur", "Ioannis Mitliagkas", "Simon Lacoste-Julien", "Gauthier Gidel"],
+      "title": "Accelerating Smooth Games by Manipulating Spectral Shapes",
+      "venue": "AISTATS 2020, PMLR 108:1705-1715",
+      "year": 2020,
+      "relationship": "Section 4.3 spectral-disk minimax theory applied to B = I - J_{gamma A} already implies the numerical bound r/c = 1/(1+2*tau) and optimal memoryless step 1/c = 2(1+tau)/(1+2*tau); does not establish our Schwarz-Lemma transfer-function equality characterization (H = H* uniqueness and m-RIPA uniqueness)."
+    },
+    {
+      "authors": ["Osman Guler"],
+      "title": "New Proximal Point Algorithms for Convex Minimization",
+      "venue": "SIAM Journal on Optimization, Vol. 2, No. 4, pp. 649-664",
+      "year": 1992,
+      "doi": "10.1137/0802032",
+      "relationship": "Introduces the accelerated proximal point method for convex minimization (explicitly credited in Lin-Mairal-Harchaoui 2018 Section 2.2 as the exact-prox antecedent of Catalyst); does not treat general non-cyclically monotone M_mu operators or the skew-divergence threshold tau_div."
+    },
+    {
+      "authors": ["Hongzhou Lin", "Julien Mairal", "Zaid Harchaoui"],
+      "title": "Catalyst Acceleration for First-order Convex Optimization: from Theory to Practice",
+      "venue": "Journal of Machine Learning Research, Vol. 18, No. 212, pp. 1-54",
+      "year": 2018,
+      "relationship": "Section 2.2 (crediting Guler 1992) and Appendix B.2 establish the exact-prox Nesterov recurrence and 1 - sqrt(q) (q = tau/(1+tau)) strongly convex factor in Theorem 4(a); does not establish the M_mu divergence threshold tau_div or the exact rational Pythagorean skew-divergence witness."
+    },
+    {
+      "authors": ["Manu Upadhyaya", "Sebastian Banert", "Adrien B. Taylor", "Pontus Giselsson"],
+      "title": "Automated tight Lyapunov analysis for first-order methods",
+      "venue": "Mathematical Programming, Vol. 209, pp. 133-170",
+      "year": 2025,
+      "doi": "10.1007/s10107-024-02061-8",
+      "arxiv_id": "2302.06713v3",
+      "relationship": "Develops an automated numerical SDP framework for searching quadratic Lyapunov functions of first-order methods; does not derive our closed-form symbolic Lyapunov matrices, factored dissipation determinant, critical-curve rank-1 identity, super-over-relaxation peak 16/7, or exact two-regime M_mu contraction formula."
+    },
+    {
+      "authors": ["Dirk A. Lorenz", "Thomas Pock"],
+      "title": "An Inertial Forward-Backward Algorithm for Monotone Inclusions",
+      "venue": "Journal of Mathematical Imaging and Vision, Vol. 51, pp. 311-325",
+      "year": 2015,
+      "doi": "10.1007/s10851-014-0523-2",
+      "arxiv_id": "1403.3522v2",
+      "relationship": "Extends Alvarez-Attouch iPPA to preconditioned forward-backward splitting under alpha < 1/3; does not prove sharpness or exact contraction factors."
+    }
+  ],
+  "novelty_assessment": "Scoped contribution within the audited literature (transparently crediting Iutzeler-Hendrickx 2019, Maulen-Fierro-Peypouquet 2024, and Cortild-Peypouquet 2025 for the positive-inertia strict interior and numerical planar-rotation sharpness tests; Upadhyaya-Banert-Taylor-Giselsson 2025 for automated numerical Lyapunov SDPs; Azizian et al. 2020 Section 4.3 and Park-Ryu 2022 Lemma 2.1 / Corollary D.1 for the disk-minimax numerical bound 1/(1+2*tau) and growing-dimension oracle lower bound; and Guler 1992 / Lin-Mairal-Harchaoui 2018 for the exact-prox accelerated recurrence and 1 - sqrt(tau/(1+tau)) factor): no exact duplicate was located in the screened sources for (1) the analytic exterior Schur-Cohn proof, exact critical-curve weak convergence at rho = rho_crit(alpha) (including alpha = 1/3, rho = 1), and negative-inertia super-over-relaxation zone rho in [2, 16/7] peaking at alpha = -1/3 (Theorem 1); (2) the exact two-regime nonlinear contraction factor r_iPPA(alpha, tau) across all A in M_mu with a one-line rank-1 perfect-square Lyapunov certificate on the skew branch, unique optimal inertia alpha*(tau) = 1/(3 + 4*tau), super-unit inertia convergence for tau > 1/2, and boundary oscillation failure for tau > 0 (Theorem 2); (3) the Schwarz-Lemma transfer-function equality characterization H = H* for minimal realizations and uniqueness of memoryless pure over-relaxation within m-RIPA (Theorem 3); and (4) the exact M_mu divergence threshold tau_div approx 0.09383632 at alpha_NAG(tau) together with the exact Pythagorean rational skew-divergence witness tau = 49/576, alpha_NAG = 9/16 (Theorem 4).",
+  "unresolved_gaps": [
+    "Publisher PDFs of Alvarez-Attouch (2001, Springer), Alvarez (2004, SIAM), and Attouch-Cabot (2020, Springer) are paywalled, and the Universidad de Chile DIM mirror for AlvarezAttouch2001.pdf returned HTTP 404; exact wording of those three journal PDFs was not read page-by-page (relying on verified Crossref/OpenAlex/S2 metadata plus verbatim TeX inspection of primary citing papers 1403.3522v2, 1603.05398v3, 2201.11413v2, 2210.03791v4, and 2302.06713v3).",
+    "OpenAlex citing-works batch query and secondary Crossref queries hit HTTP 429 rate limits on 2026-12-04 after retrieving primary citation counts for Alvarez-Attouch (2001), Alvarez (2004), Iutzeler-Hendrickx (2019), and Attouch-Cabot (2020); forward-citation screening for 2022-2026 relied on Semantic Scholar (100 citing papers of Alvarez-Attouch 2001 and 62 citing papers of Attouch-Cabot 2020), arXiv API, and web searches."
+  ],
+  "recall_caveat": "NOT_FOUND means no prior proof of these exact theorems was located in the searched venues; it does not mathematically guarantee global novelty outside the audited sources."
+}
