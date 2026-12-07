@@ -1,0 +1,208 @@
+{
+  "open_problem": {
+    "title": "Missing Information Impediments to Learnability",
+    "authors": [
+      "Loizos Michael"
+    ],
+    "venue": "Proceedings of the 24th Annual Conference on Learning Theory (COLT 2011)",
+    "series": "JMLR: Workshop and Conference Proceedings (PMLR)",
+    "volume": 19,
+    "pages": "825-827",
+    "year": 2011,
+    "editors": [
+      "Sham M. Kakade",
+      "Ulrike von Luxburg"
+    ],
+    "url": "https://proceedings.mlr.press/v19/michael11a.html",
+    "pdf_url": "https://proceedings.mlr.press/v19/michael11a/michael11a.pdf",
+    "verbatim_problem_6": "Problem 6 Is the concept class C that comprises either parities or monotone-term 1-decision lists consistently learnable by a hypothesis class H that differs from C?",
+    "verbatim_theorem_5": "Theorem 5 The concept class C that comprises either parities or monotone-term 1-decision lists is not consistently learnable by the hypothesis class H = C, unless RP = NP.",
+    "resolution_scope": "Complete affirmative resolution of Problem 6 for parities (both homogeneous and affine parities over F_2^n) via the O(n^3)-evaluatable improper hypothesis class H_aff-par of affine-subspace-guarded parities, with tight online mistake bound n+1 (n for homogeneous parities), exact guard-uniqueness theorem, and sharp degree-2 barrier. Problem 6 for monotone-term 1-decision lists and Problems 3 and 4 (2-CNFs and 3-CNFs) are outside this note's scope (noting that Michael's IJCAI 2007 Corollary 4.5 asserted a k-CNF result whose reduction obstruction was explicitly identified in Michael COLT 2011). Note that Michael's full 2008 dissertation and 2010 journal article text were unavailable during the sweep."
+  },
+  "no_exact_duplicate_found_in_searched_sources": true,
+  "step0_sweep_metadata": {
+    "sweep_date": "2026-11-30",
+    "sources_checked": [
+      "PMLR COLT volumes (2011-2025)",
+      "arXiv API and web search (2011-2026)",
+      "OpenReview (2011-2026)",
+      "Zenodo (site:zenodo.org)",
+      "Evidence Press (site:evidencepress.org)",
+      "OpenAlex citation graph (W2293852946 and author works through 2026)",
+      "Google Scholar / web search across COLT, ICML, NeurIPS, ALT, IJCAI, KR, AAAI, STOC, FOCS",
+      "Author homepages and follow-up works of Loizos Michael and Brendan Juba"
+    ],
+    "search_queries_executed": [
+      "\"Missing Information Impediments to Learnability\" OR (\"Loizos Michael\" \"missing\" \"open problem\" COLT)",
+      "(\"consistently learnable\" OR \"autodidactic learning\" OR \"Missing Information Impediments\") (\"2-CNF\" OR \"3-CNF\" OR \"parities\" OR \"decision lists\") \"Michael\"",
+      "site:zenodo.org \"Loizos Michael\" OR \"consistent learnability\"",
+      "site:evidencepress.org \"Loizos Michael\" OR \"missing information\"",
+      "\"Loizos Michael\" \"consistent learnability\" OR \"consistently learnable\" site:arxiv.org OR site:openreview.net",
+      "(\"parities\" OR \"parity\") \"consistent learnability\" OR \"consistently learnable\" (\"improper\" OR \"hypothesis class\" OR \"partial observations\" OR \"masking\")",
+      "\"Missing Information Impediments to Learnability\" (\"solved\" OR \"resolved\" OR \"parities\" OR \"2-CNF\" OR \"3-CNF\" OR \"decision list\")",
+      "\"Loizos Michael\" (\"Problem 6\" OR \"Problem 3\" OR \"Problem 4\" OR \"COLT 2011\" OR \"improper\") \"parities\"",
+      "\"Simultaneous learning and prediction\" \"Loizos Michael\" (\"2-CNF\" OR \"3-CNF\" OR \"parities\" OR \"consistent\")",
+      "\"Brendan Juba\" (\"Loizos Michael\" OR \"consistent learnability\" OR \"Missing Information Impediments\" OR \"parities\" \"partial observations\")",
+      "arXiv API: all:\"consistent learnability\" AND all:\"partial observations\"",
+      "OpenAlex cites:W2293852946"
+    ],
+    "openalex_citations_of_target_paper": [
+      {
+        "title": "Chapter 11. Autodidactic and Coachable Neural Architectures",
+        "authors": [
+          "Loizos Michael"
+        ],
+        "year": 2023,
+        "status": "Book chapter on neural-symbolic autodidactic architectures; does not resolve Problem 6 for parities."
+      },
+      {
+        "title": "Simultaneous Learning and Prediction",
+        "authors": [
+          "Loizos Michael"
+        ],
+        "venue": "Proceedings of the 14th International Conference on Principles of Knowledge Representation and Reasoning (KR 2014)",
+        "year": 2014,
+        "status": "Studies simultaneous learning and chaining rules under partial observability; does not resolve improper consistent learnability of parities."
+      },
+      {
+        "title": "Learning figures with the Hausdorff metric by fractals—towards computable binary classification",
+        "authors": [
+          "Mahito Sugiyama",
+          "Eiju Hirowatari",
+          "Hideki Tsuiki",
+          "Akihiro Yamamoto"
+        ],
+        "year": 2012,
+        "status": "Unrelated to parity consistent learnability."
+      }
+    ]
+  },
+  "verified_references": [
+    {
+      "key": "Michael2011",
+      "title": "Missing Information Impediments to Learnability",
+      "authors": [
+        "Loizos Michael"
+      ],
+      "venue": "Proceedings of the 24th Annual Conference on Learning Theory (COLT 2011), JMLR: W&CP Vol. 19",
+      "pages": "825-827",
+      "year": 2011,
+      "url": "https://proceedings.mlr.press/v19/michael11a.html"
+    },
+    {
+      "key": "Michael2010",
+      "title": "Partial Observability and Learnability",
+      "authors": [
+        "Loizos Michael"
+      ],
+      "venue": "Artificial Intelligence, 174(11)",
+      "pages": "639-669",
+      "year": 2010
+    },
+    {
+      "key": "Michael2008",
+      "title": "Autodidactic Learning and Reasoning",
+      "authors": [
+        "Loizos Michael"
+      ],
+      "venue": "PhD thesis, School of Engineering and Applied Sciences, Harvard University",
+      "year": 2008
+    },
+    {
+      "key": "Michael2007",
+      "title": "Learning from Partial Observations",
+      "authors": [
+        "Loizos Michael"
+      ],
+      "venue": "Proceedings of the 20th International Joint Conference on Artificial Intelligence (IJCAI 2007)",
+      "year": 2007
+    },
+    {
+      "key": "Michael2014",
+      "title": "Simultaneous Learning and Prediction",
+      "authors": [
+        "Loizos Michael"
+      ],
+      "venue": "Proceedings of the 14th International Conference on Principles of Knowledge Representation and Reasoning (KR 2014)",
+      "year": 2014
+    },
+    {
+      "key": "Valiant1984",
+      "title": "A Theory of the Learnable",
+      "authors": [
+        "Leslie G. Valiant"
+      ],
+      "venue": "Communications of the ACM, 27(11)",
+      "pages": "1134-1142",
+      "year": 1984
+    },
+    {
+      "key": "Littlestone1989",
+      "title": "From On-line to Batch Learning",
+      "authors": [
+        "Nick Littlestone"
+      ],
+      "venue": "Proceedings of the Second Annual Workshop on Computational Learning Theory (COLT 1989)",
+      "pages": "269-284",
+      "year": 1989
+    },
+    {
+      "key": "KearnsVazirani1994",
+      "title": "An Introduction to Computational Learning Theory",
+      "authors": [
+        "Michael J. Kearns",
+        "Umesh V. Vazirani"
+      ],
+      "venue": "MIT Press",
+      "year": 1994
+    },
+    {
+      "key": "SchuurmansGreiner1994",
+      "title": "Learning Default Concepts",
+      "authors": [
+        "Dale Schuurmans",
+        "Russell Greiner"
+      ],
+      "venue": "Proceedings of the Tenth Canadian Conference on Artificial Intelligence (AI'94)",
+      "pages": "99-106",
+      "year": 1994
+    },
+    {
+      "key": "JubaLiMiller2018",
+      "title": "Learning Abduction under Partial Observability",
+      "authors": [
+        "Brendan Juba",
+        "Zongyi Li",
+        "Evan Miller"
+      ],
+      "venue": "Proceedings of the 32nd AAAI Conference on Artificial Intelligence (AAAI 2018)",
+      "year": 2018
+    },
+    {
+      "key": "BorosIbarakiMakino1999",
+      "title": "Extensions of Partially Defined Boolean Functions with Missing Data",
+      "authors": [
+        "Endre Boros",
+        "Toshihide Ibaraki",
+        "Kazuhisa Makino"
+      ],
+      "venue": "DIMACS Technical Report 99-30",
+      "year": 1999
+    },
+    {
+      "key": "BlumEtAl1994",
+      "title": "Weakly Learning DNF and Characterizing Statistical Query Learning Using Fourier Analysis",
+      "authors": [
+        "Avrim Blum",
+        "Merrick Furst",
+        "Jeffrey Jackson",
+        "Michael Kearns",
+        "Yishay Mansour",
+        "Steven Rudich"
+      ],
+      "venue": "Proceedings of STOC 1994",
+      "pages": "253-262",
+      "year": 1994
+    }
+  ]
+}
