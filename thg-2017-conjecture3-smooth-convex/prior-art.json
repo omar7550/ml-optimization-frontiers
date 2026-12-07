@@ -1,0 +1,149 @@
+{
+  "problem": "Full smooth-convex (mu = 0) resolution of Taylor-Hendrickx-Glineur (Math. Prog. 2017) Conjecture 3: exact worst-case final gradient norm ||nabla f(x_N)||_2 <= L ||x_0 - x_*||_2 max(1/(1+Nh), |1-h|^N) for all N >= 1 and all constant normalized stepsizes h in [0, 2]",
+  "step0_sweep_date": "2026-11-30",
+  "searched_sources": [
+    "evidencepress.org (full sitemap.xml scan of all releases through 2026-11-30)",
+    "zenodo.org (site search for Taylor-Hendrickx-Glineur Conjecture 3 / final gradient norm)",
+    "arXiv math.OC API & HTML (through 2026-11-30)",
+    "Mathematical Programming, SIOPT, COLT, NeurIPS, ICML (2015-2026)"
+  ],
+  "no_exact_duplicate_found_in_searched_sources": true,
+  "primary_source": {
+    "authors": [
+      "Adrien B. Taylor",
+      "Julien M. Hendrickx",
+      "Francois Glineur"
+    ],
+    "title": "Smooth Strongly Convex Interpolation and Exact Worst-case Performance of First-order Methods",
+    "venue": "Mathematical Programming, 161(1-2), 307-345",
+    "year": 2017,
+    "arxiv_id": "1502.05666v6",
+    "target_claim": "Section 4.1, Conjecture 3 (label conj:GM_g_mu), smooth convex specialization mu = 0 across all N >= 1 and all 0 <= h <= 2"
+  },
+  "closely_related_prior_work": [
+    {
+      "authors": [
+        "Zihan Wang",
+        "Shiqian Ma",
+        "Junfeng Yang",
+        "Yuyuan Zhou"
+      ],
+      "title": "Relaxed Proximal Point Algorithm: Tight Complexity Bounds and Acceleration Without Momentum",
+      "venue": "arXiv preprint",
+      "year": 2024,
+      "arxiv_id": "2410.08890",
+      "relationship": "Remark 3.1 and Eq. (24) prove the exact last-iterate residual bound and terminal potential for relaxed proximal point on alpha in (0, sqrt(2)], which via Moreau envelope representation already yields the sharp short-step GD bound and terminal potential on h in (0, sqrt(2)]. Our Proposition 1 gives an explicit path-Laplacian SOS decomposition on (0, sqrt(2)], and Theorem 2 closes the previously open progress gap (sqrt(2), h_N)."
+    },
+    {
+      "authors": [
+        "Felix Lieder"
+      ],
+      "title": "Projection Based Methods for Conic Linear Programming",
+      "venue": "PhD Dissertation, Heinrich-Heine-Universitaet Duesseldorf",
+      "year": 2018,
+      "url": "https://docserv.uni-duesseldorf.de/servlets/DerivateServlet/Derivate-49971/Dissertation.pdf",
+      "relationship": "Theorem 4.9 and Remark 4.10 prove the sharp oscillation bound of THG Conjecture 3 (and RPP) on the high-step tail h in [1 + sqrt(N/(N+1)), 2]. Our Section 5 pure-rational Rank-1 certificate closes the previously open intermediate oscillation gap (h_N, 1 + sqrt(N/(N+1))) and unifies the entire oscillation branch [h_N, 2]."
+    },
+    {
+      "authors": [
+        "Jinze Zhao"
+      ],
+      "title": "Constant Steps Are s-Composable: An Exact Interpolation Certificate for Gradient Descent",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "date": "2026-09-10",
+      "arxiv_id": "2609.11784v1",
+      "relationship": "Independently proves s-composability for all N >= 1 at the single balanced crossing stepsize h_N solving (1 + N h_N)(h_N - 1)^N = 1 via an explicit smooth-convex interpolation certificate. Does not address the constant-step curve away from h_N."
+    },
+    {
+      "authors": [
+        "Salah R. Chikhi"
+      ],
+      "title": "Last-Iterate Performance of Gradient Descent and Relaxed Proximal Point via s-Composability",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "date": "2026-09-20",
+      "arxiv_id": "2609.13765v2",
+      "relationship": "Proves s-composability and the sharp final-gradient bound ONLY at the unique optimal stepsize h_N solving (1+N h_N)(h_N - 1)^N = 1 (and provides both proximal RPP witnesses in Section 3.2). Explicitly states in Sections 1.1, 3.2, and 6 that the full Taylor-Hendrickx-Glineur constant-step curve away from h_N remains open."
+    },
+    {
+      "authors": [
+        "Jungbin Kim"
+      ],
+      "title": "A Proof of the Exact Convergence Rate of Gradient Descent",
+      "venue": "arXiv preprint",
+      "year": 2025,
+      "date": "2025-03-26",
+      "arxiv_id": "2412.04427v2",
+      "relationship": "Resolves Conjectures 1 and 2 of Taylor-Hendrickx-Glineur (2017) for the objective gap f(x_N) - f_* / ||x_0 - x_*||^2 and reproves ||nabla f(x_N)||^2 / (f(x_0) - f_*) (previously established by Rotaru-Glineur-Patrinos), but does not resolve the self-H-dual distance-to-gradient Conjecture 3."
+    },
+    {
+      "authors": [
+        "Kevin Shu",
+        "Alex L. Wang"
+      ],
+      "title": "A Unified Theory of H-Duality in First-Order Methods",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "date": "2026-09-03",
+      "arxiv_id": "2609.03281v1",
+      "relationship": "Develops H-duality connecting objective-gap and gradient-norm PEP certificates; distance-to-gradient is self-H-dual so Conjecture 3 does not reduce to Conjecture 1/2."
+    },
+    {
+      "authors": [
+        "Benjamin Grimmer",
+        "Kevin Shu",
+        "Alex L. Wang"
+      ],
+      "title": "Composing Optimized Stepsize Schedules for Gradient Descent",
+      "venue": "Mathematics of Operations Research / arXiv preprint",
+      "year": 2025,
+      "arxiv_id": "2410.16249v2",
+      "relationship": "Introduces s-composability (Definition 3, requiring eta = prod(h_k - 1)) and verifies constant-step crossing schedules for N = 1, 2 while leaving N >= 3 open (Example 2). Chikhi (2026) proves Definition-3 s-composability at h_N for all N >= 1; our Theorem 2 extends the underlying terminal potential inequality to all h in (0, h_N]."
+    },
+    {
+      "authors": [
+        "Teodor Rotaru",
+        "Francois Glineur",
+        "Panagiotis Patrinos"
+      ],
+      "title": "Exact worst-case convergence rates of gradient descent: a complete analysis for all constant stepsizes over nonconvex and convex functions",
+      "venue": "Mathematical Programming (published online May 26, 2026)",
+      "year": 2026,
+      "arxiv_id": "2406.17506v2",
+      "relationship": "Derives exact constant-stepsize bounds for minimum and final gradient norm normalized by initial objective gap f(x_0) - f_*; distinct from the last-iterate initial-distance-normalized Conjecture 3."
+    },
+    {
+      "authors": [
+        "Marc Teboulle",
+        "Yakov Vaisbourd"
+      ],
+      "title": "An elementary approach to tight worst case complexity analysis of gradient based methods",
+      "venue": "Mathematical Programming, 201, 63-96",
+      "year": 2023,
+      "relationship": "Elementary proof of tight worst-case objective-gap and gradient-norm bounds for short constant stepsizes h <= 1; does not resolve long constant stepsizes h in (1, 2] for Conjecture 3."
+    },
+    {
+      "authors": [
+        "Pierre Vernimmen",
+        "Francois Glineur"
+      ],
+      "title": "Can Acceleration in Gradient-Norm Minimization Be Anytime? Sharp Last-Iterate Limits in Smooth Convex Optimization",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "date": "2026-09-04",
+      "arxiv_id": "2609.05710v1",
+      "relationship": "Studies horizon-independent gradient-norm minimization limits; distinct from finite-horizon constant-stepsize Conjecture 3."
+    }
+  ],
+  "evidence_press_exclusion_check": {
+    "checked_url": "https://evidencepress.org/sitemap.xml",
+    "optimization_releases_inspected": [
+      "dca-gradient-mapping-conjecture",
+      "weighted-gradient-transient-objective",
+      "douglas-rachford-residual-counterexamples",
+      "davis-yin-gap-sharpness"
+    ],
+    "overlap_with_thg_conj3": "None"
+  }
+}
