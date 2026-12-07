@@ -1,0 +1,319 @@
+{
+  "schema_version": "step0-prior-art-v2",
+  "sweep_date": "2026-12-07",
+  "problem_slug": "nonlinear_cg_exact_frontiers",
+  "problem_title": "Exact Performance Estimation, Strong-Wolfe and Fixed-Step Descent Phase Transitions, Lifted-Lyapunov Contraction Laws, and Two-Sided Separations for Nonlinear Conjugate Gradient Methods on Smooth Strongly Convex Functions",
+  "exact_match": false,
+  "verdict": "PARTIAL_OVERLAP",
+  "angles_completed": ["A", "B", "C", "D", "E"],
+  "primary_anchors": [
+    {
+      "id": "hestenes_stiefel_1952",
+      "authors": "Magnus R. Hestenes and Eduard Stiefel",
+      "year": 1952,
+      "title": "Methods of Conjugate Gradients for Solving Linear Systems",
+      "venue": "Journal of Research of the National Bureau of Standards, Vol. 49, No. 6, pp. 409-436",
+      "doi": "10.6028/jres.049.044",
+      "crossref_citations_verified_2026_12_07": 6341
+    },
+    {
+      "id": "fletcher_reeves_1964",
+      "authors": "Roger Fletcher and Colin M. Reeves",
+      "year": 1964,
+      "title": "Function Minimization by Conjugate Gradients",
+      "venue": "The Computer Journal, Vol. 7, No. 2, pp. 149-154",
+      "doi": "10.1093/comjnl/7.2.149",
+      "crossref_citations_verified_2026_12_07": 4052
+    },
+    {
+      "id": "polak_ribiere_1969",
+      "authors": "Elijah Polak and Gerard Ribiere",
+      "year": 1969,
+      "title": "Note sur la convergence de methodes de directions conjuguees",
+      "venue": "Revue francaise d'informatique et de recherche operationnelle, Serie rouge, Vol. 3, No. 16, pp. 35-43",
+      "url": "https://www.numdam.org/item/M2AN_1969__3_1_35_0/"
+    },
+    {
+      "id": "polyak_1969",
+      "authors": "Boris T. Polyak",
+      "year": 1969,
+      "title": "The Conjugate Gradient Method in Extremal Problems",
+      "venue": "USSR Computational Mathematics and Mathematical Physics, Vol. 9, No. 4, pp. 94-112",
+      "doi": "10.1016/0041-5553(69)90035-4"
+    },
+    {
+      "id": "powell_1984",
+      "authors": "Michael J. D. Powell",
+      "year": 1984,
+      "title": "Nonconvex Minimization Calculations and the Conjugate Gradient Method",
+      "venue": "Numerical Analysis (Dundee 1983), Lecture Notes in Mathematics, Vol. 1066, pp. 122-141",
+      "doi": "10.1007/bfb0099521",
+      "crossref_citations_verified_2026_12_07": 210
+    },
+    {
+      "id": "al_baali_1985",
+      "authors": "Mehiddin Al-Baali",
+      "year": 1985,
+      "title": "Descent Property and Global Convergence of the Fletcher-Reeves Method with Inexact Line Search",
+      "venue": "IMA Journal of Numerical Analysis, Vol. 5, No. 1, pp. 121-124",
+      "doi": "10.1093/imanum/5.1.121",
+      "crossref_citations_verified_2026_12_07": 360
+    },
+    {
+      "id": "gilbert_nocedal_1992",
+      "authors": "Jean Charles Gilbert and Jorge Nocedal",
+      "year": 1992,
+      "title": "Global Convergence Properties of Conjugate Gradient Methods for Optimization",
+      "venue": "SIAM Journal on Optimization, Vol. 2, No. 1, pp. 21-42",
+      "doi": "10.1137/0802003",
+      "crossref_citations_verified_2026_12_07": 840
+    },
+    {
+      "id": "dai_yuan_1999",
+      "authors": "Yu-Hong Dai and Ya-Xiang Yuan",
+      "year": 1999,
+      "title": "A Nonlinear Conjugate Gradient Method with a Strong Global Convergence Property",
+      "venue": "SIAM Journal on Optimization, Vol. 10, No. 1, pp. 177-182",
+      "doi": "10.1137/s1052623497318992",
+      "crossref_citations_verified_2026_12_07": 1130
+    },
+    {
+      "id": "hager_zhang_2005",
+      "authors": "William W. Hager and Hongchao Zhang",
+      "year": 2005,
+      "title": "A New Conjugate Gradient Method with Guaranteed Descent and an Efficient Line Search",
+      "venue": "SIAM Journal on Optimization, Vol. 16, No. 1, pp. 170-192",
+      "doi": "10.1137/030601880",
+      "crossref_citations_verified_2026_12_07": 942
+    },
+    {
+      "id": "das_gupta_freund_sun_taylor_2025",
+      "authors": "Shuvomoy Das Gupta, Robert M. Freund, Xu Andy Sun, and Adrien Taylor",
+      "year": 2025,
+      "title": "Nonlinear Conjugate Gradient Methods: Worst-Case Convergence Rates via Computer-Assisted Analyses",
+      "venue": "Mathematical Programming, Series A, Vol. 213, pp. 1-49",
+      "doi": "10.1007/s10107-024-02127-7",
+      "arxiv_id": "2301.01530v5",
+      "crossref_citations_verified_2026_12_07": 8
+    }
+  ],
+  "per_theorem_novelty": {
+    "theorem_1_exact_2step_nonquadratic_anti_acceleration_frontier": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "Exact 1-step exact-line-search steepest descent contraction ((L-mu)/(L+mu))^2 was established by de Klerk, Glineur, and Taylor (Optim. Lett. 2017); exact 1-step search-direction obliqueness ||d_k||^2/||g_k||^2 <= (kappa+1)^2/(4*kappa) for exact-line-search PRP and the 1-step rate ((kappa^2-1)/(kappa^2+1))^2 were established by Das Gupta, Freund, Sun, and Taylor (Math. Program. 2025, Lemma 2.1 and Theorem 2.1), which combine with the common 2-step exact-line-search trajectory to yield the 2-step upper bound 4*eps^4/(1+eps^2)^2; they also plotted numerical branch-and-bound QCQP lower bounds in R^4 (Figures 5-6) showing 2-step NCG can exceed 2-step steepest descent at large q = mu/L.",
+      "novel_contribution": "Establishes the exact closed-form asymptotic anti-acceleration constant lim_{kappa -> 1+} rho_2^{NCG}(kappa) / rho_2^{SD}(kappa) = 4 in every Hilbert space of dimension d >= 2 (where 2-step quadratic CG in d = 2 terminates at rho_2 = 0) simultaneously for all six classical formulas (FR = DY = PRP = HS = PRP+ = HS+ at step 2 under exact line search): gives explicit closed-form rank-1 3x3 and rank-2 4x4 symbolic LDL^T Gram factorizations for the upper bound rho_2^{NCG}(kappa) <= 4*eps^4/(1+eps^2)^2 over arbitrary 0 < mu < L, proves the exact matching lower bound via a closed-form 1-parameter integer-polynomial 4-point THG family in F_{1-eps, 1+eps}(R^2) (extended trivially to any d >= 2 by adding a decoupled quadratic with curvature (mu+L)/2 initialized at 0) certified symbolically for every eps in (0, 1/10], and supplies exact-rational THG-certified witnesses in R^2 proving rho_2^{NCG}(kappa) > rho_2^{SD}(kappa) across moderate conditioning up to kappa = 4."
+    },
+    "theorem_2_strong_wolfe_and_fixed_step_descent_phase_transitions": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "Al-Baali (IMA JNA 1985) established the finite-k strong-Wolfe FR recursion underlying 1 - 2*sigma + sigma^{k+1} and proved strong Wolfe sigma < 1/2 guarantees descent for FR; Touati-Ahmed and Storey (1990) and Gilbert and Nocedal (SIOPT 1992) analyzed PRP/PRP+ descent and global convergence; Dai and Yuan (IMA JNA 1996, SIOPT 1999, 2000 book, JCM 2002) analyzed FR global convergence at sigma = 1/2, proved DY descent under standard Wolfe, exhibited isotropic-quadratic FR descent failure for sigma > 1/2, and proved non-descent of PRP under strong Wolfe on strongly convex functions; Hager and Zhang (SIOPT 2005, PJO 2006) surveyed descent failures of classical CG methods.",
+      "novel_contribution": "Establishes exact closed-form finite-step and fixed-step descent phase transitions on F_{mu,L} for all six methods (DY, FR, HS, HS+, PRP, PRP+): (1) packages the exact k-step strong-Wolfe FR threshold sigma_k* solving 1 - 2*sigma + sigma^{k+1} = 0 (with golden-ratio reciprocal sigma_2* = (sqrt(5)-1)/2) as a kappa-independent exact frontier attained already on 1D isotropic quadratics (kappa = 1); (2) derives the exact 1-step PRP/PRP+ strict ascent +sigma^3*||g_0||^2 and HS/HS+ stall on 1D quadratics for every sigma in (0,1), paired with the exact closed-form 2D quadratic identity <g_2, d_2^{HS}> = 2*s_0*(eps^2*s_1 - (1+eps^2)*s_0) yielding sigma-independent relative strict ascent eps^2/(4+eps^2) > 0 for both HS and HS+ at every kappa > 1 and every sigma in (0, 1); (3) proves the exact fixed-step a = h/L 2-step FR phase-transition curve B_{FR}(kappa, h) = h*(2 - h/kappa)^2 - (3 - h/kappa) = 0 certified by an exact zero-residual two-multiplier identity across both gamma_1 >= 0 and gamma_1 < 0, with exact attainment by a 1D C^{1,1} two-piece quadratic on gamma_1 >= 0, h/kappa < 1, h*(2 - h/kappa) != 1 and limiting supremum via L' -> L- on the measure-zero curve h*(2 - h/kappa) = 1 (with B_{FR} < 0 strictly as a non-tight upper bound whenever h/kappa >= 1), yielding the canonical a = 1/L golden-ratio-squared threshold kappa_2* = (3+sqrt(5))/2 and universal cutoff h_2* = 3/4; and (4) gives an exact rank-1/rank-0 LDL^T cocoercivity proof that PRP+ collapses identically to gradient descent for all fixed steps a in (0, 1/L] on F_{0,L}, and HS+ collapses identically on F_{mu,L} (mu > 0) and on F_{0,L} under the zero-denominator restart convention, contrasted with an exact-rational THG witness showing untruncated HS suffers step-2 strict ascent at a = 1/L already at kappa = 2."
+    },
+    "theorem_3_lifted_lyapunov_contraction_and_fixed_step_dy_blowup": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "Dai and Yuan (SIOPT 1999) proved asymptotic global convergence liminf ||g_k|| = 0 for DY under standard Wolfe using the telescoping t_k identity; Al-Baali (1985) established strong-Wolfe FR descent and global convergence for sigma < 1/2; Das Gupta, Freund, Sun, and Taylor (Math. Program. 2025, Theorem 2.2) proved a 1-step product bound for exact-line-search FR whose infinite product converges to a strictly positive constant c(q) > 0.",
+      "novel_contribution": "Introduces the exact lifted-Lyapunov potential Phi_k = (f(x_k) - f*) * ||d_k||^2 / <g_k, d_k>^2 (and Psi_k for FR), deriving unified closed-form non-asymptotic contraction laws for lambda-damped standard-Wolfe DY (0 < c_1 < sigma < 1, lambda in [0, 1]) and lambda-damped strong-Wolfe FR (2*lambda*sigma < 1, strictly relaxing Al-Baali's sigma < 1/2 threshold for lambda < 1): proves global Q-linear convergence (1 - eta)/(1 - theta^2*eta) for every lambda in [0, 1) and explicit globally converging non-asymptotic decay (1 + N*(1 - eta))^{-eta/(1-eta)} -> 0 at lambda = 1 (eliminating the asymptotic positive-floor stall of Das Gupta-Freund-Sun-Taylor 2025 Theorem 2.2). In contrast, proves via exact 1D C^{1,1} two-kink Huber-quadratic induction with pair-alternating (+,+,-,-) iterate signs that without a Wolfe line search, fixed-step DY (lambda = 1) maintains strict descent at every iteration yet diverges geometrically to +-infinity for every kappa > 2 and every fixed step satisfying 0 < a*mu < min(1, (kappa-2)*(3*kappa-2)/(2*kappa*(kappa-1))), including every kappa >= 3 and every fixed step a in (0, 1/L]."
+    },
+    "theorem_4_exact_two_sided_separations": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "Qualitative differences between FR jamming and PRP/HS auto-restart were analyzed by Powell (1984, 1986), Gilbert and Nocedal (1992), and Hager and Zhang (2006); exact-line-search worst-case numerical plots for FR and PRP appear in Das Gupta, Freund, Sun, and Taylor (2025); the exact worst-case Q-linear objective rate (1 - 1/kappa)^2 of fixed-step gradient descent at a = 1/L was established by Taylor, Hendrickx, and Glineur (2017/2018, arXiv:1705.04398, Theorem 2.1).",
+      "novel_contribution": "Establishes three exact, zero-float, two-sided quantitative separations on F_{mu,L}(R) and F_{mu,L}(R^2) with all trajectories initialized genuinely from d_0 = -g_0: (1) under exact line search in F_{1,5}(R^2), exact-rational THG-certified 3-point witnesses where FR/DY breaks the universal PRP/HS obliqueness ceiling 9/5 at step k = 2 with ||d_2^{FR}||^2/||g_2||^2 = 41/16 > 9/5, and a companion witness where PRP/HS executes exact auto-restart (beta_1^{PRP} = beta_1^{HS} = 0, cos(theta_2) = 1) while FR/DY jams at 41/25; (2) under strong Wolfe 0 < c_1 < sigma < 1/2 on Q_{mu,L}, DY and FR guarantee uniform descent and global contraction while PRP/PRP+ suffer step-1 strict ascent and HS/HS+ suffer step-1 stall and step-2 strict ascent for every sigma in (0, 1/2); and (3) under canonical fixed step a = 1/L, a four-way separation in which PRP+/HS+ collapse to Q-linearly convergent GD with exact rate (1 - 1/kappa)^2, DY diverges geometrically for all kappa >= 3 and all a in (0, 1/L], FR crosses from descent to step-2 strict ascent at kappa_2* = (3+sqrt(5))/2, and untruncated HS hits step-2 strict ascent already at kappa = 2."
+    }
+  },
+  "evidence": [
+    {
+      "venue": "A",
+      "id": "hestenes_stiefel_1952_nbs",
+      "url": "https://doi.org/10.6028/jres.049.044",
+      "summary": "Magnus R. Hestenes and Eduard Stiefel (1952), Methods of Conjugate Gradients for Solving Linear Systems, J. Res. NBS 49(6):409-436 (Crossref verified 6341 citations).",
+      "notes": "Introduces the linear CG method and the Hestenes-Stiefel beta formula; finite n-step termination holds on quadratics under exact line search, whereas Theorem 2 and Theorem 4 prove step-1 stall and step-2 strict ascent of HS and HS+ under inexact strong Wolfe on 2D quadratics."
+    },
+    {
+      "venue": "A",
+      "id": "fletcher_reeves_1964_cj",
+      "url": "https://doi.org/10.1093/comjnl/7.2.149",
+      "summary": "Roger Fletcher and Colin M. Reeves (1964), Function Minimization by Conjugate Gradients, Comput. J. 7(2):149-154 (Crossref verified 4052 citations).",
+      "notes": "Introduces the Fletcher-Reeves nonlinear CG method; does not establish non-quadratic worst-case rates, finite-step strong-Wolfe or fixed-step descent thresholds, or lifted-Lyapunov contraction bounds."
+    },
+    {
+      "venue": "A",
+      "id": "polak_ribiere_1969_riro",
+      "url": "https://www.numdam.org/item/M2AN_1969__3_1_35_0/",
+      "summary": "Elijah Polak and Gerard Ribiere (1969), Note sur la convergence de methodes de directions conjuguees, RIRO 3(16):35-43.",
+      "notes": "Introduces the PRP conjugacy parameter and proves global convergence under exact line search on strongly convex objectives; does not establish the exact 2-step anti-acceleration constant 4 in R^2 or fixed-step collapse of PRP+."
+    },
+    {
+      "venue": "A",
+      "id": "polyak_1969_ussr",
+      "url": "https://doi.org/10.1016/0041-5553(69)90035-4",
+      "summary": "Boris T. Polyak (1969), The Conjugate Gradient Method in Extremal Problems, USSR Comput. Math. Math. Phys. 9(4):94-112.",
+      "notes": "Independently introduces the PRP parameter and analyzes convergence on strongly convex functions under exact line search."
+    },
+    {
+      "venue": "A",
+      "id": "powell_1977_mp",
+      "url": "https://doi.org/10.1007/bf01593790",
+      "summary": "Michael J. D. Powell (1977), Restart Procedures for the Conjugate Gradient Method, Mathematical Programming 12(1):241-254 (Crossref verified 1387 citations).",
+      "notes": "Analyzes restart conditions and convergence behavior of nonlinear CG; motivates periodic and angle restarts."
+    },
+    {
+      "venue": "A",
+      "id": "powell_1984_lnm",
+      "url": "https://doi.org/10.1007/bfb0099521",
+      "summary": "Michael J. D. Powell (1984), Nonconvex Minimization Calculations and the Conjugate Gradient Method, LNM 1066:122-141 (Crossref verified 210 citations).",
+      "notes": "Demonstrates non-convergence cycling of exact-line-search PRP on nonconvex functions and jamming behavior of FR; does not treat non-quadratic 2-step PEP frontiers on F_{mu,L}(R^2) or fixed-step phase transitions."
+    },
+    {
+      "venue": "A",
+      "id": "al_baali_1985_imajna",
+      "url": "https://doi.org/10.1093/imanum/5.1.121",
+      "summary": "Mehiddin Al-Baali (1985), Descent Property and Global Convergence of the Fletcher-Reeves Method with Inexact Line Search, IMA J. Numer. Anal. 5(1):121-124 (Crossref verified 360 citations).",
+      "notes": "Establishes sufficient descent and global convergence of FR under strong Wolfe with sigma < 1/2. Theorem 2 credits this result explicitly, proves its k-step finite-horizon sharpening sigma_k* (sigma_2* = (sqrt(5)-1)/2) is kappa-independent on F_{mu,L} even at kappa = 1, and Theorem 3B relaxes sigma < 1/2 to sigma < 1/(2*lambda) for lambda-damped FR."
+    },
+    {
+      "venue": "A",
+      "id": "touati_ahmed_storey_1990_jota",
+      "url": "https://doi.org/10.1007/bf00939455",
+      "summary": "D. Touati-Ahmed and C. Storey (1990), Efficient Hybrid Conjugate Gradient Techniques, J. Optim. Theory Appl. 64(2):379-397 (Crossref verified 201 citations).",
+      "notes": "Analyzes hybrid FR/PRP conjugate gradient schemes and global convergence under strong Wolfe conditions."
+    },
+    {
+      "venue": "A",
+      "id": "gilbert_nocedal_1992_siopt",
+      "url": "https://doi.org/10.1137/0802003",
+      "summary": "Jean Charles Gilbert and Jorge Nocedal (1992), Global Convergence Properties of Conjugate Gradient Methods for Optimization, SIOPT 2(1):21-42 (Crossref verified 840 citations).",
+      "notes": "Introduces PRP+ = max(beta^{PRP}, 0) and proves global convergence under strong Wolfe assuming sufficient descent; Theorem 2 proves PRP+ still suffers step-1 strict ascent under strong Wolfe on 1D quadratics yet collapses identically to GD for all fixed steps a in (0, 1/L]."
+    },
+    {
+      "venue": "A",
+      "id": "dai_yuan_1996_imajna",
+      "url": "https://doi.org/10.1093/imanum/16.2.155",
+      "summary": "Yu-Hong Dai and Ya-Xiang Yuan (1996), Convergence Properties of the Fletcher-Reeves Method, IMA J. Numer. Anal. 16(2):155-164 (Crossref verified 94 citations).",
+      "notes": "Analyzes global convergence of the Fletcher-Reeves method at the boundary sigma = 1/2 of the strong Wolfe condition."
+    },
+    {
+      "venue": "A",
+      "id": "dai_yuan_1999_siopt",
+      "url": "https://doi.org/10.1137/s1052623497318992",
+      "summary": "Yu-Hong Dai and Ya-Xiang Yuan (1999), A Nonlinear Conjugate Gradient Method with a Strong Global Convergence Property, SIOPT 10(1):177-182 (Crossref verified 1130 citations).",
+      "notes": "Introduces the DY method and proves descent and asymptotic global convergence under standard Wolfe conditions via the exact t_k identity. Theorem 3A extends this identity via the lifted potential Phi_k = F_k * t_k to explicit non-asymptotic rates and global Q-linear convergence under lambda-damping, while Theorem 3C proves geometric divergence of fixed-step DY."
+    },
+    {
+      "venue": "A",
+      "id": "dai_yuan_2000_book",
+      "url": "https://www.math.lsu.edu/~hozhang/papers/cgsurvey.pdf",
+      "summary": "Yu-Hong Dai and Ya-Xiang Yuan (2000), Nonlinear Conjugate Gradient Methods, Shanghai Scientific and Technical Publishers (in Chinese; cited via Hager and Zhang 2006, Sections 4 and 6).",
+      "notes": "Presents the isotropic-quadratic counterexample showing FR can fail descent under strong Wolfe for sigma > 1/2; Theorem 2A packages the exact finite-k threshold sigma_k* solving 1 - 2*sigma + sigma^{k+1} = 0 on 1D quadratics."
+    },
+    {
+      "venue": "A",
+      "id": "dai_yuan_2002_jcm",
+      "url": "https://doi.org/10.4208/jcm.v20.n6.p575",
+      "summary": "Yu-Hong Dai and Ya-Xiang Yuan (2002), A Note on the Nonlinear Conjugate Gradient Method, Journal of Computational Mathematics 20(6):575-582.",
+      "notes": "Proves that PRP can fail to generate a descent direction even under strong Wolfe line search on strongly convex functions; Theorem 2A gives exact 1-step PRP/PRP+ strict ascent +sigma^3*||g_0||^2 on 1D quadratics and 2-step HS/HS+ strict ascent on 2D quadratics."
+    },
+    {
+      "venue": "A",
+      "id": "hager_zhang_2005_siopt",
+      "url": "https://doi.org/10.1137/030601880",
+      "summary": "William W. Hager and Hongchao Zhang (2005), A New Conjugate Gradient Method with Guaranteed Descent and an Efficient Line Search, SIOPT 16(1):170-192 (Crossref verified 942 citations).",
+      "notes": "Proposes CG_DESCENT with guaranteed sufficient descent independent of line search accuracy, motivated by descent failures of HS and PRP."
+    },
+    {
+      "venue": "B",
+      "id": "hager_zhang_2006_pjo",
+      "url": "https://www.math.lsu.edu/~hozhang/papers/cgsurvey.pdf",
+      "summary": "William W. Hager and Hongchao Zhang (2006), A Survey of Nonlinear Conjugate Gradient Methods, Pacific Journal of Optimization 2(1):35-58.",
+      "notes": "Comprehensive survey of FR, PRP, PRP+, HS, DY, and CG_DESCENT convergence theories; contains no PEP LDL^T certificates, no exact 2-step anti-acceleration constant 4, and no fixed-step phase transitions."
+    },
+    {
+      "venue": "B",
+      "id": "dai_2011_eorms",
+      "url": "https://doi.org/10.1002/9780470400531.eorms0183",
+      "summary": "Yu-Hong Dai (2011), Nonlinear Conjugate Gradient Methods, Wiley Encyclopedia of Operations Research and Management Science (Crossref verified 43 citations).",
+      "notes": "Reviews classical convergence and complexity results for nonlinear CG methods including FR, PRP, HS, and DY."
+    },
+    {
+      "venue": "B",
+      "id": "taylor_hendrickx_glineur_2017_mp",
+      "url": "https://doi.org/10.1007/s10107-016-1009-3",
+      "summary": "Adrien B. Taylor, Julien M. Hendrickx, and Francois Glineur (2017), Smooth Strongly Convex Interpolation and Exact Worst-Case Performance of First-Order Methods, Math. Program. 161:307-345 (Crossref verified 134 citations).",
+      "notes": "Establishes necessary and sufficient THG interpolation inequalities for F_{mu,L}, which underpin all exact rational witness verifications in Theorems 1, 2, and 4."
+    },
+    {
+      "venue": "B",
+      "id": "taylor_hendrickx_glineur_2018_jota",
+      "url": "https://arxiv.org/abs/1705.04398",
+      "summary": "Adrien B. Taylor, Julien M. Hendrickx, and Francois Glineur (2017/2018), Exact Worst-Case Convergence Rates of the Proximal Gradient Method for Composite Convex Minimization, JOTA 178:455-476 (arXiv:1705.04398).",
+      "notes": "Theorem 2.1 establishes the exact worst-case Q-linear objective rate (1 - 1/kappa)^2 of fixed-step gradient descent at step size a = 1/L on F_{mu,L}, directly cited for the collapsed PRP+/HS+ branch in Theorem 4C."
+    },
+    {
+      "venue": "B",
+      "id": "de_klerk_glineur_taylor_2017_ol",
+      "url": "https://doi.org/10.1007/s11590-016-1087-4",
+      "summary": "Etienne de Klerk, Francois Glineur, and Adrien B. Taylor (2017), On the Worst-Case Complexity of the Gradient Method with Exact Line Search for Smooth Strongly Convex Functions, Optim. Lett. 11:1185-1199 (Crossref verified 50 citations).",
+      "notes": "Establishes exact 1-step contraction ((L-mu)/(L+mu))^2 for exact-line-search steepest descent on F_{mu,L}, providing the baseline rho_2^{SD}(kappa) = ((kappa-1)/(kappa+1))^4 in Theorem 1."
+    },
+    {
+      "venue": "B",
+      "id": "goujaud_dieuleveut_taylor_2023_arxiv",
+      "url": "https://arxiv.org/abs/2303.10503",
+      "summary": "Baptiste Goujaud, Aymeric Dieuleveut, and Adrien Taylor (2023), Counter-Examples in First-Order Optimization: A Constructive Approach (arXiv:2303.10503v3).",
+      "notes": "Develops constructive PEP counterexample methodology; does not analyze nonlinear CG methods (FR, DY, PRP, HS)."
+    },
+    {
+      "venue": "C",
+      "id": "das_gupta_freund_sun_taylor_2025_mp",
+      "url": "https://arxiv.org/abs/2301.01530",
+      "summary": "Shuvomoy Das Gupta, Robert M. Freund, Xu Andy Sun, and Adrien Taylor (2025), Nonlinear Conjugate Gradient Methods: Worst-Case Convergence Rates via Computer-Assisted Analyses, Math. Program. 213:1-49, DOI 10.1007/s10107-024-02127-7 (arXiv:2301.01530v5, Crossref verified 8 citations).",
+      "notes": "Primary modern PEP benchmark for exact-line-search PRP and FR. Proves Lemma 2.1 (PRP direction bound), Theorem 2.1 (PRP 1-step rate ((1-q^2)/(1+q^2))^2), and Theorem 2.2 (FR 1-step product bound whose infinite product stalls at a strictly positive constant). Explicitly restricts to exact line search (Section 5 leaves inexact line search for future work), uses numerical nonconvex QCQPs in R^4 for N >= 2 without closed-form witnesses, and does not prove lim_{kappa -> 1+} rho_2^{NCG}/rho_2^{SD} = 4 in R^2, inexact Wolfe/fixed-step descent phase transitions, lifted-Lyapunov convergence to 0, or fixed-step DY divergence."
+    },
+    {
+      "venue": "C",
+      "id": "colbrook_stepaniants_townsend_2026_forsythe",
+      "url": "https://arxiv.org/abs/2609.04659",
+      "summary": "Matthew J. Colbrook, George Stepaniants, and Alex Townsend (2026), A Proof of the Forsythe Conjecture for the Two-Step Restarted Conjugate Gradient Method (arXiv:2608.02852v1) and A Complete Resolution of Forsythe's Conjecture for Restarted Conjugate Gradients (arXiv:2609.04659v2).",
+      "notes": "Proves Forsythe's asymptotic residual-direction conjecture for restarted linear CG on SPD quadratics at restart lengths 2 and 3 and disproves it for restart lengths >= 4; completely disjoint from our non-quadratic F_{mu,L} PEP, Wolfe/fixed-step descent phase transitions, and two-sided separations."
+    },
+    {
+      "venue": "D",
+      "id": "pepit_github_check_2026",
+      "url": "https://github.com/PerformanceEstimation/PEPit/tree/master/PEPit/examples/unconstrained_convex_minimization",
+      "summary": "Live GitHub tree inspection of PerformanceEstimation/PEPit (master branch, 2026-12-07) and AutoLyap/AutoLyap (main branch, 2026-12-07).",
+      "notes": "PEPit includes conjugate_gradient.py and conjugate_gradient_qg_convex.py for exact span-search CG (Drori-Taylor 2020), plus gradient_exact_line_search.py; neither PEPit nor AutoLyap contains nonlinear CG (FR, DY, PRP, HS) PEP or Lyapunov modules."
+    },
+    {
+      "venue": "E",
+      "id": "lucambio_perez_prudente_2026_arxiv",
+      "url": "https://arxiv.org/abs/2611.37617",
+      "summary": "L. R. Lucambio Perez and L. F. Prudente (2026), On the Fletcher-Reeves and Dai-Yuan Conjugate Gradient Methods for Vector Optimization (arXiv:2611.37617v1, published 2026-11-27).",
+      "notes": "Studies vector/biobjective optimization showing FR can fail descent even with sigma < 1/2 in the vector setting; disjoint from our scalar F_{mu,L} exact frontiers."
+    },
+    {
+      "venue": "E",
+      "id": "jauny_kumar_2026_arxiv",
+      "url": "https://arxiv.org/abs/2608.11689",
+      "summary": "Jauny and Gourav Kumar (2026), A Wolfe-Type Spectral Conjugate Gradient Method for Nonsmooth Convex Optimization Problems (arXiv:2608.11689v1, published 2026-08-12).",
+      "notes": "Proposes a Moreau-Yosida spectral Dai-Kou method for nonsmooth convex problems; does not establish exact PEP frontiers or descent phase transitions for classical FR/DY/PRP/HS."
+    },
+    {
+      "venue": "E",
+      "id": "he_liu_2026_arxiv",
+      "url": "https://arxiv.org/abs/2612.05122",
+      "summary": "He Can and Liu Zexian (2026), A New Subspace Minimization Conjugate Gradient Method with an Adaptive Initial Stepsize Strategy for Vector Optimization (arXiv:2612.05122v1, published 2026-12-03).",
+      "notes": "Studies subspace minimization CG for vector optimization; disjoint from our scalar F_{mu,L} exact PEP and separation theorems."
+    },
+    {
+      "venue": "E",
+      "id": "zenodo_api_sweep_2026",
+      "url": "https://zenodo.org/api/records",
+      "summary": "Live Zenodo REST API sweep (2026-12-07) for Fletcher-Reeves/Polak-Ribiere performance estimation and strongly convex nonlinear CG records.",
+      "notes": "No Zenodo records matched exact 2-step non-quadratic NCG anti-acceleration, fixed-step FR/HS/DY phase transitions, or lifted-Lyapunov contraction bounds."
+    }
+  ],
+  "unresolved_gaps": [
+    "OpenAlex REST API returned HTTP 429 rate-limit responses and Semantic Scholar returned HTTP 403/429 responses during the sweep; citation counts and DOIs were verified via Crossref REST API instead.",
+    "One Zenodo REST API query timed out; two complementary Zenodo queries succeeded with zero matching prior-art records.",
+    "Paywalled or print-only texts for certain classical references (Dai-Yuan 1996 IMA JNA, Dai-Yuan 2000 Chinese monograph, Dai-Yuan 2002 JCM) were cross-checked via Crossref metadata and authoritative secondary surveys (Hager-Zhang 2006, Das Gupta-Freund-Sun-Taylor 2025) rather than full-text PDF inspection (whereas Polak-Ribiere 1969 is openly accessible via Numdam)."
+  ],
+  "recall_caveat": "PARTIAL_OVERLAP reflects verified partial overlap with classical descent/convergence anchors (Al-Baali 1985, Gilbert-Nocedal 1992, Dai-Yuan 1996/1999) and exact-line-search PEP bounds in Das Gupta-Freund-Sun-Taylor (Math. Program. 2025); absence of an exact match in these five venues does not mathematically guarantee novelty outside indexed repositories."
+}
