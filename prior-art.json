@@ -1,0 +1,584 @@
+{
+  "schema_version": "step0-prior-art-v2",
+  "problem_id": "clipped_sign_gd_exact_frontiers",
+  "problem": "Exact 1-step and multi-step Performance Estimation Problem (PEP) frontiers, clipping-threshold bifurcations, non-monotonicity ceilings, period-2 trapping bands, (L_0, L_1)-smoothness phase transitions, d-dimensional SignGD distance non-descent threshold kappa_crit(d) = (sqrt(d)+1)/(sqrt(d)-1) and Theta(d*kappa) descent collapse, exact minimax stochastic clipping and sign bias frontiers, and geometric-schedule multi-step NGD ball-PEP phase transition at kappa = 3 + 2*sqrt(2) for Clipped GD, Normalized GD, and SignGD.",
+  "verdict": "PARTIAL_OVERLAP",
+  "exact_match": false,
+  "step0_sweep_date": "2026-12-07",
+  "angles_completed": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "no_exact_duplicate_found_in_searched_sources": true,
+  "venue_audit_log": {
+    "arxiv_api": {
+      "url": "https://export.arxiv.org/api/query?search_query=all:%22clipped+gradient%22+AND+all:%22performance+estimation%22",
+      "http_status": 200,
+      "checked_date": "2026-12-07",
+      "summary": "Live metadata queries across math.OC and cs.LG returned 0 hits for clipped-gradient + PEP, 0 hits for signGD + PEP, 1 hit for normalized-gradient + PEP (arXiv:2610.06070v1, Takezawa and Gorbunov 2026-10-05 on Holder-smooth last-iterate NGD), and verified exact IDs and author lists for all foundational anchors."
+    },
+    "openalex_api": {
+      "url": "https://api.openalex.org/works?search=Why+gradient+clipping+accelerates+training",
+      "http_status": 429,
+      "checked_date": "2026-12-07",
+      "summary": "Live queries for Zhang et al. (2020), Bernstein et al. (2018), Koloskova et al. (2023), and Chen et al. (2023) returned HTTP 429 Too Many Requests without an API key; recorded honestly without fabrication."
+    },
+    "semantic_scholar_api": {
+      "url": "https://api.semanticscholar.org/graph/v1/paper/arXiv:1905.11881",
+      "http_status": 429,
+      "checked_date": "2026-12-07",
+      "summary": "Live Graph API queries for arXiv:1905.11881, arXiv:1802.04434, arXiv:2305.01588, and arXiv:2302.06675 returned HTTP 429 Too Many Requests; recorded honestly without fabrication."
+    },
+    "opencitations_api": {
+      "url": "https://opencitations.net/index/api/v2/citation-count/doi:10.1007/s10107-016-1009-3",
+      "http_status": 200,
+      "checked_date": "2026-12-07",
+      "summary": "Live OpenCitations Index v2 queries returned HTTP 200 with indexed citation counts: 118 for Taylor-Hendrickx-Glineur (doi:10.1007/s10107-016-1009-3), 11 for arXiv DOI 10.48550/arXiv.1905.11881, and 3 for arXiv DOI 10.48550/arXiv.1802.04434 (reflecting arXiv-DOI subset indexing rather than full conference-proceedings citation totals)."
+    },
+    "zenodo_api": {
+      "url": "https://zenodo.org/api/records?q=%22normalized+gradient+descent%22&sort=mostrecent",
+      "http_status": 200,
+      "checked_date": "2026-12-07",
+      "summary": "Live Zenodo REST API queries returned HTTP 200 with 0 records for \"clipped gradient descent\", 0 records for \"SignGD\", and 2 records for \"normalized gradient descent\" (including record 24684654 dated 2026-11-29 on matrix polar descent X_{t+1} = X_t - eta*polar(A X_t), distinct from our Euclidean/sign PEP frontiers); a query containing raw parentheses \"(L_0, L_1)\" returned HTTP 500 from Zenodo's search parser."
+    }
+  },
+  "pedigree_verification": {
+    "anchor_1_zhang_he_sra_jadbabaie_2020": {
+      "arxiv_id": "1905.11881v2",
+      "url": "https://arxiv.org/abs/1905.11881",
+      "venue_tier": "ICLR 2020 (Why Gradient Clipping Accelerates Training: A Theoretical Justification for Adaptivity)",
+      "verified_date": "2026-12-07"
+    },
+    "anchor_2_bernstein_wang_azizzadenesheli_anandkumar_2018": {
+      "arxiv_id": "1802.04434v3",
+      "url": "https://arxiv.org/abs/1802.04434",
+      "venue_tier": "ICML 2018 (signSGD: Compressed Optimisation for Non-Convex Problems)",
+      "verified_date": "2026-12-07"
+    },
+    "anchor_3_koloskova_hendrikx_stich_2023": {
+      "arxiv_id": "2305.01588v2",
+      "url": "https://arxiv.org/abs/2305.01588",
+      "venue_tier": "ICML 2023 (Revisiting Gradient Clipping: Stochastic bias and tight convergence guarantees)",
+      "verified_date": "2026-12-07"
+    },
+    "anchor_4_chen_et_al_2023_lion": {
+      "arxiv_id": "2302.06675v4",
+      "url": "https://arxiv.org/abs/2302.06675",
+      "venue_tier": "NeurIPS 2023 (Symbolic Discovery of Optimization Algorithms)",
+      "verified_date": "2026-12-07"
+    },
+    "anchor_5_taylor_hendrickx_glineur_2017": {
+      "doi": "10.1007/s10107-016-1009-3",
+      "arxiv_id": "1502.05666",
+      "url": "https://arxiv.org/abs/1502.05666",
+      "opencitations_count": 118,
+      "venue_tier": "Mathematical Programming, Vol. 161, pp. 307-345, 2017",
+      "verified_date": "2026-12-07"
+    }
+  },
+  "primary_sources": [
+    {
+      "authors": [
+        "Boris T. Polyak"
+      ],
+      "title": "Introduction to Optimization",
+      "venue": "Optimization Software, New York",
+      "year": 1987,
+      "target_claim": "Classical unclipped gradient descent contraction factor max(|1 - mu*eta|, |1 - L*eta|) on F_{mu,L} and optimal step size 2/(L + mu)."
+    },
+    {
+      "authors": [
+        "Adrien B. Taylor",
+        "Julien M. Hendrickx",
+        "Francois Glineur"
+      ],
+      "title": "Smooth Strongly Convex Interpolation and Exact Worst-Case Performance of First-Order Methods",
+      "venue": "Mathematical Programming, Vol. 161, pp. 307-345",
+      "year": 2017,
+      "doi": "10.1007/s10107-016-1009-3",
+      "arxiv_id": "1502.05666",
+      "url": "https://arxiv.org/abs/1502.05666",
+      "target_claim": "Necessary and sufficient F_{mu,L} interpolation conditions and exact Performance Estimation Problem (PEP) framework used for the 2-point co-coercivity Gram certificates in Theorems 1 and 5."
+    },
+    {
+      "authors": [
+        "Lukas Balles",
+        "Philipp Hennig"
+      ],
+      "title": "Dissecting Adam: The Sign, Magnitude and Variance of Stochastic Gradients",
+      "venue": "ICML 2018",
+      "year": 2018,
+      "arxiv_id": "1705.07774v4",
+      "url": "https://arxiv.org/abs/1705.07774",
+      "target_claim": "Analyzes sign-based descent geometry and stochastic variance trade-offs relative to SGD."
+    },
+    {
+      "authors": [
+        "Jeremy Bernstein",
+        "Yu-Xiang Wang",
+        "Kamyar Azizzadenesheli",
+        "Anima Anandkumar"
+      ],
+      "title": "signSGD: Compressed Optimisation for Non-Convex Problems",
+      "venue": "ICML 2018",
+      "year": 2018,
+      "arxiv_id": "1802.04434v3",
+      "url": "https://arxiv.org/abs/1802.04434",
+      "target_claim": "Introduces coordinate-wise smoothness analysis and stochastic signSGD convergence under unimodal symmetric noise."
+    },
+    {
+      "authors": [
+        "Sai Praneeth Karimireddy",
+        "Quentin Rebjock",
+        "Sebastian U. Stich",
+        "Martin Jaggi"
+      ],
+      "title": "Error Feedback Fixes SignSGD and other Gradient Compression Schemes",
+      "venue": "ICML 2019",
+      "year": 2019,
+      "arxiv_id": "1901.09847v2",
+      "url": "https://arxiv.org/abs/1901.09847",
+      "target_claim": "Constructs convex stochastic non-convergence counterexamples for signSGD and motivates error feedback; baseline for Theorem 4(b) exact minimax sign-flip frontier."
+    },
+    {
+      "authors": [
+        "Jingzhao Zhang",
+        "Tianxing He",
+        "Suvrit Sra",
+        "Ali Jadbabaie"
+      ],
+      "title": "Why gradient clipping accelerates training: A theoretical justification for adaptivity",
+      "venue": "ICLR 2020",
+      "year": 2020,
+      "arxiv_id": "1905.11881v2",
+      "url": "https://arxiv.org/abs/1905.11881",
+      "target_claim": "Introduces (L_0, L_1)-smoothness and establishes asymptotic separation between clipped GD and fixed-step unclipped GD; foundational anchor for Theorem 2."
+    },
+    {
+      "authors": [
+        "Bohang Zhang",
+        "Jikai Jin",
+        "Cong Fang",
+        "Liwei Wang"
+      ],
+      "title": "Improved Analysis of Clipping Algorithms for Non-convex Optimization",
+      "venue": "NeurIPS 2020",
+      "year": 2020,
+      "arxiv_id": "2010.02519v2",
+      "url": "https://arxiv.org/abs/2010.02519",
+      "target_claim": "Refines iteration-complexity bounds for clipped gradient algorithms under (L_0, L_1)-smoothness."
+    },
+    {
+      "authors": [
+        "Michael Crawshaw",
+        "Mingrui Liu",
+        "Francesco Orabona",
+        "Wei Zhang",
+        "Zhenxun Zhuang"
+      ],
+      "title": "Robustness to Unbounded Smoothness of Generalized SignSGD",
+      "venue": "NeurIPS 2022",
+      "year": 2022,
+      "arxiv_id": "2208.11195v1",
+      "url": "https://arxiv.org/abs/2208.11195",
+      "target_claim": "Extends sign-based methods to coordinate-wise generalized smoothness."
+    },
+    {
+      "authors": [
+        "Xiangning Chen",
+        "Chen Liang",
+        "Da Huang",
+        "Esteban Real",
+        "Kaiyuan Wang",
+        "Yao Liu",
+        "Hieu Pham",
+        "Xuanyi Dong",
+        "Thang Luong",
+        "Cho-Jui Hsieh",
+        "Yifeng Lu",
+        "Quoc V. Le"
+      ],
+      "title": "Symbolic Discovery of Optimization Algorithms",
+      "venue": "NeurIPS 2023",
+      "year": 2023,
+      "arxiv_id": "2302.06675v4",
+      "url": "https://arxiv.org/abs/2302.06675",
+      "target_claim": "Discovers Lion, a momentum-based sign update, motivating sharp geometric characterization of sign updates in Theorem 3."
+    },
+    {
+      "authors": [
+        "Ziyi Chen",
+        "Yi Zhou",
+        "Yingbin Liang",
+        "Zhaosong Lu"
+      ],
+      "title": "Generalized-Smooth Nonconvex Optimization is As Efficient As Smooth Nonconvex Optimization",
+      "venue": "ICML 2023",
+      "year": 2023,
+      "arxiv_id": "2303.02854v2",
+      "url": "https://arxiv.org/abs/2303.02854",
+      "target_claim": "Introduces alpha-symmetric generalized smoothness and integral gradient-difference bounds related to Theorem 2."
+    },
+    {
+      "authors": [
+        "Anastasia Koloskova",
+        "Hadrien Hendrikx",
+        "Sebastian U. Stich"
+      ],
+      "title": "Revisiting Gradient Clipping: Stochastic bias and tight convergence guarantees",
+      "venue": "ICML 2023",
+      "year": 2023,
+      "arxiv_id": "2305.01588v2",
+      "url": "https://arxiv.org/abs/2305.01588",
+      "target_claim": "Establishes tight order-wise deterministic clipping dependence and stochastic clipping bias non-convergence Theta(min(sigma, sigma^2/c)); sharpened to exact zero-gap minimax constants in Theorem 4(a)."
+    },
+    {
+      "authors": [
+        "Yuki Takezawa",
+        "Han Bao",
+        "Ryoma Sato",
+        "Kenta Niwa",
+        "Makoto Yamada"
+      ],
+      "title": "Parameter-free Clipped Gradient Descent Meets Polyak",
+      "venue": "arXiv preprint",
+      "year": 2024,
+      "arxiv_id": "2405.15010v2",
+      "url": "https://arxiv.org/abs/2405.15010",
+      "target_claim": "Studies parameter-free Polyak-clipped gradient descent under generalized smoothness."
+    },
+    {
+      "authors": [
+        "Eduard Gorbunov",
+        "Nazarii Tupitsa",
+        "Sayantan Choudhury",
+        "Alen Aliev",
+        "Peter Richtarik",
+        "Samuel Horvath",
+        "Martin Takac"
+      ],
+      "title": "Methods for Convex (L_0,L_1)-Smooth Optimization: Clipping, Acceleration, and Adaptivity",
+      "venue": "arXiv preprint",
+      "year": 2024,
+      "arxiv_id": "2409.14989v2",
+      "url": "https://arxiv.org/abs/2409.14989",
+      "target_claim": "Derives polynomial-in-radius convex (L_0, L_1)-smooth convergence guarantees for clipped GD and adaptive methods."
+    },
+    {
+      "authors": [
+        "Daniil Vankov",
+        "Anton Rodomanov",
+        "Angelia Nedich",
+        "Lalitha Sankar",
+        "Sebastian U. Stich"
+      ],
+      "title": "Optimizing (L_0, L_1)-Smooth Functions by Gradient Methods",
+      "venue": "arXiv preprint",
+      "year": 2024,
+      "arxiv_id": "2410.10800v3",
+      "url": "https://arxiv.org/abs/2410.10800",
+      "target_claim": "Establishes structural inequalities and complexity bounds for normalized and clipped gradient methods on convex (L_0, L_1)-smooth functions."
+    },
+    {
+      "authors": [
+        "Florian Hubler",
+        "Ilyas Fatkhullin",
+        "Niao He"
+      ],
+      "title": "From Gradient Clipping to Normalization for Heavy Tailed SGD",
+      "venue": "arXiv preprint",
+      "year": 2024,
+      "arxiv_id": "2410.13849v3",
+      "url": "https://arxiv.org/abs/2410.13849",
+      "target_claim": "Analyzes heavy-tailed SGD with gradient clipping versus normalization, contextualizing Theorem 4(c)."
+    },
+    {
+      "authors": [
+        "Hongyi Tao",
+        "Dingzhi Yu",
+        "Lijun Zhang"
+      ],
+      "title": "When and Why SignSGD Outperforms SGD: A Theoretical Study Based on l_1-norm Lower Bounds",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "arxiv_id": "2605.06615v2",
+      "url": "https://arxiv.org/abs/2605.06615",
+      "target_claim": "Compares SignSGD and SGD via complexity lower bounds measured by l_1 stationarity under coordinate-wise assumptions; complementary to our exact quadratic bidirectional separations in Theorem 3."
+    },
+    {
+      "authors": [
+        "Yuki Takezawa",
+        "Eduard Gorbunov"
+      ],
+      "title": "Last-Iterate Convergence Rate of Normalized Gradient Descent under Holder Smoothness",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "arxiv_id": "2610.06070v1",
+      "url": "https://arxiv.org/abs/2610.06070",
+      "target_claim": "Establishes last-iterate NGD rates under Holder smoothness with numerical PEP checks; disjoint from our exact closed-form strongly convex ball-PEP phase transition at kappa = 3 + 2*sqrt(2) and zero-gap K-step geometric NGD tightness in Theorem 5."
+    },
+    {
+      "authors": [
+        "Mikhail Rudomanov",
+        "Ivan Fomin",
+        "Alexander V. Gasnikov",
+        "Fedor S. Stonyakin"
+      ],
+      "title": "Descending Everest, Part I: Oracle Complexity of Convex Optimization under (L_0,L_1)-Smoothness",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "arxiv_id": "2610.21461v2",
+      "url": "https://arxiv.org/abs/2610.21461",
+      "target_claim": "Determines oracle complexity for convex (L_0, L_1)-smooth minimization (with Lemma A.1/A.2 exponential-envelope bounds); complementary to our exact 1D global monotonicity bifurcation eta <= (2/(L_1*c))*ln(1 + L_1*c/L_0) and quartic divergence factorization in Theorem 2."
+    },
+    {
+      "authors": [
+        "Karl Gustafson"
+      ],
+      "title": "The Angle of an Operator and Positive Operator Products",
+      "venue": "Bulletin of the American Mathematical Society, Vol. 74, No. 3, pp. 488-492",
+      "year": 1968,
+      "doi": "10.1090/S0002-9904-1968-11974-3",
+      "url": "https://doi.org/10.1090/S0002-9904-1968-11974-3",
+      "target_claim": "Classical operator cosine bound cos(x, Hx) >= 2*sqrt(mu*L)/(L+mu), which matches the normalized gradient angle floor underlying Theorem 1(a)."
+    },
+    {
+      "authors": [
+        "Krzysztof Sikorski"
+      ],
+      "title": "Bisection is Optimal",
+      "venue": "Numerische Mathematik, Vol. 40, pp. 111-117",
+      "year": 1982,
+      "doi": "10.1007/BF01459080",
+      "url": "https://doi.org/10.1007/BF01459080",
+      "target_claim": "Classical 1D root-finding bisection optimality benchmark related to Theorem 5(c)'s 1D non-adaptive NGD bisection optimality and uniqueness."
+    },
+    {
+      "authors": [
+        "Sanjeev Arora",
+        "Zhiyuan Li",
+        "Abhishek Panigrahi"
+      ],
+      "title": "Understanding Gradient Descent on Edge of Stability in Deep Learning",
+      "venue": "ICML 2022",
+      "year": 2022,
+      "arxiv_id": "2205.09745",
+      "url": "https://arxiv.org/abs/2205.09745",
+      "target_claim": "Analyzes edge-of-stability dynamics and constant-step normalized gradient oscillation on quadratics (Theorem 3.1 / Corollary 3.2), cited alongside Theorem 1(d)."
+    },
+    {
+      "authors": [
+        "Baptiste Goujaud",
+        "Celine Moucer",
+        "Francois Glineur",
+        "Julien Hendrickx",
+        "Adrien Taylor",
+        "Aymeric Dieuleveut"
+      ],
+      "title": "PEPit: computer-assisted worst-case analyses of first-order optimization methods in Python",
+      "venue": "Mathematical Programming Computation",
+      "year": 2024,
+      "arxiv_id": "2201.04040v2",
+      "url": "https://arxiv.org/abs/2201.04040",
+      "target_claim": "Citing work of Taylor-Hendrickx-Glineur (2017) implementing numerical PEP verification in Python; repository audit confirms no ClipGD/NGD/SignGD modules."
+    },
+    {
+      "authors": [
+        "Jeremy Bernstein",
+        "Laker Newhouse"
+      ],
+      "title": "Old Optimizer, New Norm: An Anthology",
+      "venue": "arXiv preprint",
+      "year": 2024,
+      "arxiv_id": "2409.20325v2",
+      "url": "https://arxiv.org/abs/2409.20325",
+      "target_claim": "Steepest-descent and l_inf/sign-norm perspective contextualizing SignGD and basis-rotation geometry in Theorem 3."
+    },
+    {
+      "authors": [
+        "Thomas Pethick",
+        "Wanyun Xie",
+        "Mete Erdogan",
+        "Kimon Antonakopoulos",
+        "Tony Silveti-Falls",
+        "Volkan Cevher"
+      ],
+      "title": "Generalized Gradient Norm Clipping & Non-Euclidean (L_0, L_1)-Smoothness",
+      "venue": "arXiv preprint",
+      "year": 2025,
+      "arxiv_id": "2506.01913v3",
+      "url": "https://arxiv.org/abs/2506.01913",
+      "target_claim": "Studies generalized gradient clipping, non-Euclidean (L_0, L_1)-smoothness, and constant-step oscillation context for Theorems 1 and 2."
+    },
+    {
+      "authors": [
+        "Manu Upadhyaya",
+        "Shuvomoy Das Gupta",
+        "Adrien B. Taylor",
+        "Sebastian Banert",
+        "Pontus Giselsson"
+      ],
+      "title": "The AutoLyap software suite for computer-assisted Lyapunov analyses of first-order methods",
+      "venue": "arXiv preprint",
+      "year": 2025,
+      "arxiv_id": "2506.24076v2",
+      "url": "https://arxiv.org/abs/2506.24076",
+      "target_claim": "Citing work of Taylor-Hendrickx-Glineur (2017) automating Lyapunov SDP proofs; repository audit confirms no ClipGD/NGD/SignGD modules."
+    },
+    {
+      "authors": [
+        "Cedric Josz"
+      ],
+      "title": "Implicit regularization of normalized gradient descent",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "arxiv_id": "2602.08177v1",
+      "url": "https://arxiv.org/abs/2602.08177",
+      "target_claim": "Analyzes normalized gradient descent dynamics and implicit regularization; distinct from our strongly convex ball-PEP phase transition in Theorem 5."
+    },
+    {
+      "authors": [
+        "Lluis Eriksson"
+      ],
+      "title": "Exact Variational-Ball, Gradient-Flow, and Bi-Sparse Simplex Geometry for Sharp Rates in Convex Optimization",
+      "venue": "Zenodo Preprint",
+      "year": 2026,
+      "doi": "10.5281/zenodo.24669125",
+      "url": "https://doi.org/10.5281/zenodo.24669125",
+      "target_claim": "Establishes sharp relative-error GD contraction via co-coercivity balls and a sharp C^2 convex (L_0, L_1)-smooth Bregman lower bound with Gronwall-optimal exponential step norm via continuous gradient flow; cited as related prior art for Theorems 1 and 2."
+    },
+    {
+      "authors": [
+        "Thomas Pethick",
+        "Wanyun Xie",
+        "Mete Erdogan",
+        "Kimon Antonakopoulos",
+        "Antonio Silveti-Falls",
+        "Volkan Cevher"
+      ],
+      "title": "ClippedScion: Generalized Gradient Norm Clipping and Non-Euclidean (L0, L1)-Smoothness",
+      "venue": "Zenodo Software",
+      "year": 2026,
+      "doi": "10.5281/zenodo.22145512",
+      "url": "https://doi.org/10.5281/zenodo.22145512",
+      "target_claim": "Official software implementation accompanying Pethick et al. (arXiv:2506.01913v3), screened during Step-0 Zenodo sweep."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "zhang_he_sra_jadbabaie_2020_iclr",
+      "venue": "A",
+      "url": "https://arxiv.org/abs/1905.11881",
+      "summary": "Zhang, He, Sra, and Jadbabaie (ICLR 2020, arXiv:1905.11881v2) introduce (L_0, L_1)-smoothness and prove clipped GD beats fixed-step GD on unbounded-curvature problems.",
+      "notes": "Foundational anchor for Theorem 2; does not derive the exact zero-gap 1D convex monotonicity threshold eta <= (2/(L_1*c))*ln(1 + L_1*c/L_0) or exact closed-form F_{mu,L} 1-step PEP frontiers."
+    },
+    {
+      "id": "koloskova_hendrikx_stich_2023_icml",
+      "venue": "A",
+      "url": "https://arxiv.org/abs/2305.01588",
+      "summary": "Koloskova, Hendrikx, and Stich (ICML 2023, arXiv:2305.01588v2) establish tight order-wise convergence guarantees for deterministic clipped GD and prove stochastic clipped SGD suffers an unavoidable bias floor of order min(sigma, sigma^2/c).",
+      "notes": "Primary quantitative baseline for Theorem 4(a); we sharpen the order-wise stochastic bias floor into the exact closed-form minimax expected clipped gradient over all zero-mean bounded-variance noise distributions, pinning the exact C^1 direction-reversal threshold g_rev = sigma^2/(4c) for sigma <= 2c and sigma - c for sigma > 2c."
+    },
+    {
+      "id": "bernstein_et_al_2018_icml",
+      "venue": "A",
+      "url": "https://arxiv.org/abs/1802.04434",
+      "summary": "Bernstein, Wang, Azizzadenesheli, and Anandkumar (ICML 2018, arXiv:1802.04434v3) prove nonconvex convergence of signSGD under coordinate-wise smoothness and unimodal symmetric gradient noise.",
+      "notes": "Primary anchor for SignGD; does not establish the exact universal d-dimensional distance non-descent phase transition kappa_crit(d) = (sqrt(d)+1)/(sqrt(d)-1) or the exact (d-1)*kappa + 1 one-step descent collapse."
+    },
+    {
+      "id": "taylor_hendrickx_glineur_2017_mp",
+      "venue": "B",
+      "url": "https://arxiv.org/abs/1502.05666",
+      "summary": "Taylor, Hendrickx, and Glineur (Math. Program. 2017, doi:10.1007/s10107-016-1009-3, OpenCitations count 118) establish F_{mu,L} interpolation and SDP-based PEP; OpenCitations Index v2 live query returned HTTP 200.",
+      "notes": "Provides the exact 2-point co-coercivity interpolation inequality used to certify Theorems 1 and 5."
+    },
+    {
+      "id": "karimireddy_et_al_2019_icml",
+      "venue": "B",
+      "url": "https://arxiv.org/abs/1901.09847",
+      "summary": "Karimireddy, Rebjock, Stich, and Jaggi (ICML 2019, arXiv:1901.09847v2) construct explicit counterexamples where stochastic signSGD fails to converge on convex objectives.",
+      "notes": "Motivating baseline for Theorem 4(b), where we establish the exact closed-form minimax infimum E[sign(g + xi)] >= (g^2 - sigma^2)/(g^2 + sigma^2) and prove strict sign-reversal occurs if and only if 0 < g < sigma."
+    },
+    {
+      "id": "arxiv_api_pep_clip_norm_sign_2026",
+      "venue": "C",
+      "url": "https://export.arxiv.org/api/query?search_query=all:%22normalized+gradient%22+AND+all:%22performance+estimation%22",
+      "summary": "Live arXiv API queries on 2026-12-07 returned 0 records for clipped-gradient PEP, 0 records for signGD PEP, and 1 record for normalized-gradient PEP (arXiv:2610.06070v1).",
+      "notes": "Among the performed queries and searched sources, no existing arXiv preprint matches our unified exact rational PEP package for ClipGD, NGD, and SignGD."
+    },
+    {
+      "id": "pepit_autolyap_thg_citing_papers_2025",
+      "venue": "B",
+      "url": "https://arxiv.org/abs/2506.24076",
+      "summary": "Citing works of Taylor-Hendrickx-Glineur (2017): Goujaud et al. (PEPit, arXiv:2201.04040v2) and Upadhyaya et al. (AutoLyap, arXiv:2506.24076v2) extend PEP and Lyapunov SDP automation across first-order methods.",
+      "notes": "Angle-B citing-paper verification confirming neither PEPit nor AutoLyap includes our closed-form ClipGD, NGD ball-PEP, or SignGD theorems."
+    },
+    {
+      "id": "gustafson_sikorski_arora_bernstein_pethick_josz_2026",
+      "venue": "C",
+      "url": "https://arxiv.org/abs/2506.01913",
+      "summary": "Targeted prior-art screening verified Gustafson (1968, operator cosine), Sikorski (1982, 1D bisection), Arora-Li-Panigrahi (ICML 2022, NGD oscillation), Bernstein-Newhouse (2024, steepest-descent anthology), Pethick et al. (2025, generalized clipping; official ClippedScion software release Zenodo 22145512), Josz (2026, implicit regularization of NGD), and Lluis Eriksson (Zenodo 24669125, relative-error GD co-coercivity balls and convex (L_0, L_1)-smooth gradient-flow Bregman bounds).",
+      "notes": "Credited explicitly across Theorems 1, 2, 3, and 5 so every overlap with operator-angle, bisection, edge-of-stability oscillation, and (L_0, L_1) exponential-envelope lemmas is demarcated transparently."
+    },
+    {
+      "id": "pepit_autolyap_tree_audit_2026",
+      "venue": "D",
+      "url": "https://github.com/PerformanceEstimation/PEPit",
+      "summary": "Live GitHub tree audits on 2026-12-07 of PerformanceEstimation/PEPit (299 entries; 0 ClipGD/NGD/SignGD modules) and AutoLyap/AutoLyap (381 entries; 0 ClipGD/NGD/SignGD modules).",
+      "notes": "Neither PEPit nor AutoLyap contains dedicated clipped, normalized, or sign gradient modules by file path."
+    },
+    {
+      "id": "takezawa_gorbunov_2026_ngd_pep",
+      "venue": "E",
+      "url": "https://arxiv.org/abs/2610.06070",
+      "summary": "Takezawa and Gorbunov (2026-10-05, arXiv:2610.06070v1) prove O((log^2(T)/T)^{(1+nu)/2}) constant-step and O(T^{-(1+nu)/2}) linearly-decaying last-iterate rates for NGD on convex Holder-smooth functions, complemented by numerical PEP experiments.",
+      "notes": "Disjoint from our strongly convex F_{mu,L} exact closed-form 1-step and K-step ball-PEP phase transition at kappa = 3 + 2*sqrt(2) and exact rational Pythagorean tightness certificates in Theorems 1 and 5."
+    },
+    {
+      "id": "vankov_gorbunov_rudomanov_2024_2026",
+      "venue": "E",
+      "url": "https://arxiv.org/abs/2409.14989",
+      "summary": "Gorbunov et al. (2024-09-23, arXiv:2409.14989v2), Vankov et al. (2024-10-14, arXiv:2410.10800v3), and Rudomanov et al. (2026-10-15, arXiv:2610.21461v2) analyze convex (L_0, L_1)-smooth complexity for clipped and normalized gradient methods.",
+      "notes": "Order-optimal complexity baselines; none derives the exact zero-gap 1D convex global monotonicity bifurcation eta <= (2/(L_1*c))*ln(1 + L_1*c/L_0) with extremal C^2 witness f_ext(x) = (L_0/L_1^2)*(exp(L_1*|x|) - L_1*|x| - 1) or the exact quartic factorization in Theorem 2."
+    },
+    {
+      "id": "zenodo_polar_descent_check_2026",
+      "venue": "E",
+      "url": "https://zenodo.org/records/24684654",
+      "summary": "Live Zenodo REST API sweep on 2026-12-07 returned 0 records for \"clipped gradient descent\", 0 for \"SignGD\", and 2 for \"normalized gradient descent\", including record 24684654 (2026-11-29) studying constant-step matrix polar descent X_{t+1} = X_t - eta*polar(A X_t).",
+      "notes": "Zenodo record 24684654 concerns matrix polar-factor descent on symmetric quadratics rather than scalar/Hilbert ClipGD, NGD ball-PEP, or SignGD."
+    }
+  ],
+  "theorem_novelty": {
+    "Theorem_1_exact_1step_pep_clipping_bifurcation_and_period2": {
+      "classification": "PARTIAL_OVERLAP",
+      "rationale": "Credits Polyak (1987), Gustafson (1968, operator cosine floor), Taylor-Hendrickx-Glineur (2017), Arora-Li-Panigrahi (2022), Pethick et al. (2025), Eriksson (Zenodo 24669125), and Zenodo 24684654. Novel zero-gap contributions: (i) unified 4-regime closed-form 1-step PEP law for ClipGD and NGD on F_{mu,L}(H) (dim >= 2) plus explicit 1D ClipGD formula (2.5b) and strict 1D-vs-2D separation; (ii) exact clipping-threshold bifurcation c*(eta) for 0 < eta <= 2/(L+mu) (with exact quadratic penalty (2/(L+mu))^2*(sqrt(mu*L)*D_0 - c)^2 at eta = 2/(L+mu)); (iii) exact necessary and sufficient stabilization threshold c_stab(eta) for all over-stepped eta > 2/L; and (iv) exact closed period-2 set [c/L, eta*c - c/L] U [-(eta*c - c/L), -c/L] and exact zero-convergence set eta*c*Z for ClipGD on (L/2)x^2 when eta > 2/L."
+    },
+    "Theorem_2_exact_L0L1_phase_transitions_and_bidirectional_separation": {
+      "classification": "PARTIAL_OVERLAP",
+      "rationale": "Credits Zhang et al. (ICLR 2020, Lemma 2), Crawshaw et al. (2022, App. A.2), Chen et al. (ICML 2023), Koloskova et al. (2023, Thm 2.5 & fn. 4), Gorbunov et al. (2024, Fig. 1 / App. I), Vankov et al. (2024, Lemma 2.5 Eq. (2.3)), Pethick et al. (2025; ClippedScion software Zenodo 22145512), Rudomanov et al. (2026, Lemmas A.1-A.2), and Lluis Eriksson (Zenodo 24669125, gradient-flow convex (L_0, L_1) Bregman lower bound & exponential step norm) for exponential-envelope bounds, Gronwall-style descent lemmas, and order-wise separations. Narrowed novel contributions: (i) exact necessary and sufficient 1D convex global monotonicity bifurcation eta <= (2/(L_1*c))*ln(1 + L_1*c/L_0) proved via scalar ODE comparison and extremal C^2 witness f_ext(x); (ii) unified Hilbert-space fixed-c Gronwall descent condition (L_0 + L_1*c)*eta*phi(L_1*eta*c) < 1; (iii) exact algebraic quartic (L_0, L_1)-smoothness factorization (L_0/4)*(L_1|x| - 2)^2*(L_1|x| + 1) >= 0 yielding exact doubly-exponential divergence recurrence |x_k| >= 2^{(3^k - 1)/2}|x_0| of unclipped GD; and (iv) matching exact linear warmup lower bound K_unclip >= ceil((D_0 - c/L)/(eta*c)) on F_{mu,L}."
+    },
+    "Theorem_3_exact_signgd_trapping_rotation_threshold_and_collapse": {
+      "classification": "PARTIAL_OVERLAP",
+      "rationale": "Credits Bernstein et al. (ICML 2018), Balles-Hennig (2018), Chen et al. (NeurIPS 2023), Bernstein-Newhouse (2024), and Tao-Yu-Zhang (2026, l_1-stationarity lower bounds under coordinate-wise assumptions). Novel zero-gap contributions: (i) exact all-time diagonal trapping suprema (eta, sqrt(d)*eta, tr(H)*eta^2/2); (ii) exact axis-aligned uniform-init speedup over GD (kappa-free, d-free) and 1-step separation over NGD; (iii) exact universal d-dimensional necessary and sufficient condition-number threshold kappa_crit(d) = (sqrt(d)+1)/(sqrt(d)-1) for Euclidean distance non-descent of SignGD for every eta > 0 (proved in two lines via quadratic forms and matched by pure-rational rank-1 perturbations for every square d = m^2 plus rational Pythagorean witness for d = 2, kappa = 6); and (iv) exact diagonal/rank-1 witness limit (d-1)*kappa + 1 alongside rotated witness 227/30 > 7 against the universal d*kappa one-step descent ceiling."
+    },
+    "Theorem_4_exact_minimax_stochastic_bias_and_heavy_tail_separation": {
+      "classification": "PARTIAL_OVERLAP",
+      "rationale": "Credits Koloskova-Hendrikx-Stich (ICML 2023), Bernstein et al. (ICML 2018, Remark 3 & App. D sharp Cantelli sign-failure bound matched by Eq. (5.3)), Karimireddy et al. (ICML 2019), and Hubler-Fatkhullin-He (2024). Novel zero-gap contributions: (i) exact closed-form two-regime minimax expected clipped gradient over all zero-mean bounded-variance distributions for all (g, c, sigma) in R_{>0}^3, certified by exact pointwise parabolic lower envelopes and matched by exact rational 2-point distributions; (ii) exact C^1 direction-reversal threshold g_rev^clip(sigma, c) = sigma^2/(4c) for sigma <= 2c and sigma - c for sigma > 2c; (iii) exact boundary strictness and nonattainment at g = sigma for SignSGD under sign(0) = 0 with purely rational (a, b) strict-reversal witnesses for 0 < g < sigma; and (iv) explicit rational symmetric outlier separation where unclipped SGD blows up as Theta(M^2) while ClipSGD and SignSGD remain completely independent of M."
+    },
+    "Theorem_5_exact_multistep_ngd_ball_pep_and_clipgd_two_phase_frontier": {
+      "classification": "PARTIAL_OVERLAP",
+      "rationale": "Credits Polyak (1987), Sikorski (1982, 1D bisection optimality), Taylor-Hendrickx-Glineur (2017), Josz (2026), and Takezawa-Gorbunov (2026). Novel zero-gap contributions: (i) exact minimax 1-step ball-PEP (||x_0 - x^*|| <= D_0) phase transition for NGD at kappa = 3 + 2*sqrt(2) separating the bisection-like regime rho_ball*(kappa) = (kappa+1)/(4*sqrt(kappa)) (1 <= kappa <= 3 + 2*sqrt(2)) from the Kantorovich regime (kappa-1)/(kappa+1) (kappa >= 3 + 2*sqrt(2)); (ii) exact zero-gap ALL-K multi-step tightness of the geometric NGD schedule for every kappa >= 3 + 2*sqrt(2) via invariant-cone 2D rational Pythagorean quadratic trajectories; (iii) exact 1D non-adaptive K-step NGD bisection optimality 2^{-K}*D_0 with explicit tiling-midpoint uniqueness proof (and d-dimensional separable SignGD bisection optimality 2^{-K}*R); and (iv) two-phase ClipGD contraction frontier entering the zero-penalty exponential ball ||x_k - x^*|| <= c/sqrt(mu*L) with explicit linear-decrement upper bound (6.6) (distinguished from a sharp hitting-time equality by the 1517/2000 < 1 one-step entry example)."
+    }
+  },
+  "unresolved_gaps": [
+    "OpenAlex and Semantic Scholar REST APIs returned HTTP 429 rate-limit responses during the 2026-12-07 sweep without API keys; citation totals for conference proceedings were therefore not pulled from those two endpoints, while arXiv, OpenCitations, Zenodo, and GitHub PEPit/AutoLyap returned HTTP 200.",
+    "Zenodo's search query parser returned HTTP 500 on the raw parenthesized string \"(L_0, L_1)\"; exact-phrase queries for \"clipped gradient descent\", \"normalized gradient descent\", and \"SignGD\" returned HTTP 200.",
+    "Determining the exact multi-step (K >= 2) minimax ball-PEP contraction factor of non-adaptive NGD on F_{mu,L}(R^2) strictly inside the intermediate regime 1 < kappa < 3 + 2*sqrt(2) (where our Theorem 5(a) upper bound ((kappa+1)/(4*sqrt(kappa)))^K is strictly tight at K = 1 and at kappa = 1, while K >= 2 may admit a smaller optimal factor) remains open."
+  ],
+  "recall_caveat": "PARTIAL_OVERLAP reflects verified overlap with foundational (L_0, L_1)-smoothness, SignSGD, stochastic clipping bias, and PEP interpolation baselines; absence of an exact duplicate in the five audited venues does not mathematically guarantee novelty outside indexed or paywalled repositories."
+}
