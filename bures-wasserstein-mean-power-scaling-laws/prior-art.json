@@ -1,0 +1,341 @@
+{
+  "problem_id": "bhatia_jain_lim_2019_wasserstein_mean_log_majorization",
+  "audit_date": "2026-12-07",
+  "domain": "ml_theory_matrix_analysis",
+  "verdict": "PARTIAL_OVERLAP",
+  "exact_match": "partial",
+  "verdict_rationale": "PARTIAL_OVERLAP reflects an explicit public refutation of Gan & Kim (2024) Conjecture 5.7 at (p = 1/2, q = 1) for every weight 0 < t < 1, posted on October 19, 2026 (https://github.com/the-omega-institute/trureturing/issues/19050) with a pinned Lean formalization (D5/S3/Quantum/Matrix/GanKimConjectureRefutation.lean, dated November 15, 2026, commit a857237bedcc80d56d3b670cd7418bfc91c54199). Via power rescaling (A, B) -> (A^{1/(2p)}, B^{1/(2p)}), that all-weight determinant reversal at (1/2, 1) immediately covers the entire ratio-2 slice q = 2p, and via block-diagonal lifting covers every leading index 2 <= k <= m on that q = 2p slice. Crediting that refutation and its immediate q = 2p / block-lift consequences, the present package contributes: (1) extension of the Conjecture 5.7 refutation to ARBITRARY exponent ratios 0 < p < q (q/p in (1, infinity), including q/p -> 1^+) across all m >= 2, 2 <= k <= m, and 0 < t < 1, via closed-form 2x2 invariants and exact rational witnesses (Theorem 1); (2) an all-real-r > 1 generalization showing that Gan & Kim Theorem 5.3 (square inequality r = 2) and Theorem 5.6 (family collapsing already at (p, q) = (1/2, 1)) collapse to commuting pairs, plus the exact fixed-vs.-simultaneous-weight analysis and repair of Proposition 5.2 (q = 2 on specified weight intervals) and Lemma 5.1(i) (Theorem 2); (3) the exact second-order multivariable Lie-Trotter variance coefficient (1/4) Var_omega(H) and local-vs.-global monotonicity theorem (Theorem 3 & Corollary 3.1); (4) the universal multivariable trace-power inequality Tr(Omega^q) <= Tr(Omega_q) with exact equality characterization A_1 = ... = A_n and full multivariable Schatten-r endpoint-dominance chain ||M_p||_r <= ||M_r||_r on (0, r] (Theorem 4 & Corollary 4.1); and (5) endpoint sharpness ||M_p||_r > ||M_r||_r for every p > r (via distinct positive scalar multiples of the identity) together with non-commuting negative Schatten-r derivatives at every p_0 > r and refutation of additive weak submajorization <_w for all p_0 > 1 (Theorem 5).",
+  "angles_completed": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "no_exact_duplicate_found_in_searched_sources": true,
+  "novelty_scope_breakdown": {
+    "newly_proved_in_this_package": [
+      "Extension of the refutation of Gan & Kim (2024, J. Math. Anal. Appl. 530(2):127711, arXiv:2301.07934v4) Conjecture 5.7 beyond the October/November 2026 (p = 1/2, q = 1) refutation (and its immediate power-rescaling/block-lifting consequences on the ratio-2 slice q = 2p) to ARBITRARY exponent ratios 0 < p < q (q/p in (1, infinity)) across EVERY dimension m >= 2, EVERY leading product index k in {2, ..., m}, and EVERY weight t in (0, 1), including closed-form 2x2 symmetric invariants (Lemma 1.1) and exact rational witnesses with zero-square-root W_1 = A diamond_{1/2} B (Theorem 1).",
+      "All-real-r > 1 generalization showing that (A^{-1} # B)^r <= A^{-r} # B^r collapses to equality and holds iff AB = BA (building on Gan & Kim arXiv:2301.07934v4 Section 5 Remark 5.5 for the r = 2 equality case and Hiai arXiv:2402.16067v3 Appendix A), implying that Gan & Kim Theorem 5.3 (square inequality) and Theorem 5.6 (family of comparisons collapsing already at (p, q) = (1/2, 1)) apply only to commuting pairs; together with the exact scalar refutation of fixed-weight Proposition 5.2 (q = 2 on specified weight intervals) Step 2 / Lemma 5.1(i) for all t != 1/2 and clean proofs of the repaired statements at t = 1/2 and under the simultaneous-weight hypothesis over all t in (0, 1) (Theorem 2).",
+      "Exact second-order multivariable Lie-Trotter expansion (1/p) log Omega(omega; e^{p H_1}, ..., e^{p H_n}) = H_bar + (p/4) sum_i omega_i (H_i - H_bar)^2 + O(p^2) as p -> 0^+ via the Analytic Implicit Function Theorem, proving the local-vs-global dichotomy: strict entrywise eigenvalue monotonicity (hence both <_{w log} and <_w) holds near p = 0^+ whenever Var_omega(H) > 0, even while global <_{w log} fails for every 0 < p < q (Theorem 3 & Corollary 3.1).",
+      "Universal multivariable Bures-Wasserstein trace power inequality Tr(Omega(omega; A_1, ..., A_n)^q) <= Tr(Omega(omega; A_1^q, ..., A_n^q)) for all n >= 2, m >= 1, positive weights omega in Delta_n, and all q >= 1, with exact equality characterization for q > 1 (equality iff A_1 = ... = A_n), yielding the full multivariable Schatten-r endpoint-dominance chain ||exp(sum_i omega_i log A_i)||_r <= ||M_p||_r <= ||M_r||_r on (0, r] (via Bhatia-Jain-Lim arXiv:1803.03357 Theorem 1) and a 1-line 2x2 spectral/submajorization corollary whenever det(W_1)^q >= det(W_q) (Theorem 4 & Corollary 4.1).",
+      "Sharp endpoint-dominance threshold p_crit(r) = r for Schatten-r norms (proved sharp via distinct positive scalar multiples of the identity giving ||M_p||_r > ||M_r||_r for every p > r as a strictly increasing weighted power mean of order p/2) together with non-commuting 2x2 negative Schatten-r derivatives at every p_0 > r (refuting monotonicity across nearby exponents above r) and refutation of additive weak submajorization (A^p diamond_t B^p)^{1/p} <_w (A^q diamond_t B^q)^{1/q} for every p_0 > 1, certified by exact rational witnesses for both trace (r = 1, p = 2 vs q = 4) and Frobenius norm (r = 2, p = 4 vs q = 8) (Theorem 5)."
+    ],
+    "prior_art_partial_overlaps_attributed": [
+      "Public October/November 2026 refutation of Gan & Kim (2024) Conjecture 5.7 at (p = 1/2, q = 1) for every 0 < t < 1 (posted October 19, 2026 at https://github.com/the-omega-institute/trureturing/issues/19050, with pinned Lean proof D5/S3/Quantum/Matrix/GanKimConjectureRefutation.lean dated November 15, 2026 at commit a857237bedcc80d56d3b670cd7418bfc91c54199): establishes the all-weight determinant reversal at (1/2, 1), which via power rescaling immediately covers every q = 2p and via block lifting covers every 2 <= k <= m on that q = 2p slice; our Theorem 1 extends the refutation to arbitrary exponent ratios 0 < p < q.",
+      "Gan & Kim (2024, arXiv:2301.07934v4, Section 5, Remark 5.5) already noted via Hiai (1994, Theorem 3.1) that the r = 2 equality case (A^{-1} # B)^2 = A^{-2} # B^2 is equivalent to AB = BA; Theorem 2(a) shows that determinant equality forces the Löwner inequality (A^{-1} # B)^r <= A^{-r} # B^r to collapse to equality for all r > 1.",
+      "Hiai (1994, Theorem 2.1; complete corrected proof in F. Hiai, arXiv:2402.16067v3, Appendix A) established the Araki-Lieb-Thirring trace-equality criterion Tr((P^{1/2} Q P^{1/2})^r) = Tr(P^{r/2} Q^r P^{r/2}) => PQ = QP (r > 1) used in the arbitrary-exponent step of Theorem 2(a)."
+    ],
+    "prior_art_credited": [
+      "Bhatia, Jain, & Lim (2019, Expos. Math. 37(2):165-191, DOI 10.1016/j.exmath.2018.01.002, arXiv:1712.01504; and companion paper 'Inequalities for the Wasserstein mean of positive definite matrices', Linear Algebra Appl. 576:108-123, 2019, DOI 10.1016/j.laa.2018.03.017, arXiv:1803.03357) introduced the matrix Bures-Wasserstein distance, barycenter fixed-point equation, and two-variable Wasserstein mean A diamond_t B, and proved in arXiv:1803.03357 Theorem 1 that L(omega; X_1, ..., X_n) <_{w log} Omega(omega; X_1, ..., X_n) (used directly in Corollary 4.1(i)).",
+      "Agueh & Carlier (2011, SIAM J. Math. Anal. 43(2):904-924, DOI 10.1137/100805741) proved existence, uniqueness, and the Gaussian barycenter fixed-point equation W = sum_i omega_i (W^{1/2} A_i W^{1/2})^{1/2}.",
+      "Araki (1990, Lett. Math. Phys. 19:167-170, DOI 10.1007/BF01045887) proved the Araki-Lieb-Thirring inequality Tr((A^{1/2} B A^{1/2})^{r q}) <= Tr((A^{r/2} B^r A^{r/2})^q) (r >= 1, q > 0) used in Theorems 2 and 4.",
+      "Ando & Hiai (1994, Linear Algebra Appl. 197-198:113-131, DOI 10.1016/0024-3795(94)90484-7) established that (A^p #_t B^p)^{1/p} is monotonically decreasing in log-majorization on p in (0, infinity) (increasing toward exp((1-t) log A + t log B) as p -> 0^+) for the Kubo-Ando metric geometric mean.",
+      "Hwang & Kim (2019, J. Math. Anal. Appl. 475(2):1744-1753, DOI 10.1016/j.jmaa.2019.03.049) proved the multivariable Lie-Trotter limit lim_{p -> 0^+} Omega(omega; A_1^p, ..., A_n^p)^{1/p} = exp(sum_i omega_i log A_i) (first-order term of Theorem 3).",
+      "Hwang & Kim (2022, 'Two-Variable Wasserstein Means of Positive Definite Operators', Mediterr. J. Math. 19:110, DOI 10.1007/s00009-022-02011-8): publisher preview/abstract indicates a related Ando-Hiai inequality for two-variable Wasserstein means; full text is paywalled, so only abstract-level evidence of its scope is available.",
+      "Gan & Huang (2024, Electron. J. Linear Algebra 40:491-505, arXiv:2312.15394) recorded the determinant formula det(A diamond_t B) = det(A) prod_{i=1}^m (1 - t + t mu_i)^2 where mu_i are the eigenvalues of A^{-1} # B (used in Lemma 1.1 alongside Bhatia-Jain-Lim 2019)."
+    ]
+  },
+  "headline_landmark_anchors": [
+    {
+      "authors": [
+        "Rajendra Bhatia",
+        "Tanvi Jain",
+        "Yongdo Lim"
+      ],
+      "year": 2019,
+      "online_year": 2018,
+      "title": "On the Bures-Wasserstein distance between positive definite matrices",
+      "venue": "Expositiones Mathematicae",
+      "volume": "37",
+      "issue": "2",
+      "pages": "165-191",
+      "doi": "10.1016/j.exmath.2018.01.002",
+      "arxiv_id": "1712.01504",
+      "openalex_id": "https://openalex.org/W2771202495",
+      "openalex_cited_by_count": 543,
+      "verified_date": "2026-12-07",
+      "meets_50_citation_gate": true
+    },
+    {
+      "authors": [
+        "Martial Agueh",
+        "Guillaume Carlier"
+      ],
+      "year": 2011,
+      "title": "Barycenters in the Wasserstein Space",
+      "venue": "SIAM Journal on Mathematical Analysis",
+      "volume": "43",
+      "issue": "2",
+      "pages": "904-924",
+      "doi": "10.1137/100805741",
+      "openalex_id": "https://openalex.org/W1968333723",
+      "openalex_cited_by_count": 1220,
+      "verified_date": "2026-12-04",
+      "meets_50_citation_gate": true
+    },
+    {
+      "authors": [
+        "Huzihiro Araki"
+      ],
+      "year": 1990,
+      "title": "On an inequality of Lieb and Thirring",
+      "venue": "Letters in Mathematical Physics",
+      "volume": "19",
+      "pages": "167-170",
+      "doi": "10.1007/BF01045887",
+      "openalex_id": "https://openalex.org/W1983051686",
+      "openalex_cited_by_count": 298,
+      "verified_date": "2026-12-04",
+      "meets_50_citation_gate": true
+    },
+    {
+      "authors": [
+        "Tsuyoshi Ando",
+        "Fumio Hiai"
+      ],
+      "year": 1994,
+      "title": "Log majorization and complementary Golden-Thompson type inequalities",
+      "venue": "Linear Algebra and its Applications",
+      "volume": "197-198",
+      "pages": "113-131",
+      "doi": "10.1016/0024-3795(94)90484-7",
+      "openalex_id": "https://openalex.org/W2025599743",
+      "openalex_cited_by_count": 286,
+      "verified_date": "2026-12-04",
+      "meets_50_citation_gate": true
+    },
+    {
+      "authors": [
+        "Frank Hansen",
+        "Gert K. Pedersen"
+      ],
+      "year": 2003,
+      "title": "Jensen's operator inequality",
+      "venue": "Bulletin of the London Mathematical Society",
+      "volume": "35",
+      "issue": "4",
+      "pages": "553-564",
+      "doi": "10.1112/S0024609303002200",
+      "openalex_id": "https://openalex.org/W2144180948",
+      "openalex_cited_by_count": 280,
+      "verified_date": "2026-12-04",
+      "meets_50_citation_gate": true
+    }
+  ],
+  "primary_open_conjecture_source": {
+    "authors": [
+      "Luyining Gan",
+      "Sejong Kim"
+    ],
+    "year": 2024,
+    "online_year": 2023,
+    "title": "Weak log-majorization between the geometric and Wasserstein means",
+    "venue": "Journal of Mathematical Analysis and Applications",
+    "volume": "530",
+    "issue": "2",
+    "pages": "127711",
+    "doi": "10.1016/j.jmaa.2023.127711",
+    "arxiv_id": "2301.07934v4",
+    "openalex_id": "https://openalex.org/W4386122727",
+    "openalex_cited_by_count": 14,
+    "verified_date": "2026-12-04",
+    "exact_targets": [
+      "Conjecture 5.7 (Section 5 of arXiv:2301.07934v4 / J. Math. Anal. Appl. 530(2):127711): Determine whether for all A, B in P_m, t in (0, 1), and 0 < p <= q, the weak log-majorization (A^p diamond_t B^p)^{1/p} <_{w log} (A^q diamond_t B^q)^{1/q} holds.",
+      "Theorems 5.3 & 5.6 and Proposition 5.2 / Lemma 5.1(i) (Section 5 of arXiv:2301.07934v4): Analyze the conditional hypothesis (A^{-1} # B)^r <= A^{-r} # B^r (r > 1) and the fixed-vs.-simultaneous-weight hypotheses in Lemma 5.1(i) and Proposition 5.2.",
+      "Sharp positive and negative characterization of power-scaled Bures-Wasserstein barycenters Omega(omega; A_1^p, ..., A_n^p)^{1/p} in trace, Schatten-r norms, weak submajorization <_w, and the p -> 0^+ Lie-Trotter regime."
+    ]
+  },
+  "step0_five_angle_audit": {
+    "angle_a_primary_and_author_followups": {
+      "status": "checked_verbatim",
+      "sources_read": [
+        "L. Gan and S. Kim (2024), Weak log-majorization between the geometric and Wasserstein means, J. Math. Anal. Appl. 530(2):127711, arXiv:2301.07934v4 (TeX source read verbatim across Section 5: Lemma 5.1, Proposition 5.2, Theorem 5.3, Remark 5.4, Remark 5.5, Theorem 5.6, Conjecture 5.7).",
+        "R. Bhatia, T. Jain, and Y. Lim (2019), On the Bures-Wasserstein distance between positive definite matrices, Expos. Math. 37(2):165-191, arXiv:1712.01504 (inspected verbatim).",
+        "R. Bhatia, T. Jain, and Y. Lim (2019), Inequalities for the Wasserstein mean of positive definite matrices, Linear Algebra Appl. 576:108-123, DOI 10.1016/j.laa.2018.03.017, arXiv:1803.03357 (TeX source inspected verbatim; Theorem 1 establishes lambda(G) <_{log} lambda(L) <_{w log} lambda(Omega); OpenAlex W2790733850, 43 citations).",
+        "F. Hiai (2024), Log-majorization and matrix norm inequalities with application to quantum information, arXiv:2402.16067v3 (Appendix A inspected verbatim for the corrected Araki-Lieb-Thirring trace-equality proof).",
+        "J. Hwang and S. Kim (2019), Bounds for the Wasserstein mean with applications to the Lie-Trotter mean, J. Math. Anal. Appl. 475(2):1744-1753 (OpenAlex W2963854482, 24 citations).",
+        "J. Hwang and S. Kim (2022), Two-Variable Wasserstein Means of Positive Definite Operators, Mediterr. J. Math. 19:110, DOI 10.1007/s00009-022-02011-8 (publisher preview/abstract only: shows a related Ando-Hiai inequality; full text paywalled, providing only abstract-level evidence of scope).",
+        "L. Gan and H. Huang (2024), Order relations of the Wasserstein mean and the spectral geometric mean, Electron. J. Linear Algebra 40:491-505, arXiv:2312.15394 (TeX source inspected verbatim: studies near-order relations <=_near and records the determinant formula for A diamond_t B; does NOT address Conjecture 5.7, Theorem 5.3/5.6 collapse, second-order Lie-Trotter expansion, multivariable trace power inequality, or Schatten-r endpoint-dominance threshold).",
+        "J. Hwang and S. Kim (2024), Near-order relation of power means, arXiv:2407.07438v1 (TeX source inspected verbatim: studies near-order of power means and poses Section 6 near-order question; does NOT resolve Conjecture 5.7 or any of Theorems 1-5)."
+      ],
+      "findings": "Conjecture 5.7 is explicitly posed as open at the end of Section 5 of Gan & Kim (2024). Gan & Kim Remark 5.5 already records the r = 2 equality case (A^{-1} # B)^2 = A^{-2} # B^2 <=> AB = BA via Hiai (1994), and Hiai (arXiv:2402.16067v3, Appendix A) supplies the corrected trace-equality proof for arbitrary r > 1. Neither the authors' follow-up papers (Gan & Huang 2024, Hwang & Kim 2024) nor the foundational Bhatia-Jain-Lim (2019) papers resolve Conjecture 5.7, prove the inequality-to-equality collapse of Theorems 5.3 & 5.6, establish the multivariable trace power inequality Tr(Omega^q) <= Tr(Omega_q), derive the second-order Lie-Trotter variance expansion, or establish the sharp Schatten-r endpoint-dominance threshold p_crit(r) = r. Hwang & Kim (2022, DOI 10.1007/s00009-022-02011-8) is paywalled; publisher preview/abstract indicates a related Ando-Hiai inequality and gives only abstract-level evidence of its scope."
+    },
+    "angle_b_live_citation_graph_and_citing_papers": {
+      "status": "checked",
+      "database_counts": {
+        "bhatia_jain_lim_2019_expos_math_openalex": 543,
+        "agueh_carlier_2011_openalex": 1220,
+        "araki_1990_openalex": 298,
+        "ando_hiai_1994_openalex": 286,
+        "hansen_pedersen_2003_openalex": 280,
+        "bhatia_jain_lim_2019_laa_openalex": 43,
+        "hwang_kim_2019_jmaa_openalex": 24,
+        "gan_kim_2024_jmaa_openalex": 14
+      },
+      "key_related_works_audited": [
+        {
+          "authors": "L. Gan and H. Huang",
+          "year": 2024,
+          "title": "Order relations of the Wasserstein mean and the spectral geometric mean",
+          "venue": "Electron. J. Linear Algebra 40:491-505",
+          "arxiv": "2312.15394",
+          "overlap": "NONE on Theorems 1-5. Uses near-order inequalities and records det(A diamond_t B) = det(A) prod_i (1-t + t mu_i)^2 (credited in Lemma 1.1). Does not study p-monotonicity of (A^p diamond_t B^p)^{1/p}."
+        },
+        {
+          "authors": "J. Hwang and S. Kim",
+          "year": 2022,
+          "title": "Two-Variable Wasserstein Means of Positive Definite Operators",
+          "venue": "Mediterranean Journal of Mathematics 19:110",
+          "doi": "10.1007/s00009-022-02011-8",
+          "overlap": "ABSTRACT_ONLY_INSPECTED. Publisher preview/abstract shows a related Ando-Hiai inequality; full text is paywalled and provides only abstract-level evidence of its scope."
+        },
+        {
+          "authors": "J. Hwang and S. Kim",
+          "year": 2024,
+          "title": "Near-order relation of power means",
+          "venue": "arXiv preprint (Jul. 2024)",
+          "arxiv": "2407.07438v1",
+          "overlap": "NONE. Studies near-order comparisons of matrix power means and Wasserstein means; does not address Gan & Kim Conjecture 5.7."
+        },
+        {
+          "authors": "D. Vuong, T. Nguyen, and T. H. Dinh",
+          "year": 2026,
+          "title": "Heron-Wasserstein majorization inequalities for positive definite matrices",
+          "venue": "Linear Algebra Appl. (2026)",
+          "overlap": "NONE. Compares fixed-power Heron means against Wasserstein means; orthogonal to p-monotonicity of (A^p diamond_t B^p)^{1/p}, Conjecture 5.7, and Theorems 1-5."
+        }
+      ]
+    },
+    "angle_c_exact_phrase_and_arxiv_searches": {
+      "status": "checked",
+      "arxiv_api_queries": [
+        {
+          "query": "all:\"Wasserstein mean\" AND all:\"weak log-majorization\"",
+          "hits": 1,
+          "notes": "Only Gan & Kim (arXiv:2301.07934) itself."
+        },
+        {
+          "query": "all:\"Conjecture 5.7\" AND all:\"Wasserstein\"",
+          "hits": 0
+        },
+        {
+          "query": "all:\"Bures-Wasserstein\" AND all:\"log-majorization\"",
+          "hits": 0
+        },
+        {
+          "query": "all:\"Wasserstein mean\" AND all:\"Ando-Hiai\"",
+          "hits": 0
+        },
+        {
+          "query": "au:Gan AND all:\"Wasserstein mean\"",
+          "hits": 2,
+          "notes": "arXiv:2301.07934 (Gan-Kim) and arXiv:2312.15394 (Gan-Huang); both inspected verbatim."
+        },
+        {
+          "query": "au:Kim AND all:\"Wasserstein mean\" AND all:\"majorization\"",
+          "hits": 1,
+          "notes": "arXiv:2301.07934 (Gan-Kim)."
+        }
+      ],
+      "web_queries_checked": [
+        "\"Conjecture 5.7\" \"Gan\" \"Kim\" \"Wasserstein mean\"",
+        "\"Weak log-majorization between the geometric and Wasserstein means\" counterexample OR refutation OR proved",
+        "\"(A^p \\diamond_t B^p)^{1/p}\" OR \"Wasserstein mean\" \"weak log-majorization\" 2023..2026",
+        "\"Bures-Wasserstein barycenter\" \"Tr(W^q)\" OR \"trace power inequality\"",
+        "\"Bures-Wasserstein\" \"second-order\" \"Lie-Trotter\""
+      ],
+      "findings": "No arXiv paper resolving Gan & Kim (2024) Conjecture 5.7 or establishing Theorems 1-5 was found; however, a public GitHub issue and Lean formalization from October/November 2026 refutes the (p = 1/2, q = 1) special case of Conjecture 5.7 for all 0 < t < 1 (recorded in Angle E and credited in verdict_rationale)."
+    },
+    "angle_d_alt_venues_and_sitemaps": {
+      "status": "checked",
+      "evidencepress_sitemap_hits": 0,
+      "lefttosolve_sitemap_hits": 0
+    },
+    "angle_e_zenodo_and_github": {
+      "status": "checked_with_partial_overlap",
+      "zenodo_search_log": [
+        {
+          "query": "\"Wasserstein mean\" AND \"log-majorization\"",
+          "total_hits": 0,
+          "relevant_hits": 0
+        },
+        {
+          "query": "\"Conjecture 5.7\" AND \"Gan\"",
+          "total_hits": 0,
+          "relevant_hits": 0
+        },
+        {
+          "query": "\"Bhatia\" AND \"Jain\" AND \"Lim\" AND \"Wasserstein\"",
+          "total_hits": 1,
+          "relevant_hits": 0,
+          "notes": "Zenodo record 24689147 (2026-11-30, 'Counterexamples beyond Bhatia-Jain-Lim (2018): Hwang-Kim's near-order question and its entrywise companion') addresses Hwang-Kim arXiv:2407.07438v1 Section 6 near-order question; completely distinct from Gan & Kim Conjecture 5.7 and Theorems 1-5."
+        }
+      ],
+      "github_findings": [
+        {
+          "url": "https://github.com/the-omega-institute/trureturing/issues/19050",
+          "issue_date": "2026-10-19",
+          "lean_file": "D5/S3/Quantum/Matrix/GanKimConjectureRefutation.lean",
+          "lean_date": "2026-11-15",
+          "commit": "a857237bedcc80d56d3b670cd7418bfc91c54199",
+          "scope": "Refutes Gan & Kim Conjecture 5.7 specifically at (p = 1/2, q = 1) for every weight 0 < t < 1. Does not cover general 0 < p < q, arbitrary leading indices k >= 2 in dimensions m >= 2, Theorem 2 (commuting collapse & Prop. 5.2 / Lemma 5.1(i)), Theorem 3 (second-order Lie-Trotter variance coefficient & local monotonicity), Theorem 4 (universal multivariable trace-power inequality & equality case), or Theorem 5 (sharp Schatten-r derivative failure above endpoint-dominance threshold p_crit(r) = r and refutation of <_w for p > 1)."
+        }
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "angle": "A",
+      "source": "arXiv:2301.07934v4 (Gan & Kim 2024, J. Math. Anal. Appl. 530(2):127711)",
+      "status": "open_conjecture_and_remark_5_5_confirmed",
+      "note": "Explicitly poses Conjecture 5.7 at the end of Section 5, notes in Remark 5.5 that the r = 2 equality case is equivalent to AB = BA, and states Theorems 5.3 & 5.6 under hypothesis (A^{-1} # B)^r <= A^{-r} # B^r (r > 1)."
+    },
+    {
+      "angle": "A",
+      "source": "arXiv:1803.03357 (Bhatia, Jain, & Lim 2019, Linear Algebra Appl. 576:108-123) and arXiv:2402.16067v3 (Hiai 2024, Appendix A)",
+      "status": "supporting_theorems_verified_verbatim",
+      "note": "Bhatia-Jain-Lim Theorem 1 proves L <_{w log} Omega for all n >= 2 (used in Corollary 4.1(i)); Hiai Appendix A provides the complete corrected proof of the Araki-Lieb-Thirring trace-equality criterion used in Theorem 2(a)."
+    },
+    {
+      "angle": "A",
+      "source": "DOI 10.1007/s00009-022-02011-8 (Hwang & Kim 2022, Mediterr. J. Math. 19:110)",
+      "status": "abstract_only_evidence",
+      "note": "Publisher preview/abstract indicates a related Ando-Hiai inequality for two-variable Wasserstein means; full text is paywalled, giving only abstract-level evidence of its scope."
+    },
+    {
+      "angle": "A",
+      "source": "arXiv:2312.15394 (Gan & Huang 2024) and arXiv:2407.07438v1 (Hwang & Kim 2024)",
+      "status": "orthogonal_verified_verbatim",
+      "note": "Both follow-up papers study near-order relations and do not resolve Conjecture 5.7."
+    },
+    {
+      "angle": "B",
+      "source": "OpenAlex live DOI queries (updated 2026-12-07)",
+      "status": "pedigree_verified",
+      "note": "Bhatia-Jain-Lim (2019, Expos. Math., 543 cites as of 2026-12-07), Agueh-Carlier (2011, 1,220 cites), Araki (1990, 298 cites), Ando-Hiai (1994, 286 cites), Hansen-Pedersen (2003, 280 cites), Gan-Kim (2024, 14 cites)."
+    },
+    {
+      "angle": "C",
+      "source": "arXiv API & web queries",
+      "status": "no_prior_full_resolution",
+      "note": "Zero arXiv papers resolving Gan & Kim Conjecture 5.7 or establishing Theorems 1-5."
+    },
+    {
+      "angle": "D",
+      "source": "evidencepress.org, lefttosolve.com",
+      "status": "zero_hits",
+      "note": "No matching entries for Gan & Kim Conjecture 5.7 or Bures-Wasserstein weak log-majorization."
+    },
+    {
+      "angle": "E",
+      "source": "GitHub (the-omega-institute/trureturing#19050 & commit a857237bedcc80d56d3b670cd7418bfc91c54199) and Zenodo",
+      "status": "partial_overlap_identified",
+      "note": "Public counterexample (2026-10-19) and pinned Lean proof D5/S3/Quantum/Matrix/GanKimConjectureRefutation.lean (2026-11-15) refute Conjecture 5.7 specifically at (p = 1/2, q = 1) for all 0 < t < 1. Zenodo record 24689147 targets Hwang-Kim (2024) near-order question and is distinct."
+    }
+  ],
+  "unresolved_gaps": [
+    "Hwang & Kim (2022, DOI 10.1007/s00009-022-02011-8) and other subscription-only journals published without open-access preprints were checked at title/abstract/preview level only. GitHub authenticated code search and Google Scholar behind bot verification were not exhaustively enumerated."
+  ],
+  "recall_caveat": "PARTIAL_OVERLAP explicitly credits the October 19 / November 15, 2026 public counterexample and Lean refutation of Gan & Kim (2024) Conjecture 5.7 at (p = 1/2, q = 1) for all 0 < t < 1 (github.com/the-omega-institute/trureturing/issues/19050, commit a857237bedcc80d56d3b670cd7418bfc91c54199), as well as Gan & Kim Remark 5.5 (r = 2 equality case) and Hiai arXiv:2402.16067v3 Appendix A (Araki-Lieb-Thirring trace-equality criterion). No prior proof of our general-exponent / all-index-k >= 2 refutation (Theorem 1), inequality-to-equality commuting collapse and fixed-vs.-simultaneous-weight Lemma 5.1 / Proposition 5.2 analysis (Theorem 2), exact second-order Lie-Trotter variance expansion and local monotonicity theorem (Theorem 3), universal multivariable trace-power inequality with equality characterization (Theorem 4), or sharp Schatten-r derivative failure above the endpoint-dominance threshold p_crit(r) = r and refutation of <_w for p > 1 (Theorem 5) was located across audited venues through 2026-12-07, though paywall (including Hwang & Kim 2022 full text) and non-indexed venue gaps mean absolute novelty cannot be guaranteed."
+}
