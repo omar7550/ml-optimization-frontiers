@@ -2,7 +2,7 @@
 
 Consolidated repository of standalone exact-arithmetic (`Fraction`, quotient-field, and symbolic `LDL^T`) Lyapunov proofs, Performance Estimation Problem (PEP) convergence frontiers, counterexamples, and COLT open-problem certificates. Each subdirectory preserves its full original Git history and standalone `./verify.sh`.
 
-**Total imported modules:** 107
+**Total imported modules:** 108
 
 | Folder | Files | `verify.sh` | Source Commit | Summary |
 | :--- | ---: | :---: | :--- | :--- |
@@ -94,6 +94,7 @@ Consolidated repository of standalone exact-arithmetic (`Fraction`, quotient-fie
 | [`ryu-2020-malitsky-tam-2023-minimal-lifting-exact/`](./ryu-2020-malitsky-tam-2023-minimal-lifting-exact) | 6 | yes | `b393698550` | Exact stability frontiers, chiral boundary dichotomy, even-n super-over-relaxation, and tight OSPEP contraction separation for Ryu (2020) and Malitsky-Tam (2023) minimal-lifting resolvent splittings |
 | [`sag-exact-stepsize-frontier/`](./sag-exact-stepsize-frontier) | 6 | yes | `47c878a750` | Closing the step-size frontier for Stochastic Average Gradient (SAG): exact Bregman energy on (0, 1/L], super-1/L certification for n=2, tight quadratic frontier 2n/((2n-1)L), and golden-ratio separation from SAGA |
 | [`saga-lsvrg-exact-stepsize-frontiers/`](./saga-lsvrg-exact-stepsize-frontiers) | 6 | yes | `a253c2dd56` | Exact step-size stability frontiers, shifted-snapshot Lyapunov theory, and super-1/L / super-1/(2L) convergence proofs for L-SVRG and SAGA |
+| [`sam-usam-asam-exact-pep-frontiers/`](./sam-usam-asam-exact-pep-frontiers) | 7 | yes | `4d42ef4952` | Exact PEP frontiers, non-quadratic C^{1,1} collapse, 5-regime normalized SAM limit-cycle bifurcations, sharpness-valley & diagonal-network phase diagrams, ASAM scale-invariance vs. axis-vanishing converse, and 20-direction separations (1,551 zero-float checks; PDF-only) |
 | [`sarah-page-exact-stepsize-frontiers/`](./sarah-page-exact-stepsize-frontiers) | 6 | yes | `719ec8660a` | Exact convex, PL, nonconvex, and epoch-based step-size frontiers for SARAH, L2S, and PAGE with zero-float symbolic verifier |
 | [`scaffold-option2-deterministic-acceleration/`](./scaffold-option2-deterministic-acceleration) | 6 | yes | `a212fe1d5f` | Exact Option I vs. Option II separation, universal nonlinear convergence, cocoercive obstruction, and deterministic O(sqrt(kappa) log(1/epsilon)) acceleration for SCAFFOLD and Periodic-K ProxSkip |
 | [`shi-ling-wu-yin-2015-extra-exact-frontier/`](./shi-ling-wu-yin-2015-extra-exact-frontier) | 6 | yes | `3b0b068384` | Exact step-size frontiers, Bregman-Popov separation, strongly convex overshooting acceleration, and indefinite Exact Diffusion phase diagram for Generalized EXTRA (Shi-Ling-Wu-Yin SIOPT 2015) |

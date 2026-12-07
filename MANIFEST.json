@@ -1,6 +1,6 @@
 {
   "repository": "omar7550/ml-optimization-frontiers",
-  "module_count": 107,
+  "module_count": 108,
   "modules": [
     {
       "folder": "3block-admm-exact-convergence-frontier",
@@ -693,6 +693,14 @@
       "file_count": 6,
       "has_verify_sh": true,
       "has_checksums": false
+    },
+    {
+      "folder": "sam-usam-asam-exact-pep-frontiers",
+      "previous_repo": null,
+      "imported_commit": "4d42ef495224940d740361640ab23d4f39b78bc1",
+      "file_count": 7,
+      "has_verify_sh": true,
+      "has_checksums": true
     },
     {
       "folder": "sarah-page-exact-stepsize-frontiers",

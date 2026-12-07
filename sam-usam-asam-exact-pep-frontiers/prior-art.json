@@ -1,0 +1,449 @@
+{
+  "schema_version": "step0-prior-art-v3",
+  "sweep_date": "2026-12-07",
+  "problem_slug": "sam_usam_exact_frontiers",
+  "problem_title": "Exact Performance Estimation Problem Frontiers, Non-Quadratic Collapse, Limit-Cycle Bifurcations, Sharpness-Valley Phase Diagrams, Scale-Invariance Separations, and Stochastic Bias Frontiers for SAM, USAM, ASAM, GD, and Extragradient",
+  "exact_match": false,
+  "verdict": "PARTIAL_OVERLAP",
+  "angles_completed": [
+    "A",
+    "C",
+    "D",
+    "E"
+  ],
+  "angles_blocked": [
+    "B"
+  ],
+  "no_exact_duplicate_found_in_searched_sources": true,
+  "primary_anchors": [
+    {
+      "id": "foret_kleiner_mobahi_neyshabur_2021_sam",
+      "authors": "Pierre Foret, Ariel Kleiner, Hossein Mobahi, Behnam Neyshabur",
+      "title": "Sharpness-Aware Minimization for Efficiently Improving Generalization",
+      "venue": "ICLR 2021",
+      "year": 2021,
+      "arxiv_id": "2010.01412v3",
+      "doi": "10.48550/arXiv.2010.01412",
+      "url": "https://arxiv.org/abs/2010.01412v3",
+      "opencitations_verified_2026_12_07": 17
+    },
+    {
+      "id": "kwon_kim_park_choi_2021_asam",
+      "authors": "Jungmin Kwon, Jeongseop Kim, Hyunseo Park, In Kwon Choi",
+      "title": "ASAM: Adaptive Sharpness-Aware Minimization for Scale-Invariant Learning of Deep Neural Networks",
+      "venue": "ICML 2021",
+      "year": 2021,
+      "arxiv_id": "2102.11600v3",
+      "doi": "10.48550/arXiv.2102.11600",
+      "url": "https://arxiv.org/abs/2102.11600v3",
+      "opencitations_verified_2026_12_07": 2
+    },
+    {
+      "id": "andriushchenko_flammarion_2022_understanding_sam",
+      "authors": "Maksym Andriushchenko, Nicolas Flammarion",
+      "title": "Towards Understanding Sharpness-Aware Minimization",
+      "venue": "ICML 2022",
+      "year": 2022,
+      "arxiv_id": "2206.06232v1",
+      "doi": "10.48550/arXiv.2206.06232",
+      "url": "https://arxiv.org/abs/2206.06232v1",
+      "opencitations_verified_2026_12_07": 0
+    },
+    {
+      "id": "bartlett_long_bousquet_2023_sam_dynamics",
+      "authors": "Peter L. Bartlett, Philip M. Long, Olivier Bousquet",
+      "title": "The Dynamics of Sharpness-Aware Minimization: Bouncing Across Ravines and Drifting Towards Wide Minima",
+      "venue": "Journal of Machine Learning Research (JMLR), Vol. 24",
+      "year": 2023,
+      "arxiv_id": "2210.01513v2",
+      "doi": "10.48550/arXiv.2210.01513",
+      "url": "https://arxiv.org/abs/2210.01513v2",
+      "opencitations_verified_2026_12_07": 0
+    },
+    {
+      "id": "wen_ma_li_2023_how_sam_minimizes_sharpness",
+      "authors": "Kaiyue Wen, Tengyu Ma, Zhiyuan Li",
+      "title": "How Does Sharpness-Aware Minimization Minimize Sharpness?",
+      "venue": "ICLR 2023",
+      "year": 2023,
+      "arxiv_id": "2211.05729v2",
+      "doi": "10.48550/arXiv.2211.05729",
+      "url": "https://arxiv.org/abs/2211.05729v2",
+      "opencitations_verified_2026_12_07": 0
+    },
+    {
+      "id": "si_yun_2023_practical_sam",
+      "authors": "Dongkuk Si, Chulhee Yun",
+      "title": "Practical Sharpness-Aware Minimization Cannot Converge All the Way to Optima",
+      "venue": "NeurIPS 2023",
+      "year": 2023,
+      "arxiv_id": "2306.09850v3",
+      "doi": "10.48550/arXiv.2306.09850",
+      "url": "https://arxiv.org/abs/2306.09850v3",
+      "opencitations_verified_2026_12_07": 0
+    },
+    {
+      "id": "khanh_luong_mordukhovich_tran_2024_fundamental_sam",
+      "authors": "Pham Duy Khanh, Hoang-Chau Luong, Boris S. Mordukhovich, Dat Ba Tran",
+      "title": "Fundamental Convergence Analysis of Sharpness-Aware Minimization",
+      "venue": "NeurIPS 2024",
+      "year": 2024,
+      "arxiv_id": "2401.08060v3",
+      "doi": "10.48550/arXiv.2401.08060",
+      "url": "https://arxiv.org/abs/2401.08060v3",
+      "opencitations_verified_2026_12_07": 0
+    },
+    {
+      "id": "compagnoni_biggio_orvieto_et_al_2023_sde_sam",
+      "authors": "Enea Monzio Compagnoni, Luca Biggio, Antonio Orvieto, Frank Norbert Proske, Hans Kersting, Aurelien Lucchi",
+      "title": "An SDE for Modeling SAM: Theory and Insights",
+      "venue": "ICML 2023 (PMLR Vol. 202)",
+      "year": 2023,
+      "arxiv_id": "2301.08203v3",
+      "url": "https://arxiv.org/abs/2301.08203v3"
+    },
+    {
+      "id": "dai_ahn_sra_2023_normalization_sam",
+      "authors": "Yan Dai, Kwangjun Ahn, Suvrit Sra",
+      "title": "The Crucial Role of Normalization in Sharpness-Aware Minimization",
+      "venue": "NeurIPS 2023",
+      "year": 2023,
+      "arxiv_id": "2305.15287v2",
+      "doi": "10.48550/arXiv.2305.15287",
+      "url": "https://arxiv.org/abs/2305.15287v2",
+      "opencitations_verified_2026_12_07": 0
+    },
+    {
+      "id": "long_bartlett_2024_sam_eos",
+      "authors": "Philip M. Long, Peter L. Bartlett",
+      "title": "Sharpness-Aware Minimization and the Edge of Stability",
+      "venue": "Journal of Machine Learning Research (JMLR), Vol. 25",
+      "year": 2024,
+      "arxiv_id": "2309.12488v6",
+      "url": "https://arxiv.org/abs/2309.12488v6"
+    },
+    {
+      "id": "taylor_hendrickx_glineur_2017_pep",
+      "authors": "Adrien B. Taylor, Julien M. Hendrickx, Francois Glineur",
+      "title": "Smooth Strongly Convex Interpolation and Exact Worst-Case Performance of First-Order Methods",
+      "venue": "Mathematical Programming, Vol. 161, pp. 307-345",
+      "year": 2017,
+      "arxiv_id": "1502.05666v6",
+      "doi": "10.1007/s10107-016-1009-3",
+      "url": "https://arxiv.org/abs/1502.05666v6",
+      "opencitations_verified_2026_12_07": 118,
+      "crossref_verified_2026_12_07": 134
+    },
+    {
+      "id": "gorbunov_loizou_gidel_2022_extragradient",
+      "authors": "Eduard Gorbunov, Nicolas Loizou, Gauthier Gidel",
+      "title": "Extragradient Method: O(1/K) Last-Iterate Convergence for Monotone Variational Inequalities and Connections With Cocoercivity",
+      "venue": "AISTATS 2022",
+      "year": 2022,
+      "arxiv_id": "2110.04261v2",
+      "doi": "10.48550/arXiv.2110.04261",
+      "url": "https://arxiv.org/abs/2110.04261v2",
+      "opencitations_verified_2026_12_07": 2
+    },
+    {
+      "id": "goujaud_moucer_glineur_hendrickx_2024_pepit",
+      "authors": "Baptiste Goujaud, Celine Moucer, Francois Glineur, Julien Hendrickx, Adrien Taylor, Aymeric Dieuleveut",
+      "title": "PEPit: computer-assisted worst-case analyses of first-order optimization methods in Python",
+      "venue": "Mathematical Programming Computation",
+      "year": 2024,
+      "arxiv_id": "2201.04040v2",
+      "url": "https://arxiv.org/abs/2201.04040v2"
+    },
+    {
+      "id": "upadhyaya_das_gupta_taylor_banert_giselsson_2025_autolyap",
+      "authors": "Manu Upadhyaya, Shuvomoy Das Gupta, Adrien B. Taylor, Sebastian Banert, Pontus Giselsson",
+      "title": "The AutoLyap software suite for computer-assisted Lyapunov analyses of first-order methods",
+      "venue": "arXiv Preprint",
+      "year": 2025,
+      "arxiv_id": "2506.24076v2",
+      "url": "https://arxiv.org/abs/2506.24076v2"
+    },
+    {
+      "id": "kim_park_choi_lee_2026_sam_stability",
+      "authors": "Hoki Kim, Jinseong Park, Yujin Choi, Jaewook Lee",
+      "title": "Stability Analysis of Sharpness-Aware Minimization",
+      "venue": "ICML 2026",
+      "year": 2026,
+      "arxiv_id": "2301.06308v2",
+      "url": "https://arxiv.org/abs/2301.06308v2"
+    },
+    {
+      "id": "oikonomou_loizou_2025_sam_general",
+      "authors": "Dimitris Oikonomou, Nicolas Loizou",
+      "title": "Sharpness-Aware Minimization: General Analysis and Improved Rates",
+      "venue": "arXiv Preprint",
+      "year": 2025,
+      "arxiv_id": "2503.02225v1",
+      "url": "https://arxiv.org/abs/2503.02225v1"
+    },
+    {
+      "id": "luo_harandi_phung_le_2025_m_sharpness",
+      "authors": "Haocheng Luo, Mehrtash Harandi, Dinh Phung, Trung Le",
+      "title": "Unveiling m-Sharpness Through the Structure of Stochastic Gradient Noise",
+      "venue": "NeurIPS 2025",
+      "year": 2025,
+      "arxiv_id": "2509.18001v5",
+      "url": "https://arxiv.org/abs/2509.18001v5"
+    },
+    {
+      "id": "jacobsen_arvanitidis_2025_monge_sam",
+      "authors": "Albert Kjoller Jacobsen, Georgios Arvanitidis",
+      "title": "Monge SAM: Robust Reparameterization-Invariant Sharpness-Aware Minimization Based on Loss Geometry",
+      "venue": "arXiv Preprint",
+      "year": 2025,
+      "arxiv_id": "2502.08448v1",
+      "url": "https://arxiv.org/abs/2502.08448v1"
+    },
+    {
+      "id": "fu_et_al_2026_eisam",
+      "authors": "Yao Fu, Chunxia Zhang, Junmin Liu, Yihang Jin, Haishan Ye, Yuanao Yang",
+      "title": "Leveraging Extragradient for Effective Sharpness-Aware Minimization in Deep Learning",
+      "venue": "arXiv Preprint",
+      "year": 2026,
+      "arxiv_id": "2607.06151v1",
+      "url": "https://arxiv.org/abs/2607.06151v1"
+    },
+    {
+      "id": "deng_pang_2026_sam_linear_stability",
+      "authors": "Jiaxin Deng, Junbiao Pang",
+      "title": "On the Implicit Flatness Bias of Sharpness-Aware Minimization: A Linear Stability Analysis with Quantitative Hyperparameter Bounds",
+      "venue": "arXiv Preprint",
+      "year": 2026,
+      "arxiv_id": "2608.03197v1",
+      "url": "https://arxiv.org/abs/2608.03197v1"
+    },
+    {
+      "id": "oikonomou_loizou_2026_curvature_sam",
+      "authors": "Dimitris Oikonomou, Nicolas Loizou",
+      "title": "Curvature-Scaled Sharpness-Aware Minimization: Convergence Beyond Smoothness",
+      "venue": "arXiv Preprint",
+      "year": 2026,
+      "arxiv_id": "2610.29192v1",
+      "url": "https://arxiv.org/abs/2610.29192v1"
+    }
+  ],
+  "live_venue_audit_log": [
+    {
+      "venue": "A_arxiv_metadata_and_search",
+      "query_date": "2026-12-07",
+      "endpoint": "https://export.arxiv.org/api/query?search_query=all:%22sharpness-aware+minimization%22+AND+all:%22performance+estimation%22",
+      "http_status": 200,
+      "notes": "Live arXiv API metadata-field (all:) queries verified exact IDs, versions, and author lists for foundational SAM/USAM/ASAM/EG anchors and returned 0 metadata hits for sharpness-aware minimization paired with performance estimation."
+    },
+    {
+      "venue": "B_crossref_and_opencitations",
+      "query_date": "2026-12-07",
+      "endpoint": "https://api.crossref.org/works/10.1007/s10107-016-1009-3",
+      "http_status": 429,
+      "notes": "Crossref returned HTTP 200 on 10.1007/s10107-016-1009-3 (134 citations) and OpenCitations Index v2 returned aggregate citation counts (totals only, not a screened forward-citation list), while two unauthenticated Crossref queries and forward-citation endpoints returned HTTP 429; Angle B is therefore recorded in angles_blocked."
+    },
+    {
+      "venue": "C_datacite_doi_registry",
+      "query_date": "2026-12-07",
+      "endpoint": "https://api.datacite.org/dois?query=%22sharpness-aware+minimization%22",
+      "http_status": 200,
+      "notes": "Live DataCite metadata query returned HTTP 200 with 367 DOI records matching sharpness-aware minimization (metadata titles/identifiers only, not PDF full-text or formula-level search)."
+    },
+    {
+      "venue": "D_github_pepit_autolyap_trees",
+      "query_date": "2026-12-07",
+      "endpoint": "https://api.github.com/repos/PerformanceEstimation/PEPit/git/trees/HEAD?recursive=1",
+      "http_status": 200,
+      "notes": "Live GitHub recursive tree audits on 2026-12-07 checked PerformanceEstimation/PEPit (299 entries: includes past_extragradient.py, 0 SAM/USAM/ASAM modules) and AutoLyap/AutoLyap (381 entries: includes autolyap/algorithms/extragradient.py, 0 SAM/USAM/ASAM modules)."
+    },
+    {
+      "venue": "E_zenodo_recent_records",
+      "query_date": "2026-12-07",
+      "endpoint": "https://zenodo.org/api/records?q=%22sharpness-aware+minimization%22&sort=mostrecent",
+      "http_status": 200,
+      "notes": "Live Zenodo REST API sweep returned HTTP 200 with 17 records for sharpness-aware minimization, 0 records for unnormalized SAM, and 1 record for adaptive sharpness-aware (aiXiv was unreachable during the sweep)."
+    }
+  ],
+  "per_theorem_novelty": {
+    "theorem_1_usam_gd_eg_pep_stability_and_nonquadratic_collapse": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "Quadratic USAM stability eta*L*(1+rho*L) < 2 and classical degree-2 Chebyshev EG/GD baselines are KNOWN (Andriushchenko-Flammarion 2022, Bartlett-Long-Bousquet 2023, Long-Bartlett 2024, Khanh et al. 2024, Taylor-Hendrickx-Glineur 2017, Gorbunov-Loizou-Gidel 2022).",
+      "novel_contribution": "Isolates the three-regime F_{0,L}(H) non-expansiveness collapse (L*rho in {1, 3}) certified by two rank-1 SOS/LDL^T identities and 2D THG-interpolable witnesses, the nonconvex S_L(H) 1-step descent collapse at L*rho = 1, and the 1D C^{1,1} expansion collapse of Chebyshev-optimal EG at kappa > 2 + sqrt(5).",
+      "claims": [
+        {
+          "claim": "Quadratic USAM stability boundary eta*L*(1+rho*L) < 2 and degree-2 Chebyshev optimal EG/GD quadratic rates",
+          "status": "KNOWN",
+          "prior_art_comparison": "Classical Chebyshev minimax polynomial theory and quadratic SAM/USAM stability analyses (Andriushchenko-Flammarion 2022, Long-Bartlett 2024, Gorbunov-Loizou-Gidel 2022)."
+        },
+        {
+          "claim": "Three-regime F_{0,L}(H) USAM 1-step non-expansiveness ceiling eta_nonexp = 2/(L(1+Lr)) on [0,1], (3-Lr)/(2L) on (1,3], 0 on (3, inf)",
+          "status": "NEW",
+          "prior_art_comparison": "Proved via two explicit rank-1 SOS/LDL^T PEP identities and matched by explicit 2D THG-interpolable witnesses (including F_{mu,L} extension)."
+        },
+        {
+          "claim": "Exact nonconvex S_L(H) 1-step USAM descent collapse at L*rho = 1 vs. convex F_{0,L} monotonicity up to 2/(L(1+Lr))",
+          "status": "NEW",
+          "prior_art_comparison": "Explicit 1D C^{1,1} ascent witness for every eta > 0 whenever L*rho > 1 contrasted against unconditional convex co-coercive descent."
+        },
+        {
+          "claim": "Exact 1D C^{1,1} expansion collapse of Chebyshev-optimal EG iff kappa > 2 + sqrt(5)",
+          "status": "NEW",
+          "prior_art_comparison": "Exact closed-form 1-step amplification -(3*kappa^2 - 2*kappa - 1)/(kappa^2 + 6*kappa + 1) on even piecewise-quadratic f_B in F_{mu,L}(R)."
+        }
+      ]
+    },
+    "theorem_2_normalized_sam_limit_cycle_bifurcation_and_descent_frontier": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "Top-mode period-2 cycle radius eta*L*rho/(2-eta*L) across 0 < eta*L < 2 and equivalent local transverse spectrum are KNOWN (Bartlett-Long-Bousquet 2023 Theorems 1-2 and Lemma 8; Si-Yun 2023; Dai-Ahn-Sra 2023; Long-Bartlett 2024).",
+      "novel_contribution": "Isolates the exact countable zero-hitting preimage set Z_0(alpha, rho), complete five-regime closed forms (including alpha = 1, 2, > 2), exact decaying-rho_k envelope with eta >= 2/(L+mu) attainment condition, and exact 1-step F_{0,L} vs. S_L descent/ascent thresholds for Normalized SAM.",
+      "claims": [
+        {
+          "claim": "Top-mode period-2 cycle radius eta*L*rho/(2-eta*L) for 0 < eta*L < 2 and equivalent local transverse spectrum",
+          "status": "KNOWN",
+          "prior_art_comparison": "Direct primary-source overlap with Bartlett-Long-Bousquet (JMLR 2023, Theorems 1-2 and Lemma 8)."
+        },
+        {
+          "claim": "Exact countable zero-hitting preimage set Z_0 = {0} U {+-rho*((1-alpha)^{-m}-1)} and five-regime 1D closed forms (including alpha = 1, 2, > 2)",
+          "status": "NEW",
+          "prior_art_comparison": "Explicitly characterizes all five 1D regimes and zero-hitting preimages beyond the attracting cycle regime."
+        },
+        {
+          "claim": "Decaying-rho_k envelope on Q_{mu,L} and 1-step Normalized SAM descent/ascent thresholds on F_{0,L} vs. S_L",
+          "status": "PARTIAL_OVERLAP",
+          "prior_art_comparison": "Sharpens qualitative non-convergence results of Si-Yun (2023) and Khanh et al. (2024) into exact 1-step rational thresholds rho_crit^F and rho_crit^S."
+        }
+      ]
+    },
+    "theorem_3_sharpness_reduction_phase_diagram_and_implicit_bias": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "Qualitative sharpness-valley dynamics and diagonal linear network implicit bias overlap with Andriushchenko-Flammarion (2022), Bartlett-Long-Bousquet (2023), Wen-Ma-Li (2023), Dai-Ahn-Sra (2023), Kim et al. (2026), and linearized stochastic stability in arXiv:2608.03197.",
+      "novel_contribution": "Isolates the exact discrete GD invariant identity and 191/207 trapping bound, exact QQuad USAM stability boundary S_crit^{USAM}, exact algebraic sharpness-reducing vs. overshoot partition, and exact finite-step diagonal-network imbalance identities.",
+      "claims": [
+        {
+          "claim": "Qualitative sharpness-reduction bias of SAM vs. GD/USAM on quadratic valleys and diagonal linear networks",
+          "status": "PARTIAL_OVERLAP",
+          "prior_art_comparison": "Extends Andriushchenko-Flammarion (2022), Wen-Ma-Li (2023), and arXiv:2608.03197 (linearized stochastic setting) with exact deterministic discrete-time algebraic laws."
+        },
+        {
+          "claim": "Exact discrete GD invariant y_{k+1}^2 - x_{k+1}^2 = (y_k^2 - x_k^2)(1 - eta^2 x_k^2 y_k^2), 191/207 sharp-valley trapping, and QQuad S_crit^{USAM}",
+          "status": "NEW",
+          "prior_art_comparison": "Zero-float closed-form discrete-time bounds and exact rational/QQuad phase boundaries."
+        }
+      ]
+    },
+    "theorem_4_asam_scale_invariance_pep_and_axis_vanishing_separation": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "Adaptive sharpness surrogate invariance under positive diagonal rescaling is KNOWN (Kwon et al. ICML 2021, Theorem 1).",
+      "novel_contribution": "Isolates the exact outer-Euclidean step distortion eta*(I - D^2)*grad f(y_0), full-trajectory metric-matched conjugacy in transported metric, explicit Theta(M^2)/Theta(M^6) SAM blowup family f_M, permanent coordinate-axis stall of singular unregularized ASAM, and exact Q(sqrt(2)) reduction of outer-Euclidean ASAM to rescaled GD on (1/2)y^2 x^2.",
+      "claims": [
+        {
+          "claim": "ASAM surrogate objective invariance under scale-covariant normalization operators",
+          "status": "KNOWN",
+          "prior_art_comparison": "Direct primary-source overlap with Kwon et al. (ICML 2021, Theorem 1)."
+        },
+        {
+          "claim": "Outer-Euclidean step distortion eta*(I-D^2)*grad f(y_0), metric-matched trajectory conjugacy, and M-invariant f_M vs. Theta(M^6) SAM blowup",
+          "status": "NEW",
+          "prior_art_comparison": "Separates perturbation invariance from outer-step distortion with explicit exact rational blowup witnesses."
+        },
+        {
+          "claim": "Coordinate-axis stall of unregularized metric-matched ASAM and exact Q(sqrt(2)) reduction of outer-Euclidean ASAM to rescaled GD on (1/2)y^2 x^2",
+          "status": "NEW",
+          "prior_art_comparison": "Demonstrates exact loss of SAM's O(1) sharpness drift under elementwise ASAM."
+        }
+      ]
+    },
+    "theorem_5_stochastic_sam_msam_bias_variance_and_complete_separations": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "Scalar sign-expectation Cantelli alignment bound is KNOWN; 1/m microbatch scaling overlaps with Luo et al. (NeurIPS 2025, Theorem 3.5); stochastic SAM/USAM non-convergence overlaps with Andriushchenko-Flammarion (2022), Compagnoni et al. (ICML 2023), Si-Yun (2023), and Oikonomou-Loizou (2025, 2026).",
+      "novel_contribution": "Isolates the Hilbert-space parabolic lower envelope for stochastic normalized SAM, exact split-vs-shared 2*rho*L*sigma^2 USAM variance gap, exact C^{2,1}_M cubic bias (M/2)*rho^2*sigma^2, discrete conditional-mean m-USAM law distinguishing first-moment contraction from fourth-moment expected sharpness, and the 20-direction pure-rational separation table.",
+      "claims": [
+        {
+          "claim": "Scalar sign-expectation Cantelli alignment bound (||g||^2 - sigma^2)/(||g||^2 + sigma^2)",
+          "status": "KNOWN",
+          "prior_art_comparison": "Classical one-sided Cantelli inequality specialized to sign expectations; extended here via an explicit Hilbert-space parabolic lower envelope."
+        },
+        {
+          "claim": "Discrete m-USAM conditional-mean valley drift (1 - eta*rho^2*sigma_1^2/m)*y_k and fourth-moment expected-sharpness distinction",
+          "status": "PARTIAL_OVERLAP",
+          "prior_art_comparison": "Overlaps in 1/m scaling with Luo et al. (NeurIPS 2025, Theorem 3.5) in a different stochastic model; isolates exact discrete conditional-mean vs. fourth-moment behavior."
+        },
+        {
+          "claim": "Exact split-vs-shared USAM variance gap 2*rho*L*sigma^2, C^{2,1}_M cubic bias ceiling, and 20-direction pure-rational separation table",
+          "status": "NEW",
+          "prior_art_comparison": "Unified explicit common-initialization pure-rational witnesses across all 20 ordered pairs among {SAM, USAM, ASAM, GD, EG}."
+        }
+      ]
+    }
+  },
+  "searched_sources": [
+    "https://export.arxiv.org/api/query?id_list=2010.01412,2102.11600,2206.06232,2210.01513,2211.05729,2306.09850,2401.08060,2301.08203,2305.15287,2309.12488",
+    "https://export.arxiv.org/api/query?search_query=all:%22sharpness-aware+minimization%22+AND+all:%22performance+estimation%22",
+    "https://export.arxiv.org/api/query?search_query=all:%22unnormalized+SAM%22+OR+all:%22USAM%22+AND+all:%22sharpness%22",
+    "https://api.crossref.org/works/10.1007/s10107-016-1009-3",
+    "https://opencitations.net/index/api/v2/citation-count/doi:10.1007/s10107-016-1009-3",
+    "https://opencitations.net/index/api/v2/citation-count/doi:10.48550/arXiv.2010.01412",
+    "https://api.datacite.org/dois?query=%22sharpness-aware+minimization%22",
+    "https://api.github.com/repos/PerformanceEstimation/PEPit/git/trees/HEAD?recursive=1",
+    "https://api.github.com/repos/AutoLyap/AutoLyap/git/trees/HEAD?recursive=1",
+    "https://zenodo.org/api/records?q=%22sharpness-aware+minimization%22&sort=mostrecent",
+    "https://zenodo.org/api/records/22145501"
+  ],
+  "evidence": [
+    {
+      "venue": "A",
+      "id": "foret_kwon_andriushchenko_foundations",
+      "url": "https://arxiv.org/abs/2010.01412v3",
+      "summary": "Foret et al. (ICLR 2021, arXiv:2010.01412v3) introduced SAM; Kwon et al. (ICML 2021, arXiv:2102.11600v3, Thm. 1) introduced scale-invariant ASAM; Andriushchenko and Flammarion (ICML 2022, arXiv:2206.06232v1) analyzed USAM, diagonal linear networks, and m-sharpness.",
+      "notes": "Foundational anchors for Theorems 1-5; Kwon et al. Theorem 1 is explicitly marked KNOWN for adaptive sharpness surrogate invariance."
+    },
+    {
+      "venue": "A",
+      "id": "bartlett_wen_si_khanh_sam_theory",
+      "url": "https://arxiv.org/abs/2210.01513v2",
+      "summary": "Bartlett-Long-Bousquet (JMLR 2023, arXiv:2210.01513v2, Thms. 1-2 & Lemma 8), Wen-Ma-Li (ICLR 2023, arXiv:2211.05729v2), Si-Yun (NeurIPS 2023, arXiv:2306.09850v3), Dai-Ahn-Sra (NeurIPS 2023, arXiv:2305.15287v2), Long-Bartlett (JMLR 2024, arXiv:2309.12488v6), and Khanh et al. (NeurIPS 2024, arXiv:2401.08060v3) establish SAM oscillation, transverse stability, sharpness drift, and non-convergence.",
+      "notes": "Bartlett-Long-Bousquet Thms. 1-2 & Lemma 8 are explicitly marked KNOWN for the top-mode cycle radius and equivalent local transverse spectrum."
+    },
+    {
+      "venue": "B",
+      "id": "taylor_hendrickx_glineur_and_gorbunov_pep_eg",
+      "url": "https://arxiv.org/abs/1502.05666v6",
+      "summary": "Taylor, Hendrickx, and Glineur (Math. Program. 2017, doi:10.1007/s10107-016-1009-3, Crossref total 134, OpenCitations total 118) established F_{mu,L} interpolation; Gorbunov, Loizou, and Gidel (AISTATS 2022, arXiv:2110.04261v2) analyzed Extragradient via PEP. Automated forward-citation screening was blocked by HTTP 429 responses (Angle B in angles_blocked).",
+      "notes": "Provides the exact interpolation inequalities underlying Theorem 1's rank-1 SOS certificates and 3-point THG witnesses."
+    },
+    {
+      "venue": "C",
+      "id": "arxiv_datacite_metadata_sweep_2026",
+      "url": "https://export.arxiv.org/api/query?search_query=all:%22sharpness-aware+minimization%22+AND+all:%22performance+estimation%22",
+      "summary": "Live arXiv API metadata-field (all:) query returned 0 hits for sharpness-aware minimization paired with performance estimation; DataCite metadata query returned 367 sharpness-aware minimization DOIs.",
+      "notes": "Metadata-field searches only (do not inspect PDF full text or formula expressions)."
+    },
+    {
+      "venue": "D",
+      "id": "github_pepit_autolyap_tree_audit_2026",
+      "url": "https://github.com/PerformanceEstimation/PEPit",
+      "summary": "Live GitHub tree audits on 2026-12-07 inspected PerformanceEstimation/PEPit (299 entries; includes past_extragradient.py, 0 SAM/USAM/ASAM modules) and AutoLyap/AutoLyap (381 entries; includes extragradient.py, 0 SAM/USAM/ASAM modules).",
+      "notes": "Neither PEPit nor AutoLyap contains named SAM, USAM, or ASAM worst-case PEP/Lyapunov modules."
+    },
+    {
+      "venue": "E",
+      "id": "recent_2025_2026_sam_preprints_and_zenodo",
+      "url": "https://arxiv.org/abs/2503.02225v1",
+      "summary": "Recent 2025-2026 preprints screened include Oikonomou-Loizou (2503.02225v1, 2610.29192v1), Luo et al. (NeurIPS 2025, 2509.18001v5, Thm. 3.5 on 1/m m-sharpness), Jacobsen-Arvanitidis (2502.08448v1), Fu et al. (2607.06151v1), arXiv:2608.03197v1 (linearized stochastic SAM stability), and Kim et al. (ICML 2026, 2301.06308v2).",
+      "notes": "Luo et al. Theorem 3.5 is explicitly noted as PARTIAL_OVERLAP for 1/m scaling; arXiv:2608.03197v1 addresses linearized stochastic stability distinct from our deterministic valley analysis."
+    },
+    {
+      "venue": "E",
+      "id": "zenodo_xie_et_al_sam_2026",
+      "url": "https://zenodo.org/records/22145501",
+      "summary": "Zenodo record 22145501 (doi:10.5281/zenodo.22145501, 2026-08-28) archives software for Xie et al. (ICML 2024); Zenodo returned 0 records for unnormalized SAM; aiXiv was unreachable during the sweep.",
+      "notes": "No competing exact-rational PEP verification artifact found on Zenodo as of 2026-12-07."
+    }
+  ],
+  "unresolved_gaps": [
+    "Unauthenticated Crossref title queries and forward-citation list endpoints returned HTTP 429 rate-limit responses, OpenCitations returned aggregate totals only, and aiXiv was unreachable during the 2026-12-07 sweep; Angle B is therefore recorded in angles_blocked and claim-level novelty assessments remain provisional.",
+    "arXiv API all: queries and DataCite DOI queries search metadata fields rather than PDF full text or formula expressions.",
+    "Exact multi-step (K >= 2) worst-case PEP contraction factor of USAM on general non-quadratic F_{mu,L}(H) strictly inside the intermediate regime 1 < L*rho <= 3 remains open beyond our exact 1-step non-expansiveness frontier and quadratic K-step law."
+  ],
+  "recall_caveat": "PARTIAL_OVERLAP reflects verified primary-source overlaps with foundational SAM, USAM, ASAM, Extragradient, PEP, and m-sharpness literature (including Bartlett-Long-Bousquet 2023 Theorems 1-2 & Lemma 8, Kwon et al. 2021 Theorem 1, and Luo et al. 2025 Theorem 3.5); with Angle B blocked by API rate limits and aiXiv unreachable, claim-level novelty assessments remain provisional."
+}
