@@ -1,0 +1,489 @@
+{
+  "schema_version": "step0-prior-art-v2",
+  "problem_id": "muon_shampoo_spectral_descent_exact_frontiers",
+  "problem": "Exact 1-step spectral vs. Frobenius PEP frontiers and bilateral multi-step singular-value trapping radii for spectral-norm / polar descent (Muon / PolarGD); exact orthogonal-invariance and three-tier Frobenius-distance non-descent phase-transition hierarchy (unilateral, bilateral Kronecker (kappa_A - 1)(kappa_B - 1) = 4*sqrt(kappa_A*kappa_B), and general coupled kappa_crit(r) = (sqrt(r)+1)/(sqrt(r)-1)) separating PolarGD, SignGD, and GD; exact generalized Shampoo effective conditioning (kappa_A*kappa_B)^|1-2q| and three-way bidirectional pure-rational separations among Shampoo, PolarGD, and GD; exact cubic and quintic Newton-Schulz polynomial escape basins, fixed-point derivative and flip-instability / 2-cycle certifications (including canonical Muon), interior escape, and fixed-gradient plus uniform spectral-band distortion penalties; and exact Schatten-3/2 minimax expected-alignment bias frontier, unconditional SNR>1 reversal for all anisotropic gradients, and Theta(M^2) rare-outlier separation for Stochastic Muon vs. SGD and SignGD.",
+  "verdict": "PARTIAL_OVERLAP",
+  "exact_match": false,
+  "step0_sweep_date": "2026-12-07",
+  "angles_completed": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "no_exact_duplicate_found_in_searched_sources": true,
+  "venue_query_log": {
+    "arxiv": {
+      "endpoint": "https://export.arxiv.org/api/query",
+      "queried_date": "2026-12-07",
+      "http_status": 200,
+      "records_inspected": 28,
+      "notes": "Live API queries covering Shampoo (1802.09568v2), Bernstein-Newhouse (2409.20325v2), Morwani et al. (2406.17748v1), and 2025-2026 Muon/spectral-descent/Newton-Schulz preprints through December 2026."
+    },
+    "zenodo": {
+      "endpoint": "https://zenodo.org/api/records",
+      "queried_date": "2026-12-07",
+      "http_status": 200,
+      "records_inspected": 6,
+      "notes": "Live API inspection of Zenodo record 24684654 (DOI 10.5281/zenodo.24684654, published 2026-11-29) plus 5 targeted phrase queries across polar descent, Muon, matrix sign, Newton-Schulz, and Shampoo."
+    },
+    "opencitations": {
+      "endpoint": "https://opencitations.net/index/api/v2/citations/doi:10.1007/s10107-016-1009-3",
+      "queried_date": "2026-12-07",
+      "http_status": 200,
+      "records_inspected": 7,
+      "notes": "Live OpenCitations v2 forward-citation lists queried for THG 2017 (10.1007/s10107-016-1009-3, 118 citing entries) and Higham 1986 (10.1137/0907079, 329 citing entries), plus count verification for Drori-Teboulle 2014 (153); note count endpoints alone cannot identify citing papers, and arXiv-prefixed DOIs returned 0 in OpenCitations Index v2."
+    },
+    "openalex": {
+      "endpoint": "https://api.openalex.org/works",
+      "queried_date": "2026-12-07",
+      "http_status": 429,
+      "records_inspected": 0,
+      "notes": "HTTP 429 daily unauthenticated IP budget exhausted at query time (both standard and polite mailto pool); documented honestly in unresolved_gaps and cross-checked via Crossref API, PMLR, NeurIPS proceedings, and arXiv."
+    },
+    "semantic_scholar": {
+      "endpoint": "https://api.semanticscholar.org/graph/v1/paper",
+      "queried_date": "2026-12-07",
+      "http_status": 429,
+      "records_inspected": 0,
+      "notes": "HTTP 429 unauthenticated rate limit returned on all three Graph API probes; documented honestly in unresolved_gaps."
+    },
+    "crossref_supplement": {
+      "endpoint": "https://api.crossref.org/works",
+      "queried_date": "2026-12-07",
+      "http_status": 200,
+      "records_inspected": 5,
+      "notes": "Crossref metadata verified DOIs and citation counts for Drori-Teboulle (10.1007/s10107-013-0653-0, 182 cites) and Taylor-Hendrickx-Glineur (10.1007/s10107-016-1009-3, 134 cites); Higham query hit HTTP 429."
+    }
+  },
+  "primary_anchors": [
+    {
+      "id": "strang_1962_jordan",
+      "authors": ["W. Gilbert Strang"],
+      "title": "Eigenvalues of Jordan Products",
+      "venue": "The American Mathematical Monthly, Vol. 69, No. 1, pp. 37-40",
+      "year": 1962,
+      "doi": "10.2307/2312733",
+      "url": "https://doi.org/10.2307/2312733",
+      "verified_date": "2026-12-07",
+      "relevance": "Classical matrix-analysis reference on eigenvalues of the Jordan product PQ + QP of positive definite matrices; direct comparison point for Theorem 2(c)'s diagonal Jordan-product positivity calculation."
+    },
+    {
+      "id": "gustafson_1968_angle",
+      "authors": ["Karl Gustafson"],
+      "title": "The angle of an operator and positive operator products",
+      "venue": "Bulletin of the American Mathematical Society, Vol. 74, pp. 488-492",
+      "year": 1968,
+      "doi": "10.1090/S0002-9904-1968-11974-3",
+      "url": "https://doi.org/10.1090/S0002-9904-1968-11974-3",
+      "verified_date": "2026-12-07",
+      "relevance": "Classical operator-angle positivity analysis for products of positive operators; direct matrix-theory comparison point for Theorem 2(c)'s bilateral Kronecker non-descent curve."
+    },
+    {
+      "id": "grubb_sharma_1989_jordan",
+      "authors": ["A. Grubb", "C. S. Sharma"],
+      "title": "Bounds on eigenvalues of the product and the Jordan product of two positive definite operators on a finite-dimensional Hilbert space",
+      "venue": "Letters in Mathematical Physics, Vol. 17, pp. 55-59",
+      "year": 1989,
+      "doi": "10.1007/BF00420015",
+      "url": "https://doi.org/10.1007/BF00420015",
+      "verified_date": "2026-12-07",
+      "relevance": "Derives bounds on eigenvalues of products and Jordan products of two positive definite operators; direct matrix-analysis comparison point for Theorem 2(c)."
+    },
+    {
+      "id": "higham_1986_polar",
+      "authors": ["Nicholas J. Higham"],
+      "title": "Computing the Polar Decomposition--with Applications",
+      "venue": "SIAM Journal on Scientific and Statistical Computing, Vol. 7, No. 4, pp. 1160-1174",
+      "year": 1986,
+      "doi": "10.1137/0907079",
+      "url": "https://doi.org/10.1137/0907079",
+      "opencitations_count": 329,
+      "verified_date": "2026-12-07",
+      "relevance": "Classical numerical analysis foundation for polar decomposition and Newton-Schulz iteration; does not derive optimization PEP descent-band distortion ratios or canonical Muon quintic bifurcations."
+    },
+    {
+      "id": "higham_2008_functions",
+      "authors": ["Nicholas J. Higham"],
+      "title": "Functions of Matrices: Theory and Computation",
+      "venue": "SIAM, Philadelphia",
+      "year": 2008,
+      "url": "https://eprints.maths.manchester.ac.uk/1067/",
+      "verified_date": "2026-12-07",
+      "relevance": "Standard monograph on matrix functions, polar decomposition, and Newton-Schulz iterations; provides classical numerical-analysis context for Theorem 4."
+    },
+    {
+      "id": "drori_teboulle_2014_pep",
+      "authors": ["Yoel Drori", "Marc Teboulle"],
+      "title": "Performance of first-order methods for smooth convex minimization: a novel approach",
+      "venue": "Mathematical Programming, Vol. 145, pp. 451-482",
+      "year": 2014,
+      "doi": "10.1007/s10107-013-0653-0",
+      "url": "https://doi.org/10.1007/s10107-013-0653-0",
+      "opencitations_count": 153,
+      "crossref_cited_by_count": 182,
+      "verified_date": "2026-12-07",
+      "relevance": "Introduces the Performance Estimation Problem (PEP) framework for Euclidean first-order methods; does not treat matrix spectral-norm/polar descent or Kronecker preconditioning."
+    },
+    {
+      "id": "carlson_et_al_2015_spectral",
+      "authors": ["David E. Carlson", "Edo Collins", "Ya-Ping Hsieh", "Lawrence Carin", "Volkan Cevher"],
+      "title": "Preconditioned Spectral Descent for Deep Learning",
+      "venue": "Advances in Neural Information Processing Systems 28 (NeurIPS 2015)",
+      "year": 2015,
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2015/hash/f50a6c02a3fc5a3a5d4d9391f05f3efc-Abstract.html",
+      "verified_date": "2026-12-07",
+      "relevance": "Introduces spectral-norm steepest descent (polar factor update) for neural networks and non-Euclidean smoothness descent bounds; does not derive exact zero-gap PEP frontiers, bilateral Kronecker distance non-descent thresholds, or minimax stochastic matrix-sign reversal bounds."
+    },
+    {
+      "id": "taylor_hendrickx_glineur_2017_pep",
+      "authors": ["Adrien B. Taylor", "Julien M. Hendrickx", "Francois Glineur"],
+      "title": "Smooth strongly convex interpolation and exact worst-case performance of first-order methods",
+      "venue": "Mathematical Programming, Vol. 161, pp. 307-345",
+      "year": 2017,
+      "doi": "10.1007/s10107-016-1009-3",
+      "url": "https://doi.org/10.1007/s10107-016-1009-3",
+      "opencitations_count": 118,
+      "crossref_cited_by_count": 134,
+      "verified_date": "2026-12-07",
+      "relevance": "Establishes exact smooth strongly convex interpolation conditions for Euclidean PEP; provides the Frobenius-class interpolation baseline for our Theorem 1."
+    },
+    {
+      "id": "gupta_koren_singer_2018_shampoo",
+      "authors": ["Vineet Gupta", "Tomer Koren", "Yoram Singer"],
+      "title": "Shampoo: Preconditioned Stochastic Tensor Optimization",
+      "venue": "ICML 2018 (PMLR Vol. 80, pp. 1842-1850)",
+      "year": 2018,
+      "arxiv_id": "1802.09568v2",
+      "url": "https://proceedings.mlr.press/v80/gupta18a.html",
+      "verified_date": "2026-12-07",
+      "relevance": "Introduces two-sided Kronecker preconditioner L_t^{-1/4} G_t R_t^{-1/4} with online regret bounds; does not derive the general-exponent effective condition number (kappa_A kappa_B)^|1-2q| or exact three-way bidirectional 1-step separations against PolarGD and GD."
+    },
+    {
+      "id": "bernstein_et_al_2018_signsgd",
+      "authors": ["Jeremy Bernstein", "Yu-Xiang Wang", "Kamyar Azizzadenesheli", "Anima Anandkumar"],
+      "title": "signSGD: Compressed Optimisation for Non-Convex Problems",
+      "venue": "ICML 2018 (PMLR Vol. 80)",
+      "year": 2018,
+      "arxiv_id": "1802.04434v3",
+      "url": "https://arxiv.org/abs/1802.04434",
+      "verified_date": "2026-12-07",
+      "relevance": "Establishes convergence and sign-error bias analysis for stochastic SignSGD; our Theorem 5 explicitly credits the classical Cantelli scalar sign-error bound for the rank-1 specialization and generalizes it to arbitrary rank-k matrices via the Polar Completion-of-Squares inequality."
+    },
+    {
+      "id": "goujaud_et_al_2022_pepit",
+      "authors": ["Baptiste Goujaud", "Celine Moucer", "Francois Glineur", "Julien Hendrickx", "Adrien Taylor", "Aymeric Dieuleveut"],
+      "title": "PEPit: computer-assisted worst-case analyses of first-order optimization methods in Python",
+      "venue": "arXiv preprint (Mathematical Programming Computation 2024)",
+      "year": 2022,
+      "arxiv_id": "2201.04040v2",
+      "url": "https://arxiv.org/abs/2201.04040",
+      "verified_date": "2026-12-07",
+      "relevance": "Software suite for computer-assisted PEP; methodology context and domain-repository index verified to contain no matrix polar-descent or Shampoo PEP modules."
+    },
+    {
+      "id": "morwani_et_al_2024_shampoo",
+      "authors": ["Depen Morwani", "Itai Shapira", "Nikhil Vyas", "Eran Malach", "Sham Kakade", "Lucas Janson"],
+      "title": "A New Perspective on Shampoo's Preconditioner",
+      "venue": "arXiv preprint (ICLR 2025)",
+      "year": 2024,
+      "arxiv_id": "2406.17748v1",
+      "url": "https://arxiv.org/abs/2406.17748",
+      "verified_date": "2026-12-07",
+      "relevance": "Connects the square of Shampoo's preconditioner (exponent -1/2 vs -1/4) to one step of power iteration for optimal Kronecker approximation; our Theorem 3 sharpens this on bilateral quadratics via the closed-form exponent spectrum (kappa_A kappa_B)^|1-2q| and non-Kronecker degradation witnesses."
+    },
+    {
+      "id": "bernstein_newhouse_2024_anthology",
+      "authors": ["Jeremy Bernstein", "Laker Newhouse"],
+      "title": "Old Optimizer, New Norm: An Anthology",
+      "venue": "arXiv preprint",
+      "year": 2024,
+      "arxiv_id": "2409.20325v2",
+      "url": "https://arxiv.org/abs/2409.20325",
+      "verified_date": "2026-12-07",
+      "relevance": "Unifies steepest descent under operator norm with memoryless Shampoo (showing (G G^T)^{-1/4} G (G^T G)^{-1/4} = msign(G)); explicitly credited in our Preliminaries and Theorem 3."
+    },
+    {
+      "id": "jordan_2024_muon",
+      "authors": ["Keller Jordan", "Yuchen Jin", "Vlado Boza", "You Jiacheng", "Franz Cesista", "Laker Newhouse", "Jeremy Bernstein"],
+      "title": "Muon: An optimizer for hidden layers in neural networks",
+      "venue": "Technical Blog / Open-Source Release",
+      "year": 2024,
+      "url": "https://kellerjordan.github.io/posts/muon/",
+      "verified_date": "2026-12-07",
+      "relevance": "Introduces the practical Muon optimizer with tuned quintic Newton-Schulz polynomial (a, b, c) = (3.4445, -4.7750, 2.0315); our Theorem 4 derives its exact rational fixed-point instability p'(x_fp1) < -3/2 < -1 and escape threshold."
+    },
+    {
+      "id": "li_hong_2025_muon",
+      "authors": ["Jiaxiang Li", "Mingyi Hong"],
+      "title": "A Note on the Convergence of Muon",
+      "venue": "arXiv preprint",
+      "year": 2025,
+      "arxiv_id": "2502.02900v2",
+      "url": "https://arxiv.org/abs/2502.02900",
+      "verified_date": "2026-12-07",
+      "relevance": "Provides asymptotic convergence rates for Muon under spectral smoothness; does not establish tight zero-gap PEP constants, bilateral non-descent phase transitions, or minimax stochastic reversal."
+    },
+    {
+      "id": "pethick_et_al_2025_lmo",
+      "authors": ["Thomas Pethick", "Wanyun Xie", "Kimon Antonakopoulos", "Zhenyu Zhu", "Antonio Silveti-Falls", "Volkan Cevher"],
+      "title": "Training Deep Learning Models with Norm-Constrained LMOs",
+      "venue": "arXiv preprint",
+      "year": 2025,
+      "arxiv_id": "2502.07529v2",
+      "url": "https://arxiv.org/abs/2502.07529",
+      "verified_date": "2026-12-07",
+      "relevance": "Unifies Muon and Scion as norm-constrained LMO methods with non-Euclidean smoothness rates; does not prove exact tight PEP constants or exact non-descent thresholds."
+    },
+    {
+      "id": "kovalev_2025_trust_region",
+      "authors": ["Dmitry Kovalev"],
+      "title": "Understanding Gradient Orthogonalization for Deep Learning via Non-Euclidean Trust-Region Optimization",
+      "venue": "arXiv preprint",
+      "year": 2025,
+      "arxiv_id": "2503.12645v2",
+      "url": "https://arxiv.org/abs/2503.12645",
+      "verified_date": "2026-12-07",
+      "relevance": "Analyzes orthogonalized gradient methods via non-Euclidean trust-region bounds; does not derive exact bilateral Kronecker or general coupled distance non-descent thresholds."
+    },
+    {
+      "id": "an_et_al_2025_asgo",
+      "authors": ["Kang An", "Yuxing Liu", "Rui Pan", "Yi Ren", "Shiqian Ma", "Donald Goldfarb", "Tong Zhang"],
+      "title": "ASGO: Adaptive Structured Gradient Optimization",
+      "venue": "arXiv preprint",
+      "year": 2025,
+      "arxiv_id": "2503.20762v3",
+      "url": "https://arxiv.org/abs/2503.20762",
+      "verified_date": "2026-12-07",
+      "relevance": "Analyzes adaptive structured matrix preconditioners for low-rank and block-diagonal Hessians; does not prove exact three-way bidirectional rational separations between Shampoo, PolarGD, and GD."
+    },
+    {
+      "id": "riabinin_et_al_2025_gluon",
+      "authors": ["Artem Riabinin", "Egor Shulgin", "Kaja Gruntkowska", "Peter Richtarik"],
+      "title": "Gluon: Making Muon & Scion Great Again! (Bridging Theory and Practice of LMO-based Optimizers for LLMs)",
+      "venue": "arXiv preprint",
+      "year": 2025,
+      "arxiv_id": "2505.13416v1",
+      "url": "https://arxiv.org/abs/2505.13416",
+      "verified_date": "2026-12-07",
+      "relevance": "Develops layer-wise generalized smoothness convergence theory for LMO optimizers; does not derive exact rational PEP certificates or Newton-Schulz bifurcation boundaries."
+    },
+    {
+      "id": "amsel_et_al_2025_polar_express",
+      "authors": ["Noah Amsel", "David Persson", "Christopher Musco", "Robert M. Gower"],
+      "title": "The Polar Express: Optimal Matrix Sign Methods and Their Application to the Muon Algorithm",
+      "venue": "arXiv preprint",
+      "year": 2025,
+      "arxiv_id": "2505.16932v5",
+      "url": "https://arxiv.org/abs/2505.16932",
+      "verified_date": "2026-12-07",
+      "relevance": "Constructs minimax polynomial sequences for matrix sign computation; complementary to our Theorem 4 exact fixed-point bifurcation, interior escape, and spectral-band descent distortion analysis."
+    },
+    {
+      "id": "shen_et_al_2025_muon",
+      "authors": ["Wei Shen", "Ruichuan Huang", "Minhui Huang", "Cong Shen", "Jiawei Zhang"],
+      "title": "On the Convergence Analysis of Muon",
+      "venue": "arXiv preprint",
+      "year": 2025,
+      "arxiv_id": "2505.23737v3",
+      "url": "https://arxiv.org/abs/2505.23737",
+      "verified_date": "2026-12-07",
+      "relevance": "Analyzes convergence of Muon under Frobenius and spectral smoothness; does not establish tight zero-gap 1-step PEP constants or exact Schatten-3/2 minimax stochastic bias."
+    },
+    {
+      "id": "upadhyaya_et_al_2025_autolyap",
+      "authors": ["Manu Upadhyaya", "Shuvomoy Das Gupta", "Adrien B. Taylor", "Sebastian Banert", "Pontus Giselsson"],
+      "title": "The AutoLyap software suite for computer-assisted Lyapunov analyses of first-order methods",
+      "venue": "arXiv preprint",
+      "year": 2025,
+      "arxiv_id": "2506.24076v2",
+      "url": "https://arxiv.org/abs/2506.24076",
+      "verified_date": "2026-12-07",
+      "relevance": "Computer-assisted Lyapunov verification suite; methodology context and domain-repository index verified to contain no matrix polar-descent or Shampoo modules."
+    },
+    {
+      "id": "sato_naganuma_iiduka_2025_muon",
+      "authors": ["Naoki Sato", "Hiroki Naganuma", "Hideaki Iiduka"],
+      "title": "Convergence Bound and Critical Batch Size of Muon Optimizer",
+      "venue": "arXiv preprint",
+      "year": 2025,
+      "arxiv_id": "2507.01598v5",
+      "url": "https://arxiv.org/abs/2507.01598",
+      "verified_date": "2026-12-07",
+      "relevance": "Establishes convergence bounds and critical batch-size analysis for stochastic Muon; distinct from our exact Schatten-3/2 minimax expected-alignment frontier and unconditional SNR>1 reversal proof."
+    },
+    {
+      "id": "kim_oh_2026_muon_ns",
+      "authors": ["Gyu Yeol Kim", "Min-hwan Oh"],
+      "title": "Convergence of Muon with Newton-Schulz",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "arxiv_id": "2601.19156v1",
+      "url": "https://arxiv.org/abs/2601.19156",
+      "verified_date": "2026-12-07",
+      "relevance": "Shows Muon with q classical Newton-Schulz steps matches SVD-polar rates up to a constant converging doubly exponentially to 1; does not derive exact quintic fixed-point instability, interior-escape witnesses, or sharp (ell/u)^2 distortion frontiers."
+    },
+    {
+      "id": "gonon_musat_boumal_2026_quadratics",
+      "authors": ["Antoine Gonon", "Andreea-Alexandra Musat", "Nicolas Boumal"],
+      "title": "Insights on Muon from Simple Quadratics",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "arxiv_id": "2602.11948v1",
+      "url": "https://arxiv.org/abs/2602.11948",
+      "verified_date": "2026-12-07",
+      "relevance": "Examines Muon dynamics on isotropic quadratics (1/2)||W||_F^2 and qualitative effects of inexact polar factors; does not prove bilateral Kronecker non-descent thresholds or exact minimax stochastic alignment."
+    },
+    {
+      "id": "do_dereich_jentzen_2026_muon",
+      "authors": ["Thang Do", "Steffen Dereich", "Arnulf Jentzen"],
+      "title": "On MUON optimization: From non-convergence to an error analysis with Polar Express and the Newton-Schulz polynomial from implementations",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "arxiv_id": "2608.04607v1",
+      "url": "https://arxiv.org/abs/2608.04607",
+      "verified_date": "2026-12-07",
+      "relevance": "Proves non-convergence of stochastic Muon for almost every mini-batch size on simple SOPs and error bounds for generalized NS polynomials; does not establish our exact closed-form Schatten-3/2 minimax alignment frontier or exact SNR>1 reversal threshold."
+    },
+    {
+      "id": "shulgin_laing_orvieto_richtarik_2026_polar",
+      "authors": ["Egor Shulgin", "Sam Laing", "Antonio Orvieto", "Peter Richtarik"],
+      "title": "A Quadratic Lens on Muon's Polar Update: Benefits, Pitfalls, and the Role of Newton-Schulz",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "arxiv_id": "2610.30280v1",
+      "url": "https://arxiv.org/abs/2610.30280",
+      "verified_date": "2026-12-07",
+      "relevance": "Analyzes PolarGD under exact line search on unilateral matrix quadratics, noting rotational invariance vs. SignGD, 1-step exactness for equal-norm orthogonal rows, and slowness on tiny singular values; our Theorems 2 and 3 go strictly beyond by proving the exact bilateral Kronecker threshold (kappa_A-1)(kappa_B-1)=4*sqrt(kappa_A*kappa_B), general coupled threshold (sqrt(r)+1)/(sqrt(r)-1), and 3-way rational separations with Shampoo."
+    },
+    {
+      "id": "li_tan_2026_last_iterate_muon",
+      "authors": ["Ping Li", "Vincent Y. F. Tan"],
+      "title": "Last-Iterate Stationarity of Muon with Finitely Many Newton-Schulz Iterations",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "arxiv_id": "2610.34158v2",
+      "url": "https://arxiv.org/abs/2610.34158",
+      "verified_date": "2026-12-07",
+      "relevance": "Studies last-iterate stationarity and cyclic behavior without stabilization in deterministic/stochastic finite-NS Muon; complementary to our exact algebraic bifurcation and escape-basin characterization."
+    },
+    {
+      "id": "sengupta_wang_brunswic_2026_curvature",
+      "authors": ["Biswa Sengupta", "Jinhua Wang", "Leo Maxime Brunswic"],
+      "title": "Equal Steps, Unequal Curvature: Where Muon's Update Goes Wrong",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "arxiv_id": "2611.24644v1",
+      "url": "https://arxiv.org/abs/2611.24644",
+      "verified_date": "2026-12-07",
+      "relevance": "Measures per-singular-band curvature miscalibration of Muon in transformer training and proposes spectral tilt; complementary to our exact theoretical non-descent thresholds and Shampoo/GD separations."
+    },
+    {
+      "id": "tao_yu_zou_zhang_2026_separation",
+      "authors": ["Hongyi Tao", "Dingzhi Yu", "Difan Zou", "Lijun Zhang"],
+      "title": "When and Why Muon Wins: A Complexity-Theoretic Separation from SGD",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "arxiv_id": "2611.41906v1",
+      "url": "https://arxiv.org/abs/2611.41906",
+      "verified_date": "2026-12-07",
+      "relevance": "Establishes asymptotic Theta(m) to Theta(m^2) complexity separation of Muon vs. SGD under operator-norm smoothness and structured noise covariance; distinct from our exact zero-gap finite-step PEP frontiers and Schatten-3/2 minimax expected-alignment bias frontier."
+    },
+    {
+      "id": "zenodo_24684654_subspace_locking",
+      "authors": ["CookieX-a", "Claude"],
+      "title": "The recursion P |-> |P - A| and subspace locking in constant-step polar descent",
+      "venue": "Zenodo preprint",
+      "year": 2026,
+      "doi": "10.5281/zenodo.24684654",
+      "url": "https://zenodo.org/records/24684654",
+      "verified_date": "2026-12-07",
+      "relevance": "Studies constant-step unilateral polar descent X_{t+1} = X_t - eta*polar(A X_t) on (1/2)tr(X^T A X), proving finite-time exact 2-periodicity for square m=d via P_{t+1}=|P_t-A| trapping 0 <= P_t <= A and studying subspace locking while noting a remaining nondegeneracy condition for intermediate rectangular dimensions. Verified via DataCite DOI 10.5281/zenodo.24684654. Distinct from our exact 1-step spectral vs. Frobenius PEP frontiers, bilateral commuting trapping radii, and bilateral non-descent phase transition."
+    }
+  ],
+  "per_theorem_novelty": {
+    "Theorem_1": {
+      "classification": "SHARP_EXTENSION",
+      "closest_prior": ["carlson_et_al_2015_spectral", "taylor_hendrickx_glineur_2017_pep", "gonon_musat_boumal_2026_quadratics", "zenodo_24684654_subspace_locking"],
+      "delta": "Credits Carlson et al. (2015) for the arbitrary-norm smoothness majorization and Gonon-Musat-Boumal (2026) for isotropic singular-value 2-cycles; new exact subresults are gap-0 attainment witnesses across every rank k in {1,...,r} for S_{L_op}^{op} vs. F_{mu, L_F}, the sharp smoothness sandwich L_F <= L_op <= r L_F, exact step-constraint LDL^T K-step and PL contraction certificates with witness residual, and bilateral curvature-weighted trapping suprema plus all-active period-2 average spread [1/8, 1/4)."
+    },
+    "Theorem_2": {
+      "classification": "SHARP_EXTENSION",
+      "closest_prior": ["shulgin_laing_orvieto_richtarik_2026_polar", "strang_1962_jordan", "gustafson_1968_angle", "grubb_sharma_1989_jordan", "sengupta_wang_brunswic_2026_curvature"],
+      "delta": "Credits Shulgin et al. (2026) for unilateral quadratic progress and quadratic equivariance vs. SignGD, and connects the bilateral Jordan-product positivity calculation to Strang (1962), Gustafson (1968), and Grubb-Sharma (1989); new exact subresults extend equivariance to general differentiable objectives and establish the complete three-tier Frobenius-distance non-descent hierarchy across unilateral (infty vs. SignGD's (sqrt(m)+1)/(sqrt(m)-1)), bilateral Kronecker ((kappa_A-1)(kappa_B-1) = 4*sqrt(kappa_A*kappa_B)), and general coupled ((sqrt(r)+1)/(sqrt(r)-1)) quadratics with single-square proofs and pure-rational witnesses."
+    },
+    "Theorem_3": {
+      "classification": "SHARP_EXTENSION",
+      "closest_prior": ["gupta_koren_singer_2018_shampoo", "morwani_et_al_2024_shampoo", "bernstein_newhouse_2024_anthology"],
+      "delta": "Credits Bernstein-Newhouse (2024) for the memoryless identity in item (a)(4) and extends Gupta-Koren-Singer (2018) and Morwani et al. (2024); new exact subresults establish the closed-form exponent spectrum (kappa_A*kappa_B)^|1-2q|, universal bilateral distance descent of Shampoo, the exact 2x2 vs. max(m,n)>=3 non-Kronecker diagonal conditioning dichotomy, and explicit infinite pure-rational 2x2 families achieving all three bidirectional 1-step line-search separations among Shampoo, PolarGD, and GD (plus exact Ljunggren u=239 witness)."
+    },
+    "Theorem_4": {
+      "classification": "SHARP_EXTENSION",
+      "closest_prior": ["higham_1986_polar", "higham_2008_functions", "jordan_2024_muon", "amsel_et_al_2025_polar_express", "do_dereich_jentzen_2026_muon", "li_tan_2026_last_iterate_muon"],
+      "delta": "Credits Higham (1986, 2008) for classical Newton-Schulz theory, Amsel et al. (2025) for noting canonical Muon non-convergence/plateau, Do-Dereich-Jentzen (2026, Sec. 5.1) for analyzing the canonical coefficients, and Li-Tan (2026) for finite-NS optimizer-iterate cycles; new exact subresults establish the cubic escape-basin diagram, general-quintic fixed-point derivative identity, interior-escape witness, pure-rational brackets certifying both p_Muon'(x_fp1) < -3/2 (nonconvergence outside the countable backward orbit) and a genuine nontrivial 2-cycle, and the exact fixed-gradient plus uniform (ell/u)^2 spectral-band distortion penalty."
+    },
+    "Theorem_5": {
+      "classification": "SHARP_EXTENSION",
+      "closest_prior": ["bernstein_et_al_2018_signsgd", "sato_naganuma_iiduka_2025_muon", "do_dereich_jentzen_2026_muon", "tao_yu_zou_zhang_2026_separation"],
+      "delta": "Credits the classical sharp Cantelli sign-error bound in the SignSGD literature (Bernstein et al. 2018) for the rank-1 specialization; new exact matrix subresults prove the universal Polar Completion-of-Squares matrix inequality, the exact zero-gap Schatten-3/2 minimax expected-alignment frontier via variance-preserving comonotonic at-most-(k+1)-point witnesses (automatic zero-crossing for all ranks k <= 28 with exact equality at k=28), an unconditional perturbation proof of strict SNR>1 reversal for every anisotropic matrix of any rank k >= 2, and the exact Theta(M^2) rare-outlier separation vs. SGD alongside the exact ||U_0||_{l1}^2/(r ||U_0||_0) SignGD comparison."
+    }
+  },
+  "evidence": [
+    {
+      "id": "ev_arxiv_shampoo_2018",
+      "venue": "A",
+      "url": "https://arxiv.org/abs/1802.09568",
+      "verified_date": "2026-12-07",
+      "notes": "Gupta, Koren, Singer (ICML 2018, arXiv:1802.09568v2) live verified on arXiv and PMLR (https://proceedings.mlr.press/v80/gupta18a.html, HTTP 200); establishes online regret bounds for L_t^{-1/4} G_t R_t^{-1/4} without our exact quadratic exponent spectrum or 3-way bidirectional separations."
+    },
+    {
+      "id": "ev_neurips_carlson_2015",
+      "venue": "A",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2015/hash/f50a6c02a3fc5a3a5d4d9391f05f3efc-Abstract.html",
+      "verified_date": "2026-12-07",
+      "notes": "Carlson, Collins, Hsieh, Carin, Cevher (NeurIPS 2015) live verified HTTP 200; introduces spectral-norm steepest descent and arbitrary-norm majorization credited in Theorem 1(a)."
+    },
+    {
+      "id": "ev_arxiv_bernstein_2024",
+      "venue": "A",
+      "url": "https://arxiv.org/abs/2409.20325",
+      "verified_date": "2026-12-07",
+      "notes": "Bernstein and Newhouse (2024, arXiv:2409.20325v2) live verified HTTP 200; links operator-norm steepest descent to memoryless Shampoo and is explicitly credited in Preliminaries and Theorem 3(a)(4)."
+    },
+    {
+      "id": "ev_opencitations_forward_citations",
+      "venue": "B",
+      "url": "https://opencitations.net/index/api/v2/citations/doi:10.1007/s10107-016-1009-3",
+      "verified_date": "2026-12-07",
+      "notes": "OpenCitations v2 forward-citation lists queried (HTTP 200) for Taylor-Hendrickx-Glineur 2017 (118 citing records) and Higham 1986 (329 citing records); sampled citing DOIs and confirmed citation counts alone cannot identify citing papers without querying the citations list endpoint."
+    },
+    {
+      "id": "ev_arxiv_reproducible_query_sweep",
+      "venue": "C",
+      "url": "https://export.arxiv.org/api/query?search_query=all:muon+AND+all:newton-schulz&max_results=25",
+      "verified_date": "2026-12-07",
+      "notes": "Reproducible live arXiv API query sweeps (including all:muon+AND+all:newton-schulz, all:shampoo+AND+all:preconditioner, and id_list lookups across 25+ 2024-2026 preprints including 2502.02900, 2502.07529, 2503.12645, 2505.13416, 2505.16932, 2505.23737, 2507.01598, 2601.19156, 2602.11948, 2608.04607, 2610.30280, 2610.34158, 2611.24644, 2611.41906) verified exact deltas of all five theorems."
+    },
+    {
+      "id": "ev_domain_repos_pepit_autolyap",
+      "venue": "D",
+      "url": "https://github.com/PerformanceEstimation/PEPit",
+      "verified_date": "2026-12-07",
+      "notes": "Domain repository and proceedings sweep across PEPit (https://github.com/PerformanceEstimation/PEPit, arXiv:2201.04040), AutoLyap (arXiv:2506.24076), PMLR, and NeurIPS proceedings confirmed no existing matrix polar-descent / Muon / Shampoo exact PEP modules."
+    },
+    {
+      "id": "ev_zenodo_24684654",
+      "venue": "E",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.24684654",
+      "verified_date": "2026-12-07",
+      "notes": "Zenodo record 24684654 (DOI 10.5281/zenodo.24684654, creators CookieX-a and Claude, published 2026-11-29) verified via DataCite metadata API (HTTP 200); proves finite-time 2-periodicity for square unilateral polar descent and studies rectangular subspace locking with a remaining nondegeneracy condition."
+    }
+  ],
+  "unresolved_gaps": [
+    "OpenAlex API (https://api.openalex.org/works) returned HTTP 429 (unauthenticated daily IP budget exhausted) on 2026-12-07; compensated with live arXiv, DataCite/Zenodo, OpenCitations citations lists, Crossref, NeurIPS, and PMLR queries.",
+    "Semantic Scholar Graph API (https://api.semanticscholar.org/graph/v1) returned HTTP 429 (unauthenticated rate limit) on 2026-12-07; compensated with live arXiv, DataCite/Zenodo, OpenCitations, and Crossref queries.",
+    "Direct Zenodo record downloads returned HTTP 403 on some probes and full-text primary inspection of Strang (1962), Gustafson (1968), and Grubb-Sharma (1989) was limited to bibliographic metadata/abstracts; comparison claims are qualified to searched sources and do not claim global priority."
+  ],
+  "recall_caveat": "Comparison and novelty claims are qualified to the live-queried venues (arXiv, DataCite/Zenodo, OpenCitations, Crossref, PEPit/AutoLyap repositories, NeurIPS/PMLR); OpenAlex and Semantic Scholar returned HTTP 429 on 2026-12-07, some paywalled matrix-analysis full texts were not directly inspected, and negative-evidence sweeps leave global priority open."
+}
