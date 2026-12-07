@@ -1,6 +1,6 @@
 # Exact Performance Estimation, Non-Commuting Matrix-Anisotropy Phase Transitions, Newton–Schulz Bifurcations, and Bidirectional Separations for Spectral-Norm Descent (Muon / PolarGD), Shampoo, Frobenius GD, and Elementwise SignGD
 
-Self-contained mathematical proofs (`proof.md`), structured prior-art survey (`prior-art.json`), and a pure-stdlib zero-float rational verifier (`verify.py`, 1,681 exact checks across eight sections) establishing exact Performance Estimation Problem (PEP) frontiers, non-commuting matrix-anisotropy phase transitions, Newton–Schulz polynomial bifurcations, and minimax stochastic alignment bounds across **Muon / Spectral-Norm Descent (`PolarGD`)**, **Shampoo**, **Frobenius `GD`**, and **Elementwise `SignGD`**.
+Self-contained mathematical proofs (`proof.pdf`), structured prior-art survey (`prior-art.json`), and a pure-stdlib zero-float rational verifier (`verify.py`, 1,681 exact checks across eight sections) establishing exact Performance Estimation Problem (PEP) frontiers, non-commuting matrix-anisotropy phase transitions, Newton–Schulz polynomial bifurcations, and minimax stochastic alignment bounds across **Muon / Spectral-Norm Descent (`PolarGD`)**, **Shampoo**, **Frobenius `GD`**, and **Elementwise `SignGD`**.
 
 ## Headline Results
 

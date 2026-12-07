@@ -1,6 +1,6 @@
 # Exact Performance Estimation, Null-Step and Serious-Step Phase Transitions, Memory-Truncation Sharpness, Bidirectional Separations, Inexact-Oracle Thresholds, and Smooth Adaptation for Proximal Bundle, Kelley Cutting-Plane, and Subgradient Methods
 
-Self-contained mathematical proofs (`proof.md`), structured prior-art survey (`prior-art.json`), and a pure-stdlib zero-float rational verifier (`verify.py`, 2,710 exact checks across eight sections) establishing exact Performance Estimation Problem (PEP) frontiers and sharp algorithmic separations across the **Proximal Bundle Method (`PBM`)**, **Kelley's Cutting-Plane Method (`KCP`)**, and the **Subgradient Method (`SM`)**.
+Self-contained mathematical proofs (`proof.pdf`), structured prior-art survey (`prior-art.json`), and a pure-stdlib zero-float rational verifier (`verify.py`, 2,710 exact checks across eight sections) establishing exact Performance Estimation Problem (PEP) frontiers and sharp algorithmic separations across the **Proximal Bundle Method (`PBM`)**, **Kelley's Cutting-Plane Method (`KCP`)**, and the **Subgradient Method (`SM`)**.
 
 ## Headline Results
 
