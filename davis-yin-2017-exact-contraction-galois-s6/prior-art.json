@@ -1,0 +1,123 @@
+{
+  "problem_id": "davis_yin_2017_exact_contraction",
+  "problem": "Exact tight linear contraction factors, phase-transition boundaries, universal centered minimax duality, and an S_6 Galois non-solvability obstruction for Davis-Yin three-operator splitting (DYS) and relaxed forward-backward splitting (FBS), resolving the tightness and optimal-parameter open directions left in Davis and Yin (Set-Valued and Variational Analysis 25(4):829-858, 2017; arXiv:1504.01032 Theorem D.6), Lee, Yi, and Ryu (SIAM Journal on Optimization 35(1):270-301, 2025; arXiv:2207.04015 Section 3.2.2 and Conclusion), and Yi and Ryu (Optimization 75(9):2275-2291, 2025/2026; arXiv:2211.15604 Theorem 1 and Section 4).",
+  "verdict": "NOT_FOUND",
+  "exact_match": "no",
+  "step0_sweep_date": "2026-12-03",
+  "angles_completed": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "no_exact_duplicate_found_in_searched_sources": true,
+  "pedigree_verification": {
+    "doi": "10.1007/s11228-017-0421-z",
+    "openalex_id": "https://openalex.org/W2963654173",
+    "openalex_cited_by_count": 436,
+    "crossref_is_referenced_by_count": 252,
+    "opencitations_coci_count": 231,
+    "semantic_scholar_doi_count": 2,
+    "semantic_scholar_arxiv_status": "HTTP 429 rate-limited on ARXIV:1504.01032; DOI record CorpusId 255075967 carries only 2 citations in S2 because S2 indexes the arXiv preprint separately",
+    "openalex_citing_search_status": "HTTP 429 daily unauthenticated IP budget exhausted on follow-up filtered citing-works query after work metadata succeeded",
+    "verified_date": "2026-12-03",
+    "venue_tier": "Set-Valued and Variational Analysis, Vol. 25, No. 4, pp. 829-858, 2017 (436 reproduced OpenAlex citations, 252 Crossref citations, 231 OpenCitations COCI citations)"
+  },
+  "primary_source": {
+    "authors": [
+      "Damek Davis",
+      "Wotao Yin"
+    ],
+    "title": "A Three-Operator Splitting Scheme and its Optimization Applications",
+    "venue": "Set-Valued and Variational Analysis, Vol. 25, No. 4, pp. 829-858",
+    "year": 2017,
+    "doi": "10.1007/s11228-017-0421-z",
+    "arxiv_id": "1504.01032",
+    "published_vs_arxiv_numbering": "In the published SVVA 2017 journal version, Section 4.4 ('Linear convergence', section_rates.tex) states the qualitative linear-convergence condition (mu_A + mu_B + mu_C)(1/L_A + 1/L_B) > 0 and refers readers to the arXiv technical report (arXiv:1504.01032) for Appendix D. In arXiv:1504.01032 (app_convergencerate.tex, Section D.5 'Linear convergence', TeX label thm:linear), Theorem D.6 states six explicit non-tight contraction factors under Lipschitzness of A or B combined with strong monotonicity of A, B, or C (eq. (D.33) in the tech report), followed by Section D.6 (Theorem D.7 / thm:arbitrarilyslow) showing arbitrarily slow convergence when mu_A * mu_C > 0 without Lipschitzness of A or B. Parameter mapping: Davis-Yin uses step size gamma in (0, 2*beta*epsilon), cocoercivity constant beta = 1/L_C, and relaxation lambda in (0, 2 - epsilon); our normalized convention sets alpha = gamma, L_C = 1/beta, and replaces L-Lipschitzness of A or B by the two-point sector inequality S_{mu, L}: <u - mu*x, x - u/L> >= 0 (exact two-point interpolation class of smooth strongly convex gradients F_{mu, L}, reducing to M_mu for L = inf and C_{1/L} for mu = 0, coinciding with M_mu cap C_{1/L} in dim H = 1, and strictly contained in M_mu cap C_{1/L} for dim H >= 2 when 0 < mu < L < inf)."
+  },
+  "searched_sources": [
+    "Angle A (Primary Papers Verbatim TeX Audit): Downloaded and audited full LaTeX sources of Davis-Yin (arXiv:1504.01032, Main_report.tex, section_rates.tex, app_convergencerate.tex), Ryu-Taylor-Bergeling-Giselsson (SIOPT 30(3):2251-2271, 2020, DOI:10.1137/19M1304854, arXiv:1812.00146 SIAM_OSPEP.tex, Theorems 3.2-3.3 and Corollary 4.2), Lee-Yi-Ryu (SIOPT 35(1):270-301, 2025, DOI:10.1137/23M1621320, arXiv:2207.04015 DYS.tex), Yi-Ryu (Optimization 75(9):2275-2291, published online 2025 / print 2026, DOI:10.1080/02331934.2025.2544700, arXiv:2211.15604 main.tex), Pedregosa-Gidel (ICML 2018, arXiv:1804.02339 three_linesearch.tex, adaptive splitting), Giselsson-Boyd (IEEE TAC 62(2):532-544, 2017, DOI:10.1109/TAC.2016.2564160, arXiv:1410.8479), Taylor-Hendrickx-Glineur (Math. Program. 161:307-345, 2017, DOI:10.1007/s10107-016-1009-3; SIOPT 27(3):1283-1313, 2017, DOI:10.1137/16M108104X; JOTA 178(2):455-476, 2018, DOI:10.1007/s10957-018-1298-1, arXiv:1705.04398 PGM_JOTA_Vlate.tex), Moursi-Vandenberghe (JOTA 183(1):179-198, 2019, DOI:10.1007/s10957-019-01517-8, arXiv:1805.09396), Guo (Optimization 70(5-6):1161-1170, 2021, DOI:10.1080/02331934.2020.1783260), Ryu-Hannah-Yin (Math. Program. 194:569-619, 2022, DOI:10.1007/s10107-021-01639-w, arXiv:1902.09788), and E. D. H. Nguyen, J. J. Suh, X. Jiang, & S. Ma ('Exact worst-case convergence rates for Douglas-Rachford and Davis-Yin splitting', INFORMS Journal on Optimization, published online October 19, 2026, DOI:10.1287/ijoo.2025.0106, arXiv:2506.23475; primal-dual gap exact rates).",
+    "Angle B (Citation Graph & Recent Citing Literature): Live OpenAlex metadata for W2963654173 (436 citations), Crossref API for 10.1007/s11228-017-0421-z (252 citations), OpenCitations COCI API (231 citations), Semantic Scholar DOI API (2 citations; ARXIV:1504.01032 returned HTTP 429; OpenAlex filtered citing-works search returned HTTP 429 due to shared IP daily budget). Supplemented via targeted arXiv API and web searches for 2023-2026 papers citing Davis-Yin (2017) on tight contraction, SRG, PEP, and relaxed FBS.",
+    "Angle C (Exact Phrase & Formula Searches): Web and arXiv API searches for '\"Davis-Yin\" AND \"contraction\"', '\"three-operator splitting\" AND \"tight\"', '\"relaxed forward-backward\" AND \"contraction\"', '\"Galois\" AND \"performance estimation\"', '\"not solvable by radicals\"' + contraction/PEP/splitting, and '\"tight contraction\" OR \"exact contraction\"' + DYS/relaxed FBS.",
+    "Angle D (Domain Databases, Libraries & Trackers): Audited full GitHub trees of PerformanceEstimation/PEPit (master branch: PEPit/examples/monotone_inclusions_variational_inequalities/three_operator_splitting.py and composite_convex_minimization/three_operator_splitting.py both explicitly record 'theoretical_tau (None): no theoretical value') and pepflow-lib/PEPFlow (main branch: 0 DYS/TOS contraction files). Audited sitemaps of evidencepress.org (1,029,779 bytes: 1 DYS hit at /releases/davis-yin-gap-sharpness/ dated 2026-10-20, verified to concern sublinear averaged primal-dual comparison gaps G_K <= R_0/(2*alpha*(K+1-theta)) resolving Nguyen et al. arXiv:2506.23475, completely distinct from linear contraction factors), rstation.ai (616 bytes, 0 relevant hits), and lefttosolve.com (4,414,362 bytes, 0 optimization/DYS hits).",
+    "Angle E (Zenodo, GitHub, aiXiv): Zenodo REST API explicit AND queries: '\"Davis-Yin\" AND \"contraction\"' -> 1 record (23543153, 'Verified mixed-regularity contraction for relaxed Peaceman-Rachford splitting', 2026-10-21, two-operator PRS only); '\"three-operator splitting\" AND \"tight\"' -> 1 record (17690768, 'Tight Duality and Global Guarantees for Non-Convex Optimization via Operator Splitting', 2025-11-23, non-convex duality, distinct); '\"Davis-Yin\" AND \"Galois\"' -> 0 hits; '\"relaxed forward-backward\" AND \"contraction\"' -> 0 hits. GitHub repo search for DYS contraction -> 0 matches. aixiv.science homepage source check (1,027 bytes) -> 0 relevant hits."
+  ],
+  "evidence": [
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/1504.01032",
+      "quote": "Equation (eq:zitr) converges linearly whenever (mu_A + mu_B + mu_C)(1/L_A + 1/L_B) > 0 ... Theorem D.6: ||z^+ - z^*|| <= (1 - C(lambda))^{1/2} ||z - z^*||",
+      "notes": "Davis & Yin (SVVA 2017; arXiv:1504.01032 Appendix D Theorem D.6) establish six conservative non-tight linear contraction rates under L-Lipschitzness of A or B plus strong monotonicity of A, B, or C. No tight contraction factors or optimal relaxation formulas are proved."
+    },
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/1812.00146",
+      "quote": "The OSPEP (eq:ospep_main) and the SDP of Section appendix:full_primal_ospep are equivalent if dim H >= 4 ... Theorem 3 & Theorem 4: Tight contraction factor of the DRS operator I - theta J_B + theta J_A(2J_B - I) for theta in (0,2) ... In this section, we use the OSPEP to automatically select the optimal algorithm parameters for FBS, DRS, and DYS.",
+      "notes": "Ryu, Taylor, Bergeling, & Giselsson (SIOPT 2020; arXiv:1812.00146) establish OSPEP exactness/strong duality (Theorems 3.2-3.3) and tight analytic contraction factors for relaxed DRS (Section 4, including Corollary 4.2 giving rho_DRS = 5/(2*sqrt(11)) at (LA=3, muB=1/2, C=0, lam=1)), while treating DYS only numerically via SDP + Matlab fminunc (Section 5, Figure 1). They do not derive analytic tight contraction factors for relaxed FBS or DYS."
+    },
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/2207.04015",
+      "quote": "As shown in Figure 1, our rates are generally closer to the tight rates than the prior rates [Guo 2021] are, except for narrow ranges of lambda. ... One possible future direction is to further refine the analysis on the complex plane and obtain tighter contraction factors, as the contraction factors rho presented in Section 3 are not tight ... Another direction is to characterize optimal or near-optimal choices of parameters alpha and lambda given a set of assumptions on the operators.",
+      "notes": "Lee, Yi, & Ryu (SIOPT 35(1):270-301, 2025) improve Davis-Yin Theorem D.6 via SRGs (Theorems 3.1-3.3) and derive a non-tight relaxed FBS contraction bound (Section 3.2.2) compared against Guo (Optimization 2021, Theorem 3.1) and numerical PEP. They explicitly state their rates for both DYS and relaxed FBS are NOT tight and leave tight analytic formulas and optimal parameter selection open."
+    },
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/2211.15604",
+      "quote": "It shows that rho_g, the contraction factor of Theorem 1, is valid but not tight ... Interestingly, if we modify the proof of Theorem 1 to choose r in (eq:r-split-CS) more carefully, we seem to obtain a tight contraction factor in the instance of Figure 1. Specifically, when we numerically minimize rho as a function of r, we observe that C(0, rho) touches Z^DYS in Figure 1 and the contact indicates tightness.",
+      "notes": "Yi & Ryu (Optimization 75(9):2275-2291, 2025/2026) prove two fixed-r SRG upper bounds rho_f^2 (at r = r_A = d/(1/C_f - lambda)) and rho_g^2 (at r = r_B = (1/C_g - lambda)/d) in Theorem 1, and a second non-tight bound in Theorem 2. In Section 4 they empirically observe on one example that numerically minimizing over r improves Theorem 1, but prove neither exactness of inf_{r>0} on the centered hyperplane, nor a closed-form OSPEP dual certificate, nor sharpness of the centering hypothesis."
+    },
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/1705.04398",
+      "quote": "Theorem (Distance to optimality): Every pair of consecutive iterates of the PGM with 0 <= gamma <= 2/L satisfies ||x_{k+1} - x_*||^2 <= rho^2(gamma) ||x_k - x_*||^2",
+      "notes": "Taylor, Hendrickx, & Glineur (JOTA 2018; also Math. Program. 2017 and SIOPT 2017) establish exact tight contraction factors for UNRELAXED proximal gradient / FBS (lambda = 1) with f smooth strongly convex and h convex; they do not cover relaxed FBS (lambda != 1) with A strongly monotone and C cocoercive."
+    },
+    {
+      "venue": "D",
+      "url": "https://github.com/PerformanceEstimation/PEPit/blob/master/PEPit/examples/monotone_inclusions_variational_inequalities/three_operator_splitting.py",
+      "quote": "theoretical_tau (None): no theoretical value.",
+      "notes": "PEPit's official three-operator splitting examples (both monotone inclusion and composite convex minimization) compute numerical SDP contraction factors and explicitly record that no closed-form theoretical contraction value is implemented."
+    },
+    {
+      "venue": "D",
+      "url": "https://doi.org/10.1287/ijoo.2025.0106",
+      "quote": "Exact worst-case convergence rates for Douglas-Rachford and Davis-Yin splitting (E. D. H. Nguyen, J. J. Suh, X. Jiang, & S. Ma, INFORMS Journal on Optimization, October 19, 2026; arXiv:2506.23475)",
+      "notes": "Published October 2026 journal paper establishing exact sublinear primal-dual comparison gap rates for DRS and DYS (together with the adjacent October 20, 2026 Evidence Press release at /releases/davis-yin-gap-sharpness/ resolving their gap sharpness question). Distinct from linear fixed-point contraction factors rho < 1."
+    },
+    {
+      "venue": "D",
+      "url": "https://evidencepress.org/releases/davis-yin-gap-sharpness/",
+      "quote": "For the averaged primal-dual comparison gap of Davis-Yin three-operator splitting, this paper answers all three across the open unrelaxed step range. The best constant has a simple denominator, K+1-theta after K steps ... it resolves a tightness conjecture of Nguyen et al. (arXiv:2506.23475) at theta=1.",
+      "notes": "October 2026 Evidence Press release treats sublinear O(1/K) averaged comparison gaps for unrelaxed DYS, not linear contraction factors rho < 1."
+    },
+    {
+      "venue": "E",
+      "url": "https://zenodo.org/records/23543153",
+      "quote": "Verified mixed-regularity contraction for relaxed Peaceman-Rachford splitting",
+      "notes": "October 2026 Zenodo record treats two-operator relaxed Peaceman-Rachford splitting, not three-operator Davis-Yin splitting or Galois non-solvability."
+    }
+  ],
+  "prior_art_boundary": {
+    "already_known_in_prior_art": [
+      "OSPEP SDP equivalence (dim H >= 4) and Slater strong duality for general monotone/sector/Lipschitz classes (Ryu, Taylor, Bergeling, & Giselsson, SIOPT 2020 / arXiv:1812.00146, Theorems 3.2-3.3; Taylor, Hendrickx, & Glineur, Math. Program. 2017) and the SRG framework (Ryu, Hannah, & Yin, Math. Program. 2022, arXiv:1902.09788).",
+      "Tight analytic contraction factors for unrelaxed FBS/PGM (lambda = 1, Taylor, Hendrickx, & Glineur, JOTA 2018) and for relaxed Douglas-Rachford splitting (C = 0, Ryu, Taylor, Bergeling, & Giselsson, SIOPT 2020 / arXiv:1812.00146, Section 4 & Corollary 4.2; Giselsson & Boyd, IEEE TAC 2017; Moursi & Vandenberghe, JOTA 2019).",
+      "Six non-tight linear contraction rates for DYS under L-Lipschitzness + strong monotonicity (Davis & Yin, arXiv:1504.01032, Theorem D.6) and improved non-tight SRG rates (Lee, Yi, & Ryu, SIOPT 2025, Theorems 3.1-3.3; Yi & Ryu, Optimization 2025/2026, Theorems 1-2); adaptive three-operator splitting (Pedregosa & Gidel, ICML 2018); and exact sublinear primal-dual comparison gap rates (Nguyen, Suh, Jiang, & Ma, INFORMS J. Optim. Oct. 2026, arXiv:2506.23475, and the adjacent Evidence Press release).",
+      "Non-tight relaxed FBS bounds under A in M_mu and C in C_{1/L_C} plus numerical tight PEP plots (Guo, Optimization 2021, Theorem 3.1; Lee, Yi, & Ryu, SIOPT 2025, Section 3.2.2).",
+      "Disk reduction, fixed-r SRG upper bounds rho_f^2 and rho_g^2 (evaluating M_A(r) M_B(r) at r = r_A and r = r_B), and the explicit proposal to optimize r in an off-center numerical example (Yi & Ryu, Optimization 2025/2026, Theorem 1 and Section 4)."
+    ],
+    "genuinely_new_in_this_work": [
+      "Theorem 1 (Relaxed FBS Complete 3-Piece Exact Contraction Factor & Optimal Relaxation): Exact analytic 3-piece tight contraction factor across 0 < alpha*L_C < 4, 0 < lambda <= 2 - alpha*L_C/2 (including the exact rank-1 single-square dual certificate and rank-2 2D complex-rotation primal realization in Piece 3), exact closed-form optimal relaxation lambda*(kappa) = (9+8*kappa)/(6+8*kappa) at alpha = 1/L_C yielding rho_*^2 = 27(1+kappa)/(3+4*kappa)^3 strictly beating both the 1D boundary and Lee-Yi-Ryu / Guo, and the 4-line universal lower bound rho_*(alpha, lambda) >= 1/(1 + 2*mu/L_C) attained uniquely at the closed endpoint (2/L_C, 1) (infimum on the open window).",
+      "Theorem 2 (DYS 1D-Exact Phase Transition Across All Six Sector-Class Orientations): Exact rational threshold L_crit(mu, L_C, lambda) for all six Davis-Yin Theorem D.6 orientations (2A, 2A', 2B, 2B', 2C, 2C') over sector classes S_{mu, L}, proving exact 1D branch contraction via explicit 4x4 dual certificates for L <= L_crit (with exact rank drop from 3 to 2 at L = L_crit) and general strict 2D refutation for L > L_crit via Slater dual attainment + Pataki-Barvinok rank <= 2, strictly improving Davis-Yin (2017), Lee-Yi-Ryu (SIOPT 2025), and Yi-Ryu (Optimization 2025/2026, Theorem 2).",
+      "Theorem 3 (Universal Exact Minimax Duality & Closed-Form Dual Certificate on the Centered Slice): Proves that Yi-Ryu's disk-reduction minimax bound rho_*^2 = inf_{r>0} M_A(r) M_B(r) = min_{r in R_cand} M_A(r) M_B(r) (at most 6 explicit rational candidates, plus complete tie-inclusive 3-branch closed form for (0, L, mu, inf, 1)) is universally exact on the entire centered hyperplane alpha*(mu_C + L_C)/2 = 2 - lambda for ALL 0 <= mu_A < L_A <= inf, 0 <= mu_B < L_B <= inf, constructs an explicit closed-form 4x4 sum-of-squares OSPEP dual certificate (via the exact completion-of-square identity with pivot c_e = M_A(r)(1 + lambda*r/d) - 1 > 0) attaining rank <= 3 (corner), rank <= 2 (single interior edge), and rank 1 (double interior edge), shows by explicit benchmark that both Yi-Ryu Theorem 1 bounds rho_f^2 and rho_g^2 can be strictly loose at generic centered corners (e.g., (1/5, 3, 1/2, 4, 13/10, 7/20), while coinciding at degenerate corners such as (0, 1, 0, 1, 1, 1/2) where all three equal 1/4), and shows that off the centered hyperplane even inf_{r>0} with enclosing radius d is not universally exact and can be strictly loose (e.g., 33/50 > (3+2*sqrt(2))/9 at Theorem 4's parameters, while off-center exactness can still occur in degenerate cases such as A = B = N_{0}, (mu_C, L_C) = (0, 1/2), alpha = lambda = 1 where T = I and the bound equals 1).",
+      "Theorem 4 (Exact Q(sqrt(2)) Non-Centered 2D Benchmark): Exact rank-2 primal-dual OSPEP certificate in Q(sqrt(2)) at (L_A, mu_B, L_C, alpha, lambda) = (4, 1/2, 1, 1, 1) proving rho_* = (1+sqrt(2))/3 and strict separation from pure DRS (rho_DRS = 4/5).",
+      "Theorem 5 (S_6 Galois Non-Solvability Obstruction for DYS Contraction Factors): Proves that at the rational parameter point (L_A, mu_B, L_C, alpha, lambda) = (3, 1/2, 1, 1, 1), the exact optimal squared contraction factor rho_*^2 is the unique root r* in (5766/10000, 5767/10000) of the irreducible primitive sextic f_6(a) = 84272400 a^6 - 452035890 a^5 + 681219639 a^4 - 437922320 a^3 + 126215586 a^2 - 13529430 a + 203391 (strictly exceeding the exact pure DRS rate rho_DRS^2 = 25/44 from RTBG Cor. 4.2), certifies exact primal-dual strong duality in Q[a]/(f_6(a)) (all sixteen 3x3 minors zero, exact centered-Taylor interval certification of PD pivots), and proves via Dedekind's theorem at unramified primes p in {11, 19, 167} that Gal(f_6 / Q) = S_6 (order 720, non-solvable). Consequently, no closed-form radical formula for the tight DYS contraction factor exists across the parameter space, in sharp contrast to two-operator DRS (Ryu-Taylor-Bergeling-Giselsson, SIOPT 2020)."
+    ]
+  },
+  "unresolved_gaps": [
+    "OpenAlex filtered citing-works query and Semantic Scholar ARXIV:1504.01032 query returned HTTP 429 due to unauthenticated rate limits on the shared IP; compensated via direct arXiv API queries, Crossref, OpenCitations, and primary-source TeX audits of the key 2017-2026 DYS/SRG/PEP papers.",
+    "Paywalled publisher PDFs for Guo (Optimization 2021) and Yi-Ryu print issue (Optimization 2026) were not fetched directly; Guo's Theorem 3.1 formula was verified verbatim from Lee-Yi-Ryu (SIOPT 2025, arXiv:2207.04015 Section 3.2.2), and Yi-Ryu's full manuscript was audited verbatim from arXiv:2211.15604."
+  ],
+  "recall_caveat": "NOT_FOUND means no prior proof of our exact Theorems 1-5 was located in these venues; it does not mathematically guarantee novelty."
+}
