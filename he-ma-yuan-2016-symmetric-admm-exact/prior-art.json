@@ -1,0 +1,172 @@
+{
+  "problem_id": "he_ma_yuan_2016_symmetric_admm_exact",
+  "problem": "Complete exact C^1-composite global convergence domain D* (breaking both r > -1 down to r = -sqrt(2) and r <= 1 up to r = 5/3 and (sqrt(2), -sqrt(2))), complete exact analytical sharpness of partial D* on monotone inclusions M_0(H) x M_0(H) (including 100% sharpness of Glowinski's golden ratio s = (1+sqrt(5))/2 via 2D matched skew linear operators A = B = sqrt(phi)*J and total boundary non-convergence), exact 1D convex quadratic domain separation, exact 2-vector strongly monotone domain D_2(tau_A, tau_B) with universal harmonic-mean sum ceiling r + s <= 2 + 2*tau_A*tau_B/(tau_A + tau_B) and exact boundary strong convergence on the entire open asymmetric harmonic-mean segment, and sharp one-sided vs. two-sided dichotomy for breaking both the golden ratio and s = 2 in classical ADMM (r = 0).",
+  "verdict": "PARTIAL_OVERLAP",
+  "exact_match": "partial",
+  "step0_sweep_date": "2026-12-04",
+  "angles_completed": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "no_exact_duplicate_found_in_searched_sources": true,
+  "novelty_scope_breakdown": {
+    "newly_proved_in_this_package": [
+      "Theorem 1: Complete (r, s)-symmetric C^1-composite global convergence domain D* = {(r, s) in R^2 : r + s > 0, r + s - rs < 2, and (r > -1/phi and s > -1/phi => 1 + r + s - r^2 - s^2 - rs > 0)} for Symmetric ADMM on maximally monotone inclusions M_0(H) x M_0(H) and (assuming block subproblem solvability) linearly constrained separable monotone variational inequalities / convex optimization, strictly enlarging He-Liu-Wang-Yuan (2014), He-Ma-Yuan (2016, H_HMY, Area = 1/3 + 5*sqrt(5)/6 approx 2.1967, +89.7% larger), and Bai-Li-Xu-Zhang (2018, K_BLXZ, Area = 4/3 + 8*sqrt(3)*pi/27 approx 2.9456, +41.5% larger) to Area(D*) approx 4.1674 by adding both symmetric hyperbola wings r + s - rs < 2 (breaking the artificial r > -1 singularity all the way down to r = -sqrt(2) via the exact metric determinant det(P_2x2) = (1 - r)*(r + s)/Delta^2 > 0) and the full r > 1 mirror half via exact half-step (r, s) <-> (s, r) duality, with exact C^1 tangency at both golden-ratio points (-1/phi, phi) and (phi, -1/phi) and closed-form rational 3-term Lyapunov certificates on both branches.",
+      "Theorem 2: Complete exact analytical sharpness of the entire boundary partial D* on M_0(H) x M_0(H) (dim H >= 2) and total boundary non-convergence dichotomy: every (r, s) outside closure(D*) diverges exponentially via explicit 1D strongly convex quadratic witnesses (on {r+s < 0} union {r+s > 2} union {0 <= r+s <= 2, r+s-rs > 2}) or 2D matched skew-symmetric maximally monotone linear witnesses A = B = sqrt(U*)*J (on the ellipse exterior including H = 0, E < 0 and S = 2, r != s via the exact Schur-Cohn Jury discriminant 16*(1-r)*(1-s)*E(r, s) and vertex U*|_{E=0} = (r+s)^2 - 1), proving 100% sharpness of Glowinski's golden ratio s = phi at r = 0 for general maximally monotone / variational-inequality ADMM (exact algebraic eigenvalue z_0 = -1/phi + i*phi^(-1/2), |z_1| = phi^(-3) = sqrt(5) - 2 in Q(sqrt(phi))[i] at A = B = sqrt(phi)*J, strictly separating maximally monotone ADMM at phi approx 1.618034 from finite-dimensional convex optimization ADMM at Gamma_* in (1.886882470025, 1.886882643762680) established by Liu-Dai-Wen, arXiv:2611.09169, Nov 2026), proving ZERO boundary points of partial D* converge globally to a KKT point, and establishing the exact 1D convex quadratic strict-stability domain D_1D^quad = {r+s > 0, r+s <= 2, r+s-rs <= 2, (r, s) not in {(0, 2), (2, 0)}}.",
+      "Theorem 3: Complete strongly monotone 2-vector Lyapunov theory on M_{mu_A}(H) x M_{mu_B}(H) (tau_A = mu_A/beta >= 0, tau_B = mu_B/beta >= 0, tau_A + tau_B > 0): exact convex open domain D_2(tau_A, tau_B) = {r+s > 0, r+s < 2 + 2*tau_A*tau_B/(tau_A+tau_B), (tau_A+tau_B+2-2r)*(tau_A+tau_B+2-2s) > (tau_A-tau_B)^2} certified by an explicit closed-form rational 2-vector Lyapunov V_k^(2)(c*) with exact discriminant factorization 2*(r+s)^2*H_sum*Hyp_2; exact sharpness of the universal harmonic-mean sum ceiling r + s <= 2 + 2*tau_A*tau_B/(tau_A+tau_B) for all (r, s) in R^2 via explicit 2D skew-strongly monotone linear witnesses A = tau_A*I + u*J, B = tau_B*I + (tau_B/tau_A)*u*J (tightening diagonal S-ADMM / over-relaxed Peaceman-Rachford r = s to the exact ceiling 1 + tau_A*tau_B/(tau_A+tau_B)); and proof of strong convergence (x_k, y_k) -> (x*, x*) on the ENTIRE open asymmetric harmonic-mean boundary segment {r+s = 2 + 2*tau_A*tau_B/(tau_A+tau_B), r > 1, s > 1} via a rank-2 boundary Lyapunov with exact nullspace span{(1, -tau_B/tau_A, 1)}.",
+      "Theorem 4: One-sided s >= 2 impossibility vs. thresholded two-sided super-2 breaking for strongly monotone classical ADMM (r = 0, dual step length s > 0): (a) second-block strong monotonicity (tau_B = tau > 0, tau_A = 0) breaks Glowinski's golden ratio phi globally on M_0(H) x M_{mu_B}(H) up to the closed-form 3-vector bound s_one(tau) = (1 - 2*tau + sqrt(4*tau^2 + 12*tau + 5))/2 -> 2^- (complementing Ma-Shu-Li-Wu, JIMO 2021 in the full-column-rank convex setting), yet diverges exponentially for EVERY finite tau > 0 and EVERY s >= 2 on BOTH M_tau(R^2) x M_0(R^2) and M_0(R^2) x M_tau(R^2) (at s = 2 via A = tau*I + u*J, B = J and its swap, with exact Jury leading term -8*u^3 independent of tau); (b) two-sided strong monotonicity (tau_A, tau_B > 0) is necessary for uniform s >= 2 convergence yet positive moduli alone do not suffice at small fixed moduli (matched-skew s = 2 breaking threshold tau_break approx 0.437724326, unique positive root of 3*tau^6 + 4*tau^4 + 20*tau^2 - 4 = 0, and at tau_A = tau_B = 1/4 the single pair A = B = (1/4)*I + J satisfies 4096*J2(0, 2+h) = -94334 - 735783*h - 642036*h^2 - 191872*h^3 - 21504*h^4 < 0 for every h = s - 2 >= 0), while sufficiently large moduli break s = 2 globally (certified up to s_diag = 2 + 2*(tau_A*tau_B - 1)/(tau_A + tau_B + 2) for tau_A*tau_B > 1 and strictly below tau = 1 at tau_A = tau_B = 1/2 via explicit rational 3-vector certificates at both s = 2 and s = 201/100 > 2), alongside the exact 1D strongly convex quadratic ceiling s_1D = 2 + 2*tau_A*tau_B/(tau_A + tau_B + 2)."
+    ],
+    "prior_art_partial_overlaps_attributed": [
+      "B. He, F. Ma, and X. Yuan (SIAM J. Imaging Sci. 9(3):1467-1501, 2016; DOI 10.1137/15M1044448) introduced Symmetric ADMM (S-ADMM) with unequal dual step sizes (r, s) and proved global convergence on the domain H_HMY = {(r, s) : r in (-1, 1), s in (0, (1+sqrt(5))/2), r + s > 0, |r| < 1 + s - s^2}. They did not prove convergence on the larger ellipse E(r, s) > 0, did not discover the hyperbola wings breaking r > -1 down to r = -sqrt(2) or the r > 1 half, did not prove analytical sharpness of partial D*, and did not derive our strongly monotone D_2(tau_A, tau_B), harmonic-mean ceiling, or one-sided/two-sided s = 2 dichotomy.",
+      "B. He, H. Liu, Z. Wang, and X. Yuan (SIAM J. Optim. 24(3):1011-1040, 2014; DOI 10.1137/13090849X) introduced the Strictly Contractive Peaceman-Rachford Splitting Method (SC-PRSM), corresponding to the diagonal slice r = s in (0, 1) of Symmetric ADMM. They did not study asymmetric (r, s) or strongly monotone over-relaxation r = s > 1 up to the harmonic-mean ceiling 1 + tau_A*tau_B/(tau_A + tau_B).",
+      "J. Bai, J. Li, F. Xu, and H. Zhang (Comput. Optim. Appl. 70(1):129-170, 2018; DOI 10.1007/s10589-017-9971-0; arXiv:1812.03769) introduced Generalized Symmetric ADMM (GS-ADMM) and enlarged He-Ma-Yuan's domain to the half-ellipse slice K_BLXZ = {(r, s) : r + s > 0, r <= 1, 1 + r + s - r^2 - s^2 - rs > 0}, using a metric with (1 + r)^(-1) that restricts r in (-1, 1]; see also J. Bai, X. Chang, J. Li, and F. Xu (arXiv:1906.07888, 2019), 'Convergence Revisit on Generalized Symmetric ADMM', establishing nonergodic/linear rates on a triangular subregion. Neither obtained the r <= -1 or E(r, s) <= 0 hyperbola wings reaching (-sqrt(2), sqrt(2)), the r > 1 half, analytical sharpness of the boundary, or our strongly monotone Theorems 3 and 4.",
+      "B. Liu, Q. Dai, and Z. Wen (arXiv:2611.09169, November 2026, 'The multiplier step size in classical two-block ADMM: convergence and counterexamples', Theorems 2.1-2.2 & Corollary 2.3) resolved Glowinski's question for finite-dimensional closed proper convex optimization (assuming KKT existence and subproblem attainment), proving uniform convergence beyond phi up to L = 1.886882470025 and constructing compact polytope and smooth strongly convex consensus counterexamples cycling at U = 1.886882643762680 < 2. Our Theorem 2 proves the distinct, exact sharpness of s = phi (and the full two-parameter boundary partial D*) for general maximally monotone inclusions / monotone variational inequalities M_0(H) x M_0(H) (dim H >= 2), revealing a strict three-tier hierarchy: maximally monotone (phi approx 1.618034) < finite-dimensional convex optimization (Gamma_* approx 1.88688256, Liu-Dai-Wen 2026) < 1D convex quadratics (s = 2).",
+      "F. Ma, J. Shu, Y. Li, and J. Wu (J. Ind. Manag. Optim. 17(3):1173-1185, 2021; DOI 10.3934/jimo.2020016, 'The dual step size of the alternating direction method can be larger than 1.618 when one function is strongly convex') proved that classical ADMM's dual step size can exceed phi when the second objective is strongly convex and its constraint matrix has full column rank (full PDF paywalled, so exact modulus formula comparison against our (22) is open). Our Theorem 4(1) gives an explicit closed-form Hilbert-space bound s_one(tau) on M_0(H) x M_{mu_B}(H) (plus general (r, s) enlargement) AND proves the universal s >= 2 exponential-divergence barrier for every finite tau > 0 on both M_tau x M_0 and M_0 x M_tau.",
+      "G. Gu and J. Yang (arXiv:2006.08309, 2020) used the PEP framework for classical ADMM (r = 0) to construct a convex counterexample showing that the conventional ADMM Lyapunov measure can increase in one step whenever s > (1+sqrt(5))/2, while explicitly leaving infinite-horizon convergence vs. divergence open.",
+      "R. Glowinski and A. Marroco (RAIRO Anal. Numer. 9(R2):41-76, 1975), D. Gabay and B. Mercier (Comput. Math. Appl. 2(1):17-40, 1976), M. Fortin and R. Glowinski (Augmented Lagrangian Methods, 1983, proving classical ADMM convergence for s in (0, (1+sqrt(5))/2)), and J. Eckstein and D. P. Bertsekas (Math. Program. 55:293-318, 1992) established foundational ADMM / Douglas-Rachford convergence.",
+      "P. Giselsson and S. Boyd (IEEE Trans. Autom. Control 62(2):532-544, 2017; DOI 10.1109/TAC.2016.2564160), M. N. Dao and H. M. Phan (SIAM J. Optim. 29(4):2697-2724, 2019; DOI 10.1137/18M121160X), W. M. Moursi and L. Vandenberghe (J. Optim. Theory Appl. 183:179-198, 2019), C.-K. Sim (J. Optim. Theory Appl. 194:954-975, 2022), and R. Nishihara et al. (ICML 2015) analyzed single-step resolvent/primal-relaxed Douglas-Rachford and Peaceman-Rachford splittings (distinct update equations from two-step dual-relaxed S-ADMM; see also S. Banert, R. I. Bot, and E. R. Csetnek 2021, E. K. Ryu and W. Yin 2022, and M. Upadhyaya, S. Das Gupta, A. B. Taylor, S. Banert, and P. Giselsson, AutoLyap, arXiv:2506.24076, 2025). Our Theorems 3 and 4 treat two-parameter asymmetric Symmetric ADMM (r, s), establish the exact convex 2-vector domain D_2(tau_A, tau_B) and universal harmonic-mean sum ceiling r + s <= 2 + 2*tau_A*tau_B/(tau_A + tau_B) with explicit 2D skew-strongly monotone sharpness witnesses, prove strong convergence on the entire open asymmetric harmonic-mean boundary segment {r+s = 2 + H_har, r > 1, s > 1}, and prove the one-sided s >= 2 impossibility vs. thresholded two-sided s >= 2 breaking dichotomy for classical ADMM (r = 0)."
+    ]
+  },
+  "pedigree_verification": {
+    "primary_anchor_he_ma_yuan": {
+      "citation": "B. He, F. Ma, and X. Yuan (2016), 'Convergence Study on the Symmetric Version of ADMM with Larger Step Sizes', SIAM Journal on Imaging Sciences 9(3):1467-1501",
+      "doi": "10.1137/15M1044448",
+      "openalex_id": "https://openalex.org/W2523748411",
+      "openalex_cited_by_count": 128,
+      "crossref_is_referenced_by_count": 104,
+      "opencitations_coci_count": 93,
+      "verified_date": "2026-12-04"
+    },
+    "primary_anchor_he_liu_wang_yuan": {
+      "citation": "B. He, H. Liu, Z. Wang, and X. Yuan (2014), 'A Strictly Contractive Peaceman-Rachford Splitting Method for Convex Programming', SIAM Journal on Optimization 24(3):1011-1040",
+      "doi": "10.1137/13090849X",
+      "openalex_id": "https://openalex.org/W2054489122",
+      "openalex_cited_by_count": 187,
+      "crossref_is_referenced_by_count": 140,
+      "opencitations_coci_count": 137,
+      "verified_date": "2026-12-04"
+    },
+    "foundational_anchor_eckstein_bertsekas": {
+      "citation": "J. Eckstein and D. P. Bertsekas (1992), 'On the Douglas-Rachford splitting method and the proximal point algorithm for maximal monotone operators', Mathematical Programming 55:293-318",
+      "doi": "10.1007/BF01581204",
+      "openalex_id": "https://openalex.org/W2058532290",
+      "openalex_cited_by_count": 3194,
+      "crossref_is_referenced_by_count": 2300,
+      "opencitations_coci_count": 2193,
+      "verified_date": "2026-12-04"
+    },
+    "foundational_anchor_gabay_mercier": {
+      "citation": "D. Gabay and B. Mercier (1976), 'A dual algorithm for the solution of nonlinear variational problems via finite element approximation', Computers & Mathematics with Applications 2(1):17-40",
+      "doi": "10.1016/0898-1221(76)90003-1",
+      "openalex_id": "https://openalex.org/W2045079045",
+      "openalex_cited_by_count": 2861,
+      "crossref_is_referenced_by_count": 2037,
+      "opencitations_coci_count": 1963,
+      "verified_date": "2026-12-04"
+    },
+    "foundational_anchor_glowinski_marroco": {
+      "citation": "R. Glowinski and A. Marroco (1975), 'Sur l'approximation, par elements finis d'ordre un, et la resolution, par penalisation-dualite d'une classe de problemes de Dirichlet non lineaires', RAIRO Analyse Numerique 9(R2):41-76",
+      "doi": "10.1051/m2an/197509R200411",
+      "openalex_id": "https://openalex.org/W2244987555",
+      "openalex_cited_by_count": 1836,
+      "crossref_is_referenced_by_count": 533,
+      "opencitations_coci_count": 506,
+      "verified_date": "2026-12-04"
+    },
+    "related_anchor_bai_li_xu_zhang": {
+      "citation": "J. Bai, J. Li, F. Xu, and H. Zhang (2018), 'Generalized symmetric ADMM for separable convex optimization', Computational Optimization and Applications 70(1):129-170",
+      "doi": "10.1007/s10589-017-9971-0",
+      "arxiv_id": "1812.03769",
+      "openalex_id": "https://openalex.org/W2768736333",
+      "openalex_cited_by_count": 98,
+      "opencitations_coci_count": 74,
+      "verified_date": "2026-12-04"
+    },
+    "related_anchor_giselsson_boyd": {
+      "citation": "P. Giselsson and S. Boyd (2017), 'Linear Convergence and Metric Selection for Douglas-Rachford Splitting and ADMM', IEEE Transactions on Automatic Control 62(2):532-544",
+      "doi": "10.1109/TAC.2016.2564160",
+      "openalex_id": "https://openalex.org/W2338808711",
+      "openalex_cited_by_count": 304,
+      "verified_date": "2026-12-04"
+    },
+    "related_anchor_dao_phan": {
+      "citation": "M. N. Dao and H. M. Phan (2019), 'Adaptive Douglas-Rachford Splitting Algorithm for the Sum of Two Operators', SIAM Journal on Optimization 29(4):2697-2724",
+      "doi": "10.1137/18M121160X",
+      "openalex_id": "https://openalex.org/W2890945080",
+      "openalex_cited_by_count": 54,
+      "verified_date": "2026-12-04"
+    },
+    "venue_tier": "SIAM Journal on Imaging Sciences (128 OpenAlex / 104 Crossref / 93 OpenCitations), SIAM Journal on Optimization (187 OpenAlex / 140 Crossref / 137 OpenCitations), Mathematical Programming (3194 OpenAlex / 2300 Crossref / 2193 OpenCitations), Computers & Mathematics with Applications (2861 OpenAlex / 2037 Crossref / 1963 OpenCitations)"
+  },
+  "primary_source": {
+    "authors": [
+      "Bingsheng He",
+      "Feng Ma",
+      "Xiaoming Yuan"
+    ],
+    "title": "Convergence Study on the Symmetric Version of ADMM with Larger Step Sizes",
+    "journal": "SIAM Journal on Imaging Sciences",
+    "volume": "9",
+    "issue": "3",
+    "pages": "1467-1501",
+    "year": 2016,
+    "doi": "10.1137/15M1044448"
+  },
+  "evidence": [
+    {
+      "venue": "A",
+      "url": "https://doi.org/10.1137/15M1044448",
+      "quote": "and the stepsizes (tau, s) were restricted into the domain H = {(tau, s) | s in (0, (sqrt(5)+1)/2), tau + s > 0, tau in (-1, 1), |tau| < 1 + s - s^2} in order to ensure its global convergence.",
+      "notes": "Verbatim reproduction of He, Ma & Yuan (2016) eq. domain as cited in Bai, Li, Xu & Zhang (arXiv:1812.03769, eq. (region-he-admm)). Confirms H_HMY restricts r in (-1, 1) and s < (1+sqrt(5))/2."
+    },
+    {
+      "venue": "B",
+      "url": "https://arxiv.org/abs/1812.03769",
+      "quote": "(tau, s) in K = {(tau, s) | tau + s > 0, tau <= 1, -tau^2 - s^2 - tau*s + tau + s + 1 > 0} ... Since -tau^2 - s^2 - tau*s + tau + s + 1 = -tau^2 + (1 - s)(tau + s) + 1, we have tau > -1 when (tau, s) in K ... (2 - tau - s - (1 - s)^2/(1 + tau)).",
+      "notes": "Verbatim extraction from arXiv:1812.03769 (Bai, Li, Xu & Zhang, COAP 2018). Confirms K_BLXZ requires r in (-1, 1] due to the (1 + r)^(-1) metric factor, omitting both hyperbola wings (r <= -1 down to -sqrt(2) and E(r, s) <= 0 with r + s - rs < 2) and the entire r > 1 mirror half."
+    },
+    {
+      "venue": "B",
+      "url": "https://arxiv.org/abs/2006.08309",
+      "quote": "Assisted by numerical and symbolic computations, we show that in the general convex setting it is impossible, at least for m >= 2, to extend the dual step size gamma beyond the golden ratio and meanwhile keep the conventional measure R^k decreasing throughout the iterative process. In our constructed example, we can only guarantee that the conventional measure increases for only one step.",
+      "notes": "Verbatim extraction from arXiv:2006.08309 (Gu & Yang, 2020, Section 5 Concluding remarks). Confirms they established a 1-step decrease failure of R^k for convex ADMM at r = 0, s > phi, rather than infinite-horizon divergence or the full 2-parameter (r, s) sharpness theory of our Theorem 2."
+    },
+    {
+      "venue": "B",
+      "url": "https://arxiv.org/abs/2611.09169",
+      "quote": "The following bounds are exact: L = 1.886882470025, U = 1.886882643762680. ... At that threshold, ADMM can cycle even for smooth strongly convex objectives. This gives a negative answer to Glowinski's question about the full interval from zero to two.",
+      "notes": "Verbatim extraction from arXiv:2611.09169v1 (B. Liu, Q. Dai, and Z. Wen, November 2026). Resolves classical ADMM (r = 0) for finite-dimensional closed proper convex optimization; strictly separated from our Theorem 2's exact golden-ratio threshold s = phi for general maximally monotone inclusions."
+    },
+    {
+      "venue": "B",
+      "url": "https://doi.org/10.3934/jimo.2020016",
+      "quote": "The dual step size of the alternating direction method can be larger than 1.618 when one function is strongly convex (Feng Ma, Jiansheng Shu, Yaxiong Li, and Jian Wu, J. Ind. Manag. Optim. 17(3):1173-1185, 2021).",
+      "notes": "Crossref metadata verified live on 2026-12-04. Establishes one-sided super-golden-ratio convergence for second-block strongly convex objectives with full-column-rank constraint matrix (paywalled PDF; direct modulus-formula comparison against eq. (22) remains an explicit gap)."
+    },
+    {
+      "venue": "C",
+      "url": "https://arxiv.org/abs/2206.09865",
+      "quote": "In this paper, we derive new non-ergodic convergence rates for the alternating direction method of multipliers (ADMM) by using performance estimation. ... We establish that ADMM enjoys a global linear convergence rate if and only if the dual objective satisfies the Polyak-Lojasiewicz (PL) inequality in the presence of strong convexity.",
+      "notes": "Verbatim extraction from arXiv:2206.09865 (Zamani et al., 2022). Treats standard ADMM (r = 0, s = 1) worst-case rates under strong convexity and PL; disjoint from our Symmetric ADMM (r, s) domain D*, sharpness, harmonic-mean ceiling, and super-2 breaking."
+    },
+    {
+      "venue": "D",
+      "url": "https://autolyap.github.io/concrete_algorithms/",
+      "quote": "AutoLyap concrete algorithms suite includes Chambolle-Pock, forward-reflected-backward, and gradient methods with momentum; no Symmetric ADMM (r, s) C^1-composite domain D*, hyperbola wings, or harmonic-mean ceiling theorem found.",
+      "notes": "Checked AutoLyap concrete algorithm suite and PEPit documentation on 2026-12-04."
+    },
+    {
+      "venue": "E",
+      "url": "https://zenodo.org/api/records?q=%22symmetric+ADMM%22&sort=mostrecent",
+      "quote": "Zenodo API returned 0 hits for exact phrase \"symmetric ADMM\" on 2026-12-04; searches across GitHub, evidencepress.org, rstation.ai, lefttosolve.com, and aixiv.org returned no duplicate of Theorems 1-4.",
+      "notes": "Live Zenodo API query and web tracker sweeps completed on 2026-12-04."
+    }
+  ],
+  "unresolved_gaps": [
+    "Full publisher PDF texts of He, Ma & Yuan (SIAM J. Imaging Sci. 2016, paywalled), Ma, Shu, Li & Wu (J. Ind. Manag. Optim. 2021, paywalled — preventing direct comparison of their exact modulus formula against our (22)), and Sim (J. Optim. Theory Appl. 2022, paywalled) were checked via public abstracts, Crossref/OpenAlex metadata, and verbatim domain reproductions in Bai, Li, Xu & Zhang (arXiv:1812.03769) and Bai, Chang, Li & Xu (arXiv:1906.07888)."
+  ],
+  "recall_caveat": "PARTIAL_OVERLAP / no_exact_duplicate_found_in_searched_sources means all partial overlaps found in the searched venues are explicitly attributed and no exact duplicate of Theorems 1-4 was located; it does not mathematically guarantee absence of an unindexed manuscript."
+}
