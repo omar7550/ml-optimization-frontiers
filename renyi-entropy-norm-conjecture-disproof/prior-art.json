@@ -1,0 +1,196 @@
+{
+  "problem_id": "madiman_melbourne_xu_2017_renyi_entropy_norm_conjecture",
+  "audit_date": "2026-12-04",
+  "domain": "information_theory_convex_geometry_probability",
+  "verdict": "PARTIAL_OVERLAP",
+  "exact_match": false,
+  "angles_completed": ["A", "B", "C", "D", "E"],
+  "no_exact_duplicate_found_in_searched_sources": true,
+  "novelty_scope_breakdown": {
+    "newly_proved_in_this_package": [
+      "Complete refutation of Conjecture 3.22 of Mokshay Madiman, James Melbourne, and Peng Xu (2017, Convexity and Concentration, IMA Vol. 161, Springer, pp. 427-485; DOI 10.1007/978-1-4939-7005-6_14; arXiv:1604.04225v2, Section 3.3.3, p. 29) for every finite Renyi order p in [1, infty) and every dimension d >= 2.",
+      "Lemma 1 (Hybrid Strip-Pareto Family and Universal Finiteness): For every d >= 2 and kappa in [-infty, 0) (alpha = 2 - 1/kappa in [2, infty), beta_d = alpha + d - 2), constructs the explicit symmetric full-dimensional kappa-concave density Phi_{d,kappa}(u, v, w_3, ..., w_d) = C_{d,kappa} (1 + |v| + sum_{j=3}^d |w_j|)^{-beta_d} 1_{[-1,1]}(u) whose (e_1, e_2)-marginal is (U, V_alpha) with independent U ~ Unif[-1, 1] and V_alpha ~ (alpha - 1)/2 * (1 + |v|)^{-alpha}, and proves M_p^{X_kappa^{(d)}}(a) in (0, infty) for every a in R^d \\ {0} and every p in [1, infty].",
+      "Theorem 1 (Simultaneous Parameter-Free Refutation at kappa = -infty Across All p in [1, infty) and All d >= 2): Proves that the single parameter-free symmetric (-infty)-concave vector X^{(d)} := X_{-infty}^{(d)} (alpha = 2) attains exact equality in Busemann's theorem at p = infty (M_infty(e_1 + s e_2) = 2 + 2s for all s >= 0) while simultaneously having right derivative +infty at s = 0^+ for every finite p in [1, infty), with explicit non-asymptotic bounds and sharp asymptotics (p/(p-1)) s ln(1/s) (p > 1) and (1/2) s (ln(1/s))^2 (p = 1). Derives exact closed-form integrals at p = 2 (necessary-and-sufficient violation iff s in (0, s_0) with s_0 in (0.27637, 0.27638)) and p = 3, and certifies beta-seminorm exclusions beta >= 0.88 (p = 1), beta >= 0.93 (p = 2), and beta >= 0.94 (p = 3).",
+      "Theorem 2 (Exact Finite-kappa Strip-Pareto Refutation Frontier kappa_*(p) in (-infty, 0) for All p in [1, infty) and All d >= 2): Establishes via Dominated Convergence the exact right derivative L(p, alpha) of s -> N_p^{1/2}(U + s V_alpha) at s = 0^+ and proves the general p = 2 Gini formula d^+/ds N_2^{1/2}(U + s V)|_{s=0^+} = E[|V_1 - V_2|] for any real random variable V independent of U with E[|V|] < infty (including atomic laws) via the exact triangular-overlap identity 2 int f_{U+sV}^2 = E[(1 - s|V_1 - V_2|/2)_+]. Proves existence, finiteness, and uniqueness of the exact derivative-violation threshold alpha_*(p) in (2, infty) (kappa_*(p) = -1/(alpha_*(p) - 2) in (-infty, 0)) for the strip-Pareto family (U, V_alpha) via a strict logarithmic-derivative association inequality in b = 1/(alpha - 1) in (0, 1). Establishes the exact algebraic cubic frontier 5*alpha^3 - 22*alpha^2 + 27*alpha - 8 = 0 at p = 2 (alpha_*(2) in (2.488171, 2.488172), kappa_*(2) in (-2.048463, -2.048462)), conclusively certifies the unique Shannon frontier alpha_*(1) in (2.70, 2.71) (kappa_*(1) in (-10/7, -100/71) approx -1.4242), proves the explicit universal closed-form refutation strip kappa <= -10 (p in [1, 2]) and kappa <= -20 ln p (p >= 2) with sharp large-p asymptotic alpha_*(p) - 2 = (1 + o(1)) ln(ln p) / ln p, and certifies five finite-kappa, finite-s witnesses at (p, kappa, s) in {(1, -5, 1/20), (1, -2, 1/100), (2, -10, 1/20), (2, -3, 1/100), (3, -10, 1/20)}.",
+      "Theorem 3 (Self-Contained Single-Crossing Proof of the Sharp 1D Constant K(kappa, p), Universal Multidimensional Quasinorm Bound, and p = 2 Sign Trichotomy): Attributing the sharp 1D Rényi-min-entropy comparison constant K(kappa, p) = (p - (p-1)kappa)^{1/(p-1)} (p > 1), e^{1-kappa} (p = 1), 1 (p = infty) directly to Fradelizi, Li, and Madiman (2020, arXiv:1512.01490v4, Section 7, Corollary 7.1 & Remark 7.3) across all three signs of kappa in (-infty, 1), provides a self-contained symmetric single-crossing proof with explicit equality characterizations (symmetric Pareto, Laplace, and Beta-type densities for the upper bound; uniform densities for the lower bound), combines it with Madiman-Melbourne-Xu (2017, Theorem 3.16 & Corollary 3.17) to deduce the universal multidimensional K(kappa, p)-quasinorm bound M_p^X(u + v) <= K(kappa, p)(M_p^X(u) + M_p^X(v)) on R^d for all finite kappa in (-infty, 1/d] and all p in [1, infty] (noting sharpness holds for the 1D comparison, not in general for the multidimensional quasinorm), and synthesizes the p = 2 trichotomy across kappa = 0."
+    ],
+    "prior_art_partial_overlaps_attributed": [
+      "M. Madiman, J. Melbourne, and P. Xu (2017, Convexity and Concentration, IMA Vol. 161, Springer, pp. 427-485; DOI 10.1007/978-1-4939-7005-6_14; arXiv:1604.04225v2) stated Conjecture 3.22 on p. 29 (Section 3.3.3), established the p = infty case for all kappa in [-infty, 1/d] (Theorem 3.16 & Corollary 3.17, via Bobkov 2010), noted Jiange Li's personal communication settling p = 0 for all kappa and p = 2 for kappa = 0 (log-concave), and extended the Ball-Nayar-Tkocz beta-seminorm bound to all p in [1, infty] for log-concave vectors (Theorem 3.20).",
+      "J. Li (2018, Renyi entropy power inequality and a reverse, Studia Math. 242(3):303-319; DOI 10.4064/sm170521-5-8; arXiv:1704.02634) explicitly restated Conjecture 3.22 in Section 3.1 and published the p = 2 log-concave (kappa >= 0) autocorrelation proof in Section 3.2, Theorem 3.3.",
+      "M. Fradelizi, J. Li, and M. Madiman (2020, Concentration of information content for convex measures, Electron. J. Probab. 25:1-22; DOI 10.1214/20-EJP416; arXiv:1512.01490v4) established the sharp 1D Renyi-min-entropy comparison constant K(kappa, p) for all three signs of kappa in (-infty, 1) in Section 7, Corollary 7.1 (with n = 1, q = infty, s = kappa/(1 - kappa)) and Remark 7.3 (for the Shannon limit p = 1), building on S. G. Bobkov and M. Madiman (2011, IEEE Trans. Inf. Theory 57(8):4940-4954; 2012, J. Funct. Anal. 262(7):3309-3339) and complemented by J. Li, A. Marsiglietti, and J. Melbourne (2020, GAFA, LNM 2266, Springer, pp. 95-123; DOI 10.1007/978-3-030-46762-3_4; arXiv:1901.10616v2).",
+      "Planar uniform endpoint (d = 2, kappa = 1/2): For p > 1, convexity follows from the planar cross-section/radial-mean-body correspondence and R. J. Gardner and G. Zhang (1998, Amer. J. Math. 120(3):505-528) (with p = 1 Shannon by continuity); J. Haddad (2024, Planar radial mean bodies are convex, arXiv:2412.01475v2) settled the remaining range 0 < p < 1, and S. D. Kominers (Sept. 2026, A Covariance Identity for Marginal Renyi Entropy of Planar Convex Bodies, SSRN Working Paper, DOI 10.2139/ssrn.7552924) gave a separate covariance-identity proof covering the planar endpoints.",
+      "C. Borell (1974, Ark. Mat. 12:239-252; 1975, Period. Math. Hungar. 6:111-136) established the characterization of kappa-concave probability measures via s_{kappa,d}-concave densities (quoted as MMX Theorem 3.2) and preservation under affine pushforwards.",
+      "S. G. Bobkov (2010, Probab. Theory Related Fields 147:303-332) generalized Ball's (1988) and Busemann's (1949) theorem to (-infty)-concave (convex) measures, providing the p = infty norm foundation.",
+      "K. Ball, P. Nayar, and T. Tkocz (2016, Studia Math. 235(1):17-30; DOI 10.4064/sm8418-6-2016; arXiv:1509.05926) posed the log-concave Shannon-norm conjecture (MMX Conjectures 3.18-3.19) and proved the beta = 1/5 seminorm exponent for kappa = 0, p = 1; S. D. Kominers (Sept. 2026, A 9/16 Exponent for the Ball-Nayar-Tkocz Reverse Entropy Power Inequality, SSRN Working Paper, DOI 10.2139/ssrn.7519179, distinct from his planar covariance-identity working paper) improved that log-concave kappa = 0, p = 1 seminorm exponent from 1/5 to 9/16 (both concern kappa = 0 and remain open for beta = 1).",
+      "C. Luo (Sept. 2026, Near-Gaussian counterexamples to the Ball-Nayar-Tkocz entropy concavity conjecture, arXiv:2609.11418v2) disproved a different conjecture of Ball, Nayar, and Tkocz (2016) on entropy concavity along independent i.i.d. mixtures of log-concave random variables; that conjecture is mathematically distinct from and orthogonal to the joint-vector norm Conjecture 3.22."
+    ]
+  },
+  "primary_source": {
+    "authors": [
+      "Mokshay Madiman",
+      "James Melbourne",
+      "Peng Xu"
+    ],
+    "year": 2017,
+    "title": "Forward and Reverse Entropy Power Inequalities in Convex Geometry",
+    "venue": "Convexity and Concentration (E. Carlen, M. Madiman, E. M. Werner, eds.), IMA Volumes in Mathematics and its Applications, Vol. 161, Springer, New York",
+    "pages": "427-485",
+    "doi": "10.1007/978-1-4939-7005-6_14",
+    "arxiv_id": "1604.04225v2",
+    "url": "https://doi.org/10.1007/978-1-4939-7005-6_14",
+    "arxiv_url": "https://arxiv.org/abs/1604.04225",
+    "exact_targets": [
+      "Conjecture 3.22 (Section 3.3.3, p. 29 of arXiv:1604.04225v2; label conj:gen-bnt): Fix kappa in [-infty, 1/d]. For a symmetric kappa-concave random vector in R^2, with coordinates (U, V), it holds for any p in [1, infty] that N_p^{1/2}(U + V) <= N_p^{1/2}(U) + N_p^{1/2}(V), whenever all these quantities are finite. Equivalently, when X is a symmetric kappa-concave random vector in R^d, then for any given p in [1, infty], the function M_p^X(v) = N_p^{1/2}(<v, X>) (v != 0), M_p^X(0) = 0, defines a norm on R^d when it is finite everywhere."
+    ],
+    "pedigree_gate": {
+      "verified_date": "2026-12-04",
+      "official_colt_open_problem": false,
+      "peer_reviewed_venue": "IMA Volumes in Mathematics and its Applications, Vol. 161, Springer (2017)",
+      "openalex_id": "https://openalex.org/W2336140998",
+      "openalex_cited_by_count": 106,
+      "opencitations_cited_by_count": 56,
+      "related_bnt_2016_openalex_id": "https://openalex.org/W1953119945",
+      "related_bnt_2016_openalex_cited_by_count": 46,
+      "meets_pedigree_gate": true,
+      "pedigree_basis": "Peer-reviewed Springer IMA Vol. 161 (2017) survey/research chapter with 106 live-verified OpenAlex citations (>= 50 citation gate) and 56 OpenCitations records."
+    }
+  },
+  "step0_five_angle_audit": {
+    "angle_a_primary_and_author_followups": {
+      "status": "checked_verbatim",
+      "sources_read": [
+        "M. Madiman, J. Melbourne, and P. Xu (2017), Forward and Reverse Entropy Power Inequalities in Convex Geometry, arXiv:1604.04225v2 (both MMX16-survey-final.tex source and compiled PDF read verbatim: Def. 3.1, Thm. 3.2 Borell, Thm. 3.10 Bobkov, Thm. 3.16 & Cor. 3.17 Busemann for h_infty, Conjs. 3.18-3.19 BNT, Thm. 3.20 & Rem. 3.21, Conj. 3.22, and Jiange Li personal communication remarks on p. 29).",
+        "K. Ball, P. Nayar, and T. Tkocz (2016), A reverse entropy power inequality for log-concave random vectors, Studia Math. 235(1):17-30, arXiv:1509.05926 (only studies kappa = 0 log-concave measures).",
+        "J. Li (2018), Renyi entropy power inequality and a reverse, Studia Math. 242(3):303-319, DOI 10.4064/sm170521-5-8, arXiv:1704.02634 (explicitly restates Conjecture 3.22 in Section 3.1 and publishes the p = 2 log-concave autocorrelation proof in Section 3.2, Theorem 3.3; does not address kappa < 0 or p != 2).",
+        "J. Li, A. Marsiglietti, and J. Melbourne (2020), Further investigations of Renyi entropy power inequalities and an entropic characterization of s-concave densities, GAFA LNM 2266, Springer, DOI 10.1007/978-3-030-46762-3_4, arXiv:1901.10616v2 (1D Renyi comparisons and forward REPI; does not refute Conjecture 3.22).",
+        "M. Madiman, P. Nayar, and T. Tkocz (2020), Two remarks on generalized entropy power inequalities, GAFA LNM 2266, Springer, DOI 10.1007/978-3-030-46762-3_7, arXiv:1904.02314v1 (log-concave forward/reverse inequalities; does not address kappa < 0 Conjecture 3.22).",
+        "J. Melbourne and T. Tkocz (2021), Reversal of Renyi entropy inequalities under log-concavity, IEEE Trans. Inf. Theory 67(1):45-51, DOI 10.1109/TIT.2020.3024025, arXiv:2005.10930v1 (log-concave reversals; does not address kappa < 0 norm Conjecture 3.22).",
+        "M. Fradelizi, J. Li, and M. Madiman (2020), Concentration of information content for convex measures, Electron. J. Probab. 25:1-22, DOI 10.1214/20-EJP416, arXiv:1512.01490v4 (establishes the sharp 1D Renyi-min-entropy constant K(kappa, p) for all three signs of kappa in Section 7, Corollary 7.1 & Remark 7.3; does not address Conjecture 3.22).",
+        "M. Madiman, J. Melbourne, and C. Roberto (2023), Bernoulli sums and Renyi entropy inequalities, Bernoulli 29(2):1578-1599, DOI 10.3150/22-BEJ1511, arXiv:2103.00896 (discrete Bernoulli sums; orthogonal).",
+        "M. Madiman, J. Melbourne, and C. Roberto (2026), A Quantitative Entropy Power Inequality for Dependent Random Vectors, IEEE Trans. Inf. Theory, DOI 10.1109/TIT.2026.3655805, arXiv:2512.19002v1 (quantitative forward EPI for dependent vectors; orthogonal)."
+      ],
+      "findings": "Conjecture 3.22 is stated verbatim on p. 29 of arXiv:1604.04225v2 (label conj:gen-bnt) as open for general kappa in [-infty, 1/d] and p in [1, infty]. Subsequent work settled p = 2 for kappa >= 0 (Li 2018, Section 3.2, Theorem 3.3) and the planar uniform endpoint d = 2, kappa = 1/2 (p > 1 via Gardner-Zhang 1998 and p = 1 by continuity; 0 < p < 1 via Haddad 2024; covariance proof covering endpoints via Kominers Sept. 2026, DOI 10.2139/ssrn.7552924), but no paper in the inspected literature refutes Conjecture 3.22 or constructs any negative-kappa counterexample."
+    },
+    "angle_b_live_citation_graph_and_citing_papers": {
+      "status": "checked",
+      "database_counts": {
+        "openalex_W2336140998": 106,
+        "opencitations_doi_10.1007_978-1-4939-7005-6_14": 56,
+        "openalex_bnt2016_W1953119945": 46
+      },
+      "api_notes": "Live single-work OpenAlex lookup (work-level counts: W2336140998 = 106 citations; W1953119945 = 46 citations) and OpenCitations v2 full citation list (56 records / 52 distinct citing DOIs) succeeded on 2026-12-04. Bulk OpenAlex citing-works filter endpoints returned HTTP 429 rate-limiting during the audit, so coverage is reported from retrieved OpenCitations records and targeted arXiv API, Zenodo API, and web searches through December 2026 rather than subtracting database counts.",
+      "key_citing_papers_audited": [
+        {
+          "authors": "J. Li, A. Marsiglietti, and J. Melbourne",
+          "year": 2020,
+          "doi": "10.1007/978-3-030-46762-3_4",
+          "title": "Further investigations of Renyi entropy power inequalities and an entropic characterization of s-concave densities",
+          "overlap": "Inspected verbatim (arXiv:1901.10616v2). Studies forward REPI and 1D s-concave characterization; does not address Conjecture 3.22."
+        },
+        {
+          "authors": "J. Melbourne and T. Tkocz",
+          "year": 2021,
+          "doi": "10.1109/TIT.2020.3024025",
+          "title": "Reversal of Renyi entropy inequalities under log-concavity",
+          "overlap": "Inspected verbatim (arXiv:2005.10930v1). Studies log-concave (kappa = 0) Renyi reversals; does not address kappa < 0 norm Conjecture 3.22."
+        },
+        {
+          "authors": "M. Madiman, P. Nayar, and T. Tkocz",
+          "year": 2020,
+          "doi": "10.1007/978-3-030-46762-3_7",
+          "title": "Two remarks on generalized entropy power inequalities",
+          "overlap": "Inspected verbatim (arXiv:1904.02314v1). Does not address Conjecture 3.22."
+        },
+        {
+          "authors": "B. Jaye, G. Livshyts, G. Paouris, and P. Pivovarov",
+          "year": 2020,
+          "doi": "10.1109/TIT.2019.2961080",
+          "title": "Remarks on the Renyi Entropy of a Sum of IID Random Variables",
+          "overlap": "Studies forward Renyi EPI for sums of independent i.i.d. random variables; completely distinct from the symmetric kappa-concave joint-vector reverse-EPI norm Conjecture 3.22."
+        },
+        {
+          "authors": "Remaining 48 OpenCitations citing papers (2017-2026)",
+          "year": 2026,
+          "title": "All 52 OpenCitations citing DOI titles screened via Crossref (including Bobkov-Marsiglietti, Marsiglietti-Melbourne, Madiman-Melbourne-Roberto 2026, convex geometry and information-theoretic inequalities)",
+          "overlap": "Zero citing papers refute Conjecture 3.22 or construct a counterexample to M_p^X being a norm for symmetric kappa-concave random vectors."
+        }
+      ]
+    },
+    "angle_c_exact_phrase_and_formula_searches": {
+      "status": "checked",
+      "queries": [
+        "Web search: \"Conjecture 3.22\" \"Madiman\" \"Melbourne\" \"Xu\"",
+        "Web search: \"N_p^{1/2}(U + V)\" OR \"M_p^X\" \"kappa-concave\" \"norm\"",
+        "Web search: \"Ball, Nayar\" \"norm\" \"entropy\" \"counterexample\" OR \"disprove\"",
+        "arXiv API: all:\"reverse entropy power\" AND (all:\"kappa-concave\" OR all:\"s-concave\" OR all:\"convex measure\")",
+        "arXiv API: all:\"Busemann\" AND all:\"Renyi entropy\""
+      ],
+      "findings": "No published paper, preprint, or note refutes Conjecture 3.22 or constructs a counterexample to the norm property of M_p^X for symmetric kappa-concave random vectors."
+    },
+    "angle_d_recent_2025_2026_preprints_and_cross_field": {
+      "status": "checked",
+      "recent_papers_checked": [
+        "J. Haddad (2024), Planar radial mean bodies are convex, arXiv:2412.01475v2 (settles convexity of planar radial mean bodies in the remaining range 0 < p < 1, complementing Gardner-Zhang 1998 for p > 1 and continuity at p = 1).",
+        "S. D. Kominers (Sept. 2026), A Covariance Identity for Marginal Renyi Entropy of Planar Convex Bodies, SSRN Working Paper, DOI 10.2139/ssrn.7552924 (gives a separate covariance-identity proof covering the planar uniform endpoints d = 2, kappa = 1/2; distinct from his SSRN 9/16 log-concave seminorm paper).",
+        "S. D. Kominers (Sept. 2026), A 9/16 Exponent for the Ball-Nayar-Tkocz Reverse Entropy Power Inequality, SSRN Working Paper, DOI 10.2139/ssrn.7519179 (improves the kappa = 0, p = 1 seminorm exponent from 1/5 to 9/16; confirms active open status of the BNT/MMX norm-exponent line).",
+        "C. Luo (Sept. 2026), Near-Gaussian counterexamples to the Ball-Nayar-Tkocz entropy concavity conjecture, arXiv:2609.11418v2 (disproves BNT's separate entropy concavity conjecture along independent i.i.d. mixtures; orthogonal to joint-vector norm Conjecture 3.22).",
+        "J. Li and Z. Fu (2025), arXiv:2510.09206v4; and J. Li (2026, solo author), arXiv:2607.17576v2 and arXiv:2609.01529v2 (checked; orthogonal convex-geometry/entropy inequalities, do not address Conjecture 3.22).",
+        "M. Madiman, J. Melbourne, and C. Roberto (2026), A Quantitative Entropy Power Inequality for Dependent Random Vectors, IEEE Trans. Inf. Theory, DOI 10.1109/TIT.2026.3655805, arXiv:2512.19002v1 (quantitative forward EPI for dependent random vectors; distinct from Bernoulli sums and Renyi entropy inequalities, Bernoulli 2023, DOI 10.3150/22-BEJ1511, arXiv:2103.00896; orthogonal).",
+        "A. Marsiglietti and J. Melbourne (2026), IMRN (checked; orthogonal)."
+      ],
+      "findings": "Recent 2024-2026 preprints settle the planar uniform endpoint (d = 2, kappa = 1/2) and confirm that the BNT/MMX reverse-EPI norm problem area is active, while no paper refutes Conjecture 3.22 or constructs a negative-kappa counterexample."
+    },
+    "angle_e_zenodo_github_and_monographs": {
+      "status": "checked",
+      "zenodo_queries": [
+        {
+          "query": "\"Conjecture 3.22\" AND \"Madiman\"",
+          "total_hits": 0
+        },
+        {
+          "query": "\"reverse entropy power\" AND \"kappa-concave\"",
+          "total_hits": 0
+        },
+        {
+          "query": "\"Renyi entropy\" AND \"norm\" AND \"Busemann\"",
+          "total_hits": 0
+        },
+        {
+          "query": "\"1604.04225\" AND \"entropy\"",
+          "total_hits": 0
+        }
+      ],
+      "findings": "Zero matching Zenodo records, zero matching GitHub repositories, and 100% orthogonal to all 56 existing repository packages."
+    }
+  },
+  "closest_prior_art": [
+    {
+      "citation": "M. Madiman, J. Melbourne, and P. Xu (2017), Forward and Reverse Entropy Power Inequalities in Convex Geometry, IMA Vol. 161, Springer, pp. 427-485 (DOI 10.1007/978-1-4939-7005-6_14; arXiv:1604.04225v2).",
+      "relation": "Primary source posing Conjecture 3.22 verbatim on p. 29 (Section 3.3.3), establishing the p = infty case for all kappa in [-infty, 1/d] (Theorem 3.16 & Corollary 3.17), and noting Jiange Li's proof for p = 2, kappa = 0."
+    },
+    {
+      "citation": "J. Li (2018), Renyi entropy power inequality and a reverse, Studia Math. 242(3):303-319 (DOI 10.4064/sm170521-5-8; arXiv:1704.02634).",
+      "relation": "Restates Conjecture 3.22 in Section 3.1 and publishes the p = 2 log-concave (kappa >= 0) autocorrelation proof in Section 3.2, Theorem 3.3."
+    },
+    {
+      "citation": "M. Fradelizi, J. Li, and M. Madiman (2020), Concentration of information content for convex measures, Electron. J. Probab. 25:1-22 (DOI 10.1214/20-EJP416; arXiv:1512.01490v4).",
+      "relation": "Proves the sharp 1D Renyi-min-entropy comparison constant K(kappa, p) for all three signs of kappa in (-infty, 1) in Section 7, Corollary 7.1 and Remark 7.3, which we combine with MMX Theorem 3.16 in Theorem 3(2)."
+    },
+    {
+      "citation": "R. J. Gardner and G. Zhang (1998), Affine inequalities and radial mean bodies (Amer. J. Math. 120(3):505-528); J. Haddad (2024), Planar radial mean bodies are convex (arXiv:2412.01475v2); S. D. Kominers (Sept. 2026), A Covariance Identity for Marginal Renyi Entropy of Planar Convex Bodies (SSRN DOI 10.2139/ssrn.7552924).",
+      "relation": "Settle the positive-kappa planar uniform endpoint (d = 2, kappa = 1/2): Gardner-Zhang (1998) yields p > 1 (and p = 1 by continuity), Haddad (2024) settles 0 < p < 1, and Kominers (2026) gives a separate covariance-identity proof covering the endpoints; orthogonal to our negative-kappa refutation across all finite p >= 1 and d >= 2."
+    },
+    {
+      "citation": "K. Ball, P. Nayar, and T. Tkocz (2016), A reverse entropy power inequality for log-concave random vectors, Studia Math. 235(1):17-30 (DOI 10.4064/sm8418-6-2016; arXiv:1509.05926).",
+      "relation": "Posed the log-concave (kappa = 0, p = 1) precursor (Conjectures 3.18-3.19 in MMX) and proved the beta = 1/5 seminorm exponent; remains open for kappa = 0, beta = 1."
+    },
+    {
+      "citation": "S. D. Kominers (Sept. 2026), A 9/16 Exponent for the Ball-Nayar-Tkocz Reverse Entropy Power Inequality, SSRN Working Paper (DOI 10.2139/ssrn.7519179).",
+      "relation": "Most recent 2026 progress on the log-concave (kappa = 0, p = 1) seminorm exponent (1/5 -> 9/16); orthogonal to our kappa < 0 refutation across all p in [1, infty)."
+    }
+  ],
+  "unresolved_gaps": [
+    "Bulk OpenAlex citing-works filter endpoints returned HTTP 429 rate-limiting on 2026-12-04 (live work-level count is 106 for W2336140998 and live citing filter returns 101 records); forward-citation screening relied on the 56 retrieved OpenCitations v2 records (52 distinct citing DOIs), targeted Crossref/OpenAlex lookups, arXiv API, Zenodo REST API, and web searches through December 2026, so unretrieved OpenAlex citing works beyond the matched identifiers remain a standard coverage caveat.",
+    "Conjecture 3.22 restricted to kappa in [0, 1/d] for p in [1, infty) \\ {2} outside the settled planar uniform endpoint (d = 2, kappa = 1/2) (including Ball-Nayar-Tkocz Conjectures 3.18-3.19 at kappa = 0, p = 1) remains open, as does the intermediate negative window kappa in [kappa_*(p), 0) (where kappa_*(p) is the exact strip-Pareto derivative-violation threshold, not the unknown global supremum of the failure range over all kappa-concave laws) and whether the global quasinorm constant at kappa = -infty is finite or +infty."
+  ]
+}
