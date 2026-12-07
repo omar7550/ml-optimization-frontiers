@@ -1,0 +1,182 @@
+{
+  "problem_id": "marchal_arbel_2017_beta_functional_inequalities",
+  "audit_date": "2026-12-07",
+  "domain": "probability_concentration_functional_inequalities_optimal_transport",
+  "verdict": "PARTIAL_OVERLAP",
+  "exact_match": false,
+  "angles_completed": ["A", "B", "C", "D", "E"],
+  "no_exact_duplicate_found_in_searched_sources": true,
+  "novelty_scope_breakdown": {
+    "newly_proved_in_this_package": [
+      "Theorem 1 (Standard Log-Sobolev / Herbst Obstructions Across All Beta(alpha, beta)): proves that neither the Euclidean Log-Sobolev/Herbst method nor the standard uniform-Gamma Jacobi Log-Sobolev/Herbst method can recover the optimal sub-Gaussian proxy variance sigma^2_opt(Beta(alpha, beta)) for ANY (alpha, beta) in R_{>0}^2. Specifically: (a) proves the universal bounded non-strict sub-Gaussianity obstruction C_LS^Euc(mu) >= C_exp(mu) > sigma^2_opt(mu) for every bounded non-strictly-sub-Gaussian law mu (hence every asymmetric Beta(alpha, beta) with alpha != beta), with globally certified rational separation for Beta(1, 2) (sigma^2_opt < 620/10000 < 6349/100000 < C_exp <= C_LS^Euc) and Beta(1, 3) (sigma^2_opt < 490/10000 < 5211/100000 < C_exp <= C_LS^Euc); (b) proves an exact rational Neumann-cubic Poincare obstruction C_LS^Euc(alpha, alpha) >= C_P^Euc(alpha, alpha) >= (3*alpha^2 + 9*alpha + 5)/(12*alpha*(alpha+1)*(2*alpha+5)) > sigma^2_opt(alpha, alpha) = 1/(4*(2*alpha+1)) for every symmetric Beta(alpha, alpha) (all alpha > 0), blowing up as 1/(12*alpha) as alpha -> 0+ and yielding 1/12 < 17/168 < 1/pi^2 at alpha = 1; (c) proves that the standard uniform-Gamma Jacobi Herbst bound 1/(4*rho_LS(alpha, beta)) >= 1/(4*(alpha+beta)) strictly exceeds the Elder bound 1/(4*(alpha+beta+1)) >= sigma^2_opt(alpha, beta) for every (alpha, beta) in R_{>0}^2 (factor-of-2 loss at arcsine Beta(1/2, 1/2)).",
+      "Theorem 2 (Tilted Stein/Kummer-Jacobi Herbst & Asymmetric Spectral-Gap Separation): combines the Beta Stein identity of Saumard (2018/2019, arXiv:1804.03926; equivalently Marchal & Arbel's Kummer ODE in arXiv:1705.00048v2) tested on an exponential with the full-range sharp symmetric Jacobi LSI rho_LS(alpha, alpha) = 2*alpha (established for all alpha > 0 by Mueller & Weissler 1982 and reproduced in eq. (3.6) of Ivanisvili et al. 2022, alongside an elementary local CD(2*alpha-1, 2*alpha) polynomial SOS certificate for alpha >= 1/2) to deliver a 3-line functional-analytic proof of sigma^2_opt(Beta(alpha, alpha)) = 1/(4*(2*alpha+1)) across ALL alpha > 0; and in Part (c) proves the universal asymmetric Jacobi LSI-spectral-gap separation rho_LS(alpha, beta) <= ((alpha+beta)/2)*inf_{lambda != 0} (lambda*psi'(lambda))/(lambda*psi'(lambda) - psi(lambda)) < alpha + beta = lambda_1(alpha, beta) for every alpha != beta (certified < 976/1000*(1+b) for Beta(1, 2) and < 943/1000*(1+b) for Beta(1, 3)), showing that for rho in ((alpha+beta)/2, alpha+beta) the displayed tilted differential inequality yields only the super-quadratic growth exponent p(rho) = 2*rho/(2*rho - (alpha+beta)) > 2.",
+      "Theorem 3 (Central-Interval Tent Domination Lemma & All-alpha > 0 Symmetric Beta T_1 Transport Equality): (a) establishes the exact 1D Lorenz-Kantorovich representation sup_{||f||_Lip <= 1} L_{f(X)-Ef(X)}(q) = sup_{a in A_q} int_0^1 |a(p) - q*p| dF_mu^{-1}(p); (b) proves the Central-Interval Tent Domination Lemma int_r^{1-r} |a(p) - q*p| dp <= int_r^{1-r} min(q*p, (1-q)*(1-p)) dp for all q in (0, 1), r in [0, 1/2], and a in A_q via a 4-orthant pointwise argument (r >= q) and a 3-piece zero-component reduction + joint convexity on the triangle r <= w_1 <= w_2 <= 1 - r (0 <= r < q <= 1/2); (c) unifies symmetric log-concave laws (alpha >= 1, via Bobkov 1996 + comonotone convex order with strict sublevel atom handling) and symmetric U-shaped laws (0 < alpha <= 1, via layer-cake Tonelli + Part (b) + explicit Stieltjes jump bound at p = 1/2) to prove universal 1-Lipschitz convex-order domination f(X) - E f(X) <=_cx X - E X and hence the exact Wasserstein-1 transport-entropy equality c_{T_1}(Beta(alpha, alpha)) = sigma^2_opt(Beta(alpha, alpha)) = 1/(4*(2*alpha+1)) for ALL symmetric alpha > 0 via Bobkov-Gotze (1999).",
+      "Theorem 4 (Sharp Necessity & Exact Three-Phase T_1-vs-Sub-Gaussian Separation on [0, 1]): building on the credited p = 1/6 strict sub-Gaussianity threshold and unique positive optimizer of Arbel-Marchal-Nguyen (2020, Sec. 3.2.1) and Atouani-Marchal-Arbel (2025, Thm. 3.1) on the symmetric 3-point family mu_p = p*delta_0 + (1-2p)*delta_{1/2} + p*delta_1 (with mu_0 = delta_{1/2}), we prove: (a) the exact identity c_{T_1}(mu_p) = max(sigma^2_opt(mu_p), sigma^2_fold(p)) with sigma^2_fold(p) = (1 - 4p)/(8*ln((1-2p)/(2p))) (sigma^2_fold(1/4) = 1/16, sigma^2_fold(1/2) = 0); (b) strict monotonicity of u*(p) on (0, 1/6) and the exact three-phase trichotomy 0 < p_* < 1/6 < 1/4 <= 1/2 (universal 1-Lipschitz convex-order domination iff p >= 1/4; strict T_1-vs-sub-Gaussian separation c_{T_1}(mu_p) > sigma^2_opt(mu_p) iff 0 < p < p_* with unique crossing p_* in (7749/100000, 7750/100000) approx 0.077494965 certified via logarithmic elasticity separation on u in (0, 7] and an explicit analytic tail proof on u >= 7, small-p asymptotic gap (ln 2)/(8*(ln(1/p))^2)*(1+o(1)), and certified relative excess > +13.3% at p = 1/100); (c) the universal symmetric convex-order envelope X_nu - 1/2 <=_cx X_{mu_{p_bar}} - 1/2 (p_bar = E_nu[|X - 1/2|]) lifting strict separation to an explicit strictly positive C^infty symmetric density rho on [0, 1] (sigma^2_opt(rho) < 429/10000 < 445/10000 < c_{T_1}(rho))."
+    ],
+    "prior_art_overlap_and_foundations_attributed": [
+      "Carl E. Mueller and Fred B. Weissler (1982, Journal of Functional Analysis 48(2):252-283, DOI 10.1016/0022-1236(82)90069-6, 'Hypercontractivity for the heat semigroup for ultraspherical polynomials and on the n-sphere') established the sharp logarithmic Sobolev inequality for ultraspherical measures across the full parameter range lambda > -1/2; setting lambda = alpha - 1/2 and changing variables to [0, 1] gives the sharp symmetric Jacobi LSI rho_LS(alpha, alpha) = 2*alpha for EVERY alpha > 0 (including 0 < alpha < 1/2).",
+      "Paata Ivanisvili, Alexander Lindenberger, Paul F. X. Muller, and Michael Schmuckenschlager (2022, Revista Matematica Iberoamericana 38(4):1335-1348, DOI 10.4171/RMI/1305, 'Hypercontractivity on the unit circle for ultraspherical measures: linear case') reproduced the full-range ultraspherical LSI in eq. (3.6) and proved the sharp symmetric Beta MGF bound in Theorem 3.1 via a small-perturbation limit (partial overlap with the symmetric Beta MGF recovery in Theorem 2(b)).",
+      "Adrien Saumard (2019, Bernoulli 25(4B):3978-4006, DOI 10.3150/19-BEJ1117, arXiv:1804.03926 [2018], 'Weighted Poincare inequalities, concentration inequalities and tail bounds related to the Stein kernels in dimension one') explicitly gave the Beta Stein kernel tau_{alpha,beta}(x) = x(1-x)/(alpha+beta), the sharp weighted Beta Poincare inequality, and concentration/tail estimates for every positive Beta parameter pair; our Theorem 2(a) tilted identity is this Beta Stein identity tested on an exponential (and also follows from Marchal & Arbel's Kummer ODE in arXiv:1705.00048v2).",
+      "Julyan Arbel, Olivier Marchal, and Hien D. Nguyen (2020, ESAIM: Probability and Statistics 24:39-55, DOI 10.1051/ps/2019018, arXiv:1901.09188, 'On strict sub-Gaussianity, optimal proxy variance and symmetry for bounded random variables') studied strict sub-Gaussianity and skewness (kappa_3 = 0) and in Section 3.2.1 already analyzed the symmetric three-point family and proved failure of strict sub-Gaussianity below p = 1/6.",
+      "Soufiane Atouani, Olivier Marchal, and Julyan Arbel (2025, arXiv:2510.06132, 'Optimal sub-Gaussian variance proxy for 3-mass distributions', Theorem 3.1) already proved the p = 1/6 strict sub-Gaussianity threshold and existence of a unique positive optimizer below p = 1/6 on the affine-rescaled symmetric three-point family (partial overlap with the threshold/uniqueness portion of Theorem 4(b2); our novel three-point contributions are the optimizer monotonicity argument, exact T_1 crossing p_* approx 0.077494965, three-phase hierarchy, and C^infty folded-witness lift).",
+      "Olivier Marchal and Julyan Arbel (2017, Electronic Communications in Probability 22(54):1-14, DOI 10.1214/17-ECP92, arXiv:1705.00048v2) proved in Theorem 1 (Section 2.1) the exact optimal sub-Gaussian proxy variance sigma^2_opt(Beta(alpha, alpha)) = 1/(4*(2*alpha+1)) and general upper bound sigma^2_opt(Beta(alpha, beta)) <= 1/(4*(alpha+beta+1)) via Kummer's confluent hypergeometric ODE / Riccati inequality, and explicitly posed in Section 1 (Introduction, p. 2 of arXiv v2) the open problem of supplementing their Beta proof with classical functional-analytic tools.",
+      "Sergey G. Bobkov (1996, The Annals of Probability 24(1):35-48, DOI 10.1214/aop/1042644706, 'Extremal properties of half-spaces for log-concave distributions') proved extremal half-space isoperimetry for 1D log-concave measures, underpinning the alpha >= 1 (symmetric log-concave) branch of Theorem 3(c).",
+      "Sergey G. Bobkov and Friedrich Gotze (1999, Journal of Functional Analysis 163(1):1-28) established the exact duality c_{T_1}(mu) = sup_{||f||_Lip <= 1} sigma^2_opt(f(X)), used in Theorems 3 and 4.",
+      "Dominique Bakry, Ivan Gentil, and Michel Ledoux (2014, Analysis and Geometry of Markov Diffusion Operators, Springer, Theorem 5.7.4 and Section 2.7.4) established CD(rho, n) => rho_LS >= rho*n/(n-1) for diffusions including Jacobi operators.",
+      "Michel Ledoux (1999, Seminaire de Probabilites XXXIII, pp. 120-216, Numdam SPS_1999__33__120_0) derived Bernoulli concentration via a modified logarithmic Sobolev inequality (distinct from the classical quadratic-gradient Euclidean LSI).",
+      "Michael Kearns and Lawrence K. Saul (1998, UAI), Erik Ordentlich and Marcelo J. Weinberger (2005, IEEE Trans. Inform. Theory 51(5):1836-1840), and Daniel Berend and Aryeh Kontorovich (2013, ECP 18(3):1-7) derived the sharp Bernoulli sub-Gaussian proxy variance and Pinsker refinement.",
+      "Maciej Skorski (2023, Modern Stochastics: Theory and Applications 10(2):211-228, DOI 10.15559/23-vmsta223), Alexander Henzi and Lutz Dumbgen (2023, Statistics & Probability Letters 195:109783, DOI 10.1016/j.spl.2023.109783), and Mathias Barreto, Olivier Marchal, and Julyan Arbel (2026, Statistics & Probability Letters 228:110555, DOI 10.1016/j.spl.2025.110555, 'Optimal sub-Gaussian variance proxy for truncated Gaussian and exponential random variables') studied Beta moment/tail bounds and truncated Gaussian/exponential variance proxies without addressing the Beta T_1 transport-entropy or Euclidean/Jacobi LSI obstruction questions."
+    ]
+  },
+  "primary_source": {
+    "authors": ["Olivier Marchal", "Julyan Arbel"],
+    "year": 2017,
+    "title": "On the sub-Gaussianity of the Beta and Dirichlet distributions",
+    "venue": "Electronic Communications in Probability",
+    "volume": "22",
+    "paper_number": "54",
+    "pages": "1-14",
+    "arxiv_id": "1705.00048v2",
+    "doi": "10.1214/17-ECP92",
+    "url": "https://projecteuclid.org/journals/electronic-communications-in-probability/volume-22/issue-none/On-the-sub-Gaussianity-of-the-Beta-and-Dirichlet-distributions/10.1214/17-ECP92.full",
+    "arxiv_url": "https://arxiv.org/abs/1705.00048",
+    "exact_targets": [
+      {
+        "label": "Explicit Open Problem (Section 1, Introduction, p. 2 of arXiv:1705.00048v2; Beta sub-Gaussianity is Theorem 1 in Section 2.1)",
+        "quote": "We briefly present here classical proof techniques for sub-Gaussianity hinging on certain tools from functional analysis. We show how they apply in the Bernoulli setting, and let as an interesting open problem how our proof in the Beta distribution setting could be supplemented by these same functional analysis tools."
+      }
+    ],
+    "pedigree_gate": {
+      "verified_date": "2026-12-04",
+      "official_colt_open_problem": false,
+      "peer_reviewed_venue": "Electronic Communications in Probability, Vol. 22 (2017), paper no. 54, pp. 1-14",
+      "openalex_id": "https://openalex.org/W2610858089",
+      "openalex_cited_by_count": 100,
+      "opencitations_count": 31,
+      "meets_pedigree_gate": true,
+      "pedigree_basis": "Peer-reviewed Electronic Communications in Probability (2017) paper with 100 live-verified OpenAlex API citations (W2610858089, verified 2026-12-04 via https://api.openalex.org/works/https://doi.org/10.1214/17-ECP92, double the >= 50 citation gate) and 31 OpenCitations DOI citations."
+    }
+  },
+  "step0_five_angle_audit": {
+    "angle_a_primary_and_author_followups": {
+      "status": "checked_verbatim",
+      "sources_read": [
+        "O. Marchal and J. Arbel (2017), On the sub-Gaussianity of the Beta and Dirichlet distributions, arXiv:1705.00048v2 (Section 1, Introduction, p. 2 open problem; Theorem 1 in Section 2.1).",
+        "J. Arbel, O. Marchal, and H. D. Nguyen (2020), On strict sub-Gaussianity, optimal proxy variance and symmetry for bounded random variables, ESAIM:PS 24:39-55 (arXiv:1901.09188, Section 3.2.1 three-point family).",
+        "S. Atouani, O. Marchal, and J. Arbel (2025), Optimal sub-Gaussian variance proxy for 3-mass distributions, arXiv:2510.06132 (Theorem 3.1 three-point p = 1/6 threshold and unique optimizer)."
+      ],
+      "search_summary": "The Section 1 (p. 2) functional-analytic open problem remains unresolved in Marchal & Arbel (2017); Arbel-Marchal-Nguyen (2020, Sec. 3.2.1) and Atouani-Marchal-Arbel (2025, Thm. 3.1) already establish the p = 1/6 strict sub-Gaussianity threshold and unique positive optimizer on the symmetric three-point family (credited as partial overlap in Theorem 4(b2)), without addressing T_1 transport, Euclidean/Jacobi LSI obstructions, or the p_* crossing."
+    },
+    "angle_b_live_citation_graph_and_citing_papers": {
+      "status": "checked",
+      "database_counts": {
+        "openalex_W2610858089": 100,
+        "opencitations_doi_10.1214_17_ecp92": 31
+      },
+      "api_notes": "Single-work OpenAlex DOI lookup (W2610858089) succeeded live on 2026-12-04 returning 100 citations. OpenCitations v2 API returned 31 citing DOIs, whose titles and metadata were resolved via OpenAlex direct DOI lookups. Additional targeted literature verification on 2026-12-07 identified exact prior-art overlaps in Mueller & Weissler (1982), Ivanisvili et al. (2022), Saumard (2018/2019), and Atouani-Marchal-Arbel (2025), updating the verdict to PARTIAL_OVERLAP.",
+      "key_citing_and_related_papers_audited": [
+        {
+          "authors": "Carl E. Mueller and Fred B. Weissler",
+          "year": 1982,
+          "doi": "10.1016/0022-1236(82)90069-6",
+          "title": "Hypercontractivity for the heat semigroup for ultraspherical polynomials and on the n-sphere",
+          "venue": "Journal of Functional Analysis 48(2):252-283",
+          "search_summary": "Establishes the sharp ultraspherical LSI across the full parameter range lambda > -1/2, yielding rho_LS(alpha, alpha) = 2*alpha for all alpha > 0 after affine rescaling to [0, 1]. Directly credited in Theorem 2(b)."
+        },
+        {
+          "authors": "Paata Ivanisvili, Alexander Lindenberger, Paul F. X. Muller, and Michael Schmuckenschlager",
+          "year": 2022,
+          "doi": "10.4171/RMI/1305",
+          "title": "Hypercontractivity on the unit circle for ultraspherical measures: linear case",
+          "venue": "Revista Matematica Iberoamericana 38(4):1335-1348",
+          "search_summary": "Reproduces the full-range ultraspherical LSI in eq. (3.6) and derives the sharp symmetric Beta MGF bound in Theorem 3.1 via a small-perturbation limit. Directly credited as partial overlap for Theorem 2(b)."
+        },
+        {
+          "authors": "Adrien Saumard",
+          "year": 2019,
+          "doi": "10.3150/19-BEJ1117",
+          "arxiv_id": "1804.03926",
+          "title": "Weighted Poincare inequalities, concentration inequalities and tail bounds related to the Stein kernels in dimension one",
+          "venue": "Bernoulli 25(4B):3978-4006",
+          "search_summary": "Explicitly establishes the Beta Stein kernel tau_{alpha,beta}(x) = x(1-x)/(alpha+beta), sharp weighted Beta Poincare inequality, and concentration bounds for all alpha, beta > 0. Directly credited in Theorem 2(a)."
+        },
+        {
+          "authors": "Julyan Arbel, Olivier Marchal, and Hien D. Nguyen",
+          "year": 2020,
+          "doi": "10.1051/ps/2019018",
+          "arxiv_id": "1901.09188",
+          "title": "On strict sub-Gaussianity, optimal proxy variance and symmetry for bounded random variables",
+          "venue": "ESAIM: Probability and Statistics 24:39-55",
+          "search_summary": "Studies strict sub-Gaussianity (kappa_3 = 0) and in Section 3.2.1 proves failure of strict sub-Gaussianity below p = 1/6 on the symmetric three-point family; does not address Euclidean/Jacobi LSI obstructions or Beta T_1 transport-entropy equality."
+        },
+        {
+          "authors": "Soufiane Atouani, Olivier Marchal, and Julyan Arbel",
+          "year": 2025,
+          "arxiv_id": "2510.06132",
+          "title": "Optimal sub-Gaussian variance proxy for 3-mass distributions",
+          "venue": "arXiv preprint (October 2025)",
+          "search_summary": "Theorem 3.1 establishes the p = 1/6 strict sub-Gaussianity threshold and unique positive optimizer below p = 1/6 on the affine-rescaled symmetric three-point family; does not prove optimizer monotonicity, T_1 transport equality, the p_* crossing, or the C^infty folded-witness separation."
+        },
+        {
+          "authors": "Maciej Skorski",
+          "year": 2023,
+          "doi": "10.15559/23-vmsta223",
+          "title": "Bernstein-type bounds for beta distribution",
+          "venue": "Modern Stochastics: Theory and Applications 10(2):211-228",
+          "search_summary": "Derives Bernstein-type moment bounds for Beta distributions; does not address Log-Sobolev/Herbst or T_1(c) transport inequalities."
+        },
+        {
+          "authors": "Alexander Henzi and Lutz Dumbgen",
+          "year": 2023,
+          "doi": "10.1016/j.spl.2023.109783",
+          "title": "Some new inequalities for beta distributions",
+          "venue": "Statistics & Probability Letters 195:109783",
+          "search_summary": "Establishes sharper tail/variance inequalities for Beta distributions via elementary/CDF methods; does not address Log-Sobolev, Jacobi CD, or T_1 transport-entropy equality."
+        },
+        {
+          "authors": "Mathias Barreto, Olivier Marchal, and Julyan Arbel",
+          "year": 2026,
+          "doi": "10.1016/j.spl.2025.110555",
+          "title": "Optimal sub-Gaussian variance proxy for truncated Gaussian and exponential random variables",
+          "venue": "Statistics & Probability Letters 228:110555 (February 2026)",
+          "search_summary": "Determines optimal sub-Gaussian variance proxies for truncated Gaussian and exponential distributions; does not address Beta Log-Sobolev or T_1 transport-entropy inequalities."
+        }
+      ]
+    },
+    "angle_c_exact_phrase_and_formula_searches": {
+      "status": "checked",
+      "queries": [
+        "Web search: \"Marchal\" \"Arbel\" \"open problem\" \"functional analysis\" OR \"Log-Sobolev\" OR \"transport\"",
+        "Web search: \"On the sub-Gaussianity of the Beta and Dirichlet distributions\" \"Herbst\" OR \"Log-Sobolev\" OR \"T_1\"",
+        "Web search: \"Beta distribution\" \"T_1\" OR \"transport-entropy\" \"optimal\" \"1/(4(2\" OR \"sub-Gaussian\"",
+        "Web search: \"Jacobi\" \"log-Sobolev\" \"Beta\" \"sub-Gaussian\" \"Herbst\" OR \"10.4171/rmi/1305\" OR \"10.1016/0022-1236(82)90069-6\"",
+        "Web search: \"arXiv:1804.03926\" Saumard; \"arXiv:2510.06132\" Atouani Marchal Arbel"
+      ],
+      "search_summary": "Identified exact partial overlaps for the full-range symmetric Jacobi LSI / MGF bound (Mueller & Weissler 1982; Ivanisvili et al. 2022), Beta Stein kernel identity (Saumard 2018/2019), and three-point p = 1/6 threshold/uniqueness (Arbel-Marchal-Nguyen 2020; Atouani-Marchal-Arbel 2025). No published article or preprint contains Theorem 1's universal Euclidean/uniform-Jacobi obstructions, Theorem 2(c)'s asymmetric Jacobi LSI-spectral-gap separation, Theorem 3's Central-Interval Tent Domination Lemma and all-alpha > 0 symmetric Beta T_1 equality, or Theorem 4's optimizer monotonicity, exact T_1 crossing p_* approx 0.077495, and smooth C^infty folded-witness separation."
+    },
+    "angle_d_domain_databases_and_forums": {
+      "status": "checked",
+      "venues_checked": [
+        "N. Gozlan and C. Leonard (2010), Transport inequalities. A survey, Probability Surveys 7:225-285 (arXiv:1003.3852)",
+        "D. Bakry, I. Gentil, and M. Ledoux (2014), Analysis and Geometry of Markov Diffusion Operators",
+        "S. G. Bobkov (1996, Ann. Probab. 24(1):35-48) and S. G. Bobkov & F. Gotze (1999)",
+        "C. E. Mueller & F. B. Weissler (1982) and P. Ivanisvili et al. (2022)",
+        "OpenReview and public preprint archives"
+      ],
+      "search_summary": "Gozlan & Leonard (2010) surveys Bobkov-Gotze T_1 duality without Beta optimal T_1 constants or the U-shaped symmetric Beta tent-domination theorem. Mueller & Weissler (1982) and Ivanisvili et al. (2022) cover the full-range symmetric ultraspherical/Jacobi LSI and small-perturbation MGF bound, now credited explicitly."
+    },
+    "angle_e_preprints_zenodo_github": {
+      "status": "checked",
+      "queries": [
+        "Zenodo API: q=\"Marchal\" \"Arbel\" OR \"1705.00048\" OR \"Beta\" \"sub-Gaussian\" -> 0 matching proofs",
+        "arXiv API / web search: 3-mass / Beta sub-Gaussian / Stein kernel 2018..2026 -> identified Saumard (1804.03926), Arbel-Marchal-Nguyen (1901.09188), Atouani-Marchal-Arbel (2510.06132), Barreto-Marchal-Arbel (10.1016/j.spl.2025.110555)",
+        "GitHub: jarbel/Beta-sub-Gaussian -> original numerical scripts, 0 T_1 or LSI obstruction proofs"
+      ],
+      "search_summary": "All identified preprints and papers with partial overlap are credited explicitly above; no source contains our novel Theorems 1, 2(c), 3, or 4(a, b1, b3, c)."
+    }
+  },
+  "unresolved_gaps": [
+    "OpenAlex bulk citing-works query (works?filter=cites:W2610858089) and Semantic Scholar Graph API returned HTTP 429 during the initial citation crawl; compensated via single-work OpenAlex DOI lookup (100 citations for W2610858089), OpenCitations v2 citing-DOI enumeration (31 DOIs resolved), arXiv/Zenodo/CrossRef lookups, and targeted web searches through December 2026."
+  ],
+  "recall_caveat": "PARTIAL_OVERLAP accurately records every verified overlap (Mueller & Weissler 1982, Ivanisvili et al. 2022, Saumard 2018/2019, Arbel-Marchal-Nguyen 2020, Atouani-Marchal-Arbel 2025) while confirming no exact duplicate of the novel theorems across searched venues through 2026-12-07; this does not mathematically guarantee absence of unindexed private manuscripts."
+}
