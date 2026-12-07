@@ -1,0 +1,170 @@
+{
+  "problem_id": "lu_freund_nesterov_2018_relative_strong_convexity",
+  "problem": "Explicit all-budget geometric BFOM lower complexity bound and exact regular-class worst-case tightness of the geometric middle terms of the Primal Gradient Scheme (Algorithm 1, Theorem 3.1, eq. (26)) and Dual Averaging Scheme (Algorithm 2, Theorem 3.2, eq. (32)) of Haihao Lu, Robert M. Freund, and Yurii Nesterov (SIAM Journal on Optimization, Vol. 28, No. 1, pp. 333-354, 2018; arXiv:1610.05708v3) on the class B_{mu,L} of convex functions that are both L-smooth and mu-strongly convex relative to a reference kernel h (0 < mu < L), addressing the strongly-convex counterpart of Section 3.4 ('Questions: Accelerated Methods, Conjugate Duality, Choosing the Reference Function').",
+  "verdict": "NOT_FOUND",
+  "exact_match": "no",
+  "step0_sweep_date": "2026-12-03",
+  "angles_completed": ["A", "B", "C", "D", "E"],
+  "no_exact_duplicate_found_in_searched_sources": true,
+  "pedigree_verification": {
+    "doi": "10.1137/16M1099546",
+    "openalex_id": "https://openalex.org/W2535496140",
+    "openalex_cited_by_count": 529,
+    "opencitations_coci_count": 187,
+    "verified_date": "2026-12-03",
+    "venue_tier": "SIAM Journal on Optimization (SIOPT), Vol. 28, No. 1, pp. 333-354, 2018 (529 reproduced OpenAlex citations, 187 reproduced OpenCitations citations)"
+  },
+  "primary_source": {
+    "authors": [
+      "Haihao Lu",
+      "Robert M. Freund",
+      "Yurii Nesterov"
+    ],
+    "title": "Relatively-Smooth Convex Optimization by First-Order Methods, and Applications",
+    "venue": "SIAM Journal on Optimization, Vol. 28, No. 1, pp. 333-354",
+    "year": 2018,
+    "doi": "10.1137/16M1099546",
+    "arxiv_id": "1610.05708v3",
+    "arxiv_published": "2016-10-18",
+    "arxiv_updated": "2017-10-10",
+    "target_claim": "Section 3.1 Theorem 3.1, eq. (26) (TeX label 'joint'): f(x^k) - f(x) <= mu D_h(x, x^0) / ((1 + mu/(L - mu))^k - 1); Section 3.2 Theorem 3.2, eq. (32) (TeX label 'eq-DRate'): min_{i=1,...,k} {f(x^i)} - f(x) <= mu h(x) / ((1 + mu/(L - mu))^k - 1); Section 3.4: 'One avenue for further research is to answer the question whether one can develop computational guarantees for an accelerated method in the case when f is L-smooth relative to the reference function h?'"
+  },
+  "searched_sources": [
+    "Angle A: Full TeX source of arXiv:1610.05708v3 (Norm-free-revision-v17-sl.tex, Sections 1.2, 3.1, 3.2, 3.4, Algorithms 1-2, Theorems 3.1-3.2, eqs. (26) and (32)), Dragomir, Taylor, d'Aspremont, and Bolte (Math. Program. 194:41-83, 2022, arXiv:1911.08510v3 full TeX source main.tex), Dragomir Ph.D. thesis (2021, Theorem 3.12 and convex oversized-step analysis), Bauschke-Bolte-Teboulle (Math. Oper. Res. 42(2):330-348, 2017), Teboulle (Math. Program. 2018, DOI: 10.1007/s10107-018-1284-2, abstract), Hanzely-Richtarik-Xiao (COAP 79:405-440, 2021, arXiv:1808.03045v3), and Gutman-Pena (Math. Program. 198:443-469, 2023, DOI: 10.1007/s10107-022-01779-7, arXiv:1812.10198v7).",
+    "Angle B: OpenAlex live record W2535496140 (529 citations reproduced) and W2989762492 (Dragomir et al. 2022, 119 citations reproduced), OpenCitations COCI API (187 citations reproduced for 10.1137/16M1099546), Semantic Scholar forward-citation screening, plus arXiv and web sweeps through December 2026 with direct inspection of closest 2025-2026 papers: Scieur (arXiv:2609.38741v1), Yamashita-Takahashi-Takeda (arXiv:2609.34773v2), Aguirre-Ostrovskii (arXiv:2607.27476v1), Merchav-Sabach-Teboulle (Math. Program. 2026, DOI: 10.1007/s10107-026-02423-4), Leplat (arXiv:2508.18764v3), and Nilsson-Giselsson (arXiv:2504.18296v1).",
+    "Angle C: Exact phrase and formula queries across arXiv API and web search for 'relative strong convexity', 'relatively strongly convex', 'Bregman' AND 'relatively smooth' AND 'lower bound', 'relative smoothness' AND 'relative strong convexity' AND 'acceleration', '1610.05708', and 'Lu, Freund, and Nesterov' AND ('tight' OR 'exact' OR 'lower bound').",
+    "Angle D: PEPit repository tree audit (PerformanceEstimation/PEPit master: only mu = 0 examples no_lips_in_function_value.py, no_lips_in_bregman_divergence.py, bregman_proximal_point.py, no_lips_1.py, no_lips_2.py), original Bregman PEP repository, PEPFlow repository tree audit (pepflow-lib/PEPFlow main: 333 files, 0 Bregman/relatively-smooth files), rstation.ai/problems/math/papers (28,663 bytes, 0 relevant hits), lefttosolve.com (236,069 bytes, 0 relevant hits).",
+    "Angle E: Zenodo REST API queried with 6 explicit AND queries (0 relevant hits; 1 unrelated Vietnamese Fejer-inequality record 6556261 matching Sever S. Dragomir; all 6 counts reproduced), GitHub repository search via gh CLI (0 relevant repos), evidencepress.org/sitemap.xml full scan (10,904 URLs, 0 relevant hits), aixiv.science check (1,027 bytes, 0 hits)."
+  ],
+  "zenodo_search_log": [
+    {"query": "\"relative strong convexity\" AND (\"lower bound\" OR \"optimal\" OR \"tight\" OR \"acceleration\")", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"relatively strongly convex\" AND (\"lower bound\" OR \"optimal\" OR \"tight\" OR \"acceleration\")", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"Lu\" AND \"Freund\" AND \"Nesterov\" AND (\"lower bound\" OR \"tight\" OR \"PEP\" OR \"relative\")", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"Bregman\" AND \"relatively smooth\" AND (\"strongly convex\" OR \"strong convexity\") AND (\"lower bound\" OR \"optimal\")", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"NoLips\" AND (\"strongly convex\" OR \"strong convexity\" OR \"lower bound\" OR \"PEP\")", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"Dragomir\" AND (\"strongly convex\" OR \"relative strong\" OR \"lower bound\")", "total_hits": 1, "relevant_hits": 0, "notes": "Single hit (record 6556261) is an unrelated Vietnamese note on Fejer-type inequalities for strongly convex functions referencing Sever S. Dragomir."}
+  ],
+  "github_and_alt_venue_log": {
+    "github_repo_queries": [
+      {"query": "\"relatively smooth\"", "total_count": 5, "relevant_hits": 0, "notes": "Generic/unrelated repositories; none prove lower bounds or exact PEP tightness for B_{mu,L}."},
+      {"query": "\"bregman\" \"lower bound\"", "total_count": 1, "relevant_hits": 0, "notes": "Single unrelated repository."},
+      {"query": "\"PEPFlow\"", "total_count": 11, "relevant_hits": 0, "notes": "Checked pepflow-lib/PEPFlow main tree (333 files): 0 Bregman or relatively-smooth examples."}
+    ],
+    "pepit_audit": {
+      "repo": "PerformanceEstimation/PEPit (branch master)",
+      "matching_files": [
+        "PEPit/examples/composite_convex_minimization/bregman_proximal_point.py",
+        "PEPit/examples/composite_convex_minimization/no_lips_in_bregman_divergence.py",
+        "PEPit/examples/composite_convex_minimization/no_lips_in_function_value.py",
+        "PEPit/examples/inexact_proximal_methods/relatively_inexact_proximal_point_algorithm.py",
+        "PEPit/examples/nonconvex_optimization/no_lips_1.py",
+        "PEPit/examples/nonconvex_optimization/no_lips_2.py",
+        "PEPit/primitive_steps/bregman_gradient_step.py",
+        "PEPit/primitive_steps/bregman_proximal_step.py"
+      ],
+      "relevant_hits": 0,
+      "notes": "All NoLips/Bregman examples in PEPit treat mu = 0 (non-strongly-convex relative smoothness) only; none treat B_{mu,L} with mu > 0, Dual Averaging, or BFOM lower bounds for mu > 0."
+    },
+    "pepflow_audit": {
+      "repo": "pepflow-lib/PEPFlow (branch main)",
+      "files_scanned": 333,
+      "matching_files": [],
+      "relevant_hits": 0
+    },
+    "evidencepress_sitemap": {"urls_scanned": 10904, "relevant_hits": 0},
+    "lefttosolve": {"bytes_scanned": 236069, "relevant_hits": 0},
+    "rstation_ai": {"url": "https://rstation.ai/problems/math/papers", "bytes_scanned": 28663, "relevant_hits": 0},
+    "aixiv": {"bytes_scanned": 1027, "relevant_hits": 0}
+  },
+  "evidence": [],
+  "closely_related_prior_work": [
+    {
+      "authors": ["Radu-Alexandru Dragomir", "Adrien B. Taylor", "Alexandre d'Aspremont", "Jerome Bolte"],
+      "title": "Optimal Complexity and Certification of Bregman First-Order Methods",
+      "venue": "Mathematical Programming, Vol. 194, pp. 41-83",
+      "year": 2022,
+      "doi": "10.1007/s10107-021-01618-1",
+      "arxiv_id": "1911.08510v3",
+      "relationship": "Directly inspected full TeX source (main.tex) plus Dragomir's 2021 Ph.D. thesis (Theorem 3.12). Introduces the BFOM oracle model (Definition 4), proves the mu = 0 finite-point interpolation characterization (Corollary 1, eq. (21), Section 4.2 — from which our Theorem 4 follows as an exact corollary by applying Corollary 1 to F = f - mu h with parameter L - mu), gives the mu = 0 1D coalescing-iterate limiting witness and observes unbounded numerical PEP above gamma = 1/L (Section 4.5.1), and proves the mu = 0 lower bound (1 - eps) L D_h(x_*, x_0)/(2N + 1) (Theorem 2). Note that a qualitative positive-mu obstruction at N = c * kappa (ruling out uniform sqrt(kappa) dependence) already follows by adding mu D_h(., x_0) to Dragomir et al.'s mu = 0 hard instance at smoothness L - mu; our Theorem 1 establishes the stronger explicit all-budget geometric functional lower bound matching Lu-Freund-Nesterov Theorems 3.1-3.2 for all budgets (N_p, N_m) and arbitrary accuracy eps -> 0+."
+    },
+    {
+      "authors": ["Heinz H. Bauschke", "Jerome Bolte", "Marc Teboulle"],
+      "title": "A Descent Lemma Beyond Lipschitz Gradient Continuity: First-Order Methods Revisited and Applications",
+      "venue": "Mathematics of Operations Research, Vol. 42, No. 2, pp. 330-348",
+      "year": 2017,
+      "doi": "10.1287/moor.2016.0817",
+      "relationship": "Co-introduces relative smoothness (NoLips) for convex composite optimization (mu = 0) with a geometry-dependent sufficient stepsize range below (1 + alpha(h))/L via the symmetry coefficient alpha(h); does not establish positive-mu regular witnesses, fixed-horizon unboundedness above 1/L in B_{mu,L}, or the 1D-vs-2D dimensional transition."
+    },
+    {
+      "authors": ["Marc Teboulle"],
+      "title": "A Simplified View of First Order Methods for Optimization",
+      "venue": "Mathematical Programming, Vol. 170, pp. 67-96",
+      "year": 2018,
+      "doi": "10.1007/s10107-018-1284-2",
+      "relationship": "Unified survey of proximal and Bregman first-order methods (publisher abstract verified; full text paywalled)."
+    },
+    {
+      "authors": ["Filip Hanzely", "Peter Richtarik", "Lin Xiao"],
+      "title": "Accelerated Bregman Proximal Gradient Methods for Relatively Smooth Convex Optimization",
+      "venue": "Computational Optimization and Applications, Vol. 79, pp. 405-440",
+      "year": 2021,
+      "arxiv_id": "1808.03045v3",
+      "relationship": "Proposes Accelerated Bregman Proximal Gradient (ABPG) attaining geometry-dependent upper bounds under a Triangle Scaling Property (TSE) with exponent gamma in (0, 2]; does not establish a lower bound for B_{mu,L}."
+    },
+    {
+      "authors": ["David H. Gutman", "Javier F. Pena"],
+      "title": "Perturbed Fenchel Duality and First-Order Methods",
+      "venue": "Mathematical Programming, Vol. 198, pp. 443-469",
+      "year": 2023,
+      "doi": "10.1007/s10107-022-01779-7",
+      "arxiv_id": "1812.10198v7",
+      "relationship": "Develops a unified perturbed Fenchel duality upper-bound framework for Bregman proximal and accelerated methods under auxiliary scaling assumptions; does not prove BFOM lower bounds or exact PEP tightness of Lu-Freund-Nesterov Theorems 3.1-3.2 on B_{mu,L}."
+    },
+    {
+      "authors": ["Damien Scieur"],
+      "title": "ABrA-GD: Adaptive Bregman Accelerated Gradient Descent for Relatively Smooth and (Strongly-)Convex Optimization",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "arxiv_id": "2609.38741v1",
+      "relationship": "Directly inspected full TeX source (main.tex). Achieves conditional accelerated linear rates on relatively strongly convex problems ONLY under bounded local dual Bregman Length Distortion Factor (BLDF), citing only Dragomir et al. (2022) for mu = 0 non-acceleration; proves no lower bound for B_{mu,L}."
+    },
+    {
+      "authors": ["Yuya Yamashita", "Shota Takahashi", "Akiko Takeda"],
+      "title": "Accelerated Bregman Proximal Gradient Methods from Dual Geometric Perspectives",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "arxiv_id": "2609.34773v2",
+      "relationship": "Directly inspected full TeX source (main.tex). Studies geometry-accelerated BPG for convex, relatively strongly convex, and nonconvex objectives, obtaining accelerated linear rates when geometry-acceleration parameters stay bounded; cites only Dragomir et al. (2022) for mu = 0 non-acceleration and proves no lower bound for B_{mu,L}."
+    },
+    {
+      "authors": ["Jacob M. Aguirre", "Dmitrii M. Ostrovskii"],
+      "title": "Entropy-Smooth Convex Optimization Cannot Be Accelerated",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "arxiv_id": "2607.27476v1",
+      "relationship": "Directly inspected full TeX source (intro.tex, conic.tex). Proves an Omega(L/T) lower bound for mu = 0 entropy-smooth convex optimization on the simplex and quantum spectrahedron; does not consider relative strong convexity (mu > 0) or the Lu-Freund-Nesterov geometric rates."
+    },
+    {
+      "authors": ["Roey Merchav", "Shoham Sabach", "Marc Teboulle"],
+      "title": "On Accelerated Bregman Methods with Entropy-like Kernels",
+      "venue": "Mathematical Programming",
+      "year": 2026,
+      "doi": "10.1007/s10107-026-02423-4",
+      "relationship": "Achieves accelerated upper bounds under an additional entropy/kernel geometric assumption; proves no BFOM lower bound on B_{mu,L}."
+    },
+    {
+      "authors": ["Fedor Stonyakin", "Alexander Tyurin", "Alexander Gasnikov", "Pavel Dvurechensky", "Artem Agafonov", "Darina Dvinskikh", "Mohammad Alkousa", "Dmitry Pasechnyuk", "Sergei Artamonov", "Victorya Piskunova"],
+      "title": "Inexact model: a framework for optimization and variational inequalities",
+      "venue": "Optimization Methods and Software, Vol. 36, No. 6, pp. 1155-1201",
+      "year": 2021,
+      "doi": "10.1080/10556788.2021.1924714",
+      "arxiv_id": "2001.09013v9",
+      "relationship": "Studies upper bounds for inexact models under relative smoothness and relative strong convexity; proves no BFOM lower complexity bounds and no exact PEP tightness."
+    }
+  ],
+  "novelty_summary": "No exact predecessor was found in the inspected literature through December 3, 2026 for our three primary new contributions on the relatively smooth and relatively strongly convex regular class B_{mu,L} (0 < mu < L) of Lu, Freund, and Nesterov (SIOPT 2018, 529 reproduced OpenAlex citations): (1) Theorem 1 proves the explicit all-budget geometric BFOM lower bound f(x_bar) - min f >= (1 - eta) * mu * (1 - mu/L)^{m+1} / (1 - (1 - mu/L)^{m+1}) * D_{tilde_h}(x_*, x_0) for affine-span BFOMs (literal Dragomir et al. Definition 4 at x_0 = 0) across all budgets (N_p, N_m) and arbitrary accuracy eps -> 0+ (sharpening the qualitative N = c * kappa obstruction that follows from adding mu D_h(., x_0) to Dragomir et al.'s mu = 0 instance, and recovering Dragomir et al. Theorem 2 exactly as mu -> 0+); (2) Theorems 2(a) and 3 establish positive-mu regular-class geometric sharpness (with zero constant slack) of the geometric middle terms of Lu-Freund-Nesterov Theorem 3.1 eq. (26) and Theorem 3.2 eq. (32) via exact rational dual PEP identities and matching 1D C^{1,1} witnesses; and (3) Theorem 2(b) and Remark 4.1 establish fixed-horizon unboundedness across B_{mu,L}(R^d) (d >= 2) for every gamma > 1/L and every N >= 1 together with a genuine d = 1 vs. d = 2 dimensional transition when 1 <= gamma mu < gamma L < 2 and N is even (crediting Dragomir et al. §4.5.1, Dragomir's 2021 thesis, and Bauschke-Bolte-Teboulle 2017 for mu = 0 predecessors). Theorem 4 (finite-point B_{mu,L}-interpolation) is transparently credited as an exact corollary of Dragomir et al. (2022) Corollary 1, eq. (21) applied to F = f - mu h with parameter L - mu and is not claimed as an independent new result.",
+  "unresolved_gaps": [
+    "Teboulle (Math. Program. 2018, DOI: 10.1007/s10107-018-1284-2) full text is paywalled (publisher abstract verified).",
+    "OpenAlex's forward-citation list endpoint rate-limited independent recheck (Semantic Scholar was used for forward-citation review), and aiXiv/Left to Solve/EvidencePress were inaccessible during the independent recheck; novelty judgments remain provisional to the sources inspected."
+  ]
+}
