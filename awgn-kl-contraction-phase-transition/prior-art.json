@@ -1,0 +1,94 @@
+{
+  "problem_id": "polyanskiy_wu_2016_awgn_kl_contraction_phase_transition",
+  "verdict": "PARTIAL_OVERLAP",
+  "exact_match": "no",
+  "target_problem": {
+    "primary_paper": {
+      "authors": [
+        "Yury Polyanskiy",
+        "Yihong Wu"
+      ],
+      "title": "Dissipation of Information in Channels With Input Constraints",
+      "venue": "IEEE Transactions on Information Theory, Vol. 62, No. 1, pp. 35-55, Jan. 2016 (online 2015)",
+      "doi": "10.1109/TIT.2015.2482978",
+      "arxiv": "arXiv:1405.3629v3",
+      "openalex_id": "https://openalex.org/W2129774678",
+      "openalex_citations_live": 114,
+      "checked_date": "2026-12-04"
+    },
+    "specific_open_questions_and_theorems": [
+      "Explicit open question — Remark 6(2) (arXiv:1405.3629v3, Section 3.2): For the p-th moment constraint M(|x|) = |x|^p with p > 2 on the AWGN channel, whether F_{KL}(t) = t holds in a neighborhood near zero (i.e., whether AWGN contracts KL divergence under p > 2).",
+      "Refinement of Theorem 9(2) (arXiv:1405.3629v3, Section 3.2): Exact sharp critical threshold t* = a/sigma^2 for F_{KL}(t; a, 2) = t under the second-moment constraint G_{a,2} = {(P,Q) : E_P[|X|^2] + E_Q[|X|^2] <= 2a} (established only on t < a/8 in Theorem 9(2)).",
+      "Sharpening of Theorem 9(1) Eq. (74) and Eq. (77) (arXiv:1405.3629v3, Section 3.2, pp. 18-19): Eq. (77) is a valid upper bound obtained by relaxing the small-E_gamma integral coefficient from 2Q(sqrt(a/delta)) to 1 (sacrificing strict contraction); retaining the exact smaller coefficient sharpens Eq. (77) to restore strict contraction near t = 0 for alpha in (0, 1)."
+    ]
+  },
+  "evidence": [
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/1405.3629",
+      "quote": "Remark 6. Theorem 9 extends in the following directions: ... 2. For the p-th-moment constraint with M(|x|) = |x|^p and p > 2, (75) holds for all t, a > 0 if alpha > 1. For KL divergence (alpha = 1), however, it remains unclear whether (75) holds in a neighborhood near zero since the above construction no longer applies.",
+      "notes": "Verified directly in arXiv:1405.3629v3 (latest version, matching IEEE TIT 62(1):35-55, Jan. 2016, DOI 10.1109/TIT.2015.2482978). Remark 6(2) is the explicit open question. In the proof of Theorem 9(1) (pp. 18-19), Eq. (77) is a valid upper bound that relaxes the small-E_gamma integral coefficient from 2Q(sqrt(a/delta)) to 1, sacrificing strict contraction (making each fixed-delta bound in Eq. (74) strictly > t near t = 0, while the infimum over delta equals t as delta -> 0+); retaining the exact smaller coefficient sharpens Eq. (77) to restore strict contraction. Theorem 9(2) establishes F_{KL}(t) = t for t < a/8, which our Theorem 3 refines to the exact threshold t* = a/sigma^2."
+    },
+    {
+      "venue": "A",
+      "url": "https://doi.org/10.1109/TIT.2017.2782359",
+      "quote": "restricting the maximization in (eta) to distributions with a bounded second moment (or any moment) still leads to no-contraction, giving eta_KL = eta_TV = 1 for AWGN. Nevertheless, the contraction does indeed take place, except not multiplicatively.",
+      "notes": "Calmon, Polyanskiy, & Wu (IEEE TIT 64(3):1879-1892, 2018; arXiv:1512.06429v2; 52 OpenAlex citations) study nonlinear SDPI curves F_I(t) for mutual information I(W;X) under L_p / sub-Gaussian constraints and note linear eta_KL = 1 under moment constraints (matching our Theorem 2(c) linear-vs-nonlinear separation), but do not resolve Remark 6(2) for F_{KL}(t; a, p) with p > 2, do not refine Theorem 9(2) to the sharp p = 2 threshold t* = a/sigma^2, and do not sharpen Eq. (74)/(77) of Polyanskiy & Wu (2016)."
+    },
+    {
+      "venue": "B",
+      "url": "https://arxiv.org/abs/2102.02976",
+      "quote": "Generalization Bounds for Noisy Iterative Algorithms Using Properties of Additive Noise Channels",
+      "notes": "PARTIAL OVERLAP: H. Wang, R. Gao, and F. P. Calmon (JMLR 24(26):1-43, 2023; arXiv:2102.02976, 2021) already derive the translated Gaussian and Laplace KL divergence formulas (Appendix B.3) and the coupling inequality (Lemma 4) that yields our global ceiling upper bounds (2a/sigma^2 for Gaussian and 2a*lambda for Laplace) when applied to the product coupling P x Q. They do not resolve Polyanskiy & Wu Remark 6(2) (p > 2), do not establish the exact moment-constrained KL contraction thresholds (t* = a/sigma^2 for p = 2, t* = 2a*lambda for p = beta) or strictness of the finite-t Gaussian ceiling, do not sharpen Polyanskiy & Wu Eq. (77), and do not derive the full Laplace KL contraction curve / corner analysis."
+    },
+    {
+      "venue": "B",
+      "url": "https://arxiv.org/abs/1702.07476",
+      "quote": "Rényi Differential Privacy",
+      "notes": "PARTIAL OVERLAP: I. Mironov (Proc. IEEE 30th Computer Security Foundations Symposium (CSF), pp. 263-275, 2017; DOI 10.1109/CSF.2017.11; arXiv:1702.07476), Proposition 6 derives the exact Renyi divergence between shifted scalar Laplace distributions; taking the alpha -> 1 KL limit recovers the scalar Laplace translate KL identity lam*|x - y| + exp(-lam*|x - y|) - 1 used in Theorem 4(4). Mironov (2017) does not analyze moment-constrained nonlinear KL contraction curves F_{KL}(t; a, p), thresholds, or the Laplace corner curve min(t, 2a*lambda)."
+    },
+    {
+      "venue": "B",
+      "url": "https://doi.org/10.1109/TIT.2025.3548961",
+      "quote": "It was shown that there exist probability distributions mu with bounded second moment E_mu|X - E X|^2 for which eta_{chi^2}(mu, s) = eta_{KL}(mu, s) = 1. Our results show that while a bounded second moment does not imply non-trivial eta_{chi^2} ...",
+      "notes": "Klartag & Ordentlich (IEEE TIT 71(5):3317-3333, May 2025; arXiv:2406.03427; 22 OpenAlex citations) study input-dependent linear contraction coefficients eta_phi(mu, s) under the heat flow controlled by Poincare constants, orthogonal to the nonlinear divergence curve F_{KL}(t; a, p) over moment-constrained pairs G_{a,p}. Forward-citation audit of 107 Semantic Scholar citing works (through 2026) found zero papers resolving Remark 6(2), refining Theorem 9(2) to the exact p = 2 threshold t* = a/sigma^2, or sharpening Eq. (74)/(77)."
+    },
+    {
+      "venue": "B",
+      "url": "https://arxiv.org/abs/1411.3575",
+      "quote": "Strong Data Processing Inequalities and Phi-Sobolev Inequalities for Discrete Channels",
+      "notes": "Polyanskiy & Wu (IMA Vol. 161, 2017; DOI 10.1007/978-1-4939-7005-6_7; arXiv:1508.06025; 182 OpenAlex citations), Sason & Verdu (IEEE TIT 62(11):5973-6006, 2016; DOI 10.1109/TIT.2016.2603151; arXiv:1508.00335; 550 OpenAlex citations), and Raginsky (IEEE TIT 62(6):3355-3389, 2016; DOI 10.1109/TIT.2016.2549542; arXiv:1411.3575; 173 OpenAlex citations) study unconstrained SDPI constants, f-divergence inequalities, and discrete/Bayesian network contraction; none resolves the moment-constrained AWGN F_{KL}(t; a, p) phase diagram."
+    },
+    {
+      "venue": "C",
+      "url": "https://doi.org/10.1109/TIT.2015.2482978",
+      "quote": "Dissipation of Information in Channels With Input Constraints",
+      "notes": "Exact phrase and formula searches for 'neighborhood near zero' + 'KL divergence' + 'p > 2' + 'AWGN' + 'F_{f_alpha}' + 't < a/8' across web indices, arXiv, and OpenReview (2015-2026) returned only the original Polyanskiy & Wu (2016) paper and unrelated work on MGFs or fixed-reference heat flow."
+    },
+    {
+      "venue": "D",
+      "url": "https://doi.org/10.1109/TIT.1975.1055416",
+      "quote": "Random Coding Strategies for Minimum Entropy",
+      "notes": "Domain literature check across IEEE TIT, ISIT, COLT, NeurIPS, ICML, ICLR, JMLR, IEEE CSF, Annals of Probability, and Polyanskiy & Wu's Cambridge University Press textbook (Information Theory: From Coding to Learning) confirmed that lower semicontinuity of KL (Posner 1975), the E_gamma integral representation (Cohen-Kemperman-Zbaganu 1998), the shifted Gaussian/Laplace KL formulas and coupling upper bound (Wang-Gao-Calmon 2021/2023, arXiv:2102.02976; Mironov 2017, arXiv:1702.07476), and linear eta_KL = 1 (Calmon-Polyanskiy-Wu 2018) are established ingredients, whereas the resolution of Remark 6(2) with quantitative semigroup bounds for p > 2, the exact moment-constrained KL contraction thresholds (refining Theorem 9(2) to t* = a/sigma^2 and extending to p = beta), the sharpening of Eq. (77) for alpha in (0, 1), the full Laplace KL contraction curve / corner analysis min(t, 2a*lambda), and zero-float exact rational verification do not appear in surveyed literature."
+    },
+    {
+      "venue": "E",
+      "url": "http://export.arxiv.org/api/query",
+      "quote": "No matching 2024-2026 preprint resolving Polyanskiy & Wu (2016) Remark 6(2), refining Theorem 9(2) to t* = a/sigma^2, or sharpening Theorem 9(1) Eq. (74)/(77) was found.",
+      "notes": "Checked arXiv API (recent 2021-2026 submissions), plus site searches across zenodo.org, github.com, openreview.net, and public mathematical-proof registries. Direct Zenodo REST API returned HTTP 403 from this environment and was supplemented by web site:zenodo.org search."
+    }
+  ],
+  "angles_completed": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "unresolved_gaps": [
+    "Direct Zenodo REST API (zenodo.org/api/records) returned HTTP 403; covered via search_web site:zenodo.org queries.",
+    "OpenAlex list query (works?filter=cites:...) returned HTTP 429; covered via Semantic Scholar citation graph API (107 citations returned) and search_web.",
+    "IEEE Xplore paywalled PDF not directly downloaded; verified against author-posted final arXiv:1405.3629v3 PDF matching IEEE TIT Vol. 62, No. 1, pp. 35-55, Jan. 2016."
+  ],
+  "recall_caveat": "PARTIAL_OVERLAP reflects established intermediate ingredients credited above (translated Gaussian/Laplace KL formulas and coupling upper bound in Wang-Gao-Calmon 2021/2023, arXiv:2102.02976, Lemma 4 and Appendix B.3; scalar Laplace translate KL as the alpha -> 1 limit of Mironov 2017, arXiv:1702.07476, Proposition 6; linear eta_KL = 1 in Calmon-Polyanskiy-Wu 2018), while no prior proof of the core moment-constrained contraction thresholds, Remark 6(2) resolution, Eq. (77) sharpening, or full Laplace corner curve was located in these venues; absence of an exact match does not mathematically guarantee novelty."
+}
