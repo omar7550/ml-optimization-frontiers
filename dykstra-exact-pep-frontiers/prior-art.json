@@ -1,0 +1,281 @@
+{
+  "schema_version": "step0-prior-art-v2",
+  "sweep_date": "2026-12-07",
+  "problem_slug": "dykstra_exact_pep_frontiers",
+  "problem_title": "Exact Worst-Case Convergence Rates, Non-Monotonicity Rebound Ceilings, Subspace-vs-Convex Separation Frontiers, and Over-Relaxation Limit-Cycle Obstructions for Dykstra's Cyclic Projections Algorithm",
+  "exact_match": false,
+  "verdict": "PARTIAL_OVERLAP",
+  "angles_completed": ["A", "B", "C", "D", "E"],
+  "primary_anchors": [
+    {
+      "id": "boyle_dykstra_1986",
+      "authors": "James P. Boyle and Richard L. Dykstra",
+      "year": 1986,
+      "title": "A Method for Finding Projections onto the Intersection of Convex Sets in Hilbert Spaces",
+      "venue": "Advances in Order Restricted Statistical Inference, Lecture Notes in Statistics, Vol. 37, pp. 28-47, Springer",
+      "doi": "10.1007/978-1-4613-9940-7_3"
+    },
+    {
+      "id": "bauschke_borwein_1996",
+      "authors": "Heinz H. Bauschke and Jonathan M. Borwein",
+      "year": 1996,
+      "title": "On Projection Algorithms for Solving Convex Feasibility Problems",
+      "venue": "SIAM Review, Vol. 38, No. 3, pp. 367-426",
+      "doi": "10.1137/S0036144593251710",
+      "openalex_id": "W2033511209",
+      "openalex_citations_verified_2026_12_07": 1860
+    },
+    {
+      "id": "gaffke_mathar_1989",
+      "authors": "Norbert Gaffke and Rudolf Mathar",
+      "year": 1989,
+      "title": "A Cyclic Projection Algorithm via Duality",
+      "venue": "Metrika, Vol. 36, No. 1, pp. 29-54",
+      "doi": "10.1007/BF02614077"
+    },
+    {
+      "id": "deutsch_hundal_1994",
+      "authors": "Frank Deutsch and Hein S. Hundal",
+      "year": 1994,
+      "title": "The Rate of Convergence of Dykstra's Cyclic Projections Algorithm: The Polyhedral Case",
+      "venue": "Numerical Functional Analysis and Optimization, Vol. 15, No. 5-6, pp. 537-565",
+      "doi": "10.1080/01630569408816580"
+    },
+    {
+      "id": "hundal_deutsch_1997",
+      "authors": "Hein S. Hundal and Frank Deutsch",
+      "year": 1997,
+      "title": "Two Generalizations of Dykstra's Cyclic Projections Algorithm",
+      "venue": "Mathematical Programming, Vol. 77, No. 2, pp. 335-355",
+      "doi": "10.1007/BF02614621"
+    },
+    {
+      "id": "tibshirani_2017",
+      "authors": "Ryan J. Tibshirani",
+      "year": 2017,
+      "title": "Dykstra's Algorithm, ADMM, and Coordinate Descent: Connections, Insights, and Extensions",
+      "venue": "Advances in Neural Information Processing Systems (NeurIPS) 30 / arXiv:1705.04768v1",
+      "arxiv_id": "1705.04768v1",
+      "url": "https://arxiv.org/abs/1705.04768"
+    }
+  ],
+  "per_theorem_novelty": {
+    "theorem_1_exact_nonasymptotic_dual_gap_primal_error_and_feasibility_residual_rates": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "Dykstra-to-dual-BCD equivalence originates in Gaffke-Mathar (1989) and Tibshirani (2017); O(1/N) cyclic BCD rates under bounded level sets appear in Beck-Tetruashvili (SIOPT 2013); exact O(1/N) rates for smooth/composite PGD appear in Drori-Teboulle (2014), Taylor-Hendrickx-Glineur (2017), and Teboulle-Vaisbourd (Math. Program. 2023, online 2022); primal-dual ergodic rates appear in Chambolle-Pock (2015); arbitrarily slow convergence for two-subspace MAP/Dykstra is characterized in Bauschke-Deutsch-Hundal (arXiv:0710.2387) and Deutsch-Hundal (J. Approx. Theory 2008); proof-theoretic metastability rates appear in Pinto (arXiv:2306.09791, ZAA 2025); KL-based rates under C^{1,alpha}-cone reducibility, genericity, and relative-interior conditions appear in Wang-Pong (arXiv:2301.03026v2); and PEPit contains a numerical low-dimensional worst-case example for ||x_N - P_{C_1} x_N||^2.",
+      "novel_contribution": "Establishes the exact zero-gap half-step worst-case dual-gap supremum sup G_T / ||q*^(2)||^2 = 1/(2T) for every T >= 1 in two-set Dykstra (exact 1/(4N) at full cycles T=2N and exact 1/(4N+2) at half-cycles T=2N+1), strictly improving general composite PGD worst-case 1/(4N) by exploiting Dykstra's translated zero-init support-function optimality g(0)=g(q*^(2))=min g (after translation by -x*), certified via exact rational LDL^T Gram factorizations and matching 1D half-line witnesses C_1=(-inf, 1/T], C_2={0}; proves the tightened primal-error bound ||x_N^(2)-x*||^2 <= ||q*^(2)||^2/(3N), exact substep norm monotonicity ||s_0|| >= ||w_1|| >= ||s_1|| >= ..., universal primal-only last-iterate feasibility residual bound ||x_N^(2)-x_N^(1)||^2 <= ||x_0-x*||^2/(2N-1) with exact finite-N ratio (1-1/(2N))^{-2N} -> e, and an explicit rational-certified general-m dual-gap bound G(q_N) <= max(2m(m-1)R_m^2, G_0)/(N+1) (handling R_m=0 explicitly and noting dual non-attainment examples)."
+    },
+    "theorem_2_exact_nonmonotonicity_rebound_ceiling_and_full_cycle_dichotomy": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "Failure of ordinary Fejer monotonicity for Dykstra's algorithm is classical (Bauschke-Borwein, SIAM Rev. 1996); the global ceiling ||x_k^(i)-p|| <= ||x_0-p|| follows from the Boyle-Dykstra energy identity and appears explicitly at n=0 in Pinto (arXiv:2306.09791, Lemma 3.3 eqs. (6)-(7)) and the localized/relativized Fejer-monotonicity framework of Kohlenbach-Pinto (arXiv:2310.06528); polyhedral convergence and stalling are studied in Deutsch-Hundal (1994), Bauschke-Burachik-Herman-Kaya (arXiv:2001.06747), and Vestini-Kempf (arXiv:2511.18132). No prior work derives the exact 1/2 universal substep rebound ceiling or the exact 2-halfspace vs. 3-halfspace / 2-polytope full-cycle monotonicity dichotomy.",
+      "novel_contribution": "Establishes the exact zero-gap universal substep rebound supremum sup_{t>=1} (||z_{t+1}-x*|| - ||z_t-x*||)/||x_0-x*|| = 1/2 for m=2 (via an exact rational LDL^T-certified algebraic factorization at t=2, 1/sqrt(t+1) decay for t>=3, and sharp attainment with infinite relative overshoot on C_1=(-inf,1], C_2=(-inf,0]); proves universal sharpness sup ||x_k^(i)-x*||/||x_0-x*|| = 1 at every fixed (k, i); and proves the exact full-cycle primal-distance monotonicity dichotomy: every pair of closed halfspaces in any Hilbert space has monotonically non-increasing ||x_k^(2)-x*||, whereas both 3 halfspaces in R^2 and 2 closed convex polytopes (L1 diamond + box) in R^2 exhibit exact infinite-ratio full-cycle rebound (||x_1^(m)-x*|| = 0 followed by ||x_2^(m)-x*|| > 0)."
+    },
+    "theorem_3_subspace_vs_convex_frontiers_and_bidirectional_dykstra_vs_map_separation": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "Coincidence of Dykstra and MAP on closed affine subspaces is classical (Boyle-Dykstra 1986; Bauschke-Borwein 1996 Theorem 5.8); linear convergence of Dykstra on polyhedral sets was established by Deutsch-Hundal (1994); halfspace comparisons, finite convergence, and stalling comparisons with MAP/DR appear in Bauschke-Koch (2015) and Bauschke-Burachik-Herman-Kaya (arXiv:2001.06747).",
+      "novel_contribution": "Pairs an exact rational 3-plane R^3 non-normal spectral separation (exact charpoly lam*(lam^2 - (5/8)lam + 1/8) with complex eigenvalues and ||T||_2^2 > 3*rho(T)^2 = 3/8) with exact rational parametric families proving a sharp bidirectional linear-rate separation between Dykstra and MAP on 3 halfspaces in R^2 where BOTH converge to the exact same unique best approximation x*=(0,0): one family achieves rho_MAP = cos^2(theta) vs. rho_Dykstra = cos^2(theta)*cos(2*theta) (speedup factor 1/cos(2*theta) -> inf as theta -> pi/4), while a second family achieves 1-cycle finite termination for MAP (rho_MAP = 0) vs. exact linear convergence rho_Dykstra = cos^2(theta) -> 1 for Dykstra, alongside the 2-halfspace feasibility-vs-best-approximation separation."
+    },
+    "theorem_4_exact_over_relaxed_dykstra_stability_frontiers_and_period3_obstruction": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "Optimal over-relaxation for generalized alternating projections onto two subspaces is derived in Falt-Giselsson (arXiv:1703.10547, Theorems 2-3); projected SOR (PSOR) for symmetric positive-definite nonnegative QPs originates in Cryer (SIAM J. Control 1971) with recent adaptive extensions in Miyatake-Sogabe (JJIAM 2024/2025); generalized Dykstra orderings appear in Hundal-Deutsch (1997), Bregman Dykstra in Bauschke-Lewis (2000), over-relaxed projection feasibility in Kolobov-Reich-Zalas (arXiv:2102.00471), and subspace-correction dualization of Dykstra/PRS/DRS in Jiang-Park-Xu (arXiv:2505.09765). No prior work derives the exact closed-form period-3 limit cycle for unprojected over-relaxed Dykstra on two identical 1D half-lines across omega in [3/2, 2), proves its strict local asymptotic stability on (3/2, 2) vs. Lyapunov instability at omega=3/2, or proves zero-initialization trapping via a 3-cycle-return ellipsoid.",
+      "novel_contribution": "Proves primal-dual equivalence of relaxed Dykstra, certifies global Lyapunov descent and square-summability for all convex sets on omega in (0, 1] and strong convergence for all affine subspaces on omega in (0, 2) (recovering the 2-subspace SOR optimal rate of Falt-Giselsson 2017), proves exact period-2 boundary orbit at omega=2 and exponential divergence for omega>2, discovers an exact closed-form period-3 orbit (a^2,b^2)->(-ab,a^2)->(b^2,-ab) for EVERY omega in [3/2, 2) on two identical 1D half-lines that is strictly locally asymptotically stable on (3/2, 2) (Jury-certified via 1-tr+det = (1-s^2)(1-s^4) > 0) and Lyapunov unstable at the bifurcation endpoint omega=3/2 (exact branch eigenvalue 1 + 3*sqrt(7)/8 > 1 along a feasible ray), proves trapping from canonical zero initialization q_0=(0,0) at omega=7/4 via an exact rational LDL^T-certified ellipsoid positively invariant under the 3-cycle return map T_omega^3 entered at cycle k=15, and certifies unconditional dual-projected over-relaxation descent and increment square-summability across omega in (0, 2) plus global convergence for linearly independent halfspace normals across all omega in (0, 2) (equivalent for omega >= 1 to Cryer's 1971 PSOR)."
+    }
+  },
+  "evidence": [
+    {
+      "venue": "A",
+      "id": "boyle_dykstra_1986_lns",
+      "url": "https://doi.org/10.1007/978-1-4613-9940-7_3",
+      "summary": "James P. Boyle and Richard L. Dykstra (1986), 'A Method for Finding Projections onto the Intersection of Convex Sets in Hilbert Spaces', Lecture Notes in Statistics Vol. 37, pp. 28-47.",
+      "notes": "Proves strong convergence of Dykstra's algorithm in Hilbert spaces and equivalence with alternating projections on linear subspaces; establishes no non-asymptotic worst-case O(1/N) dual-gap constants, no exact rebound ceilings, and no over-relaxation limit-cycle analysis."
+    },
+    {
+      "venue": "A",
+      "id": "bauschke_borwein_1996_siamrev",
+      "url": "https://doi.org/10.1137/S0036144593251710",
+      "summary": "Heinz H. Bauschke and Jonathan M. Borwein (1996), 'On Projection Algorithms for Solving Convex Feasibility Problems', SIAM Review 38(3):367-426 (OpenAlex W2033511209, 1860 citations verified 2026-12-07).",
+      "notes": "Surveys MAP and Dykstra's algorithm (Sections 5-6), noting absence of Fejer monotonicity and open worst-case rate questions; contains no exact PEP dual certificates, no 1/2 rebound ceiling, and no over-relaxed limit-cycle obstruction."
+    },
+    {
+      "venue": "B",
+      "id": "cryer_1971_siamjc",
+      "url": "https://doi.org/10.1137/0309028",
+      "summary": "Colin W. Cryer (1971), 'The Solution of a Quadratic Programming Problem Using Systematic Overrelaxation', SIAM Journal on Control 9(3):385-392.",
+      "notes": "Introduces projected SOR (PSOR) for symmetric positive-definite nonnegative quadratic programs, establishing global convergence on omega in [1, 2); our Theorem 4(e) dual-projected over-relaxation on halfspaces coincides with Cryer's PSOR on omega in [1, 2), proves an explicit 1-step descent constant ((2-w)/(2w))||dq||^2 and increment square-summability unconditionally across (0, 2) (including linearly dependent normals), and gives a direct KKT convergence proof across all omega in (0, 2) when the halfspace normals are linearly independent (SPD dual Gram matrix)."
+    },
+    {
+      "venue": "B",
+      "id": "gaffke_mathar_1989_metrika",
+      "url": "https://doi.org/10.1007/BF02614077",
+      "summary": "Norbert Gaffke and Rudolf Mathar (1989), 'A Cyclic Projection Algorithm via Duality', Metrika 36(1):29-54.",
+      "notes": "Establishes the Fenchel dual interpretation of Dykstra's algorithm as cyclic block minimization on the dual quadratic plus support functions; does not derive exact zero-gap 1/(2T) PEP rates or over-relaxation limit cycles."
+    },
+    {
+      "venue": "B",
+      "id": "deutsch_hundal_1994_nfao",
+      "url": "https://doi.org/10.1080/01630569408816580",
+      "summary": "Frank Deutsch and Hein S. Hundal (1994), 'The Rate of Convergence of Dykstra's Cyclic Projections Algorithm: The Polyhedral Case', Numerical Functional Analysis and Optimization 15(5-6):537-565.",
+      "notes": "Proves linear convergence of Dykstra's algorithm when all sets are polyhedral; does not derive exact bidirectional MAP-vs-Dykstra rate separations, exact non-asymptotic worst-case constants, or the 2-halfspace full-cycle monotonicity dichotomy."
+    },
+    {
+      "venue": "B",
+      "id": "hundal_deutsch_1997_mp",
+      "url": "https://doi.org/10.1007/BF02614621",
+      "summary": "Hein S. Hundal and Frank Deutsch (1997), 'Two Generalizations of Dykstra's Cyclic Projections Algorithm', Mathematical Programming 77(2):335-355.",
+      "notes": "Generalizes Dykstra's algorithm to infinite families of sets and random/arbitrary projection orderings; does not analyze unprojected over-relaxation stability frontiers or period-3 limit cycles."
+    },
+    {
+      "venue": "B",
+      "id": "bauschke_lewis_2000_opt",
+      "url": "https://doi.org/10.1080/02331930008844513",
+      "summary": "Heinz H. Bauschke and Adrian S. Lewis (2000), 'Dykstra's algorithm with Bregman projections: a convergence proof', Optimization 48(4):409-427.",
+      "notes": "Extends Dykstra convergence to Bregman projections; does not address exact Euclidean PEP rates, non-monotonicity rebound ceilings, or over-relaxation obstructions."
+    },
+    {
+      "venue": "B",
+      "id": "bauschke_deutsch_hundal_2007_arxiv",
+      "url": "https://arxiv.org/abs/0710.2387",
+      "summary": "H. H. Bauschke, F. Deutsch, and H. Hundal (2007), 'Characterizing arbitrarily slow convergence in the method of alternating projections', arXiv:0710.2387v1 (Oct 2007).",
+      "notes": "Characterizes arbitrarily slow convergence of alternating projections on two closed subspaces in Hilbert space (where MAP and Dykstra coincide), complementing our Theorem 1(b) finite-N primal-only impossibility witness."
+    },
+    {
+      "venue": "B",
+      "id": "deutsch_hundal_2008_jat",
+      "url": "https://doi.org/10.1016/j.jat.2008.04.001",
+      "summary": "Frank Deutsch and Hein S. Hundal (2008), 'The rate of convergence for the cyclic projections algorithm III: Regularity of convex sets', Journal of Approximation Theory 155(2):155-184.",
+      "notes": "Analyzes convergence rates of cyclic projections under regularity conditions on convex sets; does not derive exact zero-gap dual-gap PEP constants, rebound ceilings, or over-relaxation period-3 obstructions."
+    },
+    {
+      "venue": "B",
+      "id": "beck_tetruashvili_2013_siopt",
+      "url": "https://doi.org/10.1137/120887679",
+      "summary": "Amir Beck and Luba Tetruashvili (2013), 'On the Convergence of Block Coordinate Descent Type Methods', SIAM Journal on Optimization 23(4):2037-2060.",
+      "notes": "Derives O(1/N) rates for cyclic BCD under bounded level sets with general smooth-convex constants; does not obtain the exact zero-gap 1/(4N) and 1/(4N+2) two-set Dykstra PEP bounds."
+    },
+    {
+      "venue": "B",
+      "id": "bauschke_koch_2015_conm",
+      "url": "https://doi.org/10.1090/conm/636/12726",
+      "summary": "Heinz H. Bauschke and Valentin R. Koch (2015), 'Projection Methods: Swiss Army Knives for Solving Feasibility and Best Approximation Problems with Halfspaces', Contemporary Mathematics 636:1-40 (arXiv:1301.4506).",
+      "notes": "Compares MAP, Dykstra, and Douglas-Rachford on halfspaces; does not prove the 2-halfspace full-cycle monotonicity theorem or bidirectional 3-halfspace exact rate separations."
+    },
+    {
+      "venue": "B",
+      "id": "chambolle_pock_2015_mp",
+      "url": "https://doi.org/10.1007/s10107-015-0957-3",
+      "summary": "Antonin Chambolle and Thomas Pock (2016; online 2015), 'On the ergodic convergence rates of a first-order primal-dual algorithm', Mathematical Programming 159:253-287.",
+      "notes": "Establishes ergodic O(1/N) primal-dual gap rates for primal-dual hybrid gradient; does not establish last-iterate exact 1/(2T) Dykstra dual-gap rates."
+    },
+    {
+      "venue": "B",
+      "id": "falt_giselsson_2017_arxiv",
+      "url": "https://arxiv.org/abs/1703.10547",
+      "summary": "Mattias Falt and Pontus Giselsson (2017), 'Optimal Convergence Rates for Generalized Alternating Projections', arXiv:1703.10547v1 (Mar 2017).",
+      "notes": "Derives optimal convergence rates and optimal relaxation parameters for generalized/relaxed alternating projections on two subspaces (Theorems 2-3); our Theorem 4(b) recovers the equal-relaxation two-subspace SOR optimal rate and contrasts it against our general-convex period-3 obstruction on (3/2, 2)."
+    },
+    {
+      "venue": "B",
+      "id": "tibshirani_2017_arxiv",
+      "url": "https://arxiv.org/abs/1705.04768",
+      "summary": "Ryan J. Tibshirani (2017), 'Dykstra's Algorithm, ADMM, and Coordinate Descent: Connections, Insights, and Extensions', NeurIPS 30 / arXiv:1705.04768v1 (May 2017).",
+      "notes": "Connects Dykstra's algorithm to block coordinate descent and ADMM and transfers polyhedral linear convergence to Lasso coordinate descent; does not derive exact non-asymptotic PEP constants or over-relaxation limit cycles."
+    },
+    {
+      "venue": "B",
+      "id": "bauschke_burachik_herman_kaya_2020_arxiv",
+      "url": "https://arxiv.org/abs/2001.06747",
+      "summary": "Heinz H. Bauschke, Regina S. Burachik, Daniel B. Herman, and C. Yalcin Kaya (2020), 'On Dykstra's algorithm: finite convergence, stalling, and the method of alternating projections', arXiv:2001.06747v1 (Jan 2020).",
+      "notes": "Studies finite convergence, stalling phenomena, and connections between Dykstra's algorithm and MAP; does not establish our exact 1/2 substep rebound ceiling, 2-halfspace full-cycle monotonicity dichotomy, or parametric bidirectional linear-rate separations."
+    },
+    {
+      "venue": "B",
+      "id": "kolobov_reich_zalas_2021_arxiv",
+      "url": "https://arxiv.org/abs/2102.00471",
+      "summary": "Victor I. Kolobov, Simeon Reich, and Rafal Zalas (2021), 'Finitely Convergent Iterative Methods with Overrelaxations Revisited', arXiv:2102.00471v2 (v1 Jan 2021, v2 Jul 2021).",
+      "notes": "Analyzes over-relaxed projection methods for convex feasibility (without Dykstra dual increments); orthogonal to unprojected over-relaxed Dykstra's period-3 obstruction on two half-lines."
+    },
+    {
+      "venue": "B",
+      "id": "teboulle_vaisbourd_2023_mp",
+      "url": "https://doi.org/10.1007/s10107-022-01899-0",
+      "summary": "Marc Teboulle and Yakov Vaisbourd (2023; online 2022), 'An elementary approach to tight worst case complexity analysis of gradient based methods', Mathematical Programming 201(1-2):63-96.",
+      "notes": "Proves the tight 1/(4N) worst-case upper bound for composite proximal gradient descent on convex problems; our Theorem 1(a) proves that two-set Dykstra strictly improves this to exact 1/(4N+2) at T=2N+1 via its zero-initialization support-function optimality."
+    },
+    {
+      "venue": "C",
+      "id": "wang_pong_2023_arxiv",
+      "url": "https://arxiv.org/abs/2301.03026",
+      "summary": "Xiaozhou Wang and Ting Kei Pong (2023), 'Convergence rate analysis of a Dykstra-type projection algorithm', arXiv:2301.03026v2 (v1 Jan 2023, v2 Sep 2023).",
+      "notes": "Proves asymptotic KL-exponent linear/sublinear convergence rates for a Dykstra-type algorithm under C^{1,alpha}-cone reducibility, genericity, and relative-interior conditions; does not derive universal worst-case PEP constants or non-monotonicity ceilings."
+    },
+    {
+      "venue": "C",
+      "id": "pinto_2023_2025_zaa",
+      "url": "https://arxiv.org/abs/2306.09791",
+      "summary": "Pedro Pinto (2023/2025), 'On the finitary content of Dykstra's cyclic projections algorithm', arXiv:2306.09791v1 (Jun 2023); Z. Anal. Anwend. 44(1/2):165-192 (2025).",
+      "notes": "Extracts primitive recursive rates of metastability for Dykstra's algorithm via proof mining, states the global distance ceiling ||x_k^(i)-p|| <= ||x_0-p|| in Lemma 3.3 eqs. (6)-(7) (at n=0), and notes regularity is needed for uniform primal rates; obtains no exact 1/(2T) dual-gap constants, 1/2 rebound ceiling, or full-cycle dichotomy."
+    },
+    {
+      "venue": "C",
+      "id": "kohlenbach_pinto_2023_arxiv",
+      "url": "https://arxiv.org/abs/2310.06528",
+      "summary": "Ulrich Kohlenbach and Pedro Pinto (2023), 'Fejer monotone sequences revisited', arXiv:2310.06528v1 (Oct 2023).",
+      "notes": "Introduces localized and relativized Fejer monotonicity to encompass Dykstra's algorithm, explicitly noting Dykstra is not Fejer-monotone in the ordinary sense; does not determine the exact 1/2 substep rebound ceiling or full-cycle dichotomy."
+    },
+    {
+      "venue": "C",
+      "id": "miyatake_sogabe_2024_jjjiam",
+      "url": "https://doi.org/10.1007/s13160-024-00672-4",
+      "summary": "Yuto Miyatake and Tomohiro Sogabe (2025; online 2024), 'Adaptive projected SOR algorithms for nonnegative quadratic programming', Japan Journal of Industrial and Applied Mathematics 42(1):373-397.",
+      "notes": "Develops adaptive relaxation variants of Cryer's PSOR for nonnegative quadratic programs; relevant context for our Theorem 4(e) dual-projected repair on halfspaces, orthogonal to our unprojected over-relaxed Dykstra period-3 limit-cycle theorem."
+    },
+    {
+      "venue": "D",
+      "id": "pepit_dykstra_example_2026",
+      "url": "https://github.com/PerformanceEstimation/PEPit/blob/master/PEPit/examples/low_dimensional_worst_cases_scenarios/dykstra.py",
+      "observation": "PEPit repository includes a numerical low-dimensional worst-case PEP example for Dykstra's algorithm (dykstra.py) evaluating ||x_N - P_{C_1} x_N||^2 (bounded above by our Theorem 1(b) consecutive-substep feasibility residual); no closed-form exact 1/(2T) dual-gap theorem, 1/2 rebound ceiling, bidirectional MAP separation, or over-relaxation limit-cycle module is present as of 2026-12-07.",
+      "notes": "Confirms that while PEPit has a numerical Dykstra feasibility-residual script, none of our four closed-form rational-certified theorems appear in PEPit."
+    },
+    {
+      "venue": "D",
+      "id": "autolyap_2025_2026_arxiv",
+      "url": "https://arxiv.org/abs/2506.24076",
+      "summary": "Manu Upadhyaya, Shuvomoy Das Gupta, Adrien B. Taylor, Sebastian Banert, and Pontus Giselsson (2025/2026), 'The AutoLyap software suite for computer-assisted Lyapunov analyses of first-order methods', arXiv:2506.24076v2 (v1 Jun 2025, v2 Mar 2026).",
+      "notes": "Automates computer-assisted quadratic Lyapunov analyses for first-order methods; does not include closed-form exact rational Dykstra dual-gap rates, rebound ceilings, or unprojected over-relaxation period-3 limit-cycle proofs."
+    },
+    {
+      "venue": "E",
+      "id": "jiang_park_xu_2025_2026_arxiv",
+      "url": "https://arxiv.org/abs/2505.09765",
+      "summary": "Boou Jiang, Jongho Park, and Jinchao Xu (2025/2026), 'Subspace correction as a general framework for convex optimization algorithms', arXiv:2505.09765v2 (v1 May 2025, v2 Aug 2026).",
+      "notes": "Recovers von Neumann and Dykstra alternating projections via dualizing successive subspace correction; does not derive exact zero-gap 1/(2T) PEP rates, exact rebound ceilings, or the omega=3/2 unprojected over-relaxation period-3 obstruction."
+    },
+    {
+      "venue": "E",
+      "id": "vestini_kempf_2025_arxiv",
+      "url": "https://arxiv.org/abs/2511.18132",
+      "summary": "Claudio Vestini and Idris Kempf (2025), 'Fast-Forwarding Stalling in Dykstra's Algorithm', arXiv:2511.18132v1 (Nov 2025).",
+      "notes": "Derives closed-form durations of detected polyhedral stalls in Dykstra's algorithm and proposes a stall-fast-forwarding modification; orthogonal to exact PEP dual-gap constants, universal rebound ceilings, bidirectional MAP separations, and over-relaxation period-3 limit cycles."
+    },
+    {
+      "venue": "E",
+      "id": "barros_guigues_behling_santos_2026_arxiv",
+      "url": "https://arxiv.org/abs/2601.14451",
+      "summary": "Pablo Barros, Vincent Guigues, Roger Behling, and Luiz-Rafael Santos (2026), 'New operator designs for Halpern iterations with explicit rates under Holder error bounds', arXiv:2601.14451v3 (v1 Jan 2026, v3 Jul 2026).",
+      "notes": "Studies Halpern-anchored operator designs under Holder error bounds (distinct from Dykstra's dual-increment cyclic projections); does not overlap our four Dykstra theorems."
+    },
+    {
+      "venue": "E",
+      "id": "zenodo_dykstra_sweep_2026",
+      "url": "https://zenodo.org/api/records?q=%22Dykstra%22+AND+%22projection%22&sort=mostrecent",
+      "observation": "Zenodo API query on 2026-12-07 returned 3 records (IDs 40971, 17518572, 21444243) matching the search string; none address exact PEP worst-case rates, rebound ceilings, or over-relaxation stability frontiers for Dykstra's algorithm.",
+      "notes": "Confirms no indexed Zenodo records matching this query overlap our 4-theorem package."
+    }
+  ],
+  "unresolved_gaps": [
+    "Crossref REST API returned HTTP 429 rate-limit responses during automated batch queries on 2026-12-07; bibliographic DOIs and publication metadata were verified via OpenAlex API, arXiv API, Zenodo API, and publisher metadata.",
+    "Paywalled journal full texts (such as Cryer 1971, Gaffke-Mathar 1989, Deutsch-Hundal 1994, Hundal-Deutsch 1997, Bauschke-Lewis 2000, Deutsch-Hundal 2008, Teboulle-Vaisbourd 2023, and Miyatake-Sogabe 2024/2025) were audited via abstracts, open-access arXiv versions, OpenAlex records, and citing surveys rather than direct full-text download.",
+    "Zenodo and unindexed preprint repositories (including aiXiv or institutional repositories) were queried only via public search endpoints/metadata and cannot guarantee exhaustive recall of non-arXiv manuscripts."
+  ],
+  "recall_caveat": "PARTIAL_OVERLAP across all four theorems reflects honest overlap with classical Dykstra duality, cyclic BCD and composite PGD O(1/N) bounds, Boyle-Dykstra/Pinto global distance ceilings, polyhedral linear convergence, affine-subspace equivalence, Falt-Giselsson 2-subspace SOR rates, and Cryer's PSOR for nonnegative QPs; absence of prior proofs for our exact zero-gap 1/(2T) two-set Dykstra PEP rate, exact 1/2 substep rebound ceiling and 2-halfspace full-cycle monotonicity dichotomy, bidirectional 3-halfspace MAP-vs-Dykstra rate separations, and omega in [3/2, 2) unprojected over-relaxation period-3 obstruction with zero-init ellipsoid trapping across the five surveyed venues does not mathematically guarantee global novelty."
+}
