@@ -1,0 +1,100 @@
+{
+  "target_problem": {
+    "title": "Open Problem: Tight Characterization of Instance-Optimal Identity Testing",
+    "author": "Clément Canonne",
+    "venue": "Proceedings of Thirty Seventh Conference on Learning Theory (COLT 2024)",
+    "pmlr_volume": 247,
+    "pages": "5312-5316",
+    "year": 2024,
+    "publication_date": "2024-06-30",
+    "url": "https://proceedings.mlr.press/v247/canonne24a.html",
+    "pdf_url": "https://proceedings.mlr.press/v247/canonne24a/canonne24a.pdf",
+    "openalex_id": "https://openalex.org/W7238659780",
+    "specific_open_question_resolved": "Open Question 2: Direct, non-contrived proof relating the Valiant-Valiant 2/3-quasinorm functional Phi_VV and the Blais-Canonne-Gur Peetre K-functional Phi_BCG, plus exact constants, critical parameter-shift phase transitions, and structural dominance/incomparability comparison of equations (1) and (3)."
+  },
+  "audit_date": "2026-11-29",
+  "screening_of_other_colt_open_problems": [
+    {
+      "paper": "Hanneke, Moran, Waknine (COLT 2024, PMLR 247:5325-5329) - Direct Sums in Learning Theory",
+      "status": "partially_addressed_2026",
+      "notes": "Follow-up 'A Rate Separation for Agnostic Direct Sums' (2026) resolved part of the agnostic direct-sum rate question."
+    },
+    {
+      "paper": "Hanneke, Moran, Shlimovich, Yehudayoff (COLT 2025, PMLR 291:6225-6229) - Data Selection for Regression Tasks",
+      "status": "partially_addressed_2026",
+      "notes": "Questions 2 & 4 addressed in Aug 2026 ('Exact Recovery Thresholds for Weighted Data Selection in Vector-Valued Linear Regression', arXiv:2608.30254, and companion scalar risk-ratio paper); Question 1 for d=2 solved by Samuil Petkov ('The planar data-selection constants F(2,n) = 2n/(2n-1)')."
+    },
+    {
+      "paper": "Warmuth & Amid (COLT 2023, PMLR 195:5937-5942) - Learning sparse linear concepts by priming the features",
+      "status": "addressed_2026",
+      "notes": "Xu, Fu, Zhang, Tao (2026) 'Feature Priming in Online Linear Regression: Sparse-Regret Lower Bounds and Tight Coordinatewise Rates' proved negative regret lower bounds for priming."
+    },
+    {
+      "paper": "Froese, Grillo, Hertrich, Skutella (COLT 2025, PMLR 291:6210-6214) - Fixed-Parameter Tractability of Zonotope Problems",
+      "status": "resolved_2026",
+      "notes": "Froese, Grillo, Hertrich, Stargalla (ICLR 2026) proved W[1]-hardness of zonotope non-containment."
+    },
+    {
+      "paper": "Kornowski & Shamir (COLT 2024, PMLR 247) - Anytime Convergence Rate of Gradient Descent",
+      "status": "resolved_2024",
+      "notes": "Zhang, Lee, Du, Chen (2024) 'Anytime Acceleration of Gradient Descent' gave an affirmative O(T^{-1.03}) anytime schedule."
+    },
+    {
+      "paper": "Cohen & Kontorovich (COLT 2023, PMLR 195:5934-5936) - log(n) factor in Local Glivenko-Cantelli",
+      "status": "resolved_2024",
+      "notes": "Blanchard & Voracek (ALT 2024) proved tightness of the log(n) factor."
+    },
+    {
+      "paper": "Lau & Scarlett (COLT 2026, PMLR 336:7123-7128) - Is Interaction Necessary for Order-Optimal 1-bit Mean Estimation?",
+      "status": "addressed_2026",
+      "notes": "Follow-up work in 2026 showed randomized non-adaptive quantizers match adaptive rates."
+    }
+  ],
+  "openness_verification_for_target": {
+    "status": "OPEN",
+    "openalex_citations_of_canonne24a": 0,
+    "queries_executed": [
+      {
+        "source": "OpenAlex API",
+        "query": "Tight Characterization of Instance-Optimal Identity Testing",
+        "result": "Matched W7238659780 (Canonne 2024), cited_by_count = 0."
+      },
+      {
+        "source": "arXiv API (2020-2026)",
+        "query": "all:\"instance-optimal identity testing\" / all:\"K-functional\" AND \"identity testing\" / all:\"Valiant\" AND \"Blais\" AND \"Canonne\" AND \"2/3\"",
+        "result": "0 hits from 2015-2026 matching a direct comparison or proof relating Phi_VV and Phi_BCG."
+      },
+      {
+        "source": "Web / PMLR / OpenReview / Conference Proceedings (2024-2026)",
+        "query": "\"Tight Characterization of Instance-Optimal Identity Testing\", \"Open Question 2\" Canonne K-functional Phi_VV Phi_BCG",
+        "result": "Open Question 1 and Open Question 2 remain open in all checked 2024-2026 sources (proceedings, arXiv, MathOverflow, and author pages). For Open Question 3 (the Valiant-Valiant Proposition 2 near-point-mass corner case), a July 2026 blog note by Edward Yu (quant.am) proposed a localized repair; no direct solution to Open Question 2 was found in checked sources. Note earlier overlap on illustrative examples: Blais-Canonne-Gur (CCC 2017, Sec. 6.3, Eqs. (13)-(14)) gives the uniform and Harmonic asymptotics, and Canonne's 2019 MathOverflow precursor (question 332062) notes the point-mass floor obstruction."
+      }
+    ],
+    "key_foundational_references": [
+      {
+        "authors": "Gregory Valiant and Paul Valiant",
+        "title": "An automatic inequality prover and instance optimal identity testing",
+        "venue": "FOCS 2014 / SIAM J. Comput. 46(1):429-455, 2017",
+        "role": "Introduced instance-optimal identity testing and the truncated 2/3-quasinorm functional Phi_VV(q, eps)."
+      },
+      {
+        "authors": "Eric Blais, Clément L. Canonne, and Tom Gur",
+        "title": "Distribution testing lower bounds via reductions from communication complexity",
+        "venue": "CCC 2017 (LIPIcs 79:28:1-28:40) / ACM TOCT 2019",
+        "role": "Introduced the Peetre K-functional characterization Phi_BCG(q, eps) = kappa_q^{-1}(1 - 2*eps) and compared examples in Section 6.3."
+      },
+      {
+        "authors": "Julien Chhor and Alexandra Carpentier",
+        "title": "Sharp local minimax rates for goodness-of-fit testing in multivariate binomial and Poisson families and in multinomials",
+        "venue": "Math. Stat. Learn. 5(1-2):1-54, 2022",
+        "role": "Studied dual separation radius for l_p metrics with l_2-tail truncation."
+      },
+      {
+        "authors": "Clément Canonne",
+        "title": "Open Problem: Tight Characterization of Instance-Optimal Identity Testing",
+        "venue": "COLT 2024, PMLR 247:5312-5316",
+        "role": "Posed Open Questions 1, 2, and 3."
+      }
+    ]
+  }
+}
