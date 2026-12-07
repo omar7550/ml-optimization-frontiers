@@ -1,0 +1,263 @@
+{
+  "problem_id": "vakili_2024_kernel_rl_order_optimal",
+  "audit_date": "2026-12-07",
+  "verdict": "PARTIAL",
+  "exact_match": "partial",
+  "target_problem": {
+    "title": "Open Problem: Order Optimal Regret Bounds for Kernel-Based Reinforcement Learning",
+    "author": "Sattar Vakili",
+    "affiliation": "MediaTek Research",
+    "venue": "Proceedings of Thirty Seventh Conference on Learning Theory (COLT 2024)",
+    "pmlr_volume": 247,
+    "pages": "5340-5344",
+    "pdf_header_note": "The preprint and proceedings PDF header prints 'Proceedings of Machine Learning Research vol 196:1-5, 2024', while the published COLT 2024 proceedings appear as PMLR vol. 247, pp. 5340-5344.",
+    "arxiv_id": "2406.15250",
+    "arxiv_version": "v1",
+    "published_date": "2024-06-21",
+    "urls": [
+      "https://arxiv.org/abs/2406.15250",
+      "https://proceedings.mlr.press/v247/vakili24a.html"
+    ],
+    "verbatim_assumption_1": "Assumption 1 Let H_k be the RKHS corresponding to a positive definite kernel k : Z x Z -> R. We assume, for all h in [H], for all s' in S, P_h(s'|.) in H_k and ||P_h(s'|.)||_{H_k} <= u, for some constant u > 0.",
+    "verbatim_open_problem_section_4": "The question we ask is as follows: Consider the episodic MDP setting described in Section 2. Under Assumption 1, (a) Can a no-regret learning algorithm be designed? (b) What is the minimum regret growth rate with T (and also H)? And, can a learning algorithm be designed to achieve order-optimal (or near-optimal) regret performance, closely aligning with the established lower bound?"
+  },
+  "angles_completed": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "per_theorem_verdicts": {
+    "Theorem_1_and_Prop_1_2": {
+      "status": "PARTIAL_OVERLAP",
+      "rationale": "Theorem 1(a) (probability-density-to-operator Bochner implication and ||1||_{H_k} <= u condition) overlaps with Hu and Simchi-Levi (arXiv:2610.34045v2, Lemma 3.2), which is explicitly credited. Theorem 1(b) (complete 2S x 2S finite-MDP witness for Theta(S) pointwise-vs-operator norm separation) and Proposition 1.2 (Omega(T) linear-regret impossibility under literal nonatomic singleton mass) are NOVEL."
+    },
+    "Theorem_2": {
+      "status": "NOVEL",
+      "rationale": "Explicit continuous H^2([0,1]) witness (exact signed operator norm sqrt(26/3), ||V_1^*||_{H^2} = infinity) and quantitative finite-grid witness (uniform signed operator norm <= sqrt(37/4), ||V_1^*||_{H^2_N}^2 = 4N + 1 + (7N^2 + 12N + 2)/(12N^2)) refuting Chowdhury and Oliveira (ACML 2022 / PMLR 189, 2023, Eq. (3) & Assumption 1) optimistic closure under Assumption 1."
+    },
+    "Theorem_3": {
+      "status": "NOVEL",
+      "rationale": "Polynomial-time (under Mercer feature/planning-oracle model or finite |A|, with measurable attainment) universal no-regret algorithm SP-KLSVI (first in the surveyed literature through Dec. 2026) for general abstract Mercer kernels across all polynomial eigendecays beta > 1 without Euclidean coordinates or optimistic closure; generalizes the large-regularization bandit mechanism of Whitehouse, Wu, and Ramdas (NeurIPS 2023) to episodic RL via exact top-D Woodbury projection."
+    },
+    "Theorem_4": {
+      "status": "PARTIAL_OVERLAP",
+      "rationale": "Uses the squared-Bellman version-space structure of GOLF (Jin, Liu, and Miryoosefi, NeurIPS 2021, arXiv:2102.00815, Theorem 15 & Appendix B.2; Xie et al., ICLR 2023, arXiv:2210.04157), combined with a novel spectrally-truncated Mercer linear class, floorless capped-leverage RKHS elliptical potential lemma, and exact asymptotic T-exponent crossover analysis against SP-KLSVI at beta = 2."
+    },
+    "Theorem_5": {
+      "status": "PARTIAL_OVERLAP",
+      "rationale": "Part (3) (finite-rank Omega(d H^{3/2} sqrt(T))) adapts the inhomogeneous absorbing-chain hypercube mechanism of Zhou, Gu, and Szepesvari (ICML 2021, arXiv:2012.08507, Theorem 5.6 & Remark 5.8) to a 3-state fixed-feature constant-operator-norm realization with known deterministic rewards. Part (1) (joint Omega_beta(u^{1/beta} H^{(3*beta+1)/(2*beta)} T^{(beta+1)/(2*beta)}) sharpening linear-in-H lower bounds) and Part (2) (airtight disjoint-indicator compact Mercer exponential-kernel lower bound Omega(H^{3/2} sqrt(T) (log(u^2 H T))^{alpha/2}) for all alpha > 0) are NOVEL."
+    },
+    "Theorem_6": {
+      "status": "NOVEL",
+      "rationale": "Complete regime-by-regime optimality and gap characterization in the common validity regimes of Theorems 3-5 (inheriting measurable attainment for upper bounds) for abstract Mercer kernels (Delta e(beta) <= 1/8 peaking uniquely at beta = 2, vanishing as beta -> 1^+ and beta -> infinity; horizon gap <= H^{(beta-1)/(2*beta)} < sqrt(H)), crediting He, Zhao, Zhou, and Gu (ICML 2023, PMLR 202:12790-12822, Theorem 5.1 & Remark 5.2) for closing the sqrt(H) horizon gap in standard linear MDPs (up to the additive O_tilde(d^7 H^8) lower-order term in Theorem 5.1, which drops out in the large-episode regime of Remark 5.2)."
+    }
+  },
+  "evidence": [
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/2406.15250",
+      "citation": "Sattar Vakili (2024). Open Problem: Order Optimal Regret Bounds for Kernel-Based Reinforcement Learning. COLT 2024, PMLR 247:5340-5344; arXiv:2406.15250v1.",
+      "quote_type": "verbatim",
+      "quote": "Consider the episodic MDP setting described in Section 2. Under Assumption 1, (a) Can a no-regret learning algorithm be designed? (b) What is the minimum regret growth rate with T (and also H)? And, can a learning algorithm be designed to achieve order-optimal (or near-optimal) regret performance, closely aligning with the established lower bound?",
+      "notes": "Source paper remains at v1 (2024-06-21) with no revision marking the general problem resolved."
+    },
+    {
+      "venue": "B",
+      "url": "https://arxiv.org/abs/2610.34045",
+      "citation": "Haichen Hu and David Simchi-Levi (2026). Minimax Regret for Sobolev Kernel-Based Reinforcement Learning. arXiv:2610.34045v2 (submitted 2026-10-25, revised 2026-11-07; TMLR under review).",
+      "quote_type": "verbatim",
+      "quote": "Our matching upper and lower bounds determine the optimal dependence on the number of episodes for Sobolev kernel-based reinforcement learning regret minimization. Thus, we partially address the open problem in Vakili(2024) under Sobolev kernel RL.",
+      "notes": "Resolves the fixed-horizon T-exponent specifically for continuous Euclidean Sobolev RKHSs (S subset R^{d_S}, A subset R^{d_A}) in an unknown-reward setting (B_r > 0) via SOVI (local Legendre polynomial approximation on geometric partitions), proving minimax regret Theta_tilde(T^{max(e_A, e_B)}) with e_A = (nu + d_A)/(2*nu + d_A) and e_B = (nu + d_A + 3*d_S/2)/(2*nu + d_A + 2*d_S) and Theorems 7.1-7.2 lower bound max(c_A T^{e_A}, floor(H/2) c_B T^{e_B}) under B_r > 0 for fixed H, d, B_p, B_r (whereas our Theorem 5 holds in Vakili's known-reward model with |S| = 3). Lemma 3.2 discusses the probability-density-to-operator implication and ||1||_{H_k} condition. Section 8 explicitly leaves open: (1) general Mercer kernels beyond Euclidean Sobolev RKHSs, (2) joint minimax dependence on (H, T, u), and (3) computationally efficient algorithms avoiding geometric epsilon-net partitions."
+    },
+    {
+      "venue": "B",
+      "url": "https://arxiv.org/abs/2410.24071",
+      "citation": "Davide Maran, Alberto Maria Metelli, Matteo Papini, and Marcello Restelli (2024). Local Linearity: the Key for No-regret Reinforcement Learning in Continuous MDPs. NeurIPS 2024; arXiv:2410.24071.",
+      "quote_type": "verbatim",
+      "quote": "We discuss a possible subtle issue of the proof in Appendix F.",
+      "notes": "Appendix F identifies the technical gap in Vakili and Olkhovskaya (NeurIPS 2023, pi-KRVI, Section 4.2, Eq. (19)): pi-KRVI uses a cell-local cover of continuation values while Bellman backups evaluate continuation values at next states outside the local cell. Also proves O_tilde(T^{(nu + 2d)/(2nu + 2d)}) regret for locally linear / mildly smooth continuous Euclidean MDPs. Distinct from Shuang Liu and Hao Su (arXiv:2002.05138)."
+    },
+    {
+      "venue": "B",
+      "url": "https://arxiv.org/abs/2605.23650",
+      "citation": "Nikola Pavlovic, Sattar Vakili, and Qing Zhao (2026). Learning Kernel-Based MDPs from Episodic Preferential Feedback. arXiv:2605.23650v2 (submitted 2026-05-22, revised 2026-05-25).",
+      "quote_type": "paraphrase",
+      "quote": "Theoretical study of preference-only learning in episodic kernel MDPs; Appendix C notes the cell-local continuation-value covering gap in Vakili and Olkhovskaya (2023).",
+      "notes": "Independently documents the technical covering gap in pi-KRVI (Appendix C); studies trajectory-preference RLHF feedback rather than resolving the general Mercer kernel episodic regret bounds of Vakili (COLT 2024)."
+    },
+    {
+      "venue": "C",
+      "url": "https://arxiv.org/abs/2306.07745",
+      "citation": "Sattar Vakili and Julia Olkhovskaya (2023). Kernelized Reinforcement Learning with Order Optimal Regret Bounds. NeurIPS 2023; arXiv:2306.07745v3 (updated 2024-03-14).",
+      "quote_type": "paraphrase",
+      "quote": "Proposes domain-partitioning pi-KRVI for kernelized episodic RL; Section 4.2 Eq. (19) applies a cell-local continuation-value covering argument subsequently flagged in Maran et al. (2024, Appendix F) and Pavlovic et al. (2026, Appendix C).",
+      "notes": "Preceded Vakili (COLT 2024). Both Maran et al. (NeurIPS 2024, Appendix F) and Pavlovic, Vakili, and Zhao (2026, Appendix C) identify the continuation-value covering gap in Section 4.2 Eq. (19)."
+    },
+    {
+      "venue": "C",
+      "url": "https://arxiv.org/abs/2011.04622",
+      "citation": "Zhuoran Yang, Chi Jin, Zhaoran Wang, Mengdi Wang, and Michael I. Jordan (2020). Provably Efficient Reinforcement Learning with Kernel and Neural Function Approximations. NeurIPS 2020, vol. 33, pp. 13903-13916 (extended version: On Function Approximation in Reinforcement Learning: Optimism in the Face of Large State Spaces, arXiv:2011.04622v2, Corollary 4.4).",
+      "quote_type": "paraphrase",
+      "quote": "Proposes optimistic least-squares value iteration KOVI with global RKHS value-class covering, achieving O_tilde(beta_T(delta) H^2 sqrt(T gamma(T))) regret (Corollary 4.4).",
+      "notes": "For polynomial eigendecay lambda_m = O(m^{-beta}) (Matern beta = 1 + 2*nu/d), the global cover yields O_tilde(T^{(beta + 2)/(2*beta)}) = O_tilde(T^{(nu + 3d/2)/(2*nu + d)}), which becomes vacuous (linear or superlinear) whenever beta <= 2 (d >= 2*nu, including rough Matern kernels and NTK)."
+    },
+    {
+      "venue": "C",
+      "url": "https://arxiv.org/abs/2011.07881",
+      "citation": "Sayak Ray Chowdhury and Rafael Oliveira (2023). Value Function Approximations via Kernel Embeddings for No-Regret Reinforcement Learning. ACML 2022 proceedings (published 2023), PMLR 189:249-264; arXiv:2011.07881v3.",
+      "quote_type": "paraphrase",
+      "quote": "Introduces CME-RL via conditional mean embeddings, proving O_tilde(H gamma_N sqrt(N)) regret under Eq. (3) and Assumption 1 (optimistic closure ||V||_{H_k} <= c_v).",
+      "notes": "Relies on optimistic closure (Eq. (3) & Assumption 1), requiring every optimistic proxy value function V to lie in a bounded RKHS ball ||V||_{H_k} <= c_v. Vakili (COLT 2024, Section 5) flags optimistic closure as unrealistic; our Theorem 2 refutes it explicitly."
+    },
+    {
+      "venue": "C",
+      "url": "https://arxiv.org/abs/2307.07539",
+      "citation": "Justin Whitehouse, Zhiwei Steven Wu, and Aaditya Ramdas (2023). On the Sublinear Regret of GP-UCB. NeurIPS 2023 (Adv. Neural Inf. Process. Syst. 36); arXiv:2307.07539v2.",
+      "quote_type": "paraphrase",
+      "quote": "Establishes sublinear regret O_tilde(T^{(beta + 3)/(2*beta + 2)}) for GP-UCB in unknown-objective kernelized bandits (H = 1, |S| = 1) for all beta > 1 by growing regularization rho(T) = T^{1/(beta + 1)}.",
+      "notes": "Single-step unknown-objective bandit setting (H = 1); motivates the large-regularization scaling generalized in our SP-KLSVI to multi-step episodic RL."
+    },
+    {
+      "venue": "C",
+      "url": "https://arxiv.org/abs/2102.00815",
+      "citation": "Chi Jin, Qinghua Liu, and Sobhan Miryoosefi (2021). Bellman Eluder Dimension: New Rich Classes of RL Problems, and Sample-Efficient Algorithms. NeurIPS 2021; arXiv:2102.00815 (Theorem 15 & Appendix B.2).",
+      "quote_type": "paraphrase",
+      "quote": "Introduces the GOLF squared-Bellman version-space algorithm and Bellman Eluder dimension framework for episodic RL with general function approximation (Theorem 15 & Appendix B.2).",
+      "notes": "Provides the GOLF version-space template adapted in our Spectral-GOLF (Section 4), where we pair it with a spectrally-truncated Mercer linear class and floorless capped-leverage RKHS elliptical potential."
+    },
+    {
+      "venue": "C",
+      "url": "https://arxiv.org/abs/2012.08507",
+      "citation": "Dongruo Zhou, Quanquan Gu, and Csaba Szepesvari (2021). Nearly Minimax Optimal Reinforcement Learning for Linear Mixture Markov Decision Processes. ICML 2021, PMLR 139; arXiv:2012.08507 (Theorem 5.6 & Remark 5.8).",
+      "quote_type": "paraphrase",
+      "quote": "Proves an Omega(d H^{3/2} sqrt(T)) minimax regret lower bound for inhomogeneous episodic linear mixture MDPs via an absorbing-chain hypercube construction (Theorem 5.6 & Remark 5.8).",
+      "notes": "Credited explicitly for the inhomogeneous absorbing-chain hypercube lower-bound mechanism adapted in our Theorem 5(3) to a 3-state fixed-feature constant-operator-norm realization."
+    },
+    {
+      "venue": "C",
+      "url": "https://proceedings.mlr.press/v202/he23d.html",
+      "citation": "Jiafan He, Heyang Zhao, Dongruo Zhou, and Quanquan Gu (2023). Nearly Minimax Optimal Reinforcement Learning for Linear Markov Decision Processes. ICML 2023, PMLR 202:12790-12822 (Theorem 5.1 & Remark 5.2).",
+      "quote_type": "paraphrase",
+      "quote": "Establishes nearly minimax horizon-optimal O_tilde(d H^{3/2} sqrt(T) + d^7 H^8) regret for episodic linear MDPs via variance-weighted Bernstein estimation (Theorem 5.1), simplifying to O_tilde(d H^{3/2} sqrt(T)) in the large-episode regime (Remark 5.2).",
+      "notes": "Explicitly acknowledged in Theorem 6 for closing the sqrt(H) horizon gap in finite-rank linear MDPs under standard linear-MDP normalization (noting both the additive O_tilde(d^7 H^8) term in Theorem 5.1 and its large-episode simplification in Remark 5.2)."
+    },
+    {
+      "venue": "C",
+      "url": "https://arxiv.org/abs/2210.04157",
+      "citation": "Tengyang Xie, Dylan J. Foster, Yu Bai, Nan Jiang, and Sham M. Kakade (2023). The Role of Coverage in Online Reinforcement Learning. ICLR 2023; arXiv:2210.04157.",
+      "quote_type": "paraphrase",
+      "quote": "Connects online RL sample complexity and GOLF-style version-space algorithms to coverability and concentrability coefficients.",
+      "notes": "General function-approximation RL background for GOLF-style version spaces."
+    },
+    {
+      "venue": "C",
+      "url": "https://arxiv.org/abs/2112.13487",
+      "citation": "Dylan J. Foster, Sham M. Kakade, Jian Qian, and Alexander Rakhlin (2021). The Statistical Complexity of Interactive Decision Making. arXiv:2112.13487.",
+      "quote_type": "paraphrase",
+      "quote": "Introduces the Decision-Estimation Coefficient (DEC) characterizing statistical complexity of interactive decision making and RL.",
+      "notes": "General statistical-complexity framework background."
+    },
+    {
+      "venue": "D",
+      "url": "https://arxiv.org/abs/2402.03792",
+      "citation": "Davide Maran, Alberto Maria Metelli, Matteo Papini, and Marcello Restelli (2024). No-Regret Reinforcement Learning in Smooth MDPs. ICML 2024; arXiv:2402.03792.",
+      "quote_type": "paraphrase",
+      "quote": "Introduces nu-smooth continuous Euclidean MDPs and proves sublinear regret via local Legendre polynomial feature approximations.",
+      "notes": "Requires continuous Euclidean coordinates and smooth-MDP structure rather than abstract Mercer kernels."
+    },
+    {
+      "venue": "D",
+      "url": "https://arxiv.org/abs/2410.23498",
+      "citation": "Sattar Vakili and Julia Olkhovskaya (2024). Kernel-Based Function Approximation for Average Reward Reinforcement Learning: An Optimist No-Regret Algorithm. NeurIPS 2024; arXiv:2410.23498.",
+      "quote_type": "paraphrase",
+      "quote": "Studies kernel-based function approximation in infinite-horizon undiscounted average-reward RL rather than episodic finite-horizon joint (H, T) minimax regret.",
+      "notes": "Average-reward setting; does not resolve Vakili (COLT 2024) episodic setting."
+    },
+    {
+      "venue": "D",
+      "url": "https://arxiv.org/abs/2502.07715",
+      "citation": "Aya Kayal, Sattar Vakili, Laura Toni, and Alberto Bernacchia (2025). Near-Optimal Sample Complexity in Reward-Free Kernel-based Reinforcement Learning. AISTATS 2025, PMLR 258; arXiv:2502.07715v2.",
+      "quote_type": "paraphrase",
+      "quote": "Establishes near-optimal sample complexity bounds for reward-free kernel-based reinforcement learning.",
+      "notes": "Reward-free sample complexity rather than online cumulative regret minimization; distinct from Vakili, Nabiei, Shiu, and Bernacchia (ICML 2024, PMLR 235)."
+    },
+    {
+      "venue": "D",
+      "url": "https://proceedings.mlr.press/v235/vakili24a.html",
+      "citation": "Sattar Vakili, Farhang Nabiei, Da-Shan Shiu, and Alberto Bernacchia (2024). Reward-Free Kernel-Based Reinforcement Learning. ICML 2024, PMLR 235:48938-48956.",
+      "quote_type": "paraphrase",
+      "quote": "Studies reward-free exploration in kernel-based episodic MDPs using maximum information gain and experimental design.",
+      "notes": "Reward-free exploration setting, separated from Kayal et al. (AISTATS 2025, PMLR 258)."
+    },
+    {
+      "venue": "D",
+      "url": "https://arxiv.org/abs/2510.20725",
+      "citation": "Jasmine Bayrooti, Sattar Vakili, Amanda Prorok, and Carl Henrik Ek (2025). No-Regret Thompson Sampling for Finite-Horizon Markov Decision Processes with Gaussian Processes. NeurIPS 2025; arXiv:2510.20725.",
+      "quote_type": "paraphrase",
+      "quote": "Analyzes Thompson Sampling for episodic finite-horizon MDPs under joint Bayesian Gaussian process priors.",
+      "notes": "Bayesian GP-prior setting rather than frequentist worst-case RKHS Assumption 1."
+    },
+    {
+      "venue": "E",
+      "url": "https://arxiv.org/abs/2611.19772",
+      "citation": "Haichen Hu and David Simchi-Levi (2026). Tight Sequential Confidence Intervals for Online Kernel Regression. arXiv:2611.19772v1 (submitted 2026-11-15; Theorem 4.2 & Corollary 4.3).",
+      "quote_type": "paraphrase",
+      "quote": "Establishes sharp worst-case lower bounds on sequential RKHS confidence interval widths under K + lambda^2 I normalization via Gaussian adaptive designs (Theorem 4.2 & Corollary 4.3), addressing Vakili et al. (2021).",
+      "notes": "Shows that online kernel-ridge confidence widths cannot eliminate the sqrt(gamma_n) factor in the worst case over adaptive designs under K + lambda^2 I normalization."
+    },
+    {
+      "venue": "E",
+      "url": "https://arxiv.org/abs/2506.01393",
+      "citation": "Shogo Iwazaki (2025). Improved Regret Bounds for Gaussian Process Upper Confidence Bound in Bayesian Optimization. NeurIPS 2025; arXiv:2506.01393v4.",
+      "quote_type": "paraphrase",
+      "quote": "Proves improved cumulative regret bounds for GP-UCB in Bayesian optimization under Gaussian process priors with sufficiently smooth Matern kernels.",
+      "notes": "GP-prior Bayesian optimization (H = 1); separate from Iwazaki's deterministic noise-free RKHS bandit paper (arXiv:2502.19006v3, NeurIPS 2025) and ICML 2026 work (arXiv:2602.17940)."
+    },
+    {
+      "venue": "E",
+      "url": "https://arxiv.org/abs/2502.19006",
+      "citation": "Shogo Iwazaki (2025). Gaussian Process Upper Confidence Bound Achieves Nearly-Optimal Regret in Noise-Free Gaussian Process Bandits. NeurIPS 2025; arXiv:2502.19006v3 (related ICML 2026 paper: arXiv:2602.17940).",
+      "quote_type": "paraphrase",
+      "quote": "Studies deterministic noise-free RKHS kernelized bandits (H = 1), separated from Bayesian GP-prior BO (arXiv:2506.01393v4).",
+      "notes": "Bandit setting (H = 1) without multi-step MDP transitions."
+    },
+    {
+      "venue": "E",
+      "url": "https://arxiv.org/abs/2004.05599",
+      "citation": "Omar Darwiche Domingues, Pierre Menard, Matteo Pirotta, Emilie Kaufmann, and Michal Valko (2021). Kernel-Based Reinforcement Learning: A Finite-Time Analysis. ICML 2021, PMLR 139; arXiv:2004.05599v3 (Corollary 1).",
+      "quote_type": "paraphrase",
+      "quote": "Introduces Kernel-UCBVI under metric-space Lipschitz kernel smoothing, achieving Corollary 1 regret scaling with episode exponent max(1/2, 2d/(2d+1)).",
+      "notes": "Metric-space Lipschitz Nadaraya-Watson smoothing rather than Mercer RKHS Assumption 1."
+    },
+    {
+      "venue": "E",
+      "url": "https://arxiv.org/abs/2002.05138",
+      "citation": "Shuang Liu and Hao Su (2020). Regret Bounds for Discounted MDPs. arXiv:2002.05138.",
+      "quote_type": "paraphrase",
+      "quote": "Separate earlier work (arXiv:2002.05138), disambiguated from Maran, Metelli, Papini, and Restelli (NeurIPS 2024, arXiv:2410.24071).",
+      "notes": "Included solely to prevent citation conflation with arXiv:2410.24071."
+    },
+    {
+      "venue": "E",
+      "url": "https://zenodo.org/api/records",
+      "citation": "Prior-art search coverage & endpoint caveat log (2026-12-07)",
+      "quote_type": "paraphrase",
+      "quote": "Direct queries to arXiv, PMLR, Semantic Scholar, Zenodo API, and GitHub on 2026-12-07 found no additional resolutions beyond Hu and Simchi-Levi (arXiv:2610.34045v2); OpenAlex returned empty results and public API rate limits bound negative-search completeness.",
+      "notes": "No categorical non-existence claim is made; negative search coverage is bounded by indexed endpoints and API rate limits."
+    }
+  ],
+  "novel_contributions_beyond_prior_art": [
+    "Clarified/strengthened operator-norm model Assumption 1-Op (||[P_h V]||_{H_k} <= u ||V||_infty, crediting Hu and Simchi-Levi arXiv:2610.34045v2 Lemma 3.2 for the density-to-operator implication and ||1||_{H_k} discussion), a complete 2S x 2S finite-MDP separation witness proving Theta(S u_0 ||V||_infty) norm blowup under unnormalized literal pointwise Assumption 1, and Proposition 1.2 proving Omega(T) linear regret under a literal nonatomic singleton point-mass reading.",
+    "Explicit continuous Sobolev H^2([0,1]) witness (exact signed operator norm sqrt(26/3), ||V_1^*||_{H^2} = infinity) and quantitative finite-grid witness (uniform signed operator norm <= sqrt(37/4), exact energy ||V_1^*||_{H^2_N}^2 = 4N + 1 + (7N^2 + 12N + 2)/(12N^2) = Theta(N)) proving structural failure of Chowdhury and Oliveira (ACML 2022 / PMLR 189, 2023, Eq. (3) & Assumption 1) optimistic closure under Assumption 1.",
+    "SP-KLSVI (Spectrally-Projected Regularized Optimistic Kernel LSVI): computationally efficient (polynomial-time under explicit Mercer feature/planning-oracle model or finite |A|, under Assumption 1-Op and measurable attainment (MA); first in the surveyed literature through Dec. 2026) universal no-regret algorithm for ANY abstract Mercer kernel with polynomial eigendecay beta > 1 (no Euclidean coordinates, no Sobolev assumption, no optimistic closure), achieving O_tilde((u+1) H^2 T^{(beta+5)/(2*beta+4)}) for all beta > 1, O_tilde((u+1) H^2 sqrt(T) (log T)^{(3*alpha+2)/2}) for exponential decay, and O_tilde((u+d) sqrt(d) H^2 sqrt(T)) for finite-rank kernels.",
+    "Spectral-GOLF (Spectrally-Truncated Global Optimism with floorless capped-leverage RKHS Elliptical Potential, under Assumption 1-Op and measurable attainment (MA)): achieves O_tilde(H^2 C_tau^{(2*beta-1)/(2*beta^2)} u^{(2*beta-1)/beta^2} T^{(beta^2+2*beta-1)/(2*beta^2)}) for all beta > 1 with zero ridge-floor threshold, O_tilde(H^2 sqrt(T) (log T)^{alpha+1}) for exponential decay, and O_tilde(H^2 d sqrt(T)) for finite-rank kernels; proves exact asymptotic T-exponent crossover at beta = 2 against SP-KLSVI.",
+    "Joint (H, T, u, beta) minimax lower bounds for general Mercer kernels with bounded-diagonal normalization (k(z, z) <= 1), known deterministic rewards, and |S| = 3 states: Omega_beta(u^{1/beta} H^{(3*beta+1)/(2*beta)} T^{(beta+1)/(2*beta)}) for polynomial eigendecay beta > 1, airtight disjoint-indicator compact Mercer exponential-kernel lower bound Omega(H^{3/2} sqrt(T) (log(u^2 H T))^{alpha/2}) for all alpha > 0, and exact rank d >= 6 finite-rank lower bound Omega(d H^{3/2} sqrt(T)) adapting Zhou, Gu, and Szepesvari (ICML 2021) with rigorous overlap/TV visit coupling."
+  ],
+  "unresolved_gaps": [
+    "OpenAlex search API returned empty results for the query string during the sweep, and public API rate limits bound negative-search exhaustiveness; arXiv API, PMLR, arXiv HTML primary text, Semantic Scholar web index, Zenodo API, and GitHub were queried directly.",
+    "For general abstract (non-Sobolev) Mercer kernels with polynomial eigendecay beta > 1, an explicit displayed T-exponent gap Delta e(beta) = min((beta-1)/(beta(beta+2)), (beta-1)/(2*beta^2)) <= 1/8 (peaking at beta = 2 and vanishing as beta -> 1^+ and beta -> infinity) and a horizon gap H^{(beta-1)/(2*beta)} < sqrt(H) remain in the common validity regimes of Theorems 3-5."
+  ],
+  "recall_caveat": "PARTIAL reflects that Hu and Simchi-Levi (arXiv:2610.34045v2, Nov 2026) resolved the fixed-horizon T-exponent specifically for continuous Euclidean Sobolev RKHSs, and that Theorems 1(a), 4, and 5(3) build on explicitly credited mechanisms from Hu and Simchi-Levi (2026), Jin et al. (2021), and Zhou et al. (2021), while the general Mercer-kernel setting, joint (H, T) minimax scaling, and computationally efficient universal no-regret algorithms remained open in queried venues through 2026-12-07; absence of other prior proofs in checked venues does not mathematically guarantee global non-existence."
+}
