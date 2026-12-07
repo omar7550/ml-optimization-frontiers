@@ -1,0 +1,220 @@
+{
+  "schema_version": "1.0",
+  "audit_date": "2026-12-07",
+  "target": {
+    "slug": "raguet_fadili_peyre_2013_gfb_exact_frontier",
+    "domain": "optimization_theory",
+    "area": "First-Order Operator Splitting / Exact Lyapunov & PEP Certificates",
+    "problem_statement": "Exact step-size and relaxation convergence frontier on [t_c, inf) and sufficient two-step lifted super-cocoercive curve on (0, t_c) for smooth convex optimization, complete non-gradient cocoercive convergence region including boundary convergence at lambda = 2 - t/2 for t in (0, 4) \\ {2}, strict GFB-vs-Davis-Yin separation on (0, inf) \\ {2}, and unbounded-step strongly convex linear contraction for Generalized Forward-Backward Splitting (GFB).",
+    "primary_anchor": {
+      "title": "A Generalized Forward-Backward Splitting",
+      "authors": [
+        "Hugo Raguet",
+        "Jalal Fadili",
+        "Gabriel Peyre"
+      ],
+      "venue": "SIAM Journal on Imaging Sciences",
+      "volume": "6",
+      "issue": "3",
+      "pages": "1199-1226",
+      "year": 2013,
+      "doi": "10.1137/120872802",
+      "arxiv_id": "1108.4404",
+      "published_theorem_refs": "Theorems 2.1 and 4.17; fixed-point Propositions 4.9, 4.11, and 4.12 (SIAM J. Imaging Sci., 6(3):1199-1226, 2013; hal-00613637)",
+      "arxiv_theorem_refs": "Theorems 2.1 and 4.1; fixed-point Propositions 4.1-4.3 (arXiv:1108.4404v3)",
+      "openalex_id": "https://openalex.org/W2030254567",
+      "openalex_cited_by_count": 412,
+      "crossref_cited_by_count": 284,
+      "citation_count_verified_date": "2026-12-04",
+      "verbatim_anchor_quotes": [
+        {
+          "source": "SIIMS 2013 Theorems 2.1 & 4.17 / arXiv:1108.4404 Theorems 2.1 & 4.1 (conditions (A0)-(A1))",
+          "quote": "0 < \\varliminf \\la_t \\leq \\varlimsup \\la_t < \\min\\pa{\\frac{3}{2},\\frac{1+2\\be/\\bar{\\ga}}{2}} ... \\foralls t, \\, \\ga_t = \\bar{\\ga} \\in ]0,2\\be[; I_\\la = \\left]0,\\min\\pa{\\frac{3}{2},\\frac{1+2\\be/\\bar{\\ga}}{2}}\\right[."
+        },
+        {
+          "source": "arXiv:1108.4404 (Section 4 averagedness composition)",
+          "quote": "For all \\bga \\in {]0,\\pinfty[}^n and \\ga \\in {]0,2\\beta[}, \\Tb\\Tf \\in \\Aa(\\al), with \\al = \\max\\pa{\\frac{2}{3},\\frac{2}{1+2\\be/{\\ga}}}."
+        },
+        {
+          "source": "arXiv:1108.4404v3 (Section 7 Conclusion; note that the published SIIMS 2013 journal manuscript hal-00613637 uses Section 5 for its conclusion and omits this sentence)",
+          "quote": "In analogy with first-order methods such as the forward-backward algorithm, establishing convergence rates (on the objective) and designing multistep accelerations are possible perspectives that we leave to a future work."
+        }
+      ]
+    }
+  },
+  "verdict": "PARTIAL_OVERLAP",
+  "prior_partial_overlaps": [
+    {
+      "citation": "Dao, M. N., & Phan, H. M. (2021). An adaptive splitting algorithm for the sum of two generalized monotone operators and one cocoercive operator (arXiv title: An adaptive splitting algorithm for the sum of three operators). Fixed Point Theory Algorithms Sci. Eng., 2021.",
+      "doi": "10.1186/s13663-021-00701-8",
+      "arxiv_id": "2104.05460",
+      "overlapping_portion": "Corollary 4.2 establishes 2*lambda/(4 - gamma*L)-averagedness and weak convergence for constant-relaxation Davis-Yin splitting (DYS) across the full open region 0 < gamma*L < 4, 0 < lambda < 2 - gamma*L/2, which transfers directly to relaxed GFB via the product-space reduction."
+    },
+    {
+      "citation": "Aragon-Artacho, F. J., & Torregrosa-Belen, D. (2022). A direct proof of convergence of Davis-Yin splitting algorithm allowing larger stepsizes. Set-Valued Var. Anal., 30, 1011-1029.",
+      "doi": "10.1007/s11228-022-00631-6",
+      "arxiv_id": "2108.01318",
+      "overlapping_portion": "Theorem 3.3 gives a direct proof (without relying on operator averagedness) of open-region weak convergence sufficiency (0 < gamma*L < 4, 0 < lambda < 2 - gamma*L/2) for relaxed Davis-Yin splitting, which covers relaxed GFB on the open interior via product-space reformulation."
+    },
+    {
+      "citation": "Liang, J., Fadili, J., & Peyre, G. (2014). Iteration-Complexity of a Generalized Forward Backward Splitting Algorithm. EUSIPCO 2014.",
+      "arxiv_id": "1310.6636",
+      "overlapping_portion": "Proposition 2.1 proves 2/(4 - gamma*L)-averagedness of the composed GFB operator on 0 < gamma*L < 2, already yielding the sharper GFB relaxation bound 0 < lambda < 2 - gamma*L/2 for gamma*L < 2 alongside O(1/sqrt(k)) pointwise and O(1/k) ergodic residual rates."
+    },
+    {
+      "citation": "Condat, L., Kitahara, D., Contreras, A., & Hirabayashi, A. (2023). Proximal Splitting Algorithms for Convex Optimization: A Tour of Recent Advances, with New Twists. SIAM Review, 65(2), 375-435.",
+      "doi": "10.1137/20M1379344",
+      "arxiv_id": "1912.00137",
+      "overlapping_portion": "Theorem 3.8 gives a gradient-specific relaxed forward-backward (n = 1) convergence guarantee for convex quadratic smooth objectives on 0 < gamma*L <= 1, 0 < lambda < 2 (including t = 1, 0 < lambda < 2), already surpassing lambda < 2 - t/2 in the n = 1 quadratic subclass."
+    },
+    {
+      "citation": "Huang, X., Ryu, E. K., & Yin, W. (2020). Tight Coefficients of Averaged Operators via Scaled Relative Graph. J. Math. Anal. Appl., 490(1), 124211.",
+      "doi": "10.1016/j.jmaa.2020.124211",
+      "arxiv_id": "1912.01593",
+      "overlapping_portion": "Their complex disk-product / scaled-relative-graph construction implies the strict-exterior forward-backward converse (lambda > 2 - gamma*L/2) on 0 < gamma*L < 2 (which transfers to arbitrary GFB weights via diagonal initialization) and establishes general cocoercive sharpness for Davis-Yin on that range."
+    },
+    {
+      "citation": "Giselsson, P., & Moursi, W. M. (2021). On compositions of special cases of Lipschitz continuous operators. Fixed Point Theory Algorithms Sci. Eng., 2021.",
+      "doi": "10.1186/s13663-021-00709-0",
+      "arxiv_id": "1912.13165",
+      "overlapping_portion": "Section 8.2 characterizes exact 2D composition regions of firmly nonexpansive and cocoercive-forward operators and shows that for gamma*L > 4 the exact forward-backward composition region extends to the right of 1, yielding planar divergence for every positive relaxation lambda > 0 (lifting diagonally to GFB)."
+    }
+  ],
+  "genuinely_new_contributions": [
+    "Theorem 3 (boundary & t in [2, 4] completion): weak convergence at constant boundary relaxation lambda = 2 - t/2 on both sides of t = 2 (every t in (0, 4) \\ {2}), isolating the quadratic two-cycle at (t = 2, lambda = 1) and closing the complete cocoercive convergence region together with a unified 2D strict-exterior converse bridging Huang-Ryu-Yin (0 < t < 2) and Giselsson-Moursi (t > 4) and covering t in [2, 4].",
+    "Theorem 1 & Tribonacci guarantee: zero-gap necessary and sufficient gradient-class frontier 0 < lambda < 2/t for all t >= 2 (breaking both 2/L and 4/L for general non-quadratic f in F_{0,L} and arbitrary n >= 1) and exactness across [t_c, inf) where t_c = 1 + T^{-2} (T = Tribonacci constant), with function-augmented Lyapunov, exact Region IIb null-vector and single-interval Bernstein certificates, and O(1/K) best-iterate squared residual norm and ergodic Bregman rates.",
+    "Theorem 2 (sufficient super-cocoercive curve below t_c): explicit rank-1 two-step lifted GFB Lyapunov (certified by exact Region IIa rank-1 and coercivity algebraic identities) certifying weak convergence and O(1/K) best-iterate squared residual norm decay for all 0 < lambda < lambda_lift(t) with lambda_lift(t) > 2 - t/2 on (0, t_c] for general non-quadratic f in F_{0,L} and arbitrary n >= 1 (yielding lambda_lift(1) = sqrt(3) and small-t slope -(3 - sqrt(5))/4), without claiming optimality over all two-step Lyapunov certificates.",
+    "Theorem 4 (strict GFB-vs-Davis-Yin separation for t != 2): under gradient structure C = nabla f, strict stability separation of GFB over general DYS for every t in (0, inf) \\ {2} (pure convex two-subspace + rank-1 quadratic example on (0, 2) with exact rational-function eigenvalues already cycling at equality lambda = 2 - t/2 along its displayed eigenvector, and skew-monotone + strongly convex quadratic converse on (0, inf) \\ {2} with s sufficiently large per exterior pair (t, lambda); both methods share the exact sharp ceiling lambda < 1 at t = 2).",
+    "Theorem 5: unbounded-stepsize (t >= 2) global linear contraction for strongly convex f in F_{mu,L} (for n = 1 with arbitrary maximally monotone B_1, and for arbitrary n >= 2 with L_i-Lipschitz maximally monotone B_i, plus necessity counterexample for B_i-regularity when n >= 2), all verified with zero-float exact rational arithmetic."
+  ],
+  "novelty_summary": "Partial overlaps exist across six prior works and are explicitly credited: (1) Liang, Fadili & Peyre (arXiv:1310.6636, Prop. 2.1) already established the sharper GFB relaxation bound 0 < lambda < 2 - t/2 for 0 < t < 2; (2) Dao & Phan (arXiv:2104.05460, Cor. 4.2) already established the full constant-relaxation open DYS convergence region 0 < t < 4, 0 < lambda < 2 - t/2 (transferring to GFB via product-space reduction); (3) Aragon-Artacho & Torregrosa-Belen (arXiv:2108.01318, Thm. 3.3) gave a direct proof of the same open convergence region; (4) Condat, Kitahara, Contreras & Hirabayashi (arXiv:1912.00137, Thm. 3.8) established gradient-specific relaxed forward-backward (n = 1) convergence for convex quadratic objectives on 0 < t <= 1, 0 < lambda < 2 (including t = 1, 0 < lambda < 2); (5) Huang, Ryu & Yin (arXiv:1912.01593, 10.1016/j.jmaa.2020.124211) established tight scaled-relative-graph averagedness implying the strict-exterior FB converse (lifting diagonally to GFB) and general cocoercive sharpness for DYS on 0 < t < 2; and (6) Giselsson & Moursi (arXiv:1912.13165, Section 8.2) showed that the exact FB composition region extends to the right of 1 for t > 4, yielding planar divergence for every lambda > 0. Narrowed around these overlaps, the genuinely new contributions here are: constant-relaxation boundary weak convergence of cocoercive GFB at lambda = 2 - t/2 on both sides of t = 2 (t in (0, 4) \\ {2}), isolating the (2, 1) two-cycle and unifying the 2D converse across t in [2, 4] (Theorem 3); the unbounded-stepsize gradient frontier 0 < lambda < 2/t for all t >= 2 and Tribonacci transition t_c = 1 + T^{-2} for general non-quadratic f in F_{0,L} and arbitrary n >= 1 (Theorems 1 & 2b); the sufficient super-cocoercive two-step lifted curve 0 < lambda < lambda_lift(t) with lambda_lift(t) > 2 - t/2 on (0, t_c] for general non-quadratic f in F_{0,L} and arbitrary n >= 1 (Theorem 2a); the strict GFB-vs-Davis-Yin stability separation under C = nabla f for every t in (0, inf) \\ {2} (Theorem 4); and unbounded-stepsize strongly convex global linear contraction for t >= 2 (Theorem 5), all with zero-float exact rational machine verification.",
+  "angles": {
+    "A_primary_and_direct_followups": {
+      "status": "complete",
+      "sources_checked": [
+        {
+          "citation": "Raguet, H., Fadili, J., & Peyre, G. (2013). A Generalized Forward-Backward Splitting. SIAM J. Imaging Sci., 6(3), 1199-1226.",
+          "doi": "10.1137/120872802",
+          "arxiv_id": "1108.4404",
+          "openalex_cited_by_count": 412,
+          "bound_established": "Theorems 2.1 and 4.17 in SIIMS 2013 (Theorems 2.1 and 4.1 in arXiv:1108.4404): 0 < gamma*L < 2 and 0 < lambda < min(3/2, 1/2 + 1/(gamma*L)) via Ogura-Yamada averagedness composition."
+        },
+        {
+          "citation": "Liang, J., Fadili, J., & Peyre, G. (2014). Iteration-Complexity of a Generalized Forward Backward Splitting Algorithm. EUSIPCO 2014.",
+          "arxiv_id": "1310.6636",
+          "bound_established": "Proposition 2.1 proves 2/(4 - gamma*L)-averagedness of the composed GFB operator on 0 < gamma*L < 2, yielding the sharper GFB relaxation bound 0 < lambda < 2 - gamma*L/2 for gamma*L < 2 alongside O(1/sqrt(k)) pointwise and O(1/k) ergodic fixed-point residual complexity (ergodic restricted to lambda in (0, 1))."
+        },
+        {
+          "citation": "Combettes, P. L., & Yamada, I. (2015). Compositions and convex combinations of averaged nonexpansive operators. J. Math. Anal. Appl., 425(1), 55-70.",
+          "doi": "10.1016/j.jmaa.2014.11.044",
+          "arxiv_id": "1407.5100",
+          "openalex_cited_by_count": 128,
+          "bound_established": "Tight averagedness composition for 1/2-averaged and (gamma*L/2)-averaged operators gives 0 < gamma*L < 2 and 0 < lambda < 2 - gamma*L/2."
+        },
+        {
+          "citation": "Davis, D., & Yin, W. (2017). A Three-Operator Splitting Scheme and its Optimization Applications. Set-Valued Var. Anal., 25(4), 829-858.",
+          "doi": "10.1007/s11228-017-0421-z",
+          "openalex_cited_by_count": 436,
+          "bound_established": "Three-operator splitting (DYS) convergence for 0 < gamma*L < 2 and 0 < lambda < 2 - gamma*L/2 (general cocoercive C)."
+        },
+        {
+          "citation": "Raguet, H. (2019). A Note on the Forward-Douglas-Rachford Splitting for Monotone Inclusion and Convex Optimization. Optimization Letters, 13, 717-740.",
+          "arxiv_id": "1704.06948",
+          "bound_established": "Unifies GFB with preconditioned Forward-Douglas-Rachford / three-operator splitting; stays within classical averagedness bounds."
+        },
+        {
+          "citation": "Condat, L., Kitahara, D., Contreras, A., & Hirabayashi, A. (2023). Proximal Splitting Algorithms for Convex Optimization: A Tour of Recent Advances, with New Twists. SIAM Review, 65(2), 375-435.",
+          "doi": "10.1137/20M1379344",
+          "arxiv_id": "1912.00137",
+          "bound_established": "Theorem 3.8 gives a gradient-specific relaxed forward-backward (n = 1) convergence guarantee for convex quadratic smooth objectives on 0 < gamma*L <= 1, 0 < lambda < 2 (including t = 1, 0 < lambda < 2); restricted to quadratic smooth part and n = 1."
+        },
+        {
+          "citation": "Huang, X., Ryu, E. K., & Yin, W. (2020). Tight Coefficients of Averaged Operators via Scaled Relative Graph. J. Math. Anal. Appl., 490(1), 124211.",
+          "doi": "10.1016/j.jmaa.2020.124211",
+          "arxiv_id": "1912.01593",
+          "bound_established": "Complex disk-product / scaled-relative-graph construction proving tight averagedness coefficients for FB and DYS on 0 < gamma*L < 2, implying the strict-exterior FB converse (lambda > 2 - gamma*L/2) on 0 < gamma*L < 2 (lifting diagonally to GFB) and general cocoercive sharpness for DYS on that range."
+        },
+        {
+          "citation": "Giselsson, P., & Moursi, W. M. (2021). On compositions of special cases of Lipschitz continuous operators. Fixed Point Theory Algorithms Sci. Eng., 2021.",
+          "doi": "10.1186/s13663-021-00709-0",
+          "arxiv_id": "1912.13165",
+          "bound_established": "Section 8.2 shows that the exact 2D forward-backward composition region extends to the right of 1 for gamma*L > 4, yielding planar divergence for every positive relaxation lambda > 0 (lifting diagonally to GFB)."
+        },
+        {
+          "citation": "Dao, M. N., & Phan, H. M. (2021). An adaptive splitting algorithm for the sum of two generalized monotone operators and one cocoercive operator (arXiv title: An adaptive splitting algorithm for the sum of three operators). Fixed Point Theory Algorithms Sci. Eng., 2021.",
+          "doi": "10.1186/s13663-021-00701-8",
+          "arxiv_id": "2104.05460",
+          "bound_established": "Corollary 4.2 establishes 2*lambda/(4 - gamma*L)-averagedness and weak convergence on the full open region 0 < gamma*L < 4, 0 < lambda < 2 - gamma*L/2 for constant-relaxation DYS, which transfers directly to relaxed GFB via product-space reduction."
+        },
+        {
+          "citation": "Aragon-Artacho, F. J., & Torregrosa-Belen, D. (2022). A direct proof of convergence of Davis-Yin splitting algorithm allowing larger stepsizes. Set-Valued Var. Anal., 30, 1011-1029.",
+          "doi": "10.1007/s11228-022-00631-6",
+          "arxiv_id": "2108.01318",
+          "bound_established": "Theorem 3.3 gives a direct proof of open-region sufficiency (0 < gamma*L < 4 and 0 < lambda < 2 - gamma*L/2) for relaxed DYS (covering relaxed GFB on the open interior via product-space reformulation); does not prove boundary convergence at lambda = 2 - gamma*L/2, does not exploit gradient structure C = nabla f, and does not exceed gamma*L < 4 or lambda < 2 - gamma*L/2."
+        }
+      ]
+    },
+    "B_forward_citations_and_literature": {
+      "status": "partial_with_web_coverage",
+      "queries": [
+        "OpenAlex direct DOI lookup 10.1137/120872802 (W2030254567, 412 cites)",
+        "Crossref direct DOI lookup 10.1137/120872802 (284 cites)",
+        "Web search: \"generalized forward-backward\" \"Raguet\" relaxation step size 2/L OR 4/L OR PEP OR Lyapunov",
+        "Web search: \"Liang\" \"Fadili\" \"Peyre\" \"generalized forward-backward\" OR \"local linear convergence\"",
+        "Web search: \"Aragon-Artacho\" \"Torregrosa-Belen\" \"forward-backward\" OR \"Davis-Yin\" OR \"generalized forward-backward\"",
+        "Web search: \"Huang\" \"Ryu\" \"Yin\" \"scaled relative graph\" \"forward-backward\" OR \"Davis-Yin\" tight averagedness"
+      ],
+      "findings": "For general cocoercive operators, the open convergence region 0 < gamma*L < 4, 0 < lambda < 2 - gamma*L/2 was established by Dao-Phan (2021, Cor. 4.2) and directly by Aragon-Artacho-Torregrosa-Belen (2022, Thm. 3.3), with Liang-Fadili-Peyre (2014, Prop. 2.1) already giving 0 < lambda < 2 - gamma*L/2 for GFB on 0 < gamma*L < 2, Huang-Ryu-Yin (2020) establishing strict-exterior FB/DYS cocoercive sharpness on 0 < gamma*L < 2, and Giselsson-Moursi (2021, Section 8.2) yielding planar FB divergence for every lambda > 0 when gamma*L > 4. For convex quadratic smooth objectives with n = 1 (relaxed FB), Condat-Kitahara-Contreras-Hirabayashi (2023, Thm. 3.8) already surpassed lambda < 2 - gamma*L/2 up to 0 < lambda < 2 on 0 < gamma*L <= 1. Outside that n = 1 quadratic subclass, no prior citing work establishes the unbounded-stepsize non-quadratic gradient frontier 0 < lambda < 2/(gamma*L) for gamma*L >= 2, the two-step lifted curve 0 < lambda < lambda_lift(t) on (0, t_c] for general f in F_{0,L} and n >= 1, or constant-relaxation boundary weak convergence at lambda = 2 - gamma*L/2 for gamma*L in (0, 4) \\ {2}."
+    },
+    "C_exact_formula_and_phrase_search": {
+      "status": "complete",
+      "queries": [
+        "\"relaxed forward-backward\" OR \"over-relaxed forward-backward\" \"2/L\" OR \"4/L\" OR \"sqrt(3)\" OR \"Lyapunov\" OR \"step size\"",
+        "\"relaxed proximal gradient\" OR \"over-relaxed proximal gradient\" step size \"2/L\" OR \"4/L\" OR \"Lyapunov\" OR \"PEP\"",
+        "\"forward-backward\" \"relaxation\" \"1.732\" OR \"sqrt(3)\" OR \"Tribonacci\" OR \"2/(\\gamma L)\" OR \"2/(gamma L)\"",
+        "\"proximal gradient\" OR \"forward-backward\" \"gamma >= 2/L\" OR \"gamma > 2/L\" OR \"stepsize larger than 2/L\" OR \"step size greater than 2/L\" relaxation",
+        "\"2 - gamma L/2\" OR \"2 - \\gamma L / 2\" OR \"4 - \\gamma L\" \"Davis-Yin\" OR \"forward-backward\" \"gradient\" \"cocoercive\" separation OR sharp OR tight"
+      ],
+      "findings": "Zero hits for gamma*L >= 2 with lambda < 2/(gamma*L) in GFB or relaxed FB, zero hits for lambda_lift(1) = sqrt(3) or Tribonacci transition t_c = 1 + T^{-2}, zero hits for constant-relaxation boundary weak convergence at lambda = 2 - t/2 for t in (0, 4) \\ {2}, and zero hits for the strict GFB-vs-DYS stability separation under C = nabla f."
+    },
+    "D_pep_autolyap_and_surveys": {
+      "status": "complete",
+      "sources_checked": [
+        {
+          "citation": "Upadhyaya, M., Banert, S., Taylor, A. B., & Giselsson, P. (2024). Automated tight Lyapunov analysis for first-order methods. Math. Program. (arXiv:2302.06713).",
+          "arxiv_id": "2302.06713",
+          "overlap": "None. Studies heavy-ball proximal gradient and DYS linear contraction rates at fixed (gamma=1/2, lambda=1); does not analyze GFB, does not derive the (t, lambda) stability frontier, and does not break gamma*L >= 4 or lambda < 2 - gamma*L/2."
+        },
+        {
+          "citation": "Upadhyaya, M., Das Gupta, S., Taylor, A. B., Banert, S., & Giselsson, P. (2025). The AutoLyap software suite for computer-assisted Lyapunov analyses of first-order methods. arXiv:2506.24076.",
+          "arxiv_id": "2506.24076",
+          "overlap": "None. General software framework; no GFB frontier theorem."
+        },
+        {
+          "citation": "Web search: \"generalized forward-backward\" \"PEPit\" OR \"AutoLyap\" OR \"PEPFlow\" OR \"worst-case\" OR \"step size\"",
+          "overlap": "None."
+        }
+      ]
+    },
+    "E_recent_2024_2026_preprints_and_alt_venues": {
+      "status": "complete",
+      "venues_checked": [
+        "arXiv (2024-2026, including arXiv:2601.15531 Atenas-Dao-Tam 2026)",
+        "Zenodo API (\"generalized forward-backward\" AND \"relaxation\": 0 hits; \"generalized forward-backward\" AND \"Raguet\": 0 hits)",
+        "public mathematical-proof registries, openreview.net, github.com (0 overlapping hits)"
+      ],
+      "sources_checked": [
+        {
+          "citation": "Atenas, F., Dao, M. N., & Tam, M. K. (2026). Variable Stepsize Distributed Forward-Backward Splitting Methods as Relocated Fixed-Point Iterations. arXiv:2601.15531.",
+          "arxiv_id": "2601.15531",
+          "overlap": "None. Extends relocated fixed-point variable-stepsize analysis for conically averaged operators; remains inside the conical-averagedness cocoercive framework without gradient-structure frontier expansion or boundary convergence at lambda = 2 - t/2."
+        }
+      ]
+    }
+  },
+  "unresolved_gaps": [
+    "OpenAlex filtered forward-citation search endpoint (filter=cites:W2030254567 with text search) and arXiv bulk API query endpoint returned HTTP 429 rate-limit responses during automated polling; covered via direct OpenAlex DOI lookups, Crossref API, direct arXiv e-print source downloads, Zenodo API, and targeted web searches across arXiv, SIOPT/SIIMS/SVAA/JMAA, PEPit/AutoLyap, public mathematical-proof registries, openreview.net, and github.com."
+  ],
+  "recall_caveat": "Direct OpenAlex/arXiv text-search pagination over all 412 citing papers was rate-limited (HTTP 429); while targeted multi-angle web, Zenodo, and primary-source TeX checks identified the six partial overlaps above (Dao-Phan 2021 Cor. 4.2, Aragon-Artacho-Torregrosa-Belen 2022 Thm. 3.3, Liang-Fadili-Peyre 2014 Prop. 2.1, Condat et al. 2023 Thm. 3.8, Huang-Ryu-Yin 2020, and Giselsson-Moursi 2021 Section 8.2) and found zero overlap with the five narrowed new contributions listed above, non-indexed theses or paywalled regional journals not surfaced by search engines cannot be ruled out with 100% certainty.",
+  "exact_match": "no"
+}
