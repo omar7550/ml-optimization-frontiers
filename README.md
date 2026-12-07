@@ -2,7 +2,7 @@
 
 Consolidated repository of standalone exact-arithmetic (`Fraction`, quotient-field, and symbolic `LDL^T`) Lyapunov proofs, Performance Estimation Problem (PEP) convergence frontiers, counterexamples, and COLT open-problem certificates. Each subdirectory preserves its full original Git history and standalone `./verify.sh`.
 
-**Total imported modules:** `102` · **License:** MIT · **Verification:** enter any directory and run `./verify.sh` (and `sha256sum -c --strict CHECKSUMS.sha256` where included).
+**Total imported modules:** `103` · **License:** MIT · **Verification:** enter any directory and run `./verify.sh` (and `sha256sum -c --strict CHECKSUMS.sha256` where included).
 
 | Folder | Files | `verify.sh` | Source Commit | Summary |
 | :--- | ---: | :---: | :--- | :--- |
@@ -59,6 +59,7 @@ Consolidated repository of standalone exact-arithmetic (`Fraction`, quotient-fie
 | [`kim-mp2021-appm-saddle-gap/`](./kim-mp2021-appm-saddle-gap) | 6 | yes | `295c529290` | Proof and zero-float verifier for Kim (Math. Prog. 2021) APPM saddle-point gap conjecture, fixed-step resolvent minimax bounds, and Standard PPM separation |
 | [`kun-reyzin-colt2015-quantum-viq/`](./kun-reyzin-colt2015-quantum-viq) | 7 | yes | `1acbaf5500` | Query complexity bounds for learning quantum circuits with Value Injection Queries (Kun & Reyzin, COLT 2015), with exact zero-float verifier |
 | [`lee-kim-neurips2021-feg-exact-rate/`](./lee-kim-neurips2021-feg-exact-rate) | 6 | yes | `5833d9a94b` | Exact worst-case rates, dense attainment locus, and 2K-pair jump discontinuity for Lee-Kim (NeurIPS 2021) Fast Extragradient (FEG) |
+| [`levenberg-marquardt-gauss-newton-exact-pep-frontiers/`](./levenberg-marquardt-gauss-newton-exact-pep-frontiers) | 7 | yes | `cf1351ed4e` | Exact  PEP & 1-step  frontiers, nonzero-residual curvature LMIs & complete period-2 analysis, singular-Jacobian exponent transition across all $\delta \ge 0$, period-2 damping chattering & gradient-spike ceilings, & complete 12-direction /// separations (1,012 zero-float checks; PDF-only) |
 | [`local-minimax-first-order-obstructions/`](./local-minimax-first-order-obstructions) | 6 | yes | `e2aa60e229` | Exact spectral obstructions, degenerate barriers, and local optimality taxonomy for first-order minimax optimization (Chae, Kim, & Kim, COLT 2023) |
 | [`lorenz-pock-2015-moudafi-oliny-2003-ifb-exact/`](./lorenz-pock-2015-moudafi-oliny-2003-ifb-exact) | 6 | yes | `9d6ce8ddb2` | Exact Double-Inertial Forward-Backward stability frontiers, super-2/L peaks (9/4 & 8/3), boundary dichotomy, and MO-vs-LP dominance reversal (Lorenz-Pock 2015 / Moudafi-Oliny 2003) |
 | [`lu-freund-nesterov-siopt2018-relative-strong-convexity/`](./lu-freund-nesterov-siopt2018-relative-strong-convexity) | 6 | yes | `9c7ed71966` | All-budget geometric BFOM lower bound, exact positive-mu PEP tightness of Theorems 3.1-3.2, and 1D-vs-2D oversized-step transition for Lu-Freund-Nesterov (SIOPT 2018) |
