@@ -1,0 +1,132 @@
+{
+  "problem_id": "condat_vu_2013_exact_stepsize_frontier",
+  "problem": "Exact tight step-size convergence frontier tau*L/2 + ((2*theta + 1)/4)*tau*sigma*||K||^2 < 1 for the Condat-Vu (2013) primal-dual splitting algorithm with general extrapolation parameter theta >= 1/2 (including standard Condat-Vu at theta = 1, where it enlarges the 13-year-old condition tau*L/2 + tau*sigma*||K||^2 < 1 to the exact tight condition tau*L/2 + (3/4)*tau*sigma*||K||^2 < 1 for general maximally monotone inclusions, weak Hilbert-space convergence, boundary 2-step regularity, and restricted O(1/K) ergodic primal-dual gap rates).",
+  "verdict": "PARTIAL_OVERLAP",
+  "exact_match": "partial",
+  "step0_sweep_date": "2026-12-04",
+  "angles_completed": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "no_exact_duplicate_found_in_searched_sources": true,
+  "novelty_scope_breakdown": {
+    "newly_proved_in_this_package": [
+      "Uniform exact tight step-size frontier alpha + (3/4)*beta < 1 for unrestricted three-operator Condat-Vu at theta = 1 (arbitrary maximally monotone A, B and L^{-1}-cocoercive C in real Hilbert spaces), plus exact boundary 2-step regularity and restricted O(1/K) ergodic primal-dual gap rates for arbitrary test pairs (x, y) across the full enlarged triangle (Theorem 1).",
+      "Unified generalized-extrapolation convergence and O(1/K) ergodic primal-dual gap theory for unrestricted convex composite Condat-Vu (L > 0, arbitrary proper closed convex g, h) on the exact sharp frontier alpha + ((2*theta + 1)/4)*beta < 1 for ALL theta >= 1/2, including weak sequential convergence at the endpoint theta = 1/2 across the entire strict triangle via Branch I + Cesaro averaging (Theorem 2).",
+      "Unified coupled-L/theta 1D tightness classification for L > 0 and arbitrary theta > 0 (boundary period-2 orbits, outside-frontier exponential divergence, smooth-limit failure tau*L >= 2), generalizing Li & Yan's theta = 1 and Banert et al.'s L = 0 scalar examples (Theorem 3; the f = 0 non-positive extrapolation theta <= 0 and L = 0 boundary/outside-frontier witnesses overlap Banert et al. 2023/2026 and Upadhyaya 2026)."
+    ],
+    "prior_art_partial_overlaps_attributed": [
+      "Zhi Li & Ming Yan (Adv. Comput. Math. 47(1), article 9, 2021; DOI 10.1007/s10444-020-09840-9; arXiv:1711.06785, Algorithm (9), Remark 3, Section 2.5) already proved the exact line alpha + (3/4)*beta < 1 and scalar sharpness polynomial p(-1) = 4 - 4*alpha - 3*beta on the smooth equality-constrained subclass h = iota_{0} at theta = 1 (equivalent via w_k = sigma*K*x_k - y_k and primal-dual swap). Does not cover general nonsmooth h, maximally monotone inclusions, restricted gap rates, or theta != 1.",
+      "Banert, Upadhyaya, & Giselsson (arXiv:2309.03998, 2023/2026) already proved the tight frontier beta < 4/(2*theta + 1) for pure two-function Chambolle-Pock (L = 0) when theta > 1/2 (Theorem 1 ergodic rate, Theorem 2 weak convergence, Section 8 boundary 2-step regularity) and the L = 0 scalar boundary/outside-frontier example (used also by Upadhyaya 2026, arXiv:2604.06423v2, to state theta <= 0 failure); our Theorem 2 extends this frontier to L > 0 for all theta >= 1/2 and its Cesaro argument also closes their theta = 1/2 endpoint to beta < 2.",
+      "Condat, Kitahara, Contreras, & Hirabayashi (SIAM Review 65(2):375-435, 2023; arXiv:1912.00137, Theorem 7.2) gave a geometry-dependent enlargement specifically for quadratic smooth terms."
+    ]
+  },
+  "pedigree_verification": {
+    "primary_anchor_1": {
+      "citation": "L. Condat (2013), Journal of Optimization Theory and Applications 158(2):460-479",
+      "doi": "10.1007/s10957-012-0245-9",
+      "openalex_id": "https://openalex.org/W1998991750",
+      "openalex_cited_by_count": 1140,
+      "semantic_scholar_citation_count": 1042,
+      "opencitations_coci_count": 783,
+      "crossref_is_referenced_by_count": 773,
+      "verified_date": "2026-12-04"
+    },
+    "primary_anchor_2": {
+      "citation": "B. C. Vu (2013), Advances in Computational Mathematics 38(3):667-681",
+      "doi": "10.1007/s10444-011-9254-8",
+      "openalex_id": "https://openalex.org/W2114423093",
+      "openalex_cited_by_count": 672,
+      "semantic_scholar_citation_count": 648,
+      "crossref_is_referenced_by_count": 465,
+      "opencitations_coci_count": 427,
+      "verified_date": "2026-12-04"
+    },
+    "related_anchor_chambolle_pock_2016": {
+      "citation": "A. Chambolle and T. Pock (2016), Mathematical Programming 159(1-2):253-287",
+      "doi": "10.1007/s10107-015-0957-3",
+      "openalex_id": "https://openalex.org/W2241435520",
+      "openalex_cited_by_count": 609,
+      "opencitations_coci_count": 336,
+      "crossref_is_referenced_by_count": 319,
+      "verified_date": "2026-12-04"
+    },
+    "venue_tier": "Journal of Optimization Theory and Applications (1,140 OpenAlex / 1,042 Semantic Scholar / 783 OpenCitations / 773 Crossref citations) and Advances in Computational Mathematics (672 OpenAlex / 648 Semantic Scholar / 465 Crossref / 427 OpenCitations citations)"
+  },
+  "primary_source": {
+    "authors": [
+      "Laurent Condat",
+      "Bang Cong Vu"
+    ],
+    "title": "A Primal-Dual Splitting Method for Convex Optimization Involving Lipschitzian, Proximable and Linear Composite Terms / A splitting algorithm for dual monotone inclusions involving cocoercive operators",
+    "venue": "Journal of Optimization Theory and Applications 158(2):460-479 (2013) and Advances in Computational Mathematics 38(3):667-681 (2013)",
+    "year": 2013,
+    "doi": "10.1007/s10957-012-0245-9",
+    "co_anchor_doi": "10.1007/s10444-011-9254-8",
+    "classical_condition": "Condat (2013, JOTA Theorem 3.1) norm-only condition tau*L/2 + tau*sigma*||K||^2 < 1 at theta = 1 (Vu 2013, Adv. Comput. Math. Theorem 3.1 eq. (3.2) states a different resolvent-parameter sufficient condition); no uniform convergence theory for unmodified theta != 1 on the unrestricted class."
+  },
+  "searched_sources": [
+    "Angle A (Primary & Citing Papers Verbatim TeX Audit): Audited Condat (JOTA 2013, DOI:10.1007/s10957-012-0245-9), Vu (Adv. Comput. Math. 2013, DOI:10.1007/s10444-011-9254-8), Chambolle-Pock (Math. Program. 2016, DOI:10.1007/s10107-015-0957-3), and downloaded and audited full LaTeX sources of Li & Yan (arXiv:2201.00139 / JSC 2024, template.tex Table 1), Banert, Upadhyaya, & Giselsson (arXiv:2309.03998v2, main.tex), Upadhyaya, Das Gupta, Taylor, Banert, & Giselsson (AutoLyap, arXiv:2506.24076v2, all TeX files), Upadhyaya (arXiv:2604.06423v2, main.tex), and Dai & Yan (arXiv:2606.21482v1, main.tex Table 1 and Section 4.1).",
+    "Angle B (Live Citation Graph & 2022-2026 Forward Sweep): Verified live citation counts on 2026-12-04 across OpenAlex, Semantic Scholar, OpenCitations COCI, and Crossref for Condat (2013), Vu (2013), and Chambolle-Pock (2016). Swept 2022-2026 arXiv papers citing or analyzing Condat-Vu, Chambolle-Pock, AFBA/PDDY, PD3O, and AutoLyap.",
+    "Angle C (Exact Phrase & Formula Searches): Executed targeted arXiv API and web searches for '\"Condat\" AND (\"3/4\" OR \"4/3\")', '\"Condat\" AND \"1+2\\\\theta\"', '\"Condat\" AND \"Lyapunov\" AND (\"weak convergence\" OR \"step size\" OR \"stepsize\")', '\"Condat-Vu\" AND (\"tight\" OR \"sharp\" OR \"enlarge\" OR \"improved\")', '(\"Banert\" OR \"Upadhyaya\") AND \"Condat\"', and '\"primal-dual splitting\" AND \"4/3\"'.",
+    "Angle D (Domain Libraries & Open-Problem Trackers): Audited full GitHub trees of PerformanceEstimation/PEPit (master branch: 0 Condat-Vu files), pepflow-lib/PEPFlow (main branch: 0 Condat-Vu files), and AutoLyap/AutoLyap (main branch: 102 example/doc paths covering Chambolle-Pock, Davis-Yin, DRS, Malitsky-Tam FRB, etc., and 0 Condat-Vu files). Audited sitemaps/pages of evidencepress.org (1,029,779 bytes, 0 Condat-Vu hits), lefttosolve.com (4,414,362 bytes, 0 Condat-Vu hits), rstation.ai (28,663 bytes, 0 Condat-Vu hits), and aixiv.science (138,993 bytes, 0 Condat-Vu hits).",
+    "Angle E (Zenodo REST API & GitHub REST API): Executed 9 explicit Zenodo REST API AND queries ('\"Condat-Vu\" AND \"Lyapunov\"', '\"Condat\" AND \"primal-dual\" AND \"tight\"', '\"Condat\" AND \"3/4\" AND \"primal-dual\"', '\"Condat\" AND \"primal-dual\" AND \"4/3\"', '\"Condat\" AND \"extrapolation\" AND \"weak convergence\"', '\"Condat-Vu\" AND \"step size\"', '\"primal-dual splitting\" AND \"4/3\"', '\"Condat\" AND \"primal-dual\" AND \"Lyapunov\"', '\"Condat\" AND \"Vu\" AND \"stepsize\"') -> 0 hits on every query. GitHub repository searches for '\"Condat-Vu\" step size 4/3', '\"Condat-Vu\" Lyapunov tight', and '\"Condat\" primal-dual \"1+2theta\"' -> 0 hits on every query."
+  ],
+  "evidence": [
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/1711.06785",
+      "quote": "Algorithm (9), Remark 3, and Section 2.5 (Zhi Li & Ming Yan, Adv. Comput. Math. 47(1), article 9, 2021, DOI:10.1007/s10444-020-09840-9): tight stepsize frontier alpha + (3/4)*beta < 1 and scalar polynomial p(-1) = 4 - 4*alpha - 3*beta for PDFP^2O/PAPC.",
+      "notes": "PARTIAL OVERLAP (explicitly attributed in proof.md): At theta = 1 on the equality-constrained subclass h = iota_{0}, setting w_k = sigma*K*x_k - y_k and swapping primal/dual roles shows Condat-Vu coincides with Li & Yan Algorithm (9), so their theorem settles alpha + (3/4)*beta < 1 and the theta = 1 scalar tightness witness on that subclass. It does not cover arbitrary nonsmooth h, general maximally monotone inclusions, restricted primal-dual gap rates, or theta != 1."
+    },
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/1912.00137",
+      "quote": "Condat, Kitahara, Contreras, & Hirabayashi (SIAM Review 65(2):375-435, 2023, Theorem 7.2): geometry-dependent stepsize improvement for quadratic smooth functions.",
+      "notes": "Restricted to quadratic smooth terms; does not give a uniform frontier for general L-smooth convex f or cocoercive C."
+    },
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/2606.21482",
+      "quote": "Table 1 (Admissible regions for Theorem 4.1, alpha = tau*L/2, beta = tau*eta*||A||^2): Condat--Vu | New condition: alpha + beta < 1 | Previous condition: 2*alpha + beta <= 1 [ChambollePock2016]; gap calculation in Section 5.1 starting at eq. (5.1).",
+      "notes": "As of June 2026, Dai & Yan (arXiv:2606.21482, Table 1 & Section 5.1) still require Condat's (2013) condition alpha + beta < 1 for unrestricted Condat-Vu convergence and ergodic primal-dual gap rates; they do not enlarge unrestricted Condat-Vu to alpha + (3/4)*beta < 1 nor consider theta != 1."
+    },
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/2201.00139",
+      "quote": "Table 1: Condat-Vu | eta_p*eta_d*sigma^2 + eta_p*L/2 <= 1 ... This work will address the second question for AFBA and PD3O by characterizing a more general upper bound for eta_p and eta_d, and directly give an affirmative answer to the first question [Chambolle-Pock when f = 0].",
+      "notes": "Li & Yan (arXiv:2201.00139 / JSC 2024) enlarge the product bound to 4/3 for Chambolle-Pock (f = 0) and give a coupled region for AFBA/PDDY, explicitly leaving Condat-Vu at the classical condition alpha + beta <= 1."
+    },
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/2309.03998",
+      "quote": "The Chambolle--Pock method ... encompasses two proper, lower semicontinuous, and convex functions, along with a linear operator L ... We demonstrate that weak convergence is achievable whenever theta > 1/2 and tau*sigma*||L||^2 < 4/(1 + 2*theta). Moreover, we establish tightness of the step size bound by providing an example that is nonconvergent whenever the second bound is violated.",
+      "notes": "Banert, Upadhyaya, & Giselsson (arXiv:2309.03998v2) treat pure two-function Chambolle-Pock (no L-smooth forward term f, i.e., L = 0). Our Theorems 1-3 extend this exact tight frontier to three-operator Condat-Vu (L > 0) for all theta >= 1/2, and additionally prove general maximally monotone inclusion convergence at theta = 1 and restricted primal-dual gap rates."
+    },
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/2604.06423",
+      "quote": "We establish weak sequential convergence of its primal-dual iterates in real Hilbert spaces for every 0 < theta <= 1/2 whenever tau*sigma*||L||^2 < 4*theta*(2 - theta)/(1 - 2*theta + 9*theta^2 - 4*theta^3).",
+      "notes": "Upadhyaya (April 2026, arXiv:2604.06423v2) treats pure two-function Chambolle-Pock (f = 0) on 0 < theta <= 1/2 with a non-tight h = 1 Lyapunov bound; does not cover Condat-Vu with smooth term f."
+    },
+    {
+      "venue": "D",
+      "url": "https://github.com/AutoLyap/AutoLyap",
+      "quote": "AutoLyap repository tree contains chambolle_pock.py and docs/source/examples/chambolle_pock/*, davis_yin_three_operator.md, douglas_rachford/*, malitsky_tam_frb.md; zero Condat-Vu files.",
+      "notes": "Full GitHub tree audit of AutoLyap/AutoLyap (main branch), PerformanceEstimation/PEPit (master branch), and pepflow-lib/PEPFlow (main branch) confirms no Condat-Vu enlarged step-size frontier or generalized-extrapolation Lyapunov certificate is present."
+    },
+    {
+      "venue": "E",
+      "url": "https://zenodo.org/api/records",
+      "quote": "0 hits across all 9 explicit Zenodo REST API AND queries combining Condat / Condat-Vu / primal-dual splitting with 4/3, 3/4, tight, Lyapunov, step size, stepsize, and extrapolation weak convergence.",
+      "notes": "Confirmed via live Zenodo REST API queries and GitHub repository search on 2026-12-04."
+    }
+  ],
+  "unresolved_gaps": [
+    "Paywalled publisher PDFs of non-arXiv 2024-2026 journal articles not indexed by OpenAlex/arXiv/Zenodo could not be full-text inspected; however, Dai & Yan (June 2026, arXiv:2606.21482) and Upadhyaya (April 2026, arXiv:2604.06423) provide up-to-date state-of-the-art surveys of primal-dual stepsize regions through mid-2026."
+  ],
+  "recall_caveat": "PARTIAL_OVERLAP reflects the explicitly attributed subclass precedents in Zhi Li & Ming Yan (2021, h = iota_{0} at theta = 1), Banert-Upadhyaya-Giselsson (2023/2026, L = 0 for theta > 1/2), and Condat et al. (2023, quadratic smooth f); no prior proof of the uniform unrestricted three-operator / monotone-inclusion frontier alpha + ((2*theta + 1)/4)*beta < 1 (for theta = 1 or general theta >= 1/2) was located across the audited venues through 2026-12-04."
+}
