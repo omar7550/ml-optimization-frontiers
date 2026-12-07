@@ -1,0 +1,782 @@
+{
+  "repository": "omar7550/ml-optimization-frontiers",
+  "module_count": 97,
+  "modules": [
+    {
+      "folder": "3block-admm-exact-convergence-frontier",
+      "previous_repo": "omar7550/3block-admm-exact-convergence-frontier",
+      "imported_commit": "ec6e8ee092d953ee9b4012c14402cf9e800048e7",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "adagrad-exact-pep-frontiers",
+      "previous_repo": "omar7550/adagrad-exact-pep-frontiers",
+      "imported_commit": "0512dc4f7c0e0c3b8321402abc89613ed72ee8db",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "adgd-exact-frontiers",
+      "previous_repo": "omar7550/adgd-exact-frontiers",
+      "imported_commit": "2d55a212c35d3d2a4eb4113e2a9ffd41971af4b9",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "alm-pmm-exact-pep-frontiers",
+      "previous_repo": "omar7550/alm-pmm-exact-pep-frontiers",
+      "imported_commit": "b39e0fb3137e75db209112e3117b4aa6bdc6be8c",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "alvarez-attouch-2001-inertial-ppa-exact",
+      "previous_repo": "omar7550/alvarez-attouch-2001-inertial-ppa-exact",
+      "imported_commit": "c04dc88e28f6116ea8325a3a7e25cada1eec4c24",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "aouchiche-hansen-laa2014-conj813-distance-energy",
+      "previous_repo": "omar7550/aouchiche-hansen-laa2014-conj813-distance-energy",
+      "imported_commit": "9f27bf4480789b2ea26d91672d490529ac71cbe9",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "aouchiche-hansen-laa2014-wow313-distance-inertia",
+      "previous_repo": "omar7550/aouchiche-hansen-laa2014-wow313-distance-inertia",
+      "imported_commit": "51b9c8f964e44128425483b7651d6edb1d124987",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "approx-ldp-extremal-mechanisms",
+      "previous_repo": "omar7550/approx-ldp-extremal-mechanisms",
+      "imported_commit": "a8d602bc345071bed8533fd6b8d5e55b2a1ed293",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "awgn-kl-contraction-phase-transition",
+      "previous_repo": "omar7550/awgn-kl-contraction-phase-transition",
+      "imported_commit": "698cce3ead4dd7ce4330839dcc8cb7af1e28fb12",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "azizzadenesheli-colt2016-memoryless-pomdp",
+      "previous_repo": "omar7550/azizzadenesheli-colt2016-memoryless-pomdp",
+      "imported_commit": "2054abb4668ab8bce7445d97a88c98958f2983b0",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "barre-taylor-bach-mp2023-inexact-ppa",
+      "previous_repo": "omar7550/barre-taylor-bach-mp2023-inexact-ppa",
+      "imported_commit": "1e246bc164db608ea764f43fd42826c27ee76496",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "barzilai-borwein-nonquadratic-frontiers",
+      "previous_repo": "omar7550/barzilai-borwein-nonquadratic-frontiers",
+      "imported_commit": "bbdbf6d1d2b2cd65754d117d761b8f206b1d7415",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "bassily-mohri-suresh-colt2022-dp-margin",
+      "previous_repo": "omar7550/bassily-mohri-suresh-colt2022-dp-margin",
+      "imported_commit": "88e7a9f3cad90b4489fb970ea6d9c1203f93ae3a",
+      "file_count": 7,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "berman-dur-shaked-monderer-2015-copositive-maximal-angle",
+      "previous_repo": "omar7550/berman-dur-shaked-monderer-2015-copositive-maximal-angle",
+      "imported_commit": "2c06e7101141304400a85a3771051d6c9f5d1f78",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "beta-functional-inequalities-frontiers",
+      "previous_repo": "omar7550/beta-functional-inequalities-frontiers",
+      "imported_commit": "7f66e88982fd36022977ac9eadc75134fefbb49d",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "bfgs-lbfgs-dfp-exact-pep-frontiers",
+      "previous_repo": "omar7550/bfgs-lbfgs-dfp-exact-pep-frontiers",
+      "imported_commit": "aa420a7b4e796cd9cba0a3bc9f69ee958b797e6d",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "bourin-2009-q3-multifactor-norm-inequalities",
+      "previous_repo": "omar7550/bourin-2009-q3-multifactor-norm-inequalities",
+      "imported_commit": "99e1607eca12c8b02d9effc540897670963fe547",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "bourin-hiai-2014-operator-mean-log-supermajorization",
+      "previous_repo": "omar7550/bourin-hiai-2014-operator-mean-log-supermajorization",
+      "imported_commit": "fe907d6037990e9214d5e81aec13bbf46940c9d4",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "briceno-arias-davis-2018-fbhf-exact",
+      "previous_repo": "omar7550/briceno-arias-davis-2018-fbhf-exact",
+      "imported_commit": "779c97529948f088f45092d4b26b6d32888c66c2",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "bures-wasserstein-mean-power-scaling-laws",
+      "previous_repo": "omar7550/bures-wasserstein-mean-power-scaling-laws",
+      "imported_commit": "65bb016a00402f885225ecde8d57a4f3d8d6bac9",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "canonne-colt2024-identity-testing-q2",
+      "previous_repo": "omar7550/canonne-colt2024-identity-testing-q2",
+      "imported_commit": "e92260a0356363f03c4a8b4bc9642ee27f07e887",
+      "file_count": 7,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "chambolle-pock-small-theta-exact-frontier",
+      "previous_repo": "omar7550/chambolle-pock-small-theta-exact-frontier",
+      "imported_commit": "fc3c9aafbaa9ced53a3f1dc2e40af72025fa13bc",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "char0-dyadic-fmm-records",
+      "previous_repo": "omar7550/char0-dyadic-fmm-records",
+      "imported_commit": "ea560b2d0e98219d09a1ef5452549c8608abb379",
+      "file_count": 11,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "condat-vu-2013-exact-stepsize-frontier",
+      "previous_repo": "omar7550/condat-vu-2013-exact-stepsize-frontier",
+      "imported_commit": "e14260ba237ea6ff90a912d471df6941539e9bff",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "cubic-reg-newton-exact-pep-frontiers",
+      "previous_repo": "omar7550/cubic-reg-newton-exact-pep-frontiers",
+      "imported_commit": "10068712ad44d96272988d3cb0a791f68a7eaa73",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "dasgupta-vanparys-ryu-mp2024-nonconvex-momentum",
+      "previous_repo": "omar7550/dasgupta-vanparys-ryu-mp2024-nonconvex-momentum",
+      "imported_commit": "780d8876938e4cbb50ea6167363e45158d1c2aab",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "davis-yin-2017-exact-contraction-galois-s6",
+      "previous_repo": "omar7550/davis-yin-2017-exact-contraction-galois-s6",
+      "imported_commit": "9551191f0a0caa0d07dd6c70a9ba7fc8096e03e3",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "dragomir-mp2022-iga-inertia",
+      "previous_repo": "omar7550/dragomir-mp2022-iga-inertia",
+      "imported_commit": "967af2eae2d11ebc7aa4d7ad7afa26aca2c82897",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "dual-averaging-vs-mirror-descent-exact-pep-frontiers",
+      "previous_repo": "omar7550/dual-averaging-vs-mirror-descent-exact-pep-frontiers",
+      "imported_commit": "ac7d532eb84d3ef9675b9480a31a508a0e8c5f26",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "dykstra-exact-pep-frontiers",
+      "previous_repo": "omar7550/dykstra-exact-pep-frontiers",
+      "imported_commit": "b93fb024b732b3a45ddc6a194e997d4041af0b55",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "fast-rates-unbounded-loss-frontiers",
+      "previous_repo": "omar7550/fast-rates-unbounded-loss-frontiers",
+      "imported_commit": "0ee9d6589cdaced020ea5ca4af3946ae54e521b7",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "feedback-graphs-sunburst-colt2022",
+      "previous_repo": "omar7550/feedback-graphs-sunburst-colt2022",
+      "imported_commit": "788b6259dcbc26c554da25850a88f8f75c766d0d",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "frank-wolfe-exact-pep-frontiers",
+      "previous_repo": "omar7550/frank-wolfe-exact-pep-frontiers",
+      "imported_commit": "5910455491703f23a8e1f6d269a9107a078ade09",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "fritz-chaves-2013-partial-polymatroid-vorobev",
+      "previous_repo": "omar7550/fritz-chaves-2013-partial-polymatroid-vorobev",
+      "imported_commit": "e3289cf1dff860a0907c8709b659a47ebc4bab3b",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "frongillo-kash-2021-bayes-risk-elicitation-conjecture",
+      "previous_repo": "omar7550/frongillo-kash-2021-bayes-risk-elicitation-conjecture",
+      "imported_commit": "cbf9a1ddd1dad455df87da00d839175ad5f2b7e7",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "gconvex-ellipsoid-products-colt2023",
+      "previous_repo": "omar7550/gconvex-ellipsoid-products-colt2023",
+      "imported_commit": "531018838ef16e55c4f8879c042e3867b1190f44",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "ge-jain-kakade-colt2019-query-bad-points",
+      "previous_repo": "omar7550/ge-jain-kakade-colt2019-query-bad-points",
+      "imported_commit": "d9f9fc4336b7f39b17ccc9fab62da458136579e1",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "gfb-splitting-exact-frontiers",
+      "previous_repo": "omar7550/gfb-splitting-exact-frontiers",
+      "imported_commit": "01e9bffec1bf24fdc858dd9ce6848cf78e8abc2c",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "grimmer-siopt2024-straightforward-stepsizes",
+      "previous_repo": "omar7550/grimmer-siopt2024-straightforward-stepsizes",
+      "imported_commit": "ccf2e44f7ff33a4a6673a231c3ac51f082977d90",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "grunwald-kotlowski-colt2011-individual-risk",
+      "previous_repo": "omar7550/grunwald-kotlowski-colt2011-individual-risk",
+      "imported_commit": "10dce84d02ed7e6d7c131ac14dc5beb8b77dc2fe",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "hanneke-moran-waknine-colt2024-direct-sums",
+      "previous_repo": "omar7550/hanneke-moran-waknine-colt2024-direct-sums",
+      "imported_commit": "16287f80cb409fa1886f91b6966aeabf0b0d8187",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "he-ma-yuan-2016-symmetric-admm-exact",
+      "previous_repo": "omar7550/he-ma-yuan-2016-symmetric-admm-exact",
+      "imported_commit": "f65610c6f7589775bc16c2f3e0a5dea0a34e8d6f",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "jdp-linear-contextual-bandits-colt2024",
+      "previous_repo": "omar7550/jdp-linear-contextual-bandits-colt2024",
+      "imported_commit": "4ed871c6229dc0bca254689465f997fc9960d751",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "kernel-rl-order-optimal-colt2024",
+      "previous_repo": "omar7550/kernel-rl-order-optimal-colt2024",
+      "imported_commit": "7c96a4454177eb10ce1b2be9f6bf60336982a286",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "kim-fessler-siopt2018-fista-conjectures",
+      "previous_repo": "omar7550/kim-fessler-siopt2018-fista-conjectures",
+      "imported_commit": "fa0a9e2f3640b991171601c2fddd20c9da9f2020",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "kim-fessler-siopt2018-ogm-og",
+      "previous_repo": "omar7550/kim-fessler-siopt2018-ogm-og",
+      "imported_commit": "2dcad17293d83f53c8946b196a39d1fa74093641",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "kim-mp2021-appm-saddle-gap",
+      "previous_repo": "omar7550/kim-mp2021-appm-saddle-gap",
+      "imported_commit": "295c529290751ba862c7e4b25a7aae9c30882cad",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "kun-reyzin-colt2015-quantum-viq",
+      "previous_repo": "omar7550/kun-reyzin-colt2015-quantum-viq",
+      "imported_commit": "1acbaf5500b51a5f9dbfd4d48ba592b5c304041e",
+      "file_count": 7,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "lee-kim-neurips2021-feg-exact-rate",
+      "previous_repo": "omar7550/lee-kim-neurips2021-feg-exact-rate",
+      "imported_commit": "5833d9a94bca2817abcee35ade7bfb6a57ef4163",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "local-minimax-first-order-obstructions",
+      "previous_repo": "omar7550/local-minimax-first-order-obstructions",
+      "imported_commit": "e2aa60e229af03787b8e27c719c333a07bb36ea7",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "lorenz-pock-2015-moudafi-oliny-2003-ifb-exact",
+      "previous_repo": "omar7550/lorenz-pock-2015-moudafi-oliny-2003-ifb-exact",
+      "imported_commit": "9d6ce8ddb2e2a6b291cb72f4b89b449224115bb1",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "lu-freund-nesterov-siopt2018-relative-strong-convexity",
+      "previous_repo": "omar7550/lu-freund-nesterov-siopt2018-relative-strong-convexity",
+      "imported_commit": "9c7ed71966da0d0c7d6cae63d36fde8c080dbd7a",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "malitsky-tam-2020-frb-exact-frontier",
+      "previous_repo": "omar7550/malitsky-tam-2020-frb-exact-frontier",
+      "imported_commit": "503e6b6c7c5c29c73d30db32404a76721ddaf6b6",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "marinov-mohri-zimmert-colt2022-feedback-graphs",
+      "previous_repo": "omar7550/marinov-mohri-zimmert-colt2022-feedback-graphs",
+      "imported_commit": "e79e0625ef11439ed0b26537f31b566139d3fabd",
+      "file_count": 7,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "michael-colt2011-missing-information-parities",
+      "previous_repo": "omar7550/michael-colt2011-missing-information-parities",
+      "imported_commit": "b05e0c970711cec943e63c7f3d5c62b90ce27047",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "minimax-online-rotations-colt2011",
+      "previous_repo": "omar7550/minimax-online-rotations-colt2011",
+      "imported_commit": "13b2643896332222b5a6b566ea56606814ad6186",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "mirror-prox-bregman-exact-frontiers",
+      "previous_repo": "omar7550/mirror-prox-bregman-exact-frontiers",
+      "imported_commit": "8bacbd3df97674dcf99bb81802c790bb1e6bb863",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "mismatched-staircase-dp-phase-transition",
+      "previous_repo": "omar7550/mismatched-staircase-dp-phase-transition",
+      "imported_commit": "70becdd327902b4c6ca5ac67c9c96babd82171ca",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "momentum-kaczmarz-l2-exact-frontiers",
+      "previous_repo": "omar7550/momentum-kaczmarz-l2-exact-frontiers",
+      "imported_commit": "a9fd454b04b5d0c5520227fbe7eee6b2ced1ce74",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "nie-warmuth-colt2013-hadamard-boosting",
+      "previous_repo": "omar7550/nie-warmuth-colt2013-hadamard-boosting",
+      "imported_commit": "46335ff1341884233ed9536e086fdd8aca598221",
+      "file_count": 7,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "nonconvex-inertial-ipiano-ipalm-exact-frontiers",
+      "previous_repo": "omar7550/nonconvex-inertial-ipiano-ipalm-exact-frontiers",
+      "imported_commit": "1acf35562e5caefbaa76185d878b24aa37f79f69",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "nonlinear-cg-exact-pep-frontiers",
+      "previous_repo": "omar7550/nonlinear-cg-exact-pep-frontiers",
+      "imported_commit": "8d34be8759d116b2da41d1ce6dd00db3569d3a3d",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "oriented-identification-functions-exact-frontiers",
+      "previous_repo": "omar7550/oriented-identification-functions-exact-frontiers",
+      "imported_commit": "09483121f6850a6f8f4459bc08d0339470f388bb",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "overrelaxed-sinkhorn-exact-frontier",
+      "previous_repo": "omar7550/overrelaxed-sinkhorn-exact-frontier",
+      "imported_commit": "530516924a1c9f037225aab785552d44025a96a2",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "polyak-stepsize-exact-pep-frontiers",
+      "previous_repo": "omar7550/polyak-stepsize-exact-pep-frontiers",
+      "imported_commit": "900b0d223df700f77cefb6c48c453b5ecafa34dd",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "qin-2022-fixed-budget-bai-admissibility",
+      "previous_repo": "omar7550/qin-2022-fixed-budget-bai-admissibility",
+      "imported_commit": "a8777ce58917126923fcef83843e7278c93d3a7f",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "ramaswamy-abstain-embedding-dimension",
+      "previous_repo": "omar7550/ramaswamy-abstain-embedding-dimension",
+      "imported_commit": "7666c92ad9080ec1db52b5c6dafabea47226e62c",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "random-reshuffling-ig-sgd-exact-pep-frontiers",
+      "previous_repo": "omar7550/random-reshuffling-ig-sgd-exact-pep-frontiers",
+      "imported_commit": "672b250a7bb8a575f01b38f97ee4603f0580a7d1",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "reeb-wolf-2015-relative-entropy-asymmetry",
+      "previous_repo": "omar7550/reeb-wolf-2015-relative-entropy-asymmetry",
+      "imported_commit": "e6f73f9e4eefed0b2c91343d91334cfe2a645a13",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "reid-williamson-2011-extended-convolution-restricted-fdiv",
+      "previous_repo": "omar7550/reid-williamson-2011-extended-convolution-restricted-fdiv",
+      "imported_commit": "19c54f16db1410946abe7148f72bf6b6db608673",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "renyi-entropy-norm-conjecture-disproof",
+      "previous_repo": "omar7550/renyi-entropy-norm-conjecture-disproof",
+      "imported_commit": "1f1338515fb65fe792980c26e16a4714d040958d",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "renyi-pinsker-sixth-order-exact-frontiers",
+      "previous_repo": "omar7550/renyi-pinsker-sixth-order-exact-frontiers",
+      "imported_commit": "bba332d3485af2dc6d81426e414c59f1cb715252",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "rfb-prg-exact-stepsize-frontiers",
+      "previous_repo": "omar7550/rfb-prg-exact-stepsize-frontiers",
+      "imported_commit": "bcfcfa83ed925d74b4424f18cc4599ccc0e4b036",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "rotaru-glineur-patrinos-conj1-refutation",
+      "previous_repo": "omar7550/rotaru-glineur-patrinos-conj1-refutation",
+      "imported_commit": "64cbc92a1a3832aeb517995190ce4667a23063b1",
+      "file_count": 7,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "rotaru-glineur-patrinos-thm25-all-n-tightness",
+      "previous_repo": "omar7550/rotaru-glineur-patrinos-thm25-all-n-tightness",
+      "imported_commit": "9d2f508592a0257410a810c5a81e94ca71e51fb8",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "rpartite-schatten-norms-nikiforov",
+      "previous_repo": "omar7550/rpartite-schatten-norms-nikiforov",
+      "imported_commit": "35f42e2b54ec18b3536f73f2d33fa3ee5676ba64",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "ryu-2020-malitsky-tam-2023-minimal-lifting-exact",
+      "previous_repo": "omar7550/ryu-2020-malitsky-tam-2023-minimal-lifting-exact",
+      "imported_commit": "b3936985507e6292513fb19b434be86056072fb9",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "sag-exact-stepsize-frontier",
+      "previous_repo": "omar7550/sag-exact-stepsize-frontier",
+      "imported_commit": "47c878a750bc9fb92d43f27243cc856a00f55d1c",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "saga-lsvrg-exact-stepsize-frontiers",
+      "previous_repo": "omar7550/saga-lsvrg-exact-stepsize-frontiers",
+      "imported_commit": "a253c2dd5685079aeaf4bd8f382602d272479c17",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "sarah-page-exact-stepsize-frontiers",
+      "previous_repo": "omar7550/sarah-page-exact-stepsize-frontiers",
+      "imported_commit": "719ec8660a4201e951a43905c46bdaf1d102fb36",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "scaffold-option2-deterministic-acceleration",
+      "previous_repo": "omar7550/scaffold-option2-deterministic-acceleration",
+      "imported_commit": "a212fe1d5f6120485f9a993721f085425008e3f0",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "shi-ling-wu-yin-2015-extra-exact-frontier",
+      "previous_repo": "omar7550/shi-ling-wu-yin-2015-extra-exact-frontier",
+      "imported_commit": "3b0b068384141b680c8242b9a489a5a33694ba4f",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "silver-stepsize-smooth-convex-all-k",
+      "previous_repo": "omar7550/silver-stepsize-smooth-convex-all-k",
+      "imported_commit": "3044032e5c7ee008576e2b4727b99327ffabcd05",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "silver-stepsize-strongly-convex-all-k",
+      "previous_repo": "omar7550/silver-stepsize-strongly-convex-all-k",
+      "imported_commit": "9bbf54ead0b9328d859f9050dd91f7dc466a75ef",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "simon-zilles-colt2015-rtd-vs-vcd",
+      "previous_repo": "omar7550/simon-zilles-colt2015-rtd-vs-vcd",
+      "imported_commit": "f6b3d879fd6a29200dc843b95488d198cee7f5d2",
+      "file_count": 7,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "slivkins-colt2011-monotone-mab-k2",
+      "previous_repo": "omar7550/slivkins-colt2011-monotone-mab-k2",
+      "imported_commit": "de665ac6afb4642ece728a52ed0b6548a98d53a9",
+      "file_count": 7,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "sra-pams2016-s-divergence-hilbertianity",
+      "previous_repo": "omar7550/sra-pams2016-s-divergence-hilbertianity",
+      "imported_commit": "d381571bad787d257cba8aae9cfb42fbb1844836",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "sun-ye-mp2021-ccd-triangular-truncation",
+      "previous_repo": "omar7550/sun-ye-mp2021-ccd-triangular-truncation",
+      "imported_commit": "621687dfe0b5ed14499b82de478ffbff5d8036de",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "symmetric-multiclass-erm-gap",
+      "previous_repo": "omar7550/symmetric-multiclass-erm-gap",
+      "imported_commit": "62f7a546ecbfe6899c4cb9b58b305dc63530d91f",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "thg-2017-conjecture3-smooth-convex",
+      "previous_repo": "omar7550/thg-2017-conjecture3-smooth-convex",
+      "imported_commit": "599c16cefaa2802f625c9876def250a0a66f0910",
+      "file_count": 7,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "thg-2017-conjecture3-strongly-convex",
+      "previous_repo": "omar7550/thg-2017-conjecture3-strongly-convex",
+      "imported_commit": "d759fed3e212fcf058d3f3f9b25bb5ab73c9539f",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "thg-jota2018-pgm-mixed-rates",
+      "previous_repo": "omar7550/thg-jota2018-pgm-mixed-rates",
+      "imported_commit": "8b7e0f37a189a60ff27cc81beb79f4ca8d073f6d",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "thg-siopt2017-fpgm2-table1",
+      "previous_repo": "omar7550/thg-siopt2017-fpgm2-table1",
+      "imported_commit": "e082005f68f97e51d97d866ac4668265eae9486a",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "tian-2017-relu-population-gradient-conjecture1",
+      "previous_repo": "omar7550/tian-2017-relu-population-gradient-conjecture1",
+      "imported_commit": "24466eb5580a9ccdc7bbac11bb3ba7d2642338c6",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "tseng-2000-fbf-exact-contraction",
+      "previous_repo": "omar7550/tseng-2000-fbf-exact-contraction",
+      "imported_commit": "e7f70b66385afbe8a2d032c24f331c8e82bdd607",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "yan-2018-pd3o-exact-stepsize-frontier",
+      "previous_repo": "omar7550/yan-2018-pd3o-exact-stepsize-frontier",
+      "imported_commit": "83c9b45f6773f4134a372d2e1b378eb75555ca57",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "zero-sum-game-sample-complexity-colt2025",
+      "previous_repo": "omar7550/zero-sum-game-sample-complexity-colt2025",
+      "imported_commit": "afd4df30b8224a68b353c568cc5b36ba4811c749",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    }
+  ]
+}
