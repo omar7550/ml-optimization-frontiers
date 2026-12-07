@@ -1,0 +1,238 @@
+{
+  "problem": "Complete all-N >= 1 resolution of all remaining open entries of Table 1 (Section 4.2.2) in Taylor-Hendrickx-Glineur (SIOPT 2017) for Fast Proximal Gradient Methods FPGM1 and FPGM2 with rational inertial parameter alpha_k = (k-1)/(k+2): (1) tight unconstrained secondary-iterate bound F^(1)(x_N) - F^(1)_* <= 2 L R^2 / (N^2 + 7N + 4) for FPGM1/FPGM2, (2) tight constrained and nonsmooth composite bound F(x_N) - F_* <= 2 L R^2 / (N(N + 7)) for FPGM2 with gamma_k = (alpha_k + 1)/L, and (3) exact feasibility/unboundedness characterization of the FPGM1 secondary iterate x_N (feasible with tight bound L R^2 / 4 at N = 1; strictly infeasible over I_inf and unbounded above over F_{0,inf} for every N >= 2).",
+  "step0_sweep_date": "2026-12-03",
+  "searched_sources": [
+    "arXiv API and source inspection (math.OC, cs.LG, math.NA through 2026-12-03)",
+    "OpenAlex live single-work citation lookup (https://api.openalex.org/works/https://doi.org/10.1137/16M108104X, verified 2026-12-03)",
+    "OpenCitations COCI forward-citation graph (all 88 citing DOIs resolved via Crossref through 2026-12-03)",
+    "Crossref bibliographic API (2015-2026)",
+    "Zenodo REST API search ('FPGM2', '1512.07516', 'N^2+7N', 'N^2+5N+6', verified 2026-12-03)",
+    "evidencepress.org sitemap.xml full scan (verified 2026-12-03)",
+    "SIOPT, Mathematical Programming, JOTA, MOR, Optimization, COLT, NeurIPS, ICML (2015-2026)"
+  ],
+  "no_exact_duplicate_found_in_searched_sources": true,
+  "pedigree_verification": {
+    "doi": "10.1137/16M108104X",
+    "openalex_id": "https://openalex.org/W2951335402",
+    "openalex_cited_by_count": 202,
+    "opencitations_count": 88,
+    "verified_date": "2026-12-03",
+    "venue_tier": "SIAM Journal on Optimization (top optimization journal, 202 citations >= 50 bar)"
+  },
+  "primary_source": {
+    "authors": [
+      "Adrien B. Taylor",
+      "Julien M. Hendrickx",
+      "Francois Glineur"
+    ],
+    "title": "Exact Worst-Case Performance of First-Order Methods for Composite Convex Optimization",
+    "venue": "SIAM Journal on Optimization, 27(3), 1283-1313",
+    "year": 2017,
+    "doi": "10.1137/16M108104X",
+    "arxiv_id": "1512.07516v4",
+    "arxiv_published": "2015-12-23",
+    "arxiv_updated": "2019-11-21",
+    "target_claim": "Section 4.2.2, Table 1 (label Tab:PFGM_Conj): all remaining open entries for FPGM1 (secondary iterate x_N across unconstrained, constrained, and nonsmooth composite regimes) and FPGM2 (secondary iterate x_N across unconstrained, constrained, and nonsmooth composite regimes) with alpha_k = (k-1)/(k+2) and gamma_k = (alpha_k + 1)/L."
+  },
+  "table1_regime_by_regime_status": {
+    "col1_fpgm1_yN_unconstrained": {
+      "bound": "2 L R^2 / ((N + 2)(N + 3))",
+      "status": "ALREADY_PROVED_IN_PRIOR_ART",
+      "credit": "Jaewook J. Suh, TaeHo Yoon, Edward Duc Hien Nguyen, Bicheng Ying, Shiqian Ma (arXiv:2609.35762v1, 2026-09-28, Theorem thm:case-sfgm)"
+    },
+    "col1_fpgm1_yN_constrained": {
+      "bound": "2 L R^2 / (N^2 + 5N + 2)",
+      "status": "ALREADY_PROVED_IN_PRIOR_ART",
+      "credit": "Implied as upper bound by nonsmooth FISTA theorem in arXiv:2609.35762v1 (thm:case-fista) together with constrained linear lower bound"
+    },
+    "col1_fpgm1_yN_nonsmooth": {
+      "bound": "2 L R^2 / (N^2 + 5N + 2)",
+      "status": "ALREADY_PROVED_IN_PRIOR_ART",
+      "credit": "Jaewook J. Suh, TaeHo Yoon, Edward Duc Hien Nguyen, Bicheng Ying, Shiqian Ma (arXiv:2609.35762v1, 2026-09-28, Theorem thm:case-fista)"
+    },
+    "col2_and_col3_unconstrained_xN": {
+      "bound": "2 L R^2 / (N^2 + 7N + 4)",
+      "status": "NOVEL_ALL_N_UPPER_BOUND_PROVED_HERE (Theorem 1)",
+      "notes": "FPGM1 and FPGM2 coincide identically when F^(2) = 0; THG (2017, Table 1) gave the conjectured constant and matching lower bound, and the N = 1 case is implied by the primary-iterate bound (x_1 = y_1) of Suh et al. (2026). All-horizon N >= 1 upper bound proved here."
+    },
+    "col3_fpgm2_xN_constrained": {
+      "bound": "2 L R^2 / (N(N + 7))",
+      "status": "NOVEL_ALL_N_UPPER_BOUND_PROVED_HERE (Theorem 2)",
+      "notes": "THG (2017, Table 1) and Taylor's 2017 thesis (Table 5.1) stated this constant as conjectural with matching lower bounds; Jang-Das Gupta-Ryu (OptISTA, 2023) quoted the constant from Taylor's thesis for comparison while proving OptISTA's own bound; the N = 1 case follows from Suh et al. (2026) since x_1 = y_1. All-horizon N >= 1 upper bound proved here (I_inf subset F_{0,inf}) alongside explicit 1D constrained linear attainment."
+    },
+    "col3_fpgm2_xN_nonsmooth": {
+      "bound": "2 L R^2 / (N(N + 7))",
+      "status": "NOVEL_ALL_N_UPPER_BOUND_PROVED_HERE (Theorem 2)",
+      "notes": "Requires consecutive subdifferential monotonicity rho_k <s_{k+1}-s_k, x_{k+1}-x_k> >= 0 with rho_k = ((k+1)/(k+3)) * ta_k^(0) (the baseline pure-forward-chain slack matrix is PSD for 1 <= N <= 7 and indefinite on the checked horizons 8 <= N <= 15); tightness proved via F^(1)=0, F^(2)(x)=c|x|. All-horizon N >= 1 upper bound proved here."
+    },
+    "col2_fpgm1_xN_constrained_and_nonsmooth": {
+      "bound": "Feasible with tight bound L R^2 / 4 at N = 1; infeasible (+inf) over I_inf and unbounded above (+inf) over F_{0,inf} for all N >= 2",
+      "status": "EXPLICIT_THRESHOLD_AND_WITNESSES_PROVED_HERE (Theorem 3)",
+      "notes": "THG (2017, Section 4.2.2) already identified the qualitative FPGM1 infeasibility/unboundedness pathology and Suh et al. (2026) already imply the exact N = 1 value via x_1 = y_1. Theorem 3 refines THG's prose remark ('for any N >= 1') to the exact threshold N >= 2 (with R > 0) and supplies explicit closed-form 1D witnesses for every N >= 2."
+    }
+  },
+  "closely_related_prior_work": [
+    {
+      "authors": [
+        "Jaewook J. Suh",
+        "TaeHo Yoon",
+        "Edward Duc Hien Nguyen",
+        "Bicheng Ying",
+        "Shiqian Ma"
+      ],
+      "title": "Peppy: Workflow for Tight Convergence Analysis of Optimization Algorithms (arXiv:2609.35762v1)",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "date": "2026-09-28",
+      "arxiv_id": "2609.35762v1",
+      "relationship": "Directly inspected TeX source. Proves Column 1 of THG 2017 SIOPT Table 1 (FPGM1 primary iterate y_N: 2LR^2/((N+2)(N+3)) unconstrained in thm:case-sfgm, and 2LR^2/(N^2+5N+2) nonsmooth composite in thm:case-fista, including a constrained linear attainment example), which also implies the N = 1 secondary-iterate value since x_1 = y_1. Contains zero occurrences of FPGM2 and does not prove the all-N unconstrained x_N bound 2LR^2/(N^2+7N+4) or the all-N composite/constrained FPGM2 bound 2LR^2/(N(N+7))."
+    },
+    {
+      "authors": [
+        "Tzu-Hsiang Wang",
+        "Juan Peypouquet"
+      ],
+      "title": "Accelerated Backward Forward Method for Convex Optimization",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "arxiv_id": "2604.26420",
+      "relationship": "Directly analyzes FPGM2 (under its proximal-step initialization, including a remark covering the rational inertia family), proving weak iterate convergence and a non-tight O(1/N^2) bound ||y_0 - x_*||^2 / (2 s t_k^2); does not prove the exact tight Table 1 constant 2LR^2/(N(N+7))."
+    },
+    {
+      "authors": [
+        "Adrien B. Taylor"
+      ],
+      "title": "Convex Interpolation and Performance Estimation of First-Order Methods for Convex Optimization",
+      "venue": "PhD Thesis, Universite catholique de Louvain (hdl.handle.net/2078.5/67094)",
+      "year": 2017,
+      "relationship": "Table 5.1 reproduces the same Table 1 constants for FPGM1/FPGM2 and explicitly labels the upper bounds conjectural."
+    },
+    {
+      "authors": [
+        "Uijeong Jang",
+        "Shuvomoy Das Gupta",
+        "Ernest K. Ryu"
+      ],
+      "title": "Computer-Assisted Design of Accelerated Composite Optimization Methods: OptISTA",
+      "venue": "arXiv preprint",
+      "year": 2023,
+      "arxiv_id": "2305.15704",
+      "relationship": "Quotes 2LR^2/(N^2+7N) from Taylor's 2017 thesis for comparison when benchmarking OptISTA, while proving OptISTA's own worst-case bound rather than proving the FPGM2 Table 1 conjecture."
+    },
+    {
+      "authors": [
+        "Daniel Berg Thomsen",
+        "Manu Upadhyaya",
+        "Baptiste Goujaud",
+        "Aymeric Dieuleveut",
+        "Adrien Taylor"
+      ],
+      "title": "Finding Simple Proofs for First-Order Optimization",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "date": "2026-07-09",
+      "arxiv_id": "2607.08753v1",
+      "relationship": "Directly inspected TeX source. Studies sparsity of numerical certificates for the primary gradient-step endpoint (denoted x_N there, corresponding to y_N in THG 2017 Column 1); does not treat FPGM2 or the secondary iterate."
+    },
+    {
+      "authors": [
+        "Guoyong Gu",
+        "Junfeng Yang"
+      ],
+      "title": "Tight convergence rate in subgradient norm of the proximal point algorithm",
+      "venue": "Optimization (Taylor & Francis)",
+      "year": 2025,
+      "doi": "10.1080/02331934.2025.2602877",
+      "relationship": "Resolves THG 2017 SIOPT Conjecture conj:PPA_conv_grad for the proximal point algorithm subgradient norm (distinct from Gu & Yang, SIOPT 2020, DOI 10.1137/19M1299049); unrelated to Table 1 (FPGM1/FPGM2)."
+    },
+    {
+      "authors": [
+        "Donghwan Kim",
+        "Jeffrey A. Fessler"
+      ],
+      "title": "Optimized First-Order Methods for Smooth Convex Minimization",
+      "venue": "Mathematical Programming, 159(1-2), 81-107",
+      "year": 2016,
+      "doi": "10.1007/s10107-015-0949-3",
+      "relationship": "Analyzes smooth unconstrained FGM/OGM secondary iterates with Nesterov's square-root momentum recursion; does not treat composite FPGM2 or the rational inertial parameter alpha_k = (k-1)/(k+2)."
+    },
+    {
+      "authors": [
+        "Donghwan Kim",
+        "Jeffrey A. Fessler"
+      ],
+      "title": "Another Look at the Fast Iterative Shrinkage/Thresholding Algorithm (FISTA)",
+      "venue": "SIAM Journal on Optimization, 28(1), 223-250",
+      "year": 2018,
+      "doi": "10.1137/16M108940X",
+      "arxiv_id": "1608.03861",
+      "relationship": "Develops GFPGM and FPGM-OCG for composite convex optimization; does not prove the Table 1 rational-parameter (alpha_k=(k-1)/(k+2)) bounds 2LR^2/(N^2+7N+4) or 2LR^2/(N(N+7)) for FPGM2."
+    },
+    {
+      "authors": [
+        "Donghwan Kim",
+        "Jeffrey A. Fessler"
+      ],
+      "title": "Adaptive Restart of the Optimized Gradient Method for Convex Optimization",
+      "venue": "Journal of Optimization Theory and Applications, 178(1), 240-263",
+      "year": 2018,
+      "doi": "10.1007/s10957-018-1287-4",
+      "relationship": "Studies OGM and POGM (introduced alongside FPGM2 in THG 2017) with adaptive restart; does not prove the Table 1 exact bounds for FPGM2 with rational inertial parameter alpha_k=(k-1)/(k+2)."
+    },
+    {
+      "authors": [
+        "Adrien B. Taylor",
+        "Julien M. Hendrickx",
+        "Francois Glineur"
+      ],
+      "title": "Smooth Strongly Convex Interpolation and Exact Worst-case Performance of First-order Methods",
+      "venue": "Mathematical Programming, 161(1-2), 307-345",
+      "year": 2017,
+      "doi": "10.1007/s10107-016-1009-3",
+      "arxiv_id": "1502.05666v6",
+      "relationship": "Companion paper introducing smooth interpolation and unconstrained FGM/OGM conjectures (Conjectures 1-5); does not introduce FPGM2 or composite Table 1."
+    },
+    {
+      "authors": [
+        "Amir Beck",
+        "Marc Teboulle"
+      ],
+      "title": "A Fast Iterative Shrinkage-Thresholding Algorithm for Linear Inverse Problems",
+      "venue": "SIAM Journal on Imaging Sciences, 2(1), 183-202",
+      "year": 2009,
+      "doi": "10.1137/080716542",
+      "relationship": "Introduces FISTA (FPGM1) and proves the classical non-tight O(1/N^2) rate 2LR^2/(N+1)^2 at y_N."
+    },
+    {
+      "authors": [
+        "Weijie Su",
+        "Stephen Boyd",
+        "Emmanuel J. Candes"
+      ],
+      "title": "A Differential Equation for Modeling Nesterov's Accelerated Gradient Method: Theory and Insights",
+      "venue": "Journal of Machine Learning Research, 17(153), 1-43",
+      "year": 2016,
+      "relationship": "Studies the rational inertial sequence alpha_k = (k-1)/(k+2) and proves the classical non-tight rate 2LR^2/(N+1)^2; does not establish the exact tight constants 2LR^2/(N^2+7N+4) or 2LR^2/(N(N+7))."
+    }
+  ],
+  "negative_search_checks": {
+    "arxiv_query_FPGM2": {
+      "date": "2026-12-03",
+      "hits": 0
+    },
+    "zenodo_queries": {
+      "date": "2026-12-03",
+      "queries": [
+        "FPGM2",
+        "1512.07516",
+        "N^2+7N+4"
+      ],
+      "matching_proofs": 0
+    },
+    "evidence_press_exclusion_check": {
+      "checked_url": "https://evidencepress.org/sitemap.xml",
+      "checked_date": "2026-12-03",
+      "overlap_with_thg_2017_fpgm2_table1": "None"
+    }
+  }
+}
