@@ -1,0 +1,344 @@
+{
+  "schema_version": "step0-prior-art-v2",
+  "sweep_date": "2026-12-07",
+  "problem_slug": "alm_pmm_exact_frontiers",
+  "problem_title": "Exact PEP Rates, Over-Relaxed Dual Step-Size Frontiers, Linearized-ALM Stability Regions, PMM Separations, and Weakly-Convex Penalty-Threshold Phase Transitions for Augmented Lagrangian Methods",
+  "exact_match": false,
+  "verdict": "PARTIAL_OVERLAP",
+  "angles_completed": ["A", "B", "C", "D", "E"],
+  "primary_anchors": [
+    {
+      "id": "hestenes_1969",
+      "authors": "Magnus R. Hestenes",
+      "year": 1969,
+      "title": "Multiplier and gradient methods",
+      "venue": "Journal of Optimization Theory and Applications, Vol. 4, No. 5, pp. 303-320",
+      "doi": "10.1007/BF00927673",
+      "openalex_id": "W2057624533",
+      "openalex_citations_verified_2026_12_07": 2959
+    },
+    {
+      "id": "powell_1969",
+      "authors": "Michael J. D. Powell",
+      "year": 1969,
+      "title": "A method for nonlinear constraints in minimization problems",
+      "venue": "Optimization (R. Fletcher, ed.), Academic Press, London, pp. 283-298"
+    },
+    {
+      "id": "rockafellar_1976_sicon",
+      "authors": "R. Tyrrell Rockafellar",
+      "year": 1976,
+      "title": "Monotone Operators and the Proximal Point Algorithm",
+      "venue": "SIAM Journal on Control and Optimization, Vol. 14, No. 5, pp. 877-898",
+      "doi": "10.1137/0314056",
+      "openalex_id": "W2038497950",
+      "openalex_citations_verified_2026_12_07": 4348
+    },
+    {
+      "id": "rockafellar_1976_moor",
+      "authors": "R. Tyrrell Rockafellar",
+      "year": 1976,
+      "title": "Augmented Lagrangians and Applications of the Proximal Point Algorithm in Convex Programming",
+      "venue": "Mathematics of Operations Research, Vol. 1, No. 2, pp. 97-116",
+      "doi": "10.1287/moor.1.2.97",
+      "openalex_id": "W2135779729",
+      "openalex_citations_verified_2026_12_07": 1408
+    },
+    {
+      "id": "bertsekas_1982",
+      "authors": "Dimitri P. Bertsekas",
+      "year": 1982,
+      "title": "Constrained Optimization and Lagrange Multiplier Methods",
+      "venue": "Academic Press, New York (reprinted Athena Scientific, 1996)"
+    },
+    {
+      "id": "nedelcu_necoara_trandinh_2014",
+      "authors": "Valentin Nedelcu, Ion Necoara, and Quoc Tran-Dinh",
+      "year": 2014,
+      "title": "Computational Complexity of Inexact Gradient Augmented Lagrangian Methods: Application to Constrained MPC",
+      "venue": "SIAM Journal on Control and Optimization, Vol. 52, No. 5, pp. 3109-3134",
+      "doi": "10.1137/120897547",
+      "arxiv_id": "1302.4355v1"
+    },
+    {
+      "id": "xu_2021_ijoo",
+      "authors": "Yangyang Xu",
+      "year": 2021,
+      "title": "First-Order Methods for Constrained Convex Programming Based on Linearized Augmented Lagrangian Function",
+      "venue": "INFORMS Journal on Optimization, Vol. 3, No. 1, pp. 89-117",
+      "doi": "10.1287/ijoo.2019.0033",
+      "arxiv_id": "1711.08020v1"
+    },
+    {
+      "id": "xu_2021_mp",
+      "authors": "Yangyang Xu",
+      "year": 2021,
+      "title": "Iteration complexity of inexact augmented Lagrangian methods for constrained convex programming",
+      "venue": "Mathematical Programming, Vol. 185, pp. 199-244",
+      "doi": "10.1007/s10107-019-01425-9",
+      "arxiv_id": "1711.05812v2"
+    },
+    {
+      "id": "banert_upadhyaya_giselsson_2023",
+      "authors": "Sebastian Banert, Manu Upadhyaya, and Pontus Giselsson",
+      "year": 2023,
+      "title": "The Chambolle-Pock method converges weakly with theta > 1/2 and tau*sigma*||L||^2 < 4/(1+2*theta)",
+      "venue": "arXiv preprint arXiv:2309.03998v2",
+      "arxiv_id": "2309.03998v2"
+    },
+    {
+      "id": "rockafellar_1973_2023_nonconvex",
+      "authors": "R. Tyrrell Rockafellar",
+      "year": 1973,
+      "title": "The multiplier method of Hestenes and Powell applied to convex programming (and 2022/2023 variational-convexity augmented Lagrangian convergence papers)",
+      "venue": "Journal of Optimization Theory and Applications, Vol. 12, pp. 555-562 (and Math. Program. 2022/2023)"
+    }
+  ],
+  "per_theorem_novelty": {
+    "theorem_1_exact_alm_over_relaxed_pep_rates_and_super_relaxation": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "Equivalence of exact ALM with the dual proximal point algorithm (PPA) originates in Rockafellar (Math. Oper. Res. 1976); Wang-Ma-Yang-Zhou (arXiv:2410.08890v1, Theorem 3.1 and Remark 3.1) establish both exact constants in (1.3)-(1.4) by the dual PPA correspondence (with their terminal index corresponding to our N-1); Chikhi (arXiv:2609.13765v2, Theorem 3) gives the unique sqrt(2) feasibility minimizer and its value at N=2 (taking n=1 and squaring the normalized residual); Theorem 1(d) follows by applying exact gradient-descent contraction (Taylor-Hendrickx-Glineur, arXiv:1705.04398) to the dual Moreau envelope; unrelaxed PPA rates appear in Gu-Yang (SIOPT 2020; arXiv:2301.03175), relatively inexact PPA rates in Barre-Taylor-Bach (Math. Program. 2023), and inexact ALM bounds in Nedelcu-Necoara-Tran-Dinh (SICON 2014), Xu (Math. Program. 2021), and Lu-Zhou (SIOPT 2023). Our checked five-venue sweep located no exact match for the full N=2 golden-ratio dual-gap branch across tau in (0, 2) establishing tau*_dual(2) = phi = (1+sqrt(5))/2 > sqrt(2), the signed primal-objective sandwich with exact negative attainment, or the primal-vs-dual monotonicity and dual-domain exit dichotomy on (1, 2).",
+      "novel_contribution": "Packages a unified closed-form exact rational SOS/LDL^T certificate for over-relaxed exact ALM across all N >= 1 and tau in (0, sqrt(2)] alongside a two-sided signed primal objective gap sandwich with zero-gap negative attainment and exact N=1,2 joint primal-dual excess bounds; resolves the complete N=2 dual-suboptimality curve across all tau in (0, 2), establishing distinct unique minimax optima tau*_feas(2) = sqrt(2) versus the golden ratio tau*_dual(2) = (1+sqrt(5))/2 via exact rank-1/rank-2 LDL^T Gram matrices; proves the universal primal-residual monotonicity vs. (0, 1]/(1, 2) infinite-ratio dual-gap rebound and dual-domain exit dichotomy; and explicitly transfers exact F_{mu,L} Moreau-envelope contraction to constrained tau-ALM with fixed-A isotropic sharpness and optimal dual step tau* > 2 whenever rho < sqrt(mu*L)/(sigma_min(A)*sigma_max(A))."
+    },
+    "theorem_2_exact_linearized_alm_coupled_stability_frontier_and_separation": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "Under the affine-dual change of variable theta = 1/tau and eta*sigma*||A||^2 = tau*beta, Banert-Upadhyaya-Giselsson's (arXiv:2309.03998v2) Chambolle-Pock bound recovers the full nonsmooth alpha = 0, 0 < tau < 2 slice beta < 4/(2+tau) (generalizing He-Ma-Yuan 2020 / He-Xu-Yuan arXiv:2105.02425v3 at alpha = 0, tau = 1); classical Condat-Vu (2013), Chambolle-Pock (2011), Xu (INFORMS J. Optim. 2021), and recent preprints (Zhou-Hou-Cai-Sun arXiv:2511.17157v1; Liu-Deng-Wang-Wen arXiv:2608.19847v1; Li-Deng-Hu-Cui arXiv:2611.40934v1) provide conservative or accelerated L-ALM analyses. Our checked five-venue sweep located no prior proof extending the boundary to the full smooth composite alpha > 0 region alpha + (1+tau/2)*beta < 2 and the exact tau = 2 face, pairing it with exact boundary period-2 / exterior divergence witnesses, or establishing the exact 1-step Lyapunov impossibility for general convex g when tau > 2.",
+      "novel_contribution": "Proves via an exact LDL^T-certified augmented-Lagrangian Lyapunov function that composite convex L-ALM converges globally across the full nonpolyhedral 3D stability region eta*L + (1+tau/2)*eta*rho*||A||^2 < 2 for all tau in (0, 2] (including the smooth composite alpha > 0 extension and exact tau = 2 face where exact ALM fails with period-2 orbits), matched with zero gap by exact rational period-2 boundary orbits and exponential divergence in the exterior of the stability region (alpha + (1+tau/2)*beta > 2); proves bidirectional separation from exact ALM (worst-case finite rho ceiling vs. tau >= 2 stabilization); and proves an exact algebraic obstruction showing no 1-step quadratic-plus-value Lyapunov using (G0, G1) can exist for general convex g when tau > 2."
+    },
+    "theorem_3_exact_pmm_vs_alm_critical_damping_and_bidirectional_separations": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "The Proximal Method of Multipliers (PMM) and its equivalence to primal-dual PPA in the diagonal M-metric were introduced by Rockafellar (Math. Oper. Res. 1976; SICON 1976), with local Q-linear convergence under metric subregularity/calmness studied by Rockafellar (1976), Eckstein-Silva (Math. Program. 2013), and Zhang-Zhang (arXiv:2509.11531v1), and interior-point/preconditioned PMM solvers developed in Schwan et al. (arXiv:2304.00290v2) and Chu-Santos-Udell (arXiv:2404.14524v2). Our checked five-venue sweep located no prior proof of the exact closed-form PMM critical-damping spectral curve achieving up to 2x spectral-radius acceleration over exact ALM at sigma* = 4*rho*a^2/h^2, the exact non-normality gap ||M_PMM||_M^2 > rho_PMM^2, the universal geometric-vs-sublinear separation over all finite sigma > 0 on ker(A), or the exact k=1->2 infinite-ratio primal-infeasibility rebound dichotomy.",
+      "novel_contribution": "Derives the exact closed-form spectral radius curve of PMM on constrained quadratics, proving that adding primal proximal regularization strictly accelerates exact ALM in spectral radius for every sigma > r*(r+2)/((1+r)*h) with unique global minimum rho_PMM(sigma*) = 1/(1+2r) < 1/(1+r) = rho_ALM at critical damping sigma* = 4*rho*a^2/h^2 (up to 2x asymptotic spectral-radius / R-linear speedup); certifies the exact 1-step M-norm non-normality gap (using M_{tilde_lam} = diag(sigma^{-1}, (rho*sigma^2*a^2)^{-1}) and invertibility of M_tilde - M_tilde^T) and a global LDL^T-certified Q-linear M-metric contraction factor for all F_{mu,L} with full-row-rank A; proves exact bidirectional separations including a universal geometric-vs-Omega(k^{-1/2})-sublinear separation on f(x1,x2) = (L/2)x1^2 + (1/4)x2^4 s.t. x1 = 0 holding for every finite sigma in (0, inf); and proves exact infinite-ratio primal-infeasibility and primal-distance rebound at k = 1 -> 2 under PMM versus universal monotonicity under exact ALM."
+    },
+    "theorem_4_exact_weakly_convex_alm_penalty_threshold_phase_transition": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "Classical local exact-penalty and augmented-Lagrangian Hessian positive-definiteness thresholds and local duality under SOSC originate in Hestenes (1969), Powell (1969), Rockafellar (1973, 2022/2023), and Bertsekas (1982, Section 2.2), with local convergence and nonconvex complexity bounds studied by Fernandez-Solodov (2012), Zhang-Luo (SIOPT 2020), Lu-Sun-Zhou (arXiv:2111.09263v1), El Bourkhissi-Necoara (arXiv:2301.08345v2), and Curtis-Guo-Robinson (arXiv:2608.12665v1). Our checked five-venue sweep located no exact match for the factor 2/(2-tau) divergence gap between subproblem strong convexity (rho > rho_sub) and ALM convergence (rho > (2/(2-tau))*rho_sub), the exact n-dimensional matrix congruence LMI yielding the sharp class threshold (2/(2-tau))*(gamma*L)/(mu_T*sigma_A^2) with matching rational witness, or the exact scalar dual under-relaxation and nonconvex PMM rescue formulas.",
+      "novel_contribution": "Proves the exact arbitrary-dimension (n >= m >= 1) penalty-threshold phase transition for tau-ALM on gamma-weakly convex max(gamma, L)-smooth quadratics under tangent SOSC mu_T > 0: subproblem strong convexity holds iff rho > rho_sub(H, A), general spectral convergence holds iff (2-tau)*rho > -2*omega_1, and whenever omega_1 < 0 (rho_sub > 0), tau-ALM converges globally (dual Q-linearly in Euclidean norm and jointly R-linearly) iff tau in (0, 2) and rho > (2/(2-tau))*rho_sub(H, A) (exponentially diverging from any initialization with nonzero unstable-eigenspace projection throughout the strictly convex subproblem gap (rho_sub, (2/(2-tau))*rho_sub), exhibiting exact period-2 cycles inside the (-1)-eigenspace and asymptotic period-2 cycles for nonzero projection onto it on the boundary rho = rho_crit, and diverging for all rho > rho_sub from any initialization with nonzero unstable-mode projection when tau >= 2); proves via an exact closed-form matrix congruence identity that sup rho_sub = (gamma*L)/(mu_T*sigma_A^2) for m < n (and gamma/sigma_A^2 for m = n), attained with zero gap by a rational 2D witness; and proves two exact rescue mechanisms inside the divergent gap (rho_sub, 2*rho_sub]: dual under-relaxation tau < 2*(rho + omega_1)/rho (clearing the scalar multiplier error in 1 dual update and recovering x* at the following primal solve at tau* = 1 - rho_sub/rho) and nonconvex PMM with exact Jury threshold sigma < 4/(a^2*(2*rho_sub - rho)) (at sigma = sigma_crit, distinct real eigenvalues {-1, -1/(1 + sigma*(rho*a^2 - gamma))} in [-1, 0) yield exact period-2 cycling in the (-1)-eigenspace, asymptotic period-2 cycling for nonzero spectral coordinate along the (-1)-eigenvector in the non-orthogonal eigenbasis, and geometric convergence in the stable eigenspace; for sigma > sigma_crit, distinct real eigenvalues mu_- < -1 < mu_+ < 0 yield exponential divergence whenever the spectral coordinate in the unstable mu_- eigenspace is nonzero and geometric convergence along the stable mu_+ eigenspace)."
+    }
+  },
+  "evidence": [
+    {
+      "venue": "A",
+      "id": "hestenes_1969_jota",
+      "url": "https://doi.org/10.1007/BF00927673",
+      "summary": "Magnus R. Hestenes (1969), 'Multiplier and gradient methods', Journal of Optimization Theory and Applications 4(5):303-320 (OpenAlex W2057624533, 2959 citations verified 2026-12-07).",
+      "notes": "Introduces the method of multipliers (ALM) for equality-constrained optimization and establishes local convergence for sufficiently large penalty rho under second-order sufficient conditions; does not derive exact non-asymptotic PEP constants, exact L-ALM 3D frontiers, or the exact 2/(2-tau) gap between rho_sub and rho_crit."
+    },
+    {
+      "venue": "A",
+      "id": "powell_1969_opt",
+      "url": "https://www.sciencedirect.com/book/9780122606502/optimization",
+      "summary": "Michael J. D. Powell (1969), 'A method for nonlinear constraints in minimization problems', in Optimization (R. Fletcher, ed.), Academic Press, pp. 283-298.",
+      "notes": "Independently introduces the augmented Lagrangian multiplier update for nonlinear equality constraints; contains no exact rational PEP dual certificates, no L-ALM step-size stability region, and no nonconvex PMM rescue threshold."
+    },
+    {
+      "venue": "A",
+      "id": "rockafellar_1976_sicon",
+      "url": "https://doi.org/10.1137/0314056",
+      "summary": "R. Tyrrell Rockafellar (1976), 'Monotone Operators and the Proximal Point Algorithm', SIAM Journal on Control and Optimization 14(5):877-898 (OpenAlex W2038497950, 4348 citations verified 2026-12-07).",
+      "notes": "Establishes global convergence and asymptotic linear/superlinear rates for exact and inexact PPA on maximal monotone operators; does not derive exact non-asymptotic zero-gap primal-dual PEP curves for tau-ALM or PMM critical-damping acceleration."
+    },
+    {
+      "venue": "A",
+      "id": "rockafellar_1976_moor",
+      "url": "https://doi.org/10.1287/moor.1.2.97",
+      "summary": "R. Tyrrell Rockafellar (1976), 'Augmented Lagrangians and Applications of the Proximal Point Algorithm in Convex Programming', Mathematics of Operations Research 1(2):97-116 (OpenAlex W2135779729, 1408 citations verified 2026-12-07).",
+      "notes": "Proves that exact ALM is the dual PPA and introduces the Proximal Method of Multipliers (PMM) as primal-dual PPA in the diagonal metric; does not derive PMM's exact 2x critical-damping speedup over ALM, exact N=2 sqrt(2) vs. golden-ratio separation, or nonconvex PMM rescue."
+    },
+    {
+      "venue": "A",
+      "id": "bertsekas_1982_book",
+      "url": "https://www.athenasc.com/constropt.html",
+      "summary": "Dimitri P. Bertsekas (1982), 'Constrained Optimization and Lagrange Multiplier Methods', Academic Press (reprinted Athena Scientific, 1996).",
+      "notes": "Standard treatise on augmented Lagrangian methods, exact penalty thresholds (Section 2.2), and local multiplier convergence rates; characterizes threshold rho_bar for H + rho A^T A > 0 and asymptotic rate O(1/rho), but does not derive the exact 2/(2-tau) divergence gap above rho_sub, the exact congruence-LMI class threshold (gamma*L)/(mu_T*sigma_A^2), or exact rational PEP/L-ALM frontiers."
+    },
+    {
+      "venue": "B",
+      "id": "nedelcu_necoara_trandinh_2014_sicon",
+      "url": "https://doi.org/10.1137/120897547",
+      "summary": "Valentin Nedelcu, Ion Necoara, and Quoc Tran-Dinh (2014), 'Computational Complexity of Inexact Gradient Augmented Lagrangian Methods: Application to Constrained MPC', SIAM Journal on Control and Optimization 52(5):3109-3134 (arXiv:1302.4355v1).",
+      "notes": "Establishes iteration complexity of inexact gradient-based ALM for strongly convex and convex constrained problems; does not establish exact zero-gap PEP constants across tau in (0, 2), the 3D L-ALM stability region, or weakly-convex ALM divergence thresholds."
+    },
+    {
+      "venue": "B",
+      "id": "eckstein_silva_2013_mp",
+      "url": "https://doi.org/10.1007/s10107-012-0528-9",
+      "summary": "Jonathan Eckstein and Paulo J. S. Silva (2013), 'A practical relative error criterion for augmented Lagrangians', Mathematical Programming 141:319-348.",
+      "notes": "Develops practical relative-error stopping criteria for inexact ALM and PMM subproblems based on hybrid proximal extragradient theory; orthogonal to our exact worst-case PEP constants, PMM critical-damping acceleration, and weakly-convex penalty-threshold phase transitions."
+    },
+    {
+      "venue": "B",
+      "id": "xu_2021_ijoo",
+      "url": "https://doi.org/10.1287/ijoo.2019.0033",
+      "summary": "Yangyang Xu (2021), 'First-Order Methods for Constrained Convex Programming Based on Linearized Augmented Lagrangian Function', INFORMS Journal on Optimization 3(1):89-117 (arXiv:1711.08020v1).",
+      "notes": "Analyzes O(1/k) and O(1/k^2) complexity of linearized ALM under conservative proximal step conditions (1/eta > L + rho*||A||^2); does not determine the exact tight 3D stability boundary eta*L + (1+tau/2)*eta*rho*||A||^2 < 2 or prove exact boundary period-2 / divergence witnesses."
+    },
+    {
+      "venue": "B",
+      "id": "xu_2021_mp",
+      "url": "https://doi.org/10.1007/s10107-019-01425-9",
+      "summary": "Yangyang Xu (2021), 'Iteration complexity of inexact augmented Lagrangian methods for constrained convex programming', Mathematical Programming 185:199-244 (arXiv:1711.05812v2).",
+      "notes": "Derives first-order oracle complexity of inexact ALM for convex and strongly convex linearly constrained problems; does not establish exact zero-gap PEP rates for over-relaxed ALM, golden-ratio N=2 dual-gap optima, or F_{mu,L} super-relaxation past tau = 2."
+    },
+    {
+      "venue": "B",
+      "id": "lu_zhou_2023_siopt",
+      "url": "https://doi.org/10.1137/21M1403837",
+      "summary": "Zhaosong Lu and Zirui Zhou (2023), 'Iteration-Complexity of First-Order Augmented Lagrangian Methods for Convex Conic Programming', SIAM Journal on Optimization 33(2):1159-1190 (arXiv:1803.09941v5).",
+      "notes": "Establishes iteration complexity of first-order inexact ALM for convex conic programs; does not derive exact zero-gap primal-dual PEP constants, exact L-ALM stability boundaries, or weakly-convex penalty-threshold phase transitions."
+    },
+    {
+      "venue": "B",
+      "id": "chambolle_pock_2011_jmiv",
+      "url": "https://doi.org/10.1007/s10851-010-0251-1",
+      "summary": "Antonin Chambolle and Thomas Pock (2011), 'A First-Order Primal-Dual Algorithm for Convex Problems with Applications to Imaging', Journal of Mathematical Imaging and Vision 40(1):120-145.",
+      "notes": "Introduces the extrapolated primal-dual hybrid gradient method (theta = 1, condition tau*sigma*||A||^2 < 1); our Theorem 2 establishes the exact algebraic isomorphism between L-ALM and Condat-Vu at theta = 1/tau and shows how affine dual structure stretches the step-size boundary from alpha + 2*beta < 2 to alpha + (1 + tau/2)*beta < 2."
+    },
+    {
+      "venue": "B",
+      "id": "condat_2013_jota",
+      "url": "https://doi.org/10.1007/s10957-012-0245-9",
+      "summary": "Laurent Condat (2013), 'A Primal-Dual Splitting Method for Convex Optimization Involving Lipschitzian, Proximable and Linear Composite Terms', Journal of Optimization Theory and Applications 158(2):460-479.",
+      "notes": "Extends Chambolle-Pock with an explicit L-smooth gradient term under the sufficient condition eta*L/2 + eta*sigma*||A||^2 < 1 (alpha + 2*beta < 2 at tau = 1); our Theorem 2 proves the strictly larger exact stability region alpha + (1 + tau/2)*beta < 2 for equality-constrained L-ALM across all tau in (0, 2]."
+    },
+    {
+      "venue": "B",
+      "id": "gu_yang_2020_siopt",
+      "url": "https://doi.org/10.1137/19M1299049",
+      "summary": "Guoyong Gu and Junfeng Yang (2020), 'Tight Sublinear Convergence Rate of the Proximal Point Algorithm for Maximal Monotone Inclusion Problems', SIAM Journal on Optimization 30(3):1905-1921 (arXiv:1904.05495v2).",
+      "notes": "Uses PEP to establish tight worst-case sublinear rates of unrelaxed PPA for maximal monotone inclusions; distinct from our constrained ALM primal-dual feasibility/objective-gap analysis, tau in (0, 2) phase transitions, L-ALM, PMM, and weakly-convex ALM theorems."
+    },
+    {
+      "venue": "B",
+      "id": "gu_yang_2023_arxiv",
+      "url": "https://arxiv.org/abs/2301.03175",
+      "summary": "Guoyong Gu and Junfeng Yang (2023), 'Tight Convergence Rate in Subgradient Norm of the Proximal Point Algorithm', arXiv:2301.03175v1.",
+      "notes": "Proves the tight subgradient-norm convergence rate of unrelaxed PPA (tau = 1) for convex minimization; our Theorem 1 generalizes to over-relaxed constrained tau-ALM across all tau in (0, 2), resolves the N=2 sqrt(2) vs. golden-ratio separation, and certifies constrained primal-objective and F_{mu,L} super-relaxation frontiers."
+    },
+    {
+      "venue": "B",
+      "id": "barre_taylor_bach_2023_mp",
+      "url": "https://doi.org/10.1007/s10107-022-01903-7",
+      "summary": "Mathieu Barre, Adrien B. Taylor, and Francis Bach (2023), 'Principled analyses and design of first-order methods with inexact proximal operators', Mathematical Programming 201:185-230 (arXiv:2006.06041v3).",
+      "notes": "Analyzes relatively inexact unconstrained PPA via PEP; does not study constrained ALM primal feasibility/signed objective gap, L-ALM 3D step-size frontiers, PMM vs. ALM critical damping, or weakly-convex ALM penalty thresholds."
+    },
+    {
+      "venue": "B",
+      "id": "zhang_luo_2020_siopt",
+      "url": "https://doi.org/10.1137/19M1242276",
+      "summary": "Jiawei Zhang and Zhi-Quan Luo (2020), 'A Proximal Alternating Direction Method of Multiplier for Linearly Constrained Nonconvex Minimization', SIAM Journal on Optimization 30(3):2272-2302.",
+      "notes": "Establishes global convergence of a smoothed proximal ALM/ADMM for linearly constrained nonconvex problems under sufficiently large penalty and dual under-relaxation; does not derive the exact 2/(2-tau) divergence gap above rho_sub, the exact congruence-LMI class threshold (gamma*L)/(mu_T*sigma_A^2), or the exact nonconvex PMM Jury boundary."
+    },
+    {
+      "venue": "C",
+      "id": "he_xu_yuan_2021_arxiv",
+      "url": "https://arxiv.org/abs/2105.02425",
+      "summary": "Bingsheng He, Shengjie Xu, and Jing Yuan (2021), 'Indefinite linearized augmented Lagrangian method for convex programming with linear inequality constraints', arXiv:2105.02425v3.",
+      "notes": "Studies indefinite linearized ALM (f = 0, tau = 1) with proximal parameter down to 0.75 * rho * ||A||^2 (beta < 4/3); our Theorem 2 generalizes this 1D slice to the complete exact 3D composite stability region eta*L + (1+tau/2)*eta*rho*||A||^2 < 2 across all L >= 0 and tau in (0, 2], with exact rational boundary witnesses and tau > 2 Lyapunov obstruction."
+    },
+    {
+      "venue": "C",
+      "id": "wang_ma_yang_zhou_2024_arxiv",
+      "url": "https://arxiv.org/abs/2410.08890",
+      "summary": "Bofan Wang, Shiqian Ma, Junfeng Yang, and Danqing Zhou (2024), 'Relaxed Proximal Point Algorithm: Tight Complexity Bounds and Acceleration without Momentum', arXiv:2410.08890v1 (Oct 2024).",
+      "notes": "Theorem 3.1 and Remark 3.1 establish both exact O(1/N) and O(1/N^2) constants in (1.3)-(1.4) by the dual PPA correspondence (with their terminal index corresponding to our N-1) for constant relaxation alpha in (0, sqrt(2)]; does not resolve the full tau in (0, 2) N=2 golden-ratio dual-gap branch, constrained signed primal-objective sandwiches, or dual-domain exit."
+    },
+    {
+      "venue": "C",
+      "id": "chikhi_2026_arxiv",
+      "url": "https://arxiv.org/abs/2609.13765",
+      "summary": "Salah Chikhi (2026), 'Last-Iterate Performance of Gradient Descent and Relaxed Proximal Point via s-Composability', arXiv:2609.13765v2 (Sep 2026).",
+      "notes": "Theorem 3 gives the unique sqrt(2) feasibility minimizer and its value at N=2 (by taking n=1 and squaring the normalized residual); does not address the N=2 golden-ratio dual-gap branch across (0, 2), constrained signed primal-objective bounds, L-ALM, PMM, or weakly-convex ALM thresholds."
+    },
+    {
+      "venue": "C",
+      "id": "banert_upadhyaya_giselsson_2023_arxiv",
+      "url": "https://arxiv.org/abs/2309.03998",
+      "summary": "Sebastian Banert, Manu Upadhyaya, and Pontus Giselsson (2023), 'The Chambolle-Pock method converges weakly with theta > 1/2 and tau*sigma*||L||^2 < 4/(1+2*theta)', arXiv:2309.03998v2.",
+      "notes": "Substituting theta = 1/tau and eta*sigma*||A||^2 = tau*beta into their Chambolle-Pock bound recovers the full nonsmooth alpha = 0, 0 < tau < 2 L-ALM slice beta < 4/(2+tau); the smooth composite alpha > 0 extension, exact tau = 2 endpoint, and tau > 2 1-step Lyapunov obstruction lie outside that comparison."
+    },
+    {
+      "venue": "C",
+      "id": "taylor_hendrickx_glineur_2017_arxiv",
+      "url": "https://arxiv.org/abs/1705.04398",
+      "summary": "Adrien B. Taylor, Julien M. Hendrickx, and Francois Glineur (2018), 'Exact worst-case convergence rates of the proximal gradient method for composite convex minimization', Journal of Optimization Theory and Applications / arXiv:1705.04398.",
+      "notes": "Exact gradient-descent contraction with step tau*rho applied to the dual Moreau envelope psi_rho in F_{m_d/(1+rho*m_d), L_d/(1+rho*L_d)} yields Theorem 1(d)'s contraction factor s(tau), which we transfer to constrained tau-ALM with fixed-A isotropic sharpness and super-relaxation criterion tau* > 2."
+    },
+    {
+      "venue": "A",
+      "id": "rockafellar_1973_2023_nonconvex",
+      "url": "https://sites.math.washington.edu/~rtr/papers.html",
+      "summary": "R. Tyrrell Rockafellar (1973, 2022/2023), classical and variational-convexity papers on nonconvex augmented Lagrangian methods, local duality, and convergence.",
+      "notes": "Supplies foundational local duality and nonconvex ALM convergence context for Theorem 4; does not establish our exact 2/(2-tau) divergence gap above rho_sub, the congruence-LMI class threshold (gamma*L)/(mu_T*sigma_A^2), or the scalar nonconvex PMM rescue formulas."
+    },
+    {
+      "venue": "D",
+      "id": "pepit_repo_audit_2026",
+      "url": "https://github.com/PerformanceEstimation/PEPit",
+      "observation": "GitHub recursive tree inspection of PerformanceEstimation/PEPit on 2026-12-07 shows modules for proximal_point, accelerated_proximal_point, relatively_inexact_proximal_point_algorithm, and douglas_rachford_splitting, and zero modules for Augmented Lagrangian Method (ALM), Linearized ALM (L-ALM), or Proximal Method of Multipliers (PMM).",
+      "notes": "Confirms that no ALM, L-ALM, or PMM PEP modules exist in PEPit as of 2026-12-07."
+    },
+    {
+      "venue": "D",
+      "id": "autolyap_repo_audit_2026",
+      "url": "https://arxiv.org/abs/2506.24076",
+      "summary": "Manu Upadhyaya, Shuvomoy Das Gupta, Adrien B. Taylor, Sebastian Banert, and Pontus Giselsson (2025/2026), 'The AutoLyap software suite for computer-assisted Lyapunov analyses of first-order methods', arXiv:2506.24076v2.",
+      "notes": "GitHub recursive tree inspection of AutoLyap/AutoLyap on 2026-12-07 shows algorithm modules for proximal_point, accelerated_proximal_point, chambolle_pock, and douglas_rachford, and zero modules for ALM, L-ALM, or PMM."
+    },
+    {
+      "venue": "E",
+      "id": "li_deng_hu_cui_2026_arxiv",
+      "url": "https://arxiv.org/abs/2611.40934",
+      "summary": "Luxuan Li, Kangkang Deng, Jiang Hu, and Chunfeng Cui (2026), 'Dual-Accelerated Linearized Augmented Lagrangian Method with a Constant Penalty for Nonconvex Composite Optimization', arXiv:2611.40934v1 (Nov 2026).",
+      "notes": "Studies single-loop constant-penalty dual-accelerated L-ALM for nonsmooth nonconvex composite optimization; orthogonal to our exact rational-certified convex 3D L-ALM stability region and exact weakly-convex ALM divergence/rescue thresholds."
+    },
+    {
+      "venue": "E",
+      "id": "liu_deng_wang_wen_2026_arxiv",
+      "url": "https://arxiv.org/abs/2608.19847",
+      "summary": "Benqi Liu, Kangkang Deng, Zichen Wang, and Zaiwen Wen (2026), 'A Fixed-Penalty Linearized Augmented Lagrangian Method with Classical Multiplier Updates', arXiv:2608.19847v1 (Aug 2026).",
+      "notes": "Proposes a Gauss-Newton-type nonlinear-residual linearized ALM for nonlinear equality-constrained nonconvex problems; does not derive exact 3D linear-constraint L-ALM stability regions or exact weakly-convex ALM 2/(2-tau) penalty-threshold phase transitions."
+    },
+    {
+      "venue": "E",
+      "id": "zhou_hou_cai_sun_2025_arxiv",
+      "url": "https://arxiv.org/abs/2511.17157",
+      "summary": "Bin Zhou, Liusheng Hou, Xingju Cai, and Hailin Sun (2025), 'The Guler-type acceleration for proximal gradient, linearized augmented Lagrangian and linearized alternating direction method of multipliers', arXiv:2511.17157v1 (Nov 2025).",
+      "notes": "Develops Guler-type accelerated L-ALM achieving O(1/k^2) rates; does not characterize the exact unaccelerated 3D stability frontier alpha + (1+tau/2)*beta < 2 or exact boundary period-2 / divergence witnesses."
+    },
+    {
+      "venue": "E",
+      "id": "zhang_zhang_2025_arxiv",
+      "url": "https://arxiv.org/abs/2509.11531",
+      "summary": "Ning Zhang and Yi Zhang (2025), 'Q-Linear Convergence of the Proximal Augmented Lagrangian Method for Non-Convex Conic Programming', arXiv:2509.11531v1 (Sep 2025).",
+      "notes": "Proves local Q-linear convergence of inexact proximal ALM for non-convex conic programs under SOSC and calmness without multiplier uniqueness; does not derive our exact PMM critical-damping 2x speedup over ALM or the exact nonconvex PMM Jury rescue threshold."
+    },
+    {
+      "venue": "E",
+      "id": "he_2026_arxiv",
+      "url": "https://arxiv.org/abs/2611.20134",
+      "summary": "Xin He (2026), 'Augmented Lagrangian methods with Nesterov acceleration for convex optimization with nonlinear inequality constraints', arXiv:2611.20134v1 (Nov 2026).",
+      "notes": "Develops Nesterov-accelerated ALM for nonlinear inequality constraints via inertial primal-dual discretization; distinct from our exact rational PEP/Lyapunov frontiers for equality-constrained tau-ALM, L-ALM, PMM, and weakly-convex ALM."
+    },
+    {
+      "venue": "E",
+      "id": "el_bourkhissi_necoara_2023_arxiv",
+      "url": "https://arxiv.org/abs/2301.08345",
+      "summary": "Lahcen El Bourkhissi and Ion Necoara (2023), 'Complexity of a linearized augmented Lagrangian method for nonconvex minimization with nonlinear equality constraints', arXiv:2301.08345v2.",
+      "notes": "Derives O(sqrt(rho)*eps^{-2}) complexity for Gauss-Newton-type L-ALM on nonlinear nonconvex equality constraints; orthogonal to our exact weakly-convex quadratic 2/(2-tau) penalty-threshold phase transition and exact convex 3D L-ALM stability region."
+    },
+    {
+      "venue": "E",
+      "id": "zenodo_alm_pmm_sweep_2026",
+      "url": "https://zenodo.org/api/records?q=%22augmented+Lagrangian%22+AND+%22worst-case%22&sort=mostrecent",
+      "observation": "Zenodo API queries on 2026-12-07 for '\"augmented Lagrangian\" AND \"worst-case\"', '\"proximal method of multipliers\"', and '\"linearized augmented Lagrangian\"' each returned 0 indexed records.",
+      "notes": "Confirms no indexed Zenodo records matching these exact queries overlap our four theorems."
+    }
+  ],
+  "unresolved_gaps": [
+    "OpenAlex batch search queries, Crossref REST API batch queries, and Semantic Scholar endpoints returned HTTP 429 rate-limit responses, Zenodo API queries can return HTTP 403/limited metadata, and aiXiv was unreachable during the 2026-12-07 sweep; remaining DOIs, publication venues, and arXiv versions were verified via OpenAlex direct-DOI endpoints, arXiv Atom API/HTML, publisher metadata, and GitHub API.",
+    "Paywalled journal full texts (such as Hestenes 1969, Powell 1969, Rockafellar 1973/1976, Bertsekas 1982, Eckstein-Silva 2013, Nedelcu-Necoara-Tran-Dinh 2014, Zhang-Luo 2020, Xu 2021, Lu-Zhou 2023, and Barre-Taylor-Bach 2023) were audited via abstracts, open-access arXiv versions, DOI metadata, and citing surveys rather than direct full-text download.",
+    "Rate-limited or unreachable preprint indexes limit recall; absence of a match in checked sources does not mathematically guarantee absence from unindexed or paywalled literature."
+  ],
+  "recall_caveat": "PARTIAL_OVERLAP across all four theorems reflects honest overlap with Rockafellar's dual-PPA/PMM equivalences and nonconvex local duality (1973, 1976, 2022/2023), Wang-Ma-Yang-Zhou (arXiv:2410.08890v1, Thm. 3.1 & Remark 3.1) for (1.3)-(1.4), Chikhi (arXiv:2609.13765v2, Thm. 3) for the N=2 sqrt(2) feasibility minimizer, Taylor-Hendrickx-Glineur (arXiv:1705.04398) for Moreau-envelope contraction, Banert-Upadhyaya-Giselsson (arXiv:2309.03998v2) for the alpha = 0, 0 < tau < 2 L-ALM slice, and classical SOSC augmented-Lagrangian Hessian thresholds; absence of a located match for the N=2 golden-ratio dual-gap branch, smooth composite alpha > 0 and tau = 2 L-ALM extensions, tau > 2 1-step Lyapunov obstruction, PMM 2x critical-damping spectral speedup and ker(A) separation, and the weakly-convex 2/(2-tau) divergence gap with congruence LMI and nonconvex PMM rescue across checked sources does not mathematically guarantee global novelty."
+}
