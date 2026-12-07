@@ -1,0 +1,248 @@
+{
+  "schema_version": "step0-prior-art-v2",
+  "sweep_date": "2026-12-07",
+  "problem_slug": "cubic_reg_newton_exact_frontiers",
+  "problem_title": "Exact PEP, Multivariate Descent Frontiers, Under-Regularization Phase Transitions, Bidirectional CRN-vs-GRN Separations, and Inexact-Subproblem Thresholds for Cubic- and Gradient-Regularized Newton Methods",
+  "exact_match": false,
+  "verdict": "PARTIAL_OVERLAP",
+  "angles_completed": ["A", "B", "C", "D", "E"],
+  "no_exact_duplicate_found_in_searched_sources": true,
+  "primary_anchors": [
+    {
+      "id": "nesterov_polyak_2006",
+      "authors": "Yurii Nesterov and Boris T. Polyak",
+      "year": 2006,
+      "title": "Cubic Regularization of Newton Method and Its Global Performance",
+      "venue": "Mathematical Programming, Vol. 108, pp. 177-205",
+      "doi": "10.1007/s10107-006-0706-8",
+      "openalex_id": "https://openalex.org/W2009941369",
+      "openalex_citations_verified_2026_12_07": 1236
+    },
+    {
+      "id": "nesterov_2008",
+      "authors": "Yurii Nesterov",
+      "year": 2008,
+      "title": "Accelerating the Cubic Regularization of Newton's Method on Convex Problems",
+      "venue": "Mathematical Programming, Vol. 112, pp. 159-181",
+      "doi": "10.1007/s10107-006-0089-x",
+      "openalex_id": "https://openalex.org/W1977109023",
+      "openalex_citations_verified_2026_12_07": 289,
+      "crossref_citations_verified_2026_12_07": 128
+    },
+    {
+      "id": "cartis_gould_toint_2011a",
+      "authors": "Coralia Cartis, Nicholas I. M. Gould, and Philippe L. Toint",
+      "year": 2011,
+      "title": "Adaptive Cubic Regularisation Methods for Unconstrained Optimization. Part I: Motivation, Convergence and Numerical Results",
+      "venue": "Mathematical Programming, Vol. 127, pp. 245-295",
+      "doi": "10.1007/s10107-009-0286-5",
+      "openalex_id": "https://openalex.org/W2156005216",
+      "openalex_citations_verified_2026_12_07": 505,
+      "crossref_citations_verified_2026_12_07": 254
+    },
+    {
+      "id": "cartis_gould_toint_2011b",
+      "authors": "Coralia Cartis, Nicholas I. M. Gould, and Philippe L. Toint",
+      "year": 2011,
+      "title": "Adaptive Cubic Regularisation Methods for Unconstrained Optimization. Part II: Worst-Case Function- and Derivative-Evaluation Complexity",
+      "venue": "Mathematical Programming, Vol. 130, pp. 295-319",
+      "doi": "10.1007/s10107-009-0337-y",
+      "openalex_id": "https://openalex.org/W1994974865",
+      "openalex_citations_verified_2026_12_07": 370,
+      "crossref_citations_verified_2026_12_07": 213
+    },
+    {
+      "id": "mishchenko_2023",
+      "authors": "Konstantin Mishchenko",
+      "year": 2023,
+      "title": "Regularized Newton Method with Global O(1/k^2) Convergence",
+      "venue": "SIAM Journal on Optimization, Vol. 33, No. 3, pp. 1440-1462 / arXiv:2112.02089v3",
+      "doi": "10.1137/22M1488752",
+      "arxiv_id": "2112.02089v3",
+      "openalex_id": "https://openalex.org/W4384298888",
+      "openalex_citations_verified_2026_12_07": 117
+    },
+    {
+      "id": "doikov_nesterov_2024",
+      "authors": "Nikita Doikov and Yurii Nesterov",
+      "year": 2024,
+      "title": "Gradient Regularization of Newton Method with Bregman Distances",
+      "venue": "Mathematical Programming / arXiv:2112.02952v1",
+      "arxiv_id": "2112.02952v1",
+      "url": "https://arxiv.org/abs/2112.02952"
+    },
+    {
+      "id": "doikov_mishchenko_nesterov_2024",
+      "authors": "Nikita Doikov, Konstantin Mishchenko, and Yurii Nesterov",
+      "year": 2024,
+      "title": "Super-Universal Regularized Newton Method",
+      "venue": "SIAM Journal on Optimization / arXiv:2208.05888v1",
+      "arxiv_id": "2208.05888v1",
+      "url": "https://arxiv.org/abs/2208.05888"
+    },
+    {
+      "id": "carmon_duchi_hinder_sidford_2020",
+      "authors": "Yair Carmon, John C. Duchi, Oliver Hinder, and Aaron Sidford",
+      "year": 2020,
+      "title": "Lower Bounds for Finding Stationary Points I",
+      "venue": "Mathematical Programming, Vol. 184, pp. 71-120 / arXiv:1710.11606v3",
+      "arxiv_id": "1710.11606v3",
+      "url": "https://arxiv.org/abs/1710.11606"
+    },
+    {
+      "id": "rubbens_bousselmi_hendrickx_glineur_2025",
+      "authors": "Anne Rubbens, Nizar Bousselmi, Julien M. Hendrickx, and Francois Glineur",
+      "year": 2025,
+      "title": "Performance Estimation of Second-Order Optimization Methods on Classes of Univariate Functions",
+      "venue": "arXiv preprint arXiv:2506.22764v1 (2025-06-28)",
+      "arxiv_id": "2506.22764v1",
+      "url": "https://arxiv.org/abs/2506.22764"
+    },
+    {
+      "id": "wang_zhou_liang_lan_2018",
+      "authors": "Zhe Wang, Yi Zhou, Yingbin Liang, and Guanghui Lan",
+      "year": 2018,
+      "title": "A Note on Inexact Condition for Cubic Regularized Newton's Method",
+      "venue": "arXiv preprint arXiv:1808.07384v1",
+      "arxiv_id": "1808.07384v1",
+      "url": "https://arxiv.org/abs/1808.07384"
+    },
+    {
+      "id": "song_liu_jiang_2019",
+      "authors": "Chaobing Song, Ji Liu, and Yong Jiang",
+      "year": 2019,
+      "title": "Inexact Proximal Cubic Regularized Newton Methods for Convex Optimization",
+      "venue": "arXiv preprint arXiv:1902.02388v2",
+      "arxiv_id": "1902.02388v2",
+      "url": "https://arxiv.org/abs/1902.02388"
+    },
+    {
+      "id": "doikov_grapiglia_2023",
+      "authors": "Nikita Doikov and Geovani Nunes Grapiglia",
+      "year": 2023,
+      "title": "First and Zeroth-Order Implementations of the Regularized Newton Method with Lazy Approximated Hessians",
+      "venue": "arXiv preprint arXiv:2309.02412v1",
+      "arxiv_id": "2309.02412v1",
+      "url": "https://arxiv.org/abs/2309.02412"
+    }
+  ],
+  "per_theorem_novelty": {
+    "theorem_1_multivariate_crn_descent_and_remark16_disproof": {
+      "classification": "NOVEL",
+      "overlap_summary": "Nesterov and Polyak (Math. Program. 2006, Theorem 1) proved the universal multivariate CRN descent constant 1/12; Rubbens, Bousselmi, Hendrickx, and Glineur (arXiv:2506.22764v1, Theorem 7 in PDF / Theorem 5.2 in HTML, Remark 16) proved the improved constant 5/12 strictly for univariate (d = 1) Hessian-Lipschitz functions and explicitly conjectured in Remark 16 that 5/12 extends to the multivariate case.",
+      "novel_contribution": "Refutes Remark 16 of Rubbens-Bousselmi-Hendrickx-Glineur (2025) in every dimension d >= 2 via a C^infinity rotated harmonic cubic polynomial f_theta(x, y) = -(1/4) x^2 + (1/6) Re(e^{i theta}(x + i y)^3) with exact global Hessian Lipschitz constant M = 1 attaining ratio 2*sqrt(2)/3^{7/4} (< 5/12) and an exact rational Pythagorean witness with strictly unique CRN global minimizer; simultaneously establishes the first universal Hilbert-space improved CRN descent lemma f(x_k) - f(x_{k+1}) >= (2/(3*sqrt(3))) M (||g_{k+1}||/M)^{3/2} (for any attained global minimizer of the cubic model) via an exact pointwise quadratic dual certificate and a strictly positive degree-4 Bernstein identity, improving Nesterov-Polyak (2006) by 8/sqrt(3) in 1-step descent and 4/3^{1/3} in multivariate nonconvex gradient complexity."
+    },
+    "theorem_2_under_regularization_phase_transitions": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "Nesterov-Polyak (2006) and Mishchenko (2023) analyze monotone descent and global convergence at canonical regularization (gamma >= 1 for CRN, beta >= 1/2 for GRN); Ghosh (arXiv:2505.11911v1, Theorem 3.5) uses the same M_k/4 - L/6 sufficient-decrease coefficient in vector optimization (specializing to nonconvex scalar gamma >= 2/3); Cartis-Gould-Toint (2011) adjust regularization adaptively via acceptance ratios; Rubbens et al. (2025, Section 5.1) plot numerical univariate 1-step PEP dependence on a step-size parameter alpha.",
+      "novel_contribution": "Establishes the complete zero-gap under-regularization phase diagram in all Hilbert spaces: exact monotone function-descent thresholds gamma = 1/3 (convex CRN), beta = 1/6 (convex GRN), and sharp converse for nonconvex CRN gamma = 2/3; exact Hilbert-space period-2 orbit thresholds gamma = 1/4 (convex CRN) and beta = 1/8 (convex GRN) via the sharp tent-Hessian integral inequality and matching tent-Hessian open-interval 2-orbit witnesses; exact 1D global convergence throughout the non-monotone gaps gamma in (1/4, 1/3) and beta in (1/8, 1/6) via strict distance contraction; and open-basin exponential divergence |x_k| = 2^k + O(1) -> infinity on a globally convex C^{2,1}_1(R) function with unique minimizer x* = 0 for every gamma <= 2/135 (CRN) and beta <= 1/135 (GRN), together with the exact tribonacci scaling-invariant threshold rho_T^3 - rho_T^2 - rho_T - 1 = 0."
+    },
+    "theorem_3_exact_1step_contraction_curves_and_hilbert_basins": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "Mishchenko (SIOPT 2023, Theorem 2.7 / arXiv:2112.02089v3, Theorem 2) proved local gradient contraction for GRN on F_{mu, M}^{(2)} via ||g_{k+1}|| <= (M/(2 mu^2))||g_k||^2 + (1/mu)*sqrt(M/2)*||g_k||^{3/2} (stating local convergence for tau < 1/2, with the displayed inequality strictly contractive on tau < 3 - sqrt(5)); Rubbens et al. (arXiv:2506.22764v1, Section 5.6 and Fig. 14) plotted numerical univariate 1-step PEP curves for CRN and GRN across varying mu without closed-form formulas (while Fig. 7 varies iteration count at fixed mu = 0.1).",
+      "novel_contribution": "Derives the exact zero-gap rational parametric closed-form 1-step worst-case contraction curves rho_CRN*(tau) and rho_GRN*(tau) across all tau in (0, infinity) on F_{mu, M}^{(2)}(R) with matching piecewise-cubic witnesses, proving strict contraction rho*(tau) < 1 for all tau > 0, exact worst-case curvature bounds h* in (mu, 2 mu) for CRN and (mu, 3 mu) for GRN, and exact local expansions rho_CRN*(tau) = tau - 3*tau^2 + O(tau^3) and rho_GRN*(tau) = sqrt(tau/2) - 3*(tau/2)^{3/2} + O(tau^2) (vanishing tau^1 term); furthermore establishes universal Hilbert-space strict gradient contraction basins tau < 8 + 6*sqrt(2) for CRN (4.12x wider than the quadratic bound tau < 4) and golden-ratio tau < 2/(sqrt(phi) - 1)^2 for GRN (54.06x wider than Mishchenko's stated tau < 1/2 region and 35.38x wider than 3 - sqrt(5)), plus universal convex gradient ceilings ||g_{k+1}|| <= sqrt(2)||g_k|| in H vs. 0 <= g_{k+1}/g_k <= 1 in R (for g_k != 0)."
+    },
+    "theorem_4_bidirectional_crn_vs_grn_separations": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "Mishchenko (arXiv:2112.02089v3, Section 1.2 and Lemma 2) provides direct antecedents for comparing GRN and CRN regularization parameters; Doikov-Nesterov (2024), Rubbens et al. (2025 Fig. 14), and Zozoulenko et al. (arXiv:2610.33516v1) compare CRN and GRN by per-iteration linear-system cost, univariate numerical plots, or weak-learner boosting constants.",
+      "novel_contribution": "Proves universal regularization dominance lambda_GRN >= lambda_CRN on every convex f in F_{0, M}^{(2)}(H) and deduces exact pointwise dominance of CRN (gamma = 1) over GRN (beta = 1/2) in function value, gradient norm, and distance on every univariate convex function and every convex quadratic in any Hilbert space; proves an unbounded 1-step CRN-beats-GRN separation of Theta(K^{1/2}) in function value and gradient norm and Theta(K^{1/4}) in distance on 2D strongly convex quadratics at supplied regularization scale M = 1; and proves an unbounded existential reverse GRN-beats-CRN separation on the globally convex non-quadratic f_K(x, y) = (1/6)|3x/5 + 4y/5|^3 + (K/2) y^2 in F_{0, 1}^{(2)}(R^2) (Theta(K^{1/2}) distance advantage at step 1 and simultaneous Theta(K^{3/2}) function-gap, Theta(K^{1/4}) gradient-norm, and Theta(K^{1/2}) distance advantages at step 2), showing dimension d >= 2 and non-quadraticity are strictly necessary and permit an unbounded existential reverse separation."
+    },
+    "theorem_5_inexact_subproblem_and_perturbed_hessian_frontiers": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "Sufficient-decrease inexactness conditions and directional Hessian-approximation conditions (ARC Part II, Condition AM.4: ||(H_k - B_k) s_k|| <= C ||s_k||^2, implied by our operator-norm hypothesis) appear in Cartis-Gould-Toint (Math. Program. 2011), Wang-Zhou-Liang-Lan (arXiv:1808.07384v1), Song-Liu-Jiang (arXiv:1902.02388v2), and Rubbens et al. (arXiv:2506.22764v1, Remark 15); approximate-Hessian regularized Newton methods are studied in Doikov-Grapiglia (arXiv:2309.02412v1), Duan-Lyu (arXiv:2509.21684v2), and Maia-Nascimento-Santos-Silva (arXiv:2604.27406v1).",
+      "novel_contribution": "Establishes exact zero-gap relative-inexactness phase transitions in all Hilbert spaces (with stationary convention g_k = 0 => s_k = 0 for inexact GRN) with matching C^{2,1}_M witnesses and open-interval period-2 orbits: convex monotone descent iff theta <= 2/3 (CRN) vs. theta <= 1 - 1/sqrt(3) (GRN), convex period-2 orbit impossibility and 1D global convergence (for functions admitting a minimizer) iff theta < 3/4 (CRN) vs. theta < 1/2 (GRN), nonconvex CRN descent iff theta <= 1/3, and exact perturbed-Hessian thresholds delta = 2/3 (convex PSD descent), delta = 3/4 (convex PSD period-2 orbit via fixed 3M/2 baseline) for both CRN and GRN vs. delta = 1/6 (nonconvex CRN descent)."
+    }
+  },
+  "searched_sources": [
+    "Angle A: Direct inspection of arXiv HTML/PDF and metadata for Rubbens-Bousselmi-Hendrickx-Glineur (arXiv:2506.22764v1, Sections 5.1, 5.2, 5.3, 5.6, Theorem 7 PDF / Theorem 5.2 HTML, Figs. 7 and 14, Remarks 14-16), Mishchenko (arXiv:2112.02089v3, Section 1.2, Lemma 2, Theorem 2 / SIOPT 2023 Theorem 2.7), Doikov-Nesterov (arXiv:2112.02952v1), Doikov-Mishchenko-Nesterov (arXiv:2208.05888v1), Ghosh (arXiv:2505.11911v1, Theorem 3.5), Carmon-Duchi-Hinder-Sidford (arXiv:1710.11606v3), Wang-Zhou-Liang-Lan (arXiv:1808.07384v1), Song-Liu-Jiang (arXiv:1902.02388v2), and primary DOI records for Nesterov-Polyak (2006), Nesterov (2008), and Cartis-Gould-Toint (2011 Parts I-II, Condition AM.4).",
+    "Angle B: Citation pedigree verified via OpenAlex DOI API and Crossref API on 2026-12-07 (Nesterov-Polyak 2006 OpenAlex W2009941369 cited_by_count 1236; Nesterov 2008 OpenAlex 289 / Crossref 128; Cartis-Gould-Toint 2011a OpenAlex 505 / Crossref 254; Cartis-Gould-Toint 2011b OpenAlex 370 / Crossref 213; Mishchenko 2023 OpenAlex W4384298888 cited_by_count 117). Identified ter Voert and de Klerk (arXiv:2609.01001v1) as an explicit citing preprint of Rubbens et al. (ref. [35]); OpenAlex/Crossref forward-citation endpoints were rate-limited.",
+    "Angle C: Targeted arXiv API title/abstract metadata queries (not exhaustive full-text PDF sweeps) for cubic regularized Newton, gradient regularized Newton, performance estimation, improved descent constants 5/12 and 2/(3*sqrt(3)), under-regularization, period-2 orbits, phase transitions, inexact subproblem thresholds, and CRN-vs-GRN separations.",
+    "Angle D: GitHub repository tree audits on 2026-12-07 of PerformanceEstimation/PEPit (master branch, 299 files; 0 CRN or GRN filenames) and AutoLyap/AutoLyap (main branch, 381 files; 0 CRN or GRN filenames). Tree-path inspection alone does not exhaustively rule out unlabeled internal helper routines.",
+    "Angle E: Screening of 2025-2026 arXiv preprints including Ghosh (arXiv:2505.11911v1), Rubbens-Bousselmi-Hendrickx-Glineur (arXiv:2506.22764v1), Duan-Lyu (arXiv:2509.21684v2), Maia-Nascimento-Santos-Silva (arXiv:2604.27406v1), Zozoulenko-Falkowski-Cass-Gonon (arXiv:2605.00581v2, arXiv:2610.33516v1), Hu-Xie-Yuan-Zhang (arXiv:2605.19396v1), Fang-Marumo-Takeda (arXiv:2607.10741v1), ter Voert-de Klerk (arXiv:2609.01001v1), Zhou-Chen-Luo-Liu (arXiv:2610.20345v1), and Tsipinakis-Voigt (arXiv:2610.35195v2)."
+  ],
+  "evidence": [
+    {
+      "venue": "A",
+      "id": "rubbens_2025_remark16",
+      "url": "https://arxiv.org/abs/2506.22764",
+      "summary": "Rubbens, Bousselmi, Hendrickx, and Glineur (arXiv:2506.22764v1, Theorem 7 in PDF / Theorem 5.2 in HTML, Remark 16) prove the 5/12 univariate CRN descent constant and conjecture that it extends to the multivariate case, supported by 10^6 diagonal cubic trials.",
+      "notes": "Diagonal cubics omit cross terms such as x^2 y. Theorem 1 disproves Remark 16 for every d >= 2 via rotated harmonic cubics (including a strictly unique-minimizer rational witness) and proves the valid universal Hilbert-space constant 2/(3*sqrt(3))."
+    },
+    {
+      "venue": "A",
+      "id": "rubbens_2025_sec52_56",
+      "url": "https://arxiv.org/abs/2506.22764",
+      "summary": "Sections 5.2 and 5.6 of arXiv:2506.22764v1 numerically solve univariate PEP instances for GRN and CRN: Fig. 7 varies iteration count at fixed mu = 0.1, while Fig. 14 compares worst-case 1-step |f'(x_{k+1})| curves across varying mu.",
+      "notes": "No closed-form analytical expressions for the 1-step curves or multivariate contraction basins are derived; Theorem 3 provides the exact closed-form rational parametrizations across all tau > 0 and expanded Hilbert-space contraction basins."
+    },
+    {
+      "venue": "A",
+      "id": "mishchenko_2023_siopt",
+      "url": "https://arxiv.org/abs/2112.02089",
+      "summary": "Mishchenko (SIOPT 2023, Theorem 2.7 / arXiv:2112.02089v3, Section 1.2, Lemma 2, and Theorem 2) introduces Gradient-Regularized Newton, compares GRN and CRN regularization parameters, and proves ||g_{k+1}|| <= (M/(2 mu^2))||g_k||^2 + (1/mu)*sqrt(M/2)*||g_k||^{3/2} (stating local convergence for tau < 1/2, with the displayed inequality strictly contractive on tau < 3 - sqrt(5)).",
+      "notes": "Theorem 3 eliminates the linear tau^1 term in 1D and expands the universal Hilbert-space strict gradient contraction basin to tau < 2/(sqrt(phi) - 1)^2 (54.06x wider than tau < 1/2 and 35.38x wider than 3 - sqrt(5)); Theorem 4 builds on §1.2 and Lemma 2 to prove pointwise 1D/quadratic dominance and bidirectional unbounded separations."
+    },
+    {
+      "venue": "A",
+      "id": "nesterov_polyak_2006_mp",
+      "url": "https://doi.org/10.1007/s10107-006-0706-8",
+      "summary": "Nesterov and Polyak (Math. Program. 108:177-205, 2006; OpenAlex W2009941369, 1236 citations verified 2026-12-07) establish cubic regularization of Newton's method with universal descent f(x_k) - f(x_{k+1}) >= (M/12)(||g_{k+1}||/M)^{3/2} on nonconvex C^{2,1}_M and O(1/k^2) global convergence on convex F_{0, M}^{(2)}.",
+      "notes": "Theorem 1 improves the universal multivariate descent constant from 1/12 to 2/(3*sqrt(3)) in all Hilbert spaces; Theorem 2 characterizes exact under-regularization phase transitions below M_k = M."
+    },
+    {
+      "venue": "B",
+      "id": "cartis_gould_toint_2011",
+      "url": "https://doi.org/10.1007/s10107-009-0286-5",
+      "summary": "Cartis, Gould, and Toint (Math. Program. 2011, Parts I and II; OpenAlex 505 and 370 citations verified 2026-12-07) analyze adaptive cubic regularisation (ARC) with inexact subproblem termination criteria and directional Hessian-approximation condition AM.4 ||(H_k - B_k) s_k|| <= C ||s_k||^2.",
+      "notes": "Theorem 5 explicitly credits ARC Part II AM.4 (implied by our operator-norm bound) and complements ARC sufficiency bounds with exact zero-gap relative-inexactness and Hessian-perturbation phase transitions."
+    },
+    {
+      "venue": "B",
+      "id": "doikov_nesterov_mishchenko_2024",
+      "url": "https://arxiv.org/abs/2208.05888",
+      "summary": "Doikov-Nesterov (arXiv:2112.02952v1) and Doikov-Mishchenko-Nesterov (arXiv:2208.05888v1) generalize gradient-regularized Newton to Bregman distances and super-universal Holder-smooth regimes with optimal global rates.",
+      "notes": "Distinct from our exact zero-gap under-regularization phase transitions (Theorem 2), exact 1-step parametric curves and golden-ratio Hilbert basins (Theorem 3), and bidirectional CRN-vs-GRN separations (Theorem 4)."
+    },
+    {
+      "venue": "C",
+      "id": "ter_voert_de_klerk_2026_citation",
+      "url": "https://arxiv.org/abs/2609.01001",
+      "summary": "ter Voert and de Klerk (arXiv:2609.01001v1) explicitly cite Rubbens et al. (2025, ref. [35]) in their introduction while studying performance estimation of third-order Newton methods on different function classes; targeted arXiv API title/abstract queries returned no preprint resolving Remark 16.",
+      "notes": "Confirms ter Voert and de Klerk do not resolve Remark 16; arXiv API metadata queries do not perform exhaustive full-body citation indexing."
+    },
+    {
+      "venue": "D",
+      "id": "pepit_autolyap_audit",
+      "url": "https://github.com/PerformanceEstimation/PEPit",
+      "summary": "GitHub repository tree audits on 2026-12-07 of PerformanceEstimation/PEPit (master branch, 299 files) and AutoLyap/AutoLyap (main branch, 381 files) found 0 filenames implementing Cubic-Regularized Newton or Gradient-Regularized Newton.",
+      "notes": "Neither toolbox ships named CRN or GRN modules; filename/tree inspection alone does not exhaustively audit unlabeled helper files."
+    },
+    {
+      "venue": "E",
+      "id": "ghosh_2025_vector_crn",
+      "url": "https://arxiv.org/abs/2505.11911",
+      "summary": "Ghosh (May 2025, arXiv:2505.11911v1, Theorem 3.5) establishes a vector-optimization cubic-regularized Newton sufficient-decrease bound with coefficient M_k/4 - L/6, specializing in the scalar case to nonconvex CRN descent at gamma >= 2/3.",
+      "notes": "Explicitly credited in Theorem 2 (reclassified PARTIAL_OVERLAP), distinct from our sharp converse witnesses, convex 1/3 and 1/6 descent thresholds, 1/4 and 1/8 period-2 orbit thresholds, 1D non-monotone convergence, and open-basin exponential divergence."
+    },
+    {
+      "venue": "E",
+      "id": "fang_marumo_takeda_2026",
+      "url": "https://arxiv.org/abs/2607.10741",
+      "summary": "Fang, Marumo, and Takeda (2026-07-12, arXiv:2607.10741v1) analyze a parameter-free CRN method under generalized smoothness ||nabla^3 f(x)|| <= L_0 + L_1 ||nabla f(x)|| for nonconvex optimization, matching the optimal classical complexity dependence up to additive logarithmic terms when L_1 = 0.",
+      "notes": "Focuses on adaptive parameter-free nonconvex complexity under generalized smoothness rather than exact constant-regularization phase transitions, Remark 16 refutation, or CRN-vs-GRN separations."
+    },
+    {
+      "venue": "E",
+      "id": "recent_2025_2026_grn_variants",
+      "url": "https://arxiv.org/abs/2509.21684",
+      "summary": "Recent 2025-2026 preprints study Regularized Overestimated Newton (Duan-Lyu, arXiv:2509.21684v2), Hessian-free inexact regularized Newton (Maia-Nascimento-Santos-Silva, arXiv:2604.27406v1), affine-invariant cubic Newton with weak learners vs. GRN boosting (Zozoulenko-Falkowski-Cass-Gonon, arXiv:2610.33516v1), and multilevel GRN (Tsipinakis-Voigt, arXiv:2610.35195v2).",
+      "notes": "All focus on algorithmic extensions and asymptotic O(1/k^2) or O(epsilon^{-2}) rates; none establishes our exact multivariate CRN descent constant 2/(3*sqrt(3)), Remark 16 counterexample, exact phase transitions, exact rational 1-step curves, or exact zero-gap inexactness thresholds."
+    }
+  ],
+  "unresolved_gaps": [
+    "Crossref returned HTTP 429 on three secondary DOI queries, OpenAlex search queries returned HTTP 429 after DOI lookups succeeded, and Zenodo returned HTTP 403; novelty assessments rely on accessible primary sources (arXiv API/HTML, OpenAlex DOI records, Crossref DOI records, and GitHub PEPit/AutoLyap audits).",
+    "In Theorem 1, the exact multivariate infimum c_d^* of (f(x_k) - f(x_{k+1})) / (M (||g_{k+1}||/M)^{3/2}) for CRN on C^{2,1}_M(R^d) (d >= 2) is bracketed tightly in [2/(3*sqrt(3)), 2*sqrt(2)/3^{7/4}] (strictly below the univariate constant 5/12); pinning down the exact value inside this narrow interval remains open.",
+    "In Theorem 2, whether higher-dimensional (d >= 2) global convergence holds throughout the entire non-monotone interval gamma in (1/4, 1/3) (CRN) and beta in (1/8, 1/6) (GRN) remains open."
+  ],
+  "recall_caveat": "PARTIAL_OVERLAP or NOVEL means no prior exact proof of the claimed sharp theorems was located across the accessible searched sources through 2026-12-07; it does not mathematically guarantee absence from unindexed or paywalled literature."
+}
