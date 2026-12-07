@@ -1,0 +1,122 @@
+{
+  "target_problem": {
+    "title": "Open Problem: Lower bounds for Boosting with Hadamard Matrices",
+    "authors": [
+      "Jiazhong Nie",
+      "Manfred K. Warmuth",
+      "S.V.N. Vishwanathan",
+      "Xinhua Zhang"
+    ],
+    "venue": "Proceedings of the 26th Annual Conference on Learning Theory (COLT 2013)",
+    "year": 2013,
+    "pmlr_volume": 30,
+    "pages": "1076-1079",
+    "pmlr_url": "https://proceedings.mlr.press/v30/Nie13.html",
+    "pdf_url": "https://proceedings.mlr.press/v30/Nie13.pdf"
+  },
+  "no_exact_duplicate_found_for_novel_claims": true,
+  "prior_art_overlap_noted": "Qianghao Wu (Nov 28, 2026, zenodo.org/records/24613532) previously refuted Conjecture 2 at n=16, t=6 with Hadamard-equivalent matrix Had.16.3 (-3/7 vs -1/3). Explicitly credited in proof.md. Our novel contributions are Theorem 1 (t=10 complementary support -1/4 vs -1/5 + 11-orbit 2688-automorphism compression), Theorem 2 (universal normalized Hadamard impossibility at order 16, explicitly left open by Wu 2026), and Theorems 3-4 (direct Sylvester Gold-map O(1/sqrt(t)) bound + asymptotic Omega(sqrt(log n))-factor refutation of Conjecture 2 with exact val_D(U)=0).",
+  "scope_classification": "novel_universal_hadamard_impossibility_t10_and_asymptotic_refutation_crediting_wu_2026_for_t6",
+  "sweep_date": "2026-11-29",
+  "search_methodology": {
+    "sources_queried": [
+      "PMLR COLT Open Problem track index across vols 23, 30, 35, 40, 49, 65, 75, 99, 125, 134, 178, 195, 247, 291 (COLT 2012-2025)",
+      "Official PMLR v30 PDF of Nie, Warmuth, Vishwanathan & Zhang (2013) read verbatim",
+      "Official PMLR v97 PDF of Mathiasen, Larsen & Gronlund (ICML 2019) read verbatim",
+      "OpenAlex API forward-citation graph for Nie et al. (COLT 2013) and Mathiasen et al. (ICML 2019) through late 2026",
+      "Web search across PMLR, arXiv, NeurIPS, ICML, COLT, STOC, FOCS, SODA, OpenReview (2013-2026)"
+    ],
+    "keyword_queries": [
+      "\"Lower bounds for Boosting with Hadamard Matrices\" Nie Warmuth solved OR open",
+      "\"Optimal Minimal Margin Maximization with Boosting\" Hadamard Warmuth Nie",
+      "\"Conjecture 2\" \"Hadamard\" \"valD\" OR \"Nie\" \"Warmuth\" \"Vishwanathan\"",
+      "\"modified Hadamard matrices give the largest gaps\" OR \"largest gaps among all\" \"Hadamard\" \"boosting\"",
+      "\"Open Problem: Lower bounds for Boosting with Hadamard Matrices\" \"Conjecture 2\" OR \"disproved\" OR \"counterexample\" OR \"solved\"",
+      "\"Nie\" \"Warmuth\" \"Hadamard\" (\"bent\" OR \"Hall\" OR \"Gold\" OR \"Conjecture 2\")",
+      "\"val_D\" OR \"valD\" \"Hadamard\" \"boosting\" \"16\" OR \"3/7\" OR \"counterexample\""
+    ]
+  },
+  "eliminated_candidates_in_this_sweep": [
+    {
+      "paper": "Li & Chapelle (COLT 2012, PMLR 23)",
+      "title": "Open Problem: Regret Bounds for Thompson Sampling",
+      "reason": "Resolved by Agrawal & Goyal (COLT 2012 / AISTATS 2013) and Kaufmann, Korda & Munos (ALT 2012)."
+    },
+    {
+      "paper": "McMahan & Streeter (COLT 2012, PMLR 23)",
+      "title": "Open Problem: Better Bounds for Online Logistic Regression",
+      "reason": "Resolved by Hazan, Koren & Levy (COLT 2014) and Foster, Kale, Luo, Mohri & Sridharan (COLT 2018)."
+    },
+    {
+      "paper": "Rudin, Schapire & Daubechies (COLT 2012, PMLR 23)",
+      "title": "Open Problem: Does AdaBoost Always Cycle?",
+      "reason": "Resolved in the negative in 2026 via an explicit block-product counterexample with irrational asymptotic frequencies."
+    },
+    {
+      "paper": "Shamir (COLT 2012, PMLR 23)",
+      "title": "Open Problem: Is Averaging Needed for Strongly Convex Stochastic Gradient Descent?",
+      "reason": "Resolved by Shamir & Zhang (ICML 2013) and Harvey, Liaw, Plan & Randhawa (COLT 2019)."
+    },
+    {
+      "paper": "Seldin, Crammer & Bartlett (COLT 2013, PMLR 30)",
+      "title": "Open Problem: Adversarial Multiarmed Bandits with Limited Advice",
+      "reason": "Resolved by Kale (COLT 2014), Multiarmed Bandits With Limited Expert Advice."
+    },
+    {
+      "paper": "Jiang & Agarwal (COLT 2018, PMLR 75)",
+      "title": "Open Problem: The Dependence of Sample Complexity Lower Bounds on Planning Horizon",
+      "reason": "Resolved by Wang, Du, Yang & Kakade (COLT 2020) and Zhang, Ji & Du (COLT 2021) establishing horizon-free RL."
+    }
+  ],
+  "related_literature_checked_for_target": [
+    {
+      "citation": "Nie, Warmuth, Vishwanathan & Zhang (COLT 2013, PMLR Vol. 30, pp. 1076-1079)",
+      "title": "Open Problem: Lower bounds for Boosting with Hadamard Matrices",
+      "status": "Target paper. Proves gap_t(H_hat) >= sqrt((n-t)/((n-1)t)) >= 1/sqrt(2t) for 1 <= t <= n/2, poses Conjecture 1 (gap_t(H_hat) >= c' sqrt((log n)/t) for log n <= t <= c n), and poses Conjecture 2 (H_hat maximizes gap_t(U) over all (n-1) x n +-1 matrices U with val_D(U) = 0 for all 1 <= t <= n), noting combinatorial verification for n in {2, 4, 8} and n - 2 <= t <= n."
+    },
+    {
+      "citation": "Qianghao Wu (Zenodo record 24613532, November 28, 2026)",
+      "title": "Refutation of Nie-Warmuth-Vishwanathan-Zhang Conjecture 2 at order 16 (t=6) via Had.16.3",
+      "status": "PRIOR ART FOR n=16, t=6 (explicitly credited). Publishes a truncation of Had.16.3 (Hadamard-equivalent by column permutation and signed row permutation to our H^{(4)}) with rational dual certificates for all 8,008 6-column subsets proving max val_D(U_6) = -3/7 < -1/3. Explicitly leaves open whether some other normalized 16 x 16 Hadamard matrix satisfies Conjecture 2 for all t, does not report t=10, and does not prove asymptotic separation."
+    },
+    {
+      "citation": "Mathiasen, Larsen & Gronlund (ICML 2019, PMLR Vol. 97, pp. 4392-4401; arXiv:1901.10789)",
+      "title": "Optimal Minimal Margin Maximization with Boosting",
+      "status": "Refutes Conjecture 1 in the t = n^{1 - o(1)} regime via SparsiBoost, which achieves gap O(sqrt(log(2 + n/t)/t)) for any matrix, and proves a matching existential lower bound Omega(sqrt(log(n/t)/t)) for random +-1 matrices when ln n <= t <= n/C. Does NOT address Conjecture 2, does NOT analyze non-Sylvester Hadamard matrices at order 16, and does NOT refute Conjecture 1 at t = Theta(sqrt(n)) (where log(n/t) = Theta(log n) and SparsiBoost only yields O(sqrt((log n)/t)))."
+    },
+    {
+      "citation": "Klein & Young (IPCO 1999, LNCS Vol. 1610, pp. 320-327)",
+      "title": "On the number of iterations for Dantzig-Wolfe optimization and packing-covering approximation algorithms",
+      "status": "Proves Omega(sqrt((log n)/t)) lower bound for random game matrices when log n <= t <= n^alpha (alpha in (0, 1/2)); cited as background in Nie et al. (2013)."
+    },
+    {
+      "citation": "Ben-Tal, Margalit & Nemirovski (SIAM J. Optim., 12(1):79-108, 2001)",
+      "title": "The ordered subsets mirror descent optimization method with applications to tomography",
+      "status": "Proposition 4.2 gives the l_2/Parseval lower bound adapted in Nie et al. (2013)."
+    },
+    {
+      "citation": "Ratsch & Warmuth (JMLR, 6:2131-2152, 2005)",
+      "title": "Efficient margin maximization with boosting",
+      "status": "Introduces AdaBoost*_nu achieving O(sqrt((log n)/t)) gap; motivates Nie et al. (2013)."
+    },
+    {
+      "citation": "Hall (JPL Research Summary No. 36-10, Vol. 1, pp. 21-26, 1961)",
+      "title": "Hadamard Matrices of Order 16",
+      "status": "Classical classification showing five Hadamard equivalence classes of order 16 (and uniqueness for orders 2, 4, 8). Our Theorem 2 does not rely on Hall's classification; it proves directly by elementary combinatorics that any normalized 16 x 16 Hadamard matrix achieving gap 1 at t = 4 must be Hadamard-equivalent to Sylvester H_16."
+    },
+    {
+      "citation": "Gold (IEEE Trans. Inf. Theory, 14(1):154-156, 1968)",
+      "title": "Maximal recursive sequences with 3-valued recursive cross-correlation functions",
+      "status": "Classical determination of the Walsh spectrum of x -> x^{2^i + 1} on F_{2^m}. Our Theorem 3 gives a self-contained 10-line squaring proof of the upper bound |W(a,b)| <= 2^{(m+1)/2} (odd m) and <= 2^{(m+2)/2} (even m) for x -> x^3 and applies it to Sylvester H_hat at t = Theta(sqrt(n))."
+    },
+    {
+      "citation": "Rothaus (J. Combin. Theory Ser. A, 20(3):300-305, 1976)",
+      "title": "On 'bent' functions",
+      "status": "Foundational theory of bent Boolean functions on F_2^{2m}, whose support sizes (n - sqrt(n))/2 achieve exact equality in the Parseval lower bound for Sylvester H_hat."
+    }
+  ],
+  "conclusions": {
+    "conjecture_2_assessment": "Refuted both finitely and asymptotically. Qianghao Wu (Nov 28, 2026, zenodo.org/records/24613532) has priority for the n=16, t=6 counterexample (-3/7 vs -1/3 via Had.16.3, equivalent to H^{(4)}). Our genuinely novel results (with no earlier match located in searched sources) are: (i) complementary t=10 separation (-1/4 vs -1/5) and 2,688-automorphism 11-orbit compression in Theorem 1; (ii) Theorem 2 proving that NO normalized 16 x 16 Hadamard matrix (with its all-ones row removed) simultaneously maximizes the gap for all 1 <= t <= 16 (resolving the universal-Hadamard question left open by Wu 2026); and (iii) Theorem 4 proving Conjecture 2 fails asymptotically by an unbounded Omega(sqrt(log n)) factor for all sufficiently large n = 2^k at t = 2^{ceil(k/2)} with exact val_D(U) = 0.",
+    "conjecture_1_assessment": "Previously refuted in the t = n^{1 - o(1)} regime by Mathiasen, Larsen & Gronlund (ICML 2019, arXiv:1901.10789). Our Theorem 3 complements that result by showing directly that Sylvester H_hat_n itself already fails Conjecture 1 at t = Theta(sqrt(n)) — a regime where log(n/t) = Theta(log n) so SparsiBoost does not refute Conjecture 1 — via an explicit 10-line Gold-map construction giving gap_t(H_hat_n) <= 2 sqrt(2) / sqrt(t)."
+  }
+}
