@@ -1,0 +1,155 @@
+{
+  "problem_id": "dasgupta_vanparys_ryu_2024_nonconvex_momentum",
+  "problem": "Unconditional refutation of the leading-constant optimality assertion preceding Conjecture 1 in Section 6.2 (p. 611, following Figure 4(a) and Table 13; Section 4.3 / Figure 5(a) / Table 1 in arXiv:2203.07305v5) of Das Gupta, Van Parys, and Ryu (Mathematical Programming 204:567-639, 2024; DOI 10.1007/s10107-023-01973-1), which asserted that constant-stepsize gradient descent (AKZ, h = 2/(sqrt(3) L)) has the exact optimal asymptotic leading-order constant 3*sqrt(3)/4 = 6*sqrt(3)/8 for minimizing min_{i in [0:N]} ||nabla f(x_i)||^2 over FSFOMs on L-smooth nonconvex functions F_{-L,L}; together with exact all-N closed-form primal-dual tightness (for dimension-unrestricted and fixed d >= N + 1) and minimal dimension d_min = N + 1 for the anytime constant-momentum family SM(r), an elementary 3x3 zero-residual 2-step block refutation, quantitative 1D-vs-2D separation for constant-stepsize GD, and an exact N = 2 3x3 rational LDL^T refutation of the varying-stepsize exactness conjecture of Abbaszadehpeivasti, de Klerk, and Zamani (Optim. Lett. 16(6):1649-1661, 2022, Section 3, Theorem 2, eq. (14), p. 1657; arXiv:2104.05468v3).",
+  "verdict": "NOT_FOUND",
+  "exact_match": "no",
+  "step0_sweep_date": "2026-12-03",
+  "angles_completed": ["A", "B", "C", "D", "E"],
+  "no_exact_duplicate_found_in_searched_sources": true,
+  "pedigree_verification": {
+    "doi": "10.1007/s10107-023-01973-1",
+    "openalex_id": "https://openalex.org/W4379652848",
+    "openalex_cited_by_count": 107,
+    "semantic_scholar_citation_count": 83,
+    "crossref_is_referenced_by_count": 38,
+    "opencitations_count": 28,
+    "verified_date": "2026-12-03",
+    "venue_tier": "Mathematical Programming (top optimization journal, 107 live OpenAlex citations >= 50 bar)"
+  },
+  "primary_source": {
+    "authors": [
+      "Shuvomoy Das Gupta",
+      "Bart P. G. Van Parys",
+      "Ernest K. Ryu"
+    ],
+    "title": "Branch-and-bound performance estimation programming: a unified methodology for constructing optimal optimization methods",
+    "venue": "Mathematical Programming, 204, 567-639",
+    "year": 2024,
+    "published_online": "2023-06-07",
+    "doi": "10.1007/s10107-023-01973-1",
+    "arxiv_id": "2203.07305v5",
+    "code_repository": "https://github.com/Shuvomoy/BnB-PEP-code",
+    "target_claim": "Published Section 6.2 (p. 611, following Figure 4(a) and Table 13; arXiv:2203.07305v5 Section 4.3, Figure 5(a), Table 1): 'We observe in Figure 4(a) that the performance improvement diminishes as N increases, which suggests that it will go to zero as N -> infinity. This observation leads conjecture that (AKZ) has the exact optimal constant for the leading order term.' (Followed by Conjecture 1 displaying an upper inequality with + o(1/N) satisfied trivially by AKZ; Theorems 1 and 3 disprove the leading-constant optimality assertion.)"
+  },
+  "companion_source": {
+    "authors": [
+      "Hadi Abbaszadehpeivasti",
+      "Etienne de Klerk",
+      "Moslem Zamani"
+    ],
+    "title": "The exact worst-case convergence rate of the gradient method with fixed step lengths for L-smooth functions",
+    "venue": "Optimization Letters, 16(6), 1649-1661",
+    "year": 2022,
+    "published_online": "2021-11-22",
+    "doi": "10.1007/s11590-021-01821-1",
+    "arxiv_id": "2104.05468v3",
+    "target_claim": "Section 3, Theorem 2, equation (14) (p. 1657 / arXiv:2104.05468v3): 'Note that, though we have only shown the exactness of the bound (B1) for step lengths in the interval (0, 1/L], we also conjecture that the bound (B1) is in fact exact for all step lengths in the interval (0, sqrt(3)/L).'"
+  },
+  "searched_sources": [
+    "Angle A: Published Math. Program. 204 (2024) Section 6.2 (p. 611, Figure 4(a), Table 13) and arXiv:2203.07305v5 full TeX source (Sections/smooth_nonconvex_gradient_reduction.tex) plus authors' official supplementary file Shuvomoy/BnB-PEP-code/blob/main/Misc/zetaeta.jl; published Optim. Lett. 16(6) (2022) Section 3 Theorem 2 eq. (14) and arXiv:2104.05468v3; Crossref metadata for 10.1007/s10107-023-01973-1 and 10.1007/s11590-021-01821-1.",
+    "Angle B: OpenAlex single-work record W4379652848 (107 citations, 101 citing works inspected through Nov 2026), Semantic Scholar Graph API full list of all 83 citing works through Nov 2026, Crossref citation count (38), OpenCitations COCI API count (28). Closest 2024-2026 citing works directly inspected on OpenAlex/arXiv (Rotaru-Glineur-Patrinos Math. Program. 2026 10.1007/s10107-025-02313-1, arXiv:2609.07671, arXiv:2606.30050, arXiv:2609.35762, arXiv:2407.04914).",
+    "Angle C: Exact phrase and formula searches across arXiv API and primary TeX sources for 'BnB-PEP' AND 'nonconvex', 'Abbaszadehpeivasti' AND 'nonconvex', 'gradient reduction' AND 'nonconvex' AND 'FSFOM', 'optimal FSFOM' AND 'nonconvex', and title/abstract queries for nonconvex gradient performance estimation.",
+    "Angle D: PEPit repository (PerformanceEstimation/PEPit/examples/nonconvex_optimization/ inspected; gradient_descent.py only covers constant-stepsize GD), lefttosolve.com full landing scan (234,165 bytes, 0 hits), rstation.ai math papers index (https://rstation.ai/problems/math/papers, 28,663 bytes, 0 hits).",
+    "Angle E: Zenodo REST API (https://zenodo.org/api/records) queried with 9 explicit AND queries, GitHub repository search API (5 queries), evidencepress.org/sitemap.xml full scan (1,029,779 bytes, 0 relevant hits), aixiv.science check (1,027 bytes, 0 hits)."
+  ],
+  "zenodo_search_log": [
+    {"query": "\"2203.07305\"", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"10.1007/s10107-023-01973-1\"", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"BnB-PEP\"", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"smooth nonconvex\" AND \"AKZ\"", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"nonconvex\" AND \"gradient reduction\" AND \"PEP\"", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"6\\sqrt{3}\" AND \"nonconvex\"", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"Das Gupta\" AND \"Van Parys\" AND \"Ryu\"", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"Abbaszadehpeivasti\" AND \"nonconvex\"", "total_hits": 1, "relevant_hits": 0, "notes": "1 hit is 'The boosted DCA bound is attained in one dimension for every parameter' (difference-of-convex algorithm, unrelated to smooth nonconvex FSFOM conjecture)."},
+    {"query": "\"optimal FSFOM\" AND \"nonconvex\"", "total_hits": 0, "relevant_hits": 0}
+  ],
+  "github_and_alt_venue_log": {
+    "github_repo_queries": [
+      {"query": "\"2203.07305\"", "total_count": 0},
+      {"query": "\"10.1007/s10107-023-01973-1\"", "total_count": 0},
+      {"query": "\"BnB-PEP\"", "total_count": 1, "notes": "taraa122/bnb-pep (code mirror/reproduction, no analytical resolution of Conjecture 1)."},
+      {"query": "\"smooth nonconvex\" \"FSFOM\"", "total_count": 0},
+      {"query": "\"Abbaszadehpeivasti\" nonconvex", "total_count": 0}
+    ],
+    "author_repo_audit": {
+      "repo": "Shuvomoy/BnB-PEP-code",
+      "inspected_file": "Misc/zetaeta.jl",
+      "verdict": "Contains numerical momentum parameters zeta_star and eta_star for N = 6..25 computed via BnB-PEP; contains no analytical closed-form rate proof or refutation of Conjecture 1."
+    },
+    "evidencepress_sitemap": {"bytes_scanned": 1029779, "relevant_hits": 0, "notes": "Only substring match for 'akz' is an unrelated YouTube-style video ID MTakzGAhYvo."},
+    "lefttosolve": {"bytes_scanned": 234165, "relevant_hits": 0},
+    "rstation_ai": {"url": "https://rstation.ai/problems/math/papers", "bytes_scanned": 28663, "relevant_hits": 0},
+    "aixiv": {"bytes_scanned": 1027, "relevant_hits": 0},
+    "pepit_examples": {
+      "directory": "PerformanceEstimation/PEPit/PEPit/examples/nonconvex_optimization",
+      "files": [
+        "difference_of_convex_algorithm.py",
+        "gradient_descent.py",
+        "gradient_descent_quadratic_lojasiewicz_expensive.py",
+        "gradient_descent_quadratic_lojasiewicz_intermediate.py",
+        "gradient_descent_quadratic_lojasiewicz_naive.py",
+        "no_lips_1.py",
+        "no_lips_2.py"
+      ],
+      "relevant_hits": 0,
+      "notes": "gradient_descent.py studies only fixed-step gradient descent without momentum; no momentum FSFOM analysis or Conjecture 1 resolution."
+    }
+  },
+  "evidence": [],
+  "closely_related_prior_work": [
+    {
+      "authors": ["Hadi Abbaszadehpeivasti", "Etienne de Klerk", "Moslem Zamani"],
+      "title": "The exact worst-case convergence rate of the gradient method with fixed step lengths for L-smooth functions",
+      "venue": "Optimization Letters, 16(6), 1649-1661",
+      "year": 2022,
+      "doi": "10.1007/s11590-021-01821-1",
+      "arxiv_id": "2104.05468v3",
+      "relationship": "Establishes the AKZ bound 6*sqrt(3)*L*(f(x_0)-f_*)/(8N+3*sqrt(3)) for h = 2/(sqrt(3)L) and varying-stepsize bound (B1) (Section 3, Theorem 2, equation (14)) for h_k in (0, sqrt(3)/L). Conjectures exactness of (B1) on (0, sqrt(3)/L)^N, which we refute at N = 2 for (3/2, 4/5) in Theorem 4(b)."
+    },
+    {
+      "authors": ["Teodor Rotaru", "Francois Glineur", "Panagiotis Patrinos"],
+      "title": "Exact worst-case convergence rates of gradient descent: a complete analysis for all constant stepsizes over nonconvex and convex functions",
+      "venue": "Mathematical Programming",
+      "year": 2026,
+      "doi": "10.1007/s10107-025-02313-1",
+      "arxiv_id": "2406.17506v2",
+      "relationship": "Closest overlap on Theorem 4: Section 5.3 Proposition 5.9's equality conditions already imply that the constant-step extremizer cannot be 1D in the open interval (1, sqrt(3)), and Proposition 5.10 supplies the 2D alternating construction; our Theorem 4(a) provides the explicit quantitative 1D bound rho_1D(h) > h - h^3/4. Their own variable-step conjecture requires every normalized step > 1, so our (3/2, 4/5) counterexample in Theorem 4(b) refutes AKZ (2022) and lies outside their variable-step conjecture. Does not analyze momentum FSFOMs or address Das Gupta-Van Parys-Ryu's leading-constant assertion."
+    },
+    {
+      "authors": ["Yoel Drori", "Ohad Shamir"],
+      "title": "The Complexity of Finding Stationary Points with Stochastic Gradient Descent",
+      "venue": "Proceedings of the 37th International Conference on Machine Learning (ICML), PMLR 119, 2658-2667",
+      "year": 2020,
+      "arxiv_id": "1910.01845",
+      "relationship": "Theorem 7 proves the smooth nonconvex interpolation condition with global lower bound used in Lemma 0 and in Das Gupta-Van Parys-Ryu Lemma 1."
+    },
+    {
+      "authors": ["Adrien B. Taylor", "Julien M. Hendrickx", "Francois Glineur"],
+      "title": "Exact Worst-Case Performance of First-Order Methods for Composite Convex Optimization",
+      "venue": "SIAM Journal on Optimization, 27(3), 1283-1313",
+      "year": 2017,
+      "doi": "10.1137/16M108104X",
+      "arxiv_id": "1512.07516",
+      "relationship": "Theorem 3.10 (in arXiv:1512.07516) states the corrected smooth nonconvex interpolation inequality underlying Lemma 0 and the PEP formulation."
+    },
+    {
+      "authors": ["Yair Carmon", "John C. Duchi", "Oliver Hinder", "Aaron Sidford"],
+      "title": "Lower bounds for finding stationary points I",
+      "venue": "Mathematical Programming, 184(1-2), 71-120",
+      "year": 2020,
+      "doi": "10.1007/s10107-019-01406-y",
+      "arxiv_id": "1710.11606",
+      "relationship": "Establishes dimension-uniform Omega(L Delta / N) lower bounds for deterministic first-order methods on L-smooth nonconvex functions, justifying finiteness sup_B S*(B)/B < infinity for Fekete's lemma in Theorem 3."
+    },
+    {
+      "authors": ["Kansei Ushiyama", "Shun Sato"],
+      "title": "A restart-free accelerated algorithm for nonconvex minimization: continuous- and discrete-time analysis",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "arxiv_id": "2606.30050",
+      "relationship": "Directly inspected OpenAlex abstract. Assumes Lipschitz-continuous Hessians to achieve O(eps^{-7/4}) complexity; orthogonal to the first-order L-smooth class F_{-L,L} of Das Gupta-Van Parys-Ryu (2024)."
+    }
+  ],
+  "unresolved_gaps": [],
+  "recall_caveat": "NOT_FOUND means no prior proof or refutation was located in these venues; it does not mathematically guarantee novelty."
+}
