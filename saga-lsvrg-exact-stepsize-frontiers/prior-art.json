@@ -1,0 +1,126 @@
+{
+  "problem_id": "saga_lsvrg_exact_stepsize_frontiers",
+  "problem": "Exact necessary and sufficient nonlinear step-size stability frontier u*_LSVRG(p) = 1 - (3/2)*p + sqrt(2*p*(1 + p)) in (1, 3/2] for Loopless SVRG (Kovalev-Horvath-Richtarik ALT 2020; Hofmann et al. NeurIPS 2015) via the shifted-snapshot Lyapunov potential, closed-form all-(p, q) strongly convex domination rho*(p, q) = min{p/2, p*q/(p + q)} at gamma = 1/(2L) and super-(1/L) linear convergence, exact closed-form quadratic stability frontier u_SAGA^quad(n) = (n/(2*(n-1)))*(sqrt((10*n-9)/(2*n-1)) - 1) -> (sqrt(5)-1)/2 for SAGA (Defazio-Bach-Lacoste-Julien NeurIPS 2014) with all-n separation from L-SVRG, and variance-cancelling nonlinear Hilbert-space convergence of convex SAGA strictly beyond 1/(3L) and 1/(2L) for every finite n >= 2.",
+  "verdict": "PARTIAL_OVERLAP",
+  "exact_match": "partial",
+  "step0_sweep_date": "2026-12-04",
+  "angles_completed": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "no_exact_duplicate_found_in_searched_sources": true,
+  "novelty_scope_breakdown": {
+    "newly_proved_in_this_package": [
+      "Theorem 1: Complete necessary and sufficient nonlinear stability and convergence frontier 0 < gamma*L < u*_LSVRG(p) := 1 - (3/2)*p + sqrt(2*p*(1 + p)) in (1, 3/2] for Loopless SVRG across all p in (0, 1] uniformly over varying finite-sum sizes n >= 2 and all L-smooth convex finite sums on any real Hilbert space, certified via the zero-slack shifted-snapshot Lyapunov potential V_k(theta) = (1-theta)*||x_k - x*||^2 + theta*||x_k - w_k + (gamma/(2*theta))*grad f(w_k)||^2 + 2*c*(f(w_k) - f*) - beta*||grad f(w_k)||^2 (yielding O(1/K) ergodic convergence and L^2 boundedness across the entire open frontier, 6x-9x larger than Kovalev-Horvath-Richtarik's 1/(6L)), matched with zero gap by 1D Bernoulli-quadratic exponential divergence from every nonzero deterministic initialization (including canonical w_0 = x_0 != 0) for u > u*_LSVRG(p) and exact boundary last-iterate mean-square non-convergence (retaining bounded second moments and O(1/K) ergodic decay) with strictly positive definite stationary covariance Sigma* > 0 at every boundary point where x*(p) is rational.",
+      "Theorem 2: Exact 4-inequality bisymmetric Schur linear-contraction criterion for strongly convex L-SVRG (f in F_{mu, L}, f_i in F_{0, L}) using the rho-dependent potential V_k(theta; c, beta_eq); closed-form all-(p, q) contraction at gamma = 1/(2L), theta = 1/2 with rate rho*(p, q) = min{p/2, p*q/(p + q)} (complexity max{2n, n + kappa}*log(1/eps) at p = 1/n), strictly beating Kovalev-Horvath-Richtarik (ALT 2020, min{q/6, p/2}) for all q < 3p by up to 6x, Hofmann et al. (NeurIPS 2015, min{q/5, p/3}) everywhere on (0, 1]^2, and Fareed-Lodhi (arXiv:2611.32751v1, Nov 2026, min{q/8, p/2}) by up to 8x; plus global nonlinear linear convergence across the full all-q feasible step-size interval 0 < gamma*L < u*_LSVRG(p) (exceeding 1/L for EVERY q > 0, unlike Morin-Giselsson 2025's curvature-dependent 2/((4-3q)L) ceiling which exceeds 1/L only for q > 2/3; certified up to 10.08x KHR at u = 11/10).",
+      "Theorem 3: Exact closed-form stability trichotomy on the 1-active 1D quadratic family for SAGA across every n >= 2 with threshold u_SAGA^quad(n) = (n/(2*(n-1)))*(sqrt((10*n - 9)/(2*n - 1)) - 1) -> (sqrt(5) - 1)/2 = phi^{-1} via the exact determinant det(I_3 - M_SAGA(n, u)) = (u/n^5)*(2*n^2 - n*(2*n-1)*u - (2*n-1)*(n-1)*u^2), subcritical spectral contraction rho < 1 for 0 < u < u_SAGA^quad(n), exact boundary last-iterate non-convergence with strictly positive definite stationary covariance Sigma* > 0 at u = u_SAGA^quad(n), universal deterministic exponential divergence (including canonical phi_i^0 = x_0 != 0) for u > u_SAGA^quad(n), and exact all-n separation u_SAGA^quad(n) < 1 < u*_LSVRG(1/n) with asymptotic golden-ratio advantage phi = (1 + sqrt(5))/2.",
+      "Theorem 4: Variance-cancelling nonlinear Hilbert-space O(1/K) ergodic convergence and L^2 boundedness of convex SAGA (mu = 0) strictly beyond the uniform 1/(2L) threshold of Morin-Giselsson (2022, Theorem 3.8) and Defazio-Bach-Lacoste-Julien's 1/(3L) bound for every finite n >= 2 on 0 < gamma*L < u_SAGA^nl(n) := (2*n^2 - 6*n + 3 + sqrt(12*n^2 - 20*n + 9))/(4*(n-1)^2) > 1/2 (e.g., (sqrt(17)-1)/4 at n=2, (3+sqrt(57))/16 at n=3, exact rational 11/18 at n=4) via V_k^SAGA = ||x_k - x*||^2 + 2*c*Phi_k - beta*||v_bar_k||^2 with normalized parameters (s, a, c/gamma, L*beta/gamma) given as explicit piecewise rational functions of (n, u) satisfying 0 <= L*beta < c."
+    ],
+    "prior_art_partial_overlaps_attributed": [
+      "A. Defazio, F. Bach, and S. Lacoste-Julien (NeurIPS 2014; arXiv:1407.0202v3; 1076 OpenAlex citations) introduced SAGA, proved convex (mu = 0) O(1/K) ergodic convergence at gamma = 1/(3L) (Theorem 2), and proved strongly convex linear convergence at gamma = 1/(2*(mu*n + L)) (Theorem 1 / Corollary 1) and gamma = 1/(3L) (rate min{1/(4n), mu/(3L)}).",
+      "D. Kovalev, S. Horvath, and P. Richtarik (ALT 2020, PMLR 117:451-467; arXiv:1901.08689v2; 163 OpenAlex citations) introduced the coin-flip L-SVRG formulation and proved linear convergence under f in F_{mu, L}, f_i in F_{0, L} for eta <= 1/(6L) with rate max{1 - eta*mu, 1 - p/2} (Lemma 3.4 and Theorem 3.5).",
+      "T. Hofmann, A. Lucchi, S. Lacoste-Julien, and B. McWilliams (NeurIPS 2015; arXiv:1506.03662v4; 135 OpenAlex citations) analyzed uniform q-memorization algorithms (encompassing SAGA and loopless SVRG / q-SAGA) for gamma < 1/(4L), giving rate min{q/(3n), mu/(5L)} at gamma = 1/(5L) (Theorem 1 and Corollary 3).",
+      "B. Hu, P. Seiler, and A. Rantzer (COLT 2017, PMLR 65:1157-1189; arXiv:1706.08141v1; 34 OpenAlex citations) analyzed SAGA via jump-system LMIs and proved linear convergence under strong convexity m > 0 for 0 < alpha < 1/(2L) (Corollary 3, items 1-2; contraction vanishes at alpha = 1/(2L)); they did not treat convex mu = 0, did not exceed 1/(2L) for any finite n >= 2, and did not characterize u_SAGA^quad(n).",
+      "N. Gazagnadou, R. M. Gower, and J. Salmon (ICML 2019, PMLR 97:2142-2150; arXiv:1902.00071v3) derived expected-smoothness mini-batch step sizes for SAGA, yielding gamma = 1/(4*L_max + n*mu) at mini-batch size b = 1 without additional regularization (Theorem 1, Eq. (14)).",
+      "X. Qian, Z. Qu, and P. Richtarik (JMLR 22(112):1-47, 2021; arXiv:1906.01481v1) extended L-SVRG to arbitrary sampling under eta <= 1/(6*L_1) (strongly convex, Theorem 3.1) and eta <= min{1/(8*L_1), 1/(6*L_f)} (convex, Theorem 4.1).",
+      "M. Morin and P. Giselsson (Numer. Algorithms 91(2):749-772, 2022; DOI 10.1007/s11075-022-01280-4, Theorem 3.8) already proved convex (mu = 0) SAGA convergence on 0 < gamma < 1/(2L) with an O(1/k) best-iterate objective bound in Euclidean space; Theorem 4 strictly advances past 1/(2L) for every finite n >= 2 (with O(1/K) ergodic convergence and L^2 boundedness on any real Hilbert space).",
+      "M. Morin and P. Giselsson (J. Optim. Theory Appl. 205(3), article 58, 2025; DOI 10.1007/s10957-025-02671-y, Theorem 4.2 and Corollary 5.2) analyzed uniformly sampled strongly convex L-SVRG up to the curvature-dependent step-size ceiling gamma < 2/((4 - 3*mu/L)*L) (which exceeds 1/L only when mu/L > 2/3, and yields an explicit rate that can exceed rho* at large q such as p = 1, q = 9/10); Theorem 1 and Theorem 2 establish the exact all-q >= 0 frontier u*_LSVRG(p) in (1, 3/2] exceeding 1/L for EVERY q >= 0 and all p in (0, 1].",
+      "F. Zhu, R. W. Heath, and A. Mitra (arXiv:2602.05304v2, 21 May 2026) gave a unified high-probability analysis of SAG, SAGA, and IAG at step size alpha = 1/(16*L*tau) (Theorem 3.9 for SAG/SAGA and Theorem 4.1 for IAG).",
+      "K. Fareed and A. Lodhi (arXiv:2611.32751v1, Nov 2026) analyzed loopless SVRG via snapshot-age recursions at eta = 1/(8L) with rate min{mu/(8L), p/2} (Theorem 1)."
+    ]
+  },
+  "pedigree_verification": {
+    "primary_anchor_saga": {
+      "citation": "A. Defazio, F. Bach, and S. Lacoste-Julien (2014), 'SAGA: A Fast Incremental Gradient Method With Support for Non-Strongly Convex Composite Objectives', Advances in Neural Information Processing Systems 27 (NeurIPS 2014), pp. 1646-1654",
+      "doi": "10.48550/arXiv.1407.0202",
+      "arxiv_id": "1407.0202v3",
+      "openalex_id": "https://openalex.org/W2952215077",
+      "openalex_cited_by_count": 1076,
+      "opencitations_coci_count": 3,
+      "verified_date": "2026-12-04",
+      "notes": "OpenAlex arXiv DOI record W2952215077 verified live at 1,076 citations (Semantic Scholar and Crossref returned HTTP 429 during sweep)."
+    },
+    "primary_anchor_lsvrg": {
+      "citation": "D. Kovalev, S. Horvath, and P. Richtarik (2020), 'Don't Jump Through Hoops and Remove Those Loops: SVRG and Katyusha are Better Without the Outer Loop', Proceedings of ALT 2020, PMLR 117:451-467",
+      "doi": "10.48550/arXiv.1901.08689",
+      "arxiv_id": "1901.08689v2",
+      "openalex_id": "https://openalex.org/W2911829788",
+      "openalex_cited_by_count": 163,
+      "verified_date": "2026-12-04",
+      "notes": "OpenAlex arXiv DOI record W2911829788 verified live at 163 citations."
+    },
+    "related_anchor_hofmann_2015": {
+      "citation": "T. Hofmann, A. Lucchi, S. Lacoste-Julien, and B. McWilliams (2015), 'Variance Reduced Stochastic Gradient Descent with Neighbors', Advances in Neural Information Processing Systems 28 (NeurIPS 2015), pp. 2305-2313",
+      "doi": "10.48550/arXiv.1506.03662",
+      "arxiv_id": "1506.03662v4",
+      "openalex_id": "https://openalex.org/W2136667596",
+      "openalex_cited_by_count": 135,
+      "verified_date": "2026-12-04"
+    },
+    "venue_tier": "NeurIPS 2014 (SAGA: 1,076 OpenAlex citations) + ALT 2020 / NeurIPS 2015 (L-SVRG: 163 + 135 OpenAlex citations)"
+  },
+  "evidence": [
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/1407.0202",
+      "quote": "When each f_i is convex, using gamma = 1/(3L), we have for xbar^k = (1/k) sum_{t=1}^k x^t that E[F(xbar^k)] - F(x*) <= (4n/k)[(2L/n)||x^0 - x*||^2 + f(x^0) - <f'(x*), x^0 - x*> - f(x*)]. ... with gamma = 1/(2(mu*n + L)) ... E[||x^k - x*||^2] <= (1 - mu/(2(mu*n + L)))^k ...",
+      "notes": "Verbatim extraction from arXiv:1407.0202v3 (nips2014.tex). Confirms convex SAGA analysis is fixed at gamma = 1/(3L) with no sharpness or super-1/(2L) finite-n analysis."
+    },
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/1901.08689",
+      "quote": "Lemma (lem:conv_alg_1): Let the step size eta <= 1/(6L). Then for all k >= 0 ... E[Phi^{k+1}] <= (1 - eta*mu)||x^k - x*||^2 + (1 - p/2) D^k. Theorem (thm:SVRG): Let eta = 1/(6L), p = 1/n. Then E[Phi^k] <= eps*Phi^0 as long as k >= O((n + L/mu) log(1/eps)).",
+      "notes": "Verbatim extraction from arXiv:1901.08689v2 (Loopless_NeurIPS2019_submission.tex). Confirms Kovalev-Horvath-Richtarik assume f_i in F_{0,L} and f in F_{mu,L} and restrict eta <= 1/(6L) with rate min{mu/(6L), p/2}."
+    },
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/1506.03662",
+      "quote": "Theorem: Consider a uniform q-memorization algorithm. For any step size gamma = a/(4L) with a < 1, the algorithm converges at a geometric rate of at least (1 - rho(gamma)). Corollary: In particular, we have for the choice gamma = 1/(5L) that rho = min{(1/3)*(q/n), (1/5)*(mu/L)}.",
+      "notes": "Verbatim extraction from arXiv:1506.03662v4. Confirms step-size cap gamma < 1/(4L)."
+    },
+    {
+      "venue": "B",
+      "url": "https://arxiv.org/abs/1706.08141",
+      "quote": "Corollary (Rate Bounds for SAGA): Assume i_k is uniformly sampled from N, and g in S(m, L) with m > 0. ... 2. If f_i in F(0, L), then for any 0 < alpha <= 1/(2L), one has E[||x^k - x*||^2] <= (1 - min{(2L*alpha - b)/((L*alpha - b)n), 2(1-b)m*alpha - alpha*m^2*(1-b)^2/((2-b-L*alpha)L)})^k R^0 where b in [2L*alpha, 1].",
+      "notes": "Verbatim extraction from arXiv:1706.08141v1 (Hu, Seiler, Rantzer, COLT 2017). Requires strong convexity m > 0 and vanishes at alpha = 1/(2L); does not break 1/(2L) for any finite n >= 2 or cover convex mu = 0."
+    },
+    {
+      "venue": "B",
+      "url": "https://arxiv.org/abs/1906.01481",
+      "quote": "Theorem (Th:convp): Under Assumption (as:expsmooth), if stepsize eta satisfies eta <= 1/(6 L_1) ... Theorem (Th:gconvex1): if eta <= min{1/(8 L_1), 1/(6 L_f)} ...",
+      "notes": "Verbatim extraction from arXiv:1906.01481v1 (Qian, Qu, Richtarik, JMLR 2021). Keeps 1/(6L) / 1/(8L) ceilings."
+    },
+    {
+      "venue": "C",
+      "url": "https://arxiv.org/abs/2611.32751",
+      "quote": "Theorem (thm:linear): Suppose Assumption (ass:convex) holds. Set eta = 1/(8L), c = 8*L*eta^2/p, delta = min{mu*eta, p/2}. Then E_t[Phi_{t+1}] <= (1 - delta)*Phi_t.",
+      "notes": "Verbatim extraction from arXiv:2611.32751v1 (Fareed & Lodhi, November 24, 2026). Confirms recent L-SVRG literature still operates at eta = 1/(8L) with no exact frontier or shifted-snapshot potential."
+    },
+    {
+      "venue": "C",
+      "url": "https://arxiv.org/abs/2602.05304",
+      "quote": "Theorem (thm:sc): set alpha = 1/(16 L tau). Then with probability at least 1 - delta, f(x_K) - f(x*) <= 6 L B^2 (1 - 1/(64 tau kappa))^K.",
+      "notes": "Verbatim extraction from arXiv:2602.05304v2 (Zhu, Heath, Mitra, 21 May 2026, Theorem 3.9 for SAG/SAGA and Theorem 4.1 for IAG). No overlap with exact stability frontiers."
+    },
+    {
+      "venue": "D",
+      "url": "https://arxiv.org/abs/2506.24076",
+      "quote": "AutoLyap (2025) TeX source checked for occurrences of 'l-svrg', 'loopless', 'saga': 0 occurrences.",
+      "notes": "Direct verbatim inspection of arXiv:2506.24076 TeX source (280,404 bytes) confirmed neither L-SVRG nor SAGA appears in AutoLyap; arXiv:1902.00947 (Taylor & Bach COLT 2019) TeX source likewise covers SGD, averaging, overparameterized SGD, and randomized block-coordinate descent without SAGA or L-SVRG."
+    },
+    {
+      "venue": "E",
+      "url": "https://zenodo.org/api/records?q=%22loopless+SVRG%22&sort=mostrecent",
+      "quote": "Zenodo API query '\"loopless SVRG\"': 0 hits; '\"L-SVRG\" \"step size\"': 5 unrelated hits; '\"SAGA\" \"Lyapunov\" \"step size\"': 5 unrelated hits.",
+      "notes": "No Zenodo preprint or computer-assisted proof matches u*_LSVRG(p) = 1 - 3p/2 + sqrt(2p(1+p)), rho*(p, q) = min{p/2, pq/(p+q)}, u_SAGA^quad(n) -> (sqrt(5)-1)/2, or u_SAGA^nl(n)."
+    }
+  ],
+  "unresolved_gaps": [
+    "Semantic Scholar and Crossref APIs returned HTTP 429 rate-limit responses during live polling; OpenAlex primary records (1,076 / 163 / 135 citations) and verbatim arXiv LaTeX sources were inspected directly.",
+    "Exact nonlinear convex SAGA threshold for large n remains bracketed inside [1/2, (sqrt(5)-1)/2] (and inside [u_SAGA^nl(n), u_SAGA^quad(n)] for finite n >= 2), which is explicitly stated as an open problem in proof.md."
+  ],
+  "recall_caveat": "NOT_FOUND / PARTIAL_OVERLAP reflects exhaustive verification across arXiv TeX sources, OpenAlex, Zenodo, AutoLyap, PEPit/Taylor-Bach, and web search up to 2026-12-04; it does not mathematically guarantee absence of an unindexed private note."
+}
