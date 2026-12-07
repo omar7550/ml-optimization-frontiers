@@ -1,6 +1,6 @@
 {
   "repository": "omar7550/ml-optimization-frontiers",
-  "module_count": 101,
+  "module_count": 102,
   "modules": [
     {
       "folder": "3block-admm-exact-convergence-frontier",
@@ -47,6 +47,12 @@
       "file_count": 6,
       "has_verify_sh": true,
       "has_checksums": false
+    },
+    {
+      "folder": "anderson-acceleration-exact-pep-frontiers",
+      "file_count": 7,
+      "has_verify_sh": true,
+      "has_checksums": true
     },
     {
       "folder": "aouchiche-hansen-laa2014-conj813-distance-energy",

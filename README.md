@@ -2,7 +2,7 @@
 
 Consolidated repository of standalone exact-arithmetic (`Fraction`, quotient-field, and symbolic `LDL^T`) Lyapunov proofs, Performance Estimation Problem (PEP) convergence frontiers, counterexamples, and COLT open-problem certificates. Each subdirectory preserves its full original Git history and standalone `./verify.sh`.
 
-**Total imported modules:** `101` · **License:** MIT · **Verification:** enter any directory and run `./verify.sh` (and `sha256sum -c --strict CHECKSUMS.sha256` where included).
+**Total imported modules:** `102` · **License:** MIT · **Verification:** enter any directory and run `./verify.sh` (and `sha256sum -c --strict CHECKSUMS.sha256` where included).
 
 | Folder | Files | `verify.sh` | Source Commit | Summary |
 | :--- | ---: | :---: | :--- | :--- |
@@ -12,6 +12,7 @@ Consolidated repository of standalone exact-arithmetic (`Fraction`, quotient-fie
 | [`adgd-exact-frontiers/`](./adgd-exact-frontiers) | 6 | yes | `2d55a212c3` | Exact convergence frontiers, memoryless Huber explosion walls, Viète/plastic-number phase diagram, and 1-step spikes for AdGD / AdProxGD |
 | [`alm-pmm-exact-pep-frontiers/`](./alm-pmm-exact-pep-frontiers) | 6 | yes | `b39e0fb313` | Exact PEP frontiers, 3D Linearized-ALM stability region, critical-damping PMM acceleration, and weakly convex penalty-threshold phase transitions (868 zero-float checks) |
 | [`alvarez-attouch-2001-inertial-ppa-exact/`](./alvarez-attouch-2001-inertial-ppa-exact) | 6 | yes | `c04dc88e28` | Exact stability frontier, super-over-relaxation, tight contraction factors, and Schwarz-Lemma minimax uniqueness for Alvarez-Attouch (2001) inertial PPA |
+| [`anderson-acceleration-exact-pep-frontiers/`](./anderson-acceleration-exact-pep-frontiers) | 7 | yes | `5b61ebaf44` | Exact 1-/2-step damped `AA(1)` PEP frontiers, arbitrary-memory rebound ceilings & `SN-RNA` phase transition, Type-I vs. Type-II singularity bifurcation, $C^{1,1}$ golden-ratio safeguarding, & finite-step `AA`/`GD`/`HB`/`NAG`/`GMRES` separations (1,316 zero-float checks; PDF-only) |
 | [`aouchiche-hansen-laa2014-conj813-distance-energy/`](./aouchiche-hansen-laa2014-conj813-distance-energy) | 6 | yes | `9f27bf4480` | Refutation and sharp diameter-2 phase transition for Aouchiche-Hansen (LAA 2014) Conjecture 8.13 (preprint 8.12) / CCF Conjectures 4-5 on maximal distance energy |
 | [`aouchiche-hansen-laa2014-wow313-distance-inertia/`](./aouchiche-hansen-laa2014-wow313-distance-inertia) | 6 | yes | `51b9c8f964` | Complete resolution of Aouchiche-Hansen (LAA 2014) Conjecture 7.14 / 7.6 (Fajtlowicz WOW-313) on distance inertia of triangle-free graphs (exact Q congruence verifier) |
 | [`approx-ldp-extremal-mechanisms/`](./approx-ldp-extremal-mechanisms) | 6 | yes | `a8d602bc34` | Exact extremal mechanisms, Blackwell non-dominance, and Shannon mutual-information phase transitions for (epsilon, delta)-LDP on non-binary alphabets |

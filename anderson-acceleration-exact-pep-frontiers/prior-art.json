@@ -1,0 +1,546 @@
+{
+  "schema_version": "step0-prior-art-v2",
+  "problem_id": "anderson_acceleration_exact_frontiers",
+  "problem": "Exact 1-step arbitrary-history and 2-step Picard-initialized damped Anderson Acceleration AA(1) Performance Estimation Problem (PEP) contraction frontiers and minimax saddle-point damping transitions on Q_{mu,L}(H), exact zero-gap Euclidean-distance and objective-gap non-monotonicity rebound ceilings for arbitrary-memory Type-II AA(m) alongside exact closed-form Step-Norm Tikhonov-RNA distance ceilings and Euclidean-contraction regularization criteria, exact Type-I versus Type-II AA(1) symmetric-part spectral singularity bifurcations and BB1/BB2 bidirectional separations, exact globally C^{1,1} strongly convex F_{mu,L}(R) obstructions featuring fixed-pair damping-beta invariance, period-2 impossibility, parameter-uniform constructive trapping and contraction to the golden-ratio period-4 limit cycle above kappa_c = 3 + sqrt(5), and scoped periodic-orbit versus incoming-trajectory safeguarding bifurcations, and exact rational finite-step separations among AA(m), GD, Heavy-Ball/NAG, and GMRES.",
+  "verdict": "PARTIAL_OVERLAP",
+  "exact_match": false,
+  "step0_sweep_date": "2026-12-07",
+  "angles_completed": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "no_exact_duplicate_found_in_searched_sources": true,
+  "pedigree_verification": {
+    "anchor_1_anderson_1965": {
+      "doi": "10.1145/321296.321305",
+      "url": "https://api.openalex.org/works/https://doi.org/10.1145/321296.321305",
+      "http_status": 200,
+      "openalex_cited_by_count": 1355,
+      "venue_tier": "Journal of the ACM, Vol. 12, No. 4, pp. 547-560, 1965",
+      "verified_date": "2026-12-07"
+    },
+    "anchor_2_walker_ni_2011": {
+      "doi": "10.1137/10078356X",
+      "url": "https://api.openalex.org/works/https://doi.org/10.1137/10078356X",
+      "http_status": 200,
+      "openalex_cited_by_count": 898,
+      "venue_tier": "SIAM Journal on Numerical Analysis, Vol. 49, No. 4, pp. 1715-1735, 2011",
+      "verified_date": "2026-12-07"
+    },
+    "anchor_3_toth_kelley_2015": {
+      "doi": "10.1137/130919398",
+      "url": "https://api.openalex.org/works/https://doi.org/10.1137/130919398",
+      "http_status": 200,
+      "openalex_cited_by_count": 290,
+      "venue_tier": "SIAM Journal on Numerical Analysis, Vol. 53, No. 2, pp. 805-819, 2015",
+      "verified_date": "2026-12-07"
+    },
+    "anchor_4_scieur_daspremont_bach_2020": {
+      "doi": "10.1007/s10107-018-1319-8",
+      "arxiv_id": "1606.04133v3",
+      "url": "https://api.openalex.org/works/https://doi.org/10.1007/s10107-018-1319-8",
+      "http_status": 200,
+      "openalex_cited_by_count": 41,
+      "venue_tier": "Mathematical Programming, Vol. 179, pp. 47-83, 2020",
+      "verified_date": "2026-12-07"
+    },
+    "anchor_5_evans_pollock_rebholz_xiao_2020": {
+      "doi": "10.1137/19M1245384",
+      "arxiv_id": "1810.08455v2",
+      "url": "https://api.crossref.org/works/10.1137/19M1245384",
+      "http_status": 200,
+      "crossref_cited_by_count": 122,
+      "openalex_cited_by_count": 182,
+      "venue_tier": "SIAM Journal on Numerical Analysis, Vol. 58, No. 1, pp. 788-810, 2020",
+      "verified_date": "2026-12-07"
+    },
+    "anchor_6_zhang_odonoghue_boyd_2020": {
+      "doi": "10.1137/18M1232772",
+      "arxiv_id": "1808.03971v1",
+      "url": "https://api.openalex.org/works/https://doi.org/10.1137/18M1232772",
+      "http_status": 200,
+      "openalex_cited_by_count": 199,
+      "venue_tier": "SIAM Journal on Optimization, Vol. 30, No. 4, pp. 3170-3197, 2020",
+      "verified_date": "2026-12-07"
+    },
+    "anchor_7_taylor_hendrickx_glineur_2017": {
+      "doi": "10.1007/s10107-016-1009-3",
+      "arxiv_id": "1502.05666v6",
+      "url": "https://api.openalex.org/works/https://doi.org/10.1007/s10107-016-1009-3",
+      "http_status": 200,
+      "openalex_cited_by_count": 363,
+      "venue_tier": "Mathematical Programming, Vol. 161, pp. 307-345, 2017",
+      "verified_date": "2026-12-07"
+    },
+    "anchor_8_pollock_rebholz_2021": {
+      "doi": "10.1093/imanum/draa095",
+      "arxiv_id": "1909.04638v2",
+      "url": "https://api.openalex.org/works/https://doi.org/10.1093/imanum/draa095",
+      "http_status": 200,
+      "openalex_cited_by_count": 113,
+      "venue_tier": "IMA Journal of Numerical Analysis, Vol. 41, No. 4, pp. 2841-2872, 2021",
+      "verified_date": "2026-12-07"
+    }
+  },
+  "primary_sources": [
+    {
+      "authors": ["Donald G. Anderson"],
+      "title": "Iterative Procedures for Nonlinear Integral Equations",
+      "venue": "Journal of the ACM, Vol. 12, No. 4, pp. 547-560",
+      "year": 1965,
+      "doi": "10.1145/321296.321305",
+      "url": "https://doi.org/10.1145/321296.321305",
+      "target_claim": "Introduces Anderson mixing/acceleration for fixed-point iterations via affine combinations of historical iterates and residuals."
+    },
+    {
+      "authors": ["Fuzhen Zhang"],
+      "title": "Equivalence of the Wielandt Inequality and the Kantorovich Inequality",
+      "venue": "Linear and Multilinear Algebra, Vol. 48, No. 3, pp. 275-279",
+      "year": 2001,
+      "doi": "10.1080/03081080108818673",
+      "url": "https://doi.org/10.1080/03081080108818673",
+      "target_claim": "Documents the classical Kantorovich-Wielandt inequality underlying the unregularized (lambda = 0) upper-bound ratios (kappa + kappa^{-1})/2 and (kappa + 1)^2/(4*kappa) in Theorem 2(a)."
+    },
+    {
+      "authors": ["Haw-ren Fang", "Yousef Saad"],
+      "title": "Two classes of multisecant methods for nonlinear acceleration",
+      "venue": "Numerical Linear Algebra with Applications, Vol. 16, No. 3, pp. 197-221",
+      "year": 2009,
+      "doi": "10.1002/nla.617",
+      "url": "https://doi.org/10.1002/nla.617",
+      "target_claim": "Introduces the multisecant Type-I and Type-II Broyden formulation unifying Anderson acceleration variants credited in Theorems 1 and 3."
+    },
+    {
+      "authors": ["Homer F. Walker", "Peng Ni"],
+      "title": "Anderson Acceleration for Fixed-Point Iterations",
+      "venue": "SIAM Journal on Numerical Analysis, Vol. 49, No. 4, pp. 1715-1735",
+      "year": 2011,
+      "doi": "10.1137/10078356X",
+      "url": "https://doi.org/10.1137/10078356X",
+      "target_claim": "Theorem 2.2 establishes the fundamental equivalence between full-memory Anderson acceleration and GMRES on linear systems in the non-stagnating regime."
+    },
+    {
+      "authors": ["Alex Toth", "C. T. Kelley"],
+      "title": "Convergence Analysis for Anderson Acceleration",
+      "venue": "SIAM Journal on Numerical Analysis, Vol. 53, No. 2, pp. 805-819",
+      "year": 2015,
+      "doi": "10.1137/130919398",
+      "url": "https://doi.org/10.1137/130919398",
+      "target_claim": "Proves local r-linear convergence for Anderson acceleration on contractive fixed-point maps and examines bounded extrapolation coefficients."
+    },
+    {
+      "authors": ["Adrien B. Taylor", "Julien M. Hendrickx", "Francois Glineur"],
+      "title": "Smooth Strongly Convex Interpolation and Exact Worst-Case Performance of First-Order Methods",
+      "venue": "Mathematical Programming, Vol. 161, pp. 307-345",
+      "year": 2017,
+      "doi": "10.1007/s10107-016-1009-3",
+      "arxiv_id": "1502.05666v6",
+      "url": "https://doi.org/10.1007/s10107-016-1009-3",
+      "target_claim": "Establishes necessary and sufficient smooth strongly convex interpolation conditions for F_{mu,L} and the Performance Estimation Problem (PEP) framework."
+    },
+    {
+      "authors": ["Damien Scieur", "Alexandre d'Aspremont", "Francis Bach"],
+      "title": "Regularized Nonlinear Acceleration",
+      "venue": "Mathematical Programming, Vol. 179, pp. 47-83",
+      "year": 2020,
+      "doi": "10.1007/s10107-018-1319-8",
+      "arxiv_id": "1606.04133v3",
+      "url": "https://doi.org/10.1007/s10107-018-1319-8",
+      "target_claim": "Algorithm 2 introduces Tikhonov-regularized nonlinear acceleration (RNA) penalizing weight-vector norm ||c||^2, distinct from our Step-Norm Tikhonov penalty ||Delta X_k gamma||^2 in Theorem 2(b)."
+    },
+    {
+      "authors": ["Damien Scieur"],
+      "title": "Generalized Framework for Nonlinear Acceleration",
+      "venue": "arXiv preprint",
+      "year": 2019,
+      "arxiv_id": "1903.08764v1",
+      "url": "https://arxiv.org/abs/1903.08764v1",
+      "target_claim": "Unifies Type-I and Type-II Anderson acceleration, RRE, MPE, and RNA within a single quasi-Newton and polynomial-extrapolation framework."
+    },
+    {
+      "authors": ["Raghu Bollapragada", "Damien Scieur", "Alexandre d'Aspremont"],
+      "title": "Nonlinear acceleration of momentum and primal-dual algorithms",
+      "venue": "Mathematical Programming, Vol. 198, No. 1, pp. 325-362",
+      "year": 2023,
+      "doi": "10.1007/s10107-022-01775-x",
+      "arxiv_id": "1810.04539v2",
+      "url": "https://doi.org/10.1007/s10107-022-01775-x",
+      "target_claim": "Analyzes RNA and nonlinear extrapolation applied to momentum and primal-dual first-order algorithms (journal version of arXiv:1810.04539v2)."
+    },
+    {
+      "authors": ["Claire Evans", "Sara Pollock", "Leo G. Rebholz", "Mengying Xiao"],
+      "title": "A Proof That Anderson Acceleration Improves the Convergence Rate in Linearly Converging Fixed-Point Methods (But Not in Those Converging Quadratically)",
+      "venue": "SIAM Journal on Numerical Analysis, Vol. 58, No. 1, pp. 788-810",
+      "year": 2020,
+      "doi": "10.1137/19M1245384",
+      "arxiv_id": "1810.08455v2",
+      "url": "https://doi.org/10.1137/19M1245384",
+      "target_claim": "Proves one-step residual bounds scaled by the optimization gain theta_k = ||bar_r_k|| / ||r_k|| for damped Anderson acceleration."
+    },
+    {
+      "authors": ["Junzi Zhang", "Brendan O'Donoghue", "Stephen Boyd"],
+      "title": "Globally Convergent Type-I Anderson Acceleration for Nonsmooth Fixed-Point Iterations",
+      "venue": "SIAM Journal on Optimization, Vol. 30, No. 4, pp. 3170-3197",
+      "year": 2020,
+      "doi": "10.1137/18M1232772",
+      "arxiv_id": "1808.03971v1",
+      "url": "https://doi.org/10.1137/18M1232772",
+      "target_claim": "Introduces safeguarded Type-I Anderson acceleration with Powell-type regularization and proves global convergence for nonexpansive fixed-point iterations."
+    },
+    {
+      "authors": ["Vien V. Mai", "Mikael Johansson"],
+      "title": "Anderson Acceleration of Proximal Gradient Methods",
+      "venue": "ICML 2020 (arXiv:1910.08590v2)",
+      "year": 2020,
+      "arxiv_id": "1910.08590v2",
+      "url": "https://arxiv.org/abs/1910.08590v2",
+      "target_claim": "Equation (16), Proposition 1, and Appendix B use the exact piecewise-quadratic objective of Theorem 4(b) at (mu, L) = (1/10, 25) (A = 249), including clean Picard trapping, golden-ratio amplitudes, and the 4-step return 249(b+249)/(b+1245) = T^2(b)."
+    },
+    {
+      "authors": ["Sara Pollock", "Leo G. Rebholz"],
+      "title": "Anderson acceleration for contractive and noncontractive operators",
+      "venue": "IMA Journal of Numerical Analysis, Vol. 41, No. 4, pp. 2841-2872",
+      "year": 2021,
+      "doi": "10.1093/imanum/draa095",
+      "arxiv_id": "1909.04638v2",
+      "url": "https://doi.org/10.1093/imanum/draa095",
+      "target_claim": "Extends gain-factor convergence analysis for damped Anderson acceleration to general depth m and both contractive and noncontractive operators."
+    },
+    {
+      "authors": ["Wenqing Ouyang", "Jiong Tao", "Andre Milzarek", "Bailin Deng"],
+      "title": "Nonmonotone Globalization for Anderson Acceleration via Adaptive Regularization",
+      "venue": "arXiv preprint",
+      "year": 2020,
+      "arxiv_id": "2006.02559v4",
+      "url": "https://arxiv.org/abs/2006.02559v4",
+      "target_claim": "Equation (7) develops an adaptive trust-region regularization framework penalizing coefficient norm ||gamma||^2, distinct from our Step-Norm Tikhonov penalty ||Delta X_k gamma||^2 in Theorem 2(b)."
+    },
+    {
+      "authors": ["Hans De Sterck", "Yunhui He"],
+      "title": "On the Asymptotic Linear Convergence Speed of Anderson Acceleration, Nesterov Acceleration, and Nonlinear GMRES",
+      "venue": "SIAM Journal on Scientific Computing (arXiv:2007.01996v4)",
+      "year": 2021,
+      "arxiv_id": "2007.01996v4",
+      "url": "https://arxiv.org/abs/2007.01996v4",
+      "target_claim": "Compares asymptotic linear convergence rates of AA(m), Nesterov acceleration, and nonlinear GMRES on smooth fixed-point problems."
+    },
+    {
+      "authors": ["Hans De Sterck", "Yunhui He"],
+      "title": "Linear Asymptotic Convergence of Anderson Acceleration: Fixed-Point Analysis",
+      "venue": "SIAM Journal on Matrix Analysis and Applications (arXiv:2109.14176v2)",
+      "year": 2022,
+      "arxiv_id": "2109.14176v2",
+      "url": "https://arxiv.org/abs/2109.14176v2",
+      "target_claim": "Analyzes fixed-point discontinuity of AA(m) extrapolation weights near the solution and characterizes asymptotic linear convergence factors."
+    },
+    {
+      "authors": ["Hans De Sterck", "Yunhui He", "Oliver A. Krzysik"],
+      "title": "Anderson Acceleration as a Krylov Method with Application to Asymptotic Convergence Analysis",
+      "venue": "arXiv preprint",
+      "year": 2021,
+      "arxiv_id": "2109.14181v2",
+      "url": "https://arxiv.org/abs/2109.14181v2",
+      "target_claim": "Relates windowed Anderson acceleration to Krylov subspace methods and distinguishes genuine stagnation from skipped acceleration with strictly decreasing Picard residuals on strict linear contractions."
+    },
+    {
+      "authors": ["Kewang Chen", "Cornelis Vuik"],
+      "title": "Non-stationary Anderson acceleration with optimized damping",
+      "venue": "arXiv preprint",
+      "year": 2022,
+      "arxiv_id": "2202.05295v1",
+      "url": "https://arxiv.org/abs/2202.05295v1",
+      "target_claim": "Optimizes the damping parameter at each iteration, distinct from our fixed worst-case minimax damping saddle-point parameter beta* = 2/(Lambda + alpha) in Theorem 1."
+    },
+    {
+      "authors": ["Wenqing Ouyang", "Yang Liu", "Andre Milzarek"],
+      "title": "Descent Properties of an Anderson Accelerated Gradient Method With Restarting",
+      "venue": "arXiv preprint",
+      "year": 2022,
+      "arxiv_id": "2206.01372v2",
+      "url": "https://arxiv.org/abs/2206.01372v2",
+      "target_claim": "Investigates descent properties of restarted Anderson-accelerated gradient descent on smooth optimization problems."
+    },
+    {
+      "authors": ["Sara Pollock", "Leo G. Rebholz"],
+      "title": "Filtering for Anderson acceleration",
+      "venue": "SIAM Journal on Scientific Computing (arXiv:2211.12953v2)",
+      "year": 2023,
+      "arxiv_id": "2211.12953v2",
+      "url": "https://arxiv.org/abs/2211.12953v2",
+      "target_claim": "Introduces column-filtering mechanisms for Anderson acceleration to control conditioning of the least-squares difference matrix."
+    },
+    {
+      "authors": ["Casey Garner", "Gilad Lerman", "Teng Zhang"],
+      "title": "Improved Convergence Factor of Windowed Anderson Acceleration for Symmetric Fixed-Point Iterations",
+      "venue": "arXiv preprint",
+      "year": 2023,
+      "arxiv_id": "2311.02490v3",
+      "url": "https://arxiv.org/abs/2311.02490v3",
+      "target_claim": "Proves improved asymptotic convergence factors for windowed Anderson acceleration on symmetric contractions, directly relevant to Theorems 1 and 5."
+    },
+    {
+      "authors": ["Oliver A. Krzysik", "Hans De Sterck", "Adam Smith"],
+      "title": "Asymptotic convergence of restarted Anderson acceleration for certain normal linear systems",
+      "venue": "arXiv preprint",
+      "year": 2023,
+      "arxiv_id": "2312.04776v4",
+      "url": "https://arxiv.org/abs/2312.04776v4",
+      "target_claim": "Analyzes asymptotic worst-case convergence of restarted AA(1) on normal linear systems and its relation to GMRES(1)."
+    },
+    {
+      "authors": ["Kewang Chen", "Yongqiu Jiang", "Kees Vuik"],
+      "title": "The Dynamical Anatomy of Anderson Acceleration: From Adaptive Momentum to Variable-Mass ODEs",
+      "venue": "arXiv preprint",
+      "year": 2025,
+      "arxiv_id": "2512.21269v2",
+      "url": "https://arxiv.org/abs/2512.21269v2",
+      "target_claim": "Interprets Anderson acceleration as adaptive momentum and studies its continuous-time variable-mass ODE dynamics."
+    },
+    {
+      "authors": ["Wei Bian", "Zekai Li"],
+      "title": "A nonmonotone globalization framework for Anderson acceleration for contractive and nonexpansive fixed point problems",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "arxiv_id": "2609.28950v1",
+      "url": "https://arxiv.org/abs/2609.28950v1",
+      "target_claim": "Establishes a nonmonotone globalization framework for AA on contractive and nonexpansive mappings that reduces to pure AA locally."
+    },
+    {
+      "authors": ["Gilad Lerman", "Teng Zhang"],
+      "title": "When Windowed Anderson Acceleration Converges Faster",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "arxiv_id": "2610.30073v1",
+      "url": "https://arxiv.org/abs/2610.30073v1",
+      "target_claim": "Gives an exact polynomial and spectral cosine-moment criterion for when undamped windowed AA(m) asymptotically improves upon the operator norm ||W|| of real affine contractions."
+    },
+    {
+      "authors": ["Antonio Garijo", "Xavier Jarque"],
+      "title": "Global dynamics of the real secant method",
+      "venue": "Nonlinearity, Vol. 32, No. 11, pp. 4557-4578",
+      "year": 2019,
+      "doi": "10.1088/1361-6544/ab2f55",
+      "arxiv_id": "1812.10954v2",
+      "url": "https://doi.org/10.1088/1361-6544/ab2f55",
+      "target_claim": "Theorem B proves real scalar secant period-2 exclusion and characterizes global dynamics of the 1D real secant map, which coincides algebraically with 1D AA(1)."
+    },
+    {
+      "authors": ["Oleg Burdakov", "Yu-Hong Dai", "Na Huang"],
+      "title": "Stabilized Barzilai-Borwein Method",
+      "venue": "Journal of Computational Mathematics, Vol. 37, No. 6, pp. 916-936 (arXiv:1907.06409)",
+      "year": 2019,
+      "arxiv_id": "1907.06409",
+      "url": "https://arxiv.org/abs/1907.06409",
+      "target_claim": "Constructs a C^2 strongly convex objective (quadratic on the tails and quartic in the center) establishing the scalar BB/secant equivalence and a golden-ratio period-4 limit cycle."
+    },
+    {
+      "authors": ["Thanin Quartz", "Jun Liu", "Hans De Sterck"],
+      "title": "On the Global Convergence of Anderson Acceleration",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "arxiv_id": "2612.02735v1",
+      "url": "https://arxiv.org/abs/2612.02735v1",
+      "target_claim": "Proves undamped AA(1) converges globally on every q-Lipschitz Hilbert-space contraction with q < q_c = (3 + 2*sqrt(5))/11; Section 4.1 uses the exact staged GD map at eta = 2/(L+mu) and kappa = 3 + sqrt(5) with the same cycle, scalar secant reduction, and golden-ratio residual jump, and Remark 2 constructs smooth strongly convex GD examples above the threshold."
+    }
+  ],
+  "searched_sources": [
+    "Angle A (arXiv API on 2026-12-07; partial metadata + targeted HTML body sweep): Five targeted title/abstract queries combining Anderson acceleration and regularized nonlinear acceleration with performance estimation, PEP, Lyapunov, worst-case, non-monotonic, limit cycle, period-2, divergence, instability, Type-I, Type-II, damping, quadratic, contraction, and GMRES, plus author-specific queries and direct inspection of arXiv:2612.02735v1 (Sec. 4.1, Rem. 2), arXiv:1910.08590v2 (Eq. 16, Prop. 1, App. B), arXiv:2610.30073v1, arXiv:2609.28950v1, arXiv:2202.05295v1, arXiv:2311.02490v3, arXiv:2109.14181v2, and arXiv:1812.10954v2.",
+    "Angle B (Crossref, doi.org CSL-JSON, & OpenAlex single-work APIs on 2026-12-07; partial due to Crossref burst HTTP 429): Live DOI verification and citation counts via OpenAlex single-work endpoints (HTTP 200) for 8 core anchors plus doi.org CSL-JSON HTTP 200 verification for Bollapragada-Scieur-d'Aspremont 2023 (10.1007/s10107-022-01775-x), Fang-Saad 2009 (10.1002/nla.617), Garijo-Jarque 2019 (10.1088/1361-6544/ab2f55), and Zhang 2001 (10.1080/03081080108818673).",
+    "Angle C (GitHub REST API on 2026-12-07; tree-path and issue-search scope): Live recursive HEAD tree inspection of PerformanceEstimation/PEPit (299 entries; 0 Anderson/RNA/RRE/MPE/Broyden/GMRES module paths) and AutoLyap/AutoLyap (381 entries; 0 Anderson/RNA/RRE/MPE module paths), plus targeted GitHub issue searches returning 0 matches.",
+    "Angle D (Zenodo REST API on 2026-12-07; partial coverage): Live queries for \"Anderson acceleration\" (19 records, applied scientific computing / software packages), \"regularized nonlinear acceleration\" (0 records), and \"Anderson acceleration\" \"performance estimation\" (153 fuzzy records, 0 exact PEP matches); independent follow-up queries observed intermittent HTTP 403.",
+    "Angle E (OpenAlex search, Semantic Scholar, & OpenCitations on 2026-12-07; partial coverage): OpenAlex single-DOI lookups succeeded with HTTP 200, while unauthenticated OpenAlex search and Semantic Scholar search returned HTTP 429; OpenCitations returned 485 Walker-Ni and 36 Scieur citation records (sampled rather than exhaustively screened)."
+  ],
+  "evidence": [
+    {
+      "id": "quartz_liu_desterck_2026",
+      "venue": "A",
+      "url": "https://arxiv.org/abs/2612.02735v1",
+      "http_status": 200,
+      "summary": "Quartz, Liu, and De Sterck (2026-12-01, arXiv:2612.02735v1) prove undamped AA(1) converges globally on every q-Lipschitz Hilbert-space map with q < q_c = (3 + 2*sqrt(5))/11, use in Section 4.1 the exact staged GD map at eta = 2/(L+mu) and kappa = 3 + sqrt(5) with the same cycle, scalar secant reduction, and golden-ratio residual jump, and give smooth strongly convex GD examples above the threshold in Remark 2.",
+      "notes": "Exact parameter overlap credited in Theorem 4(b). Our Theorem 4 reserves its new contributions to fixed-pair damping-beta invariance, the parameter-uniform constructive trapping and |T'| <= 4/9 convergence-to-cycle proof across all kappa > 3 + sqrt(5) (including the monotone eta = 1/L GD operator), and the scoped periodic-orbit versus incoming-trajectory safeguarding bifurcation analysis."
+    },
+    {
+      "id": "lerman_zhang_2026",
+      "venue": "A",
+      "url": "https://arxiv.org/abs/2610.30073v1",
+      "http_status": 200,
+      "summary": "Lerman and Zhang (2026-10-21, arXiv:2610.30073v1) establish an exact polynomial and spectral cosine-moment criterion characterizing when undamped windowed AA(m) achieves an asymptotic linear rate strictly below ||W|| for affine contractions x -> Wx + b.",
+      "notes": "Key October 2026 asymptotic linear-system anchor credited in Theorems 1 and 5. Focuses on asymptotic rates of undamped AA(m) relative to ||W|| rather than exact finite-step damped AA(1) minimax PEP saddle-points, LDL^T certificates, over-mixing rebounds for beta in (0, 2), or exact rationalized Step-Norm RNA distance ceilings."
+    },
+    {
+      "id": "bian_li_2026",
+      "venue": "A",
+      "url": "https://arxiv.org/abs/2609.28950v1",
+      "http_status": 200,
+      "summary": "Bian and Li (2026-09-24, arXiv:2609.28950v1) propose a nonmonotone globalization framework for AA on contractive and nonexpansive fixed-point problems that locally reduces to pure AA and attains global r-linear (m >= 1) and residual q-linear (m = 1) convergence.",
+      "notes": "Complementary globalization framework credited in Theorem 4; does not derive exact periodic-orbit versus incoming-trajectory safeguarding bifurcation thresholds on F_{mu,L}(R)."
+    },
+    {
+      "id": "krzysik_desterck_smith_2023",
+      "venue": "A",
+      "url": "https://arxiv.org/abs/2312.04776v4",
+      "http_status": 200,
+      "summary": "Krzysik, De Sterck, and Smith (arXiv:2312.04776v4) analyze asymptotic worst-case convergence of restarted AA(1) on normal linear systems and its relation to GMRES(1).",
+      "notes": "Directly relevant linear-system anchor credited in Theorems 1 and 5; analyzes restarted undamped AA(1) asymptotically rather than exact damped beta in (0, 2) 1-step/2-step PEP saddle points with LDL^T certificates or exact rational 3D cyclic windowed-memory ratios."
+    },
+    {
+      "id": "garner_lerman_zhang_2023",
+      "venue": "A",
+      "url": "https://arxiv.org/abs/2311.02490v3",
+      "http_status": 200,
+      "summary": "Garner, Lerman, and Zhang (arXiv:2311.02490v3) prove improved asymptotic convergence factors for windowed Anderson acceleration on symmetric fixed-point iterations.",
+      "notes": "Close predecessor for windowed AA on symmetric contractions credited in Theorems 1 and 5; distinct from our exact 1-step/2-step damped minimax PEP saddle-point theorem and finite-step rational separations."
+    },
+    {
+      "id": "chen_vuik_2022",
+      "venue": "A",
+      "url": "https://arxiv.org/abs/2202.05295v1",
+      "http_status": 200,
+      "summary": "Chen and Vuik (arXiv:2202.05295v1) develop non-stationary Anderson acceleration with per-iteration optimized damping.",
+      "notes": "Close predecessor for AA damping credited in Theorem 1; optimizes damping dynamically per step rather than deriving the fixed worst-case minimax PEP saddle-point damping parameter beta* = 2/(Lambda + alpha) and over-mixing rebound transition."
+    },
+    {
+      "id": "mai_johansson_2020",
+      "venue": "A",
+      "url": "https://arxiv.org/abs/1910.08590v2",
+      "http_status": 200,
+      "summary": "Mai and Johansson (ICML 2020, arXiv:1910.08590v2, Eq. 16, Prop. 1, App. B) analyze safeguarded Anderson acceleration for proximal gradient methods and exhibit the exact piecewise-quadratic objective of Theorem 4(b) at (mu, L) = (1/10, 25) (A = 249) with clean Picard trapping, golden-ratio cycle amplitudes, and 4-step return 249(b+249)/(b+1245) = T^2(b).",
+      "notes": "Exact parameter overlap credited in Theorem 4(b). Our Theorem 4 establishes the parameter-uniform trapping interval I(kappa) = [T(T(1)), T(1)] and |T'| <= 4/9 geometric convergence proof across all kappa > 3 + sqrt(5), fixed-pair damping-beta invariance, and the scoped periodic-orbit versus incoming-trajectory safeguarding thresholds."
+    },
+    {
+      "id": "desterck_he_krzysik_2021",
+      "venue": "A",
+      "url": "https://arxiv.org/abs/2109.14181v2",
+      "http_status": 200,
+      "summary": "De Sterck, He, and Krzysik (arXiv:2109.14181v2) relate windowed Anderson acceleration to Krylov methods and distinguish genuine stagnation from skipped acceleration with strictly decreasing Picard residuals on strict linear contractions.",
+      "notes": "Directly credited in Theorem 5(c)(2), where our exact rational witness on M = diag(1/4, -1/2) exhibits skipped acceleration (gamma_1 = 0) separating AA(1) from AA(2)/GMRES(2) at k = 3."
+    },
+    {
+      "id": "ouyang_tao_milzarek_deng_2020",
+      "venue": "A",
+      "url": "https://arxiv.org/abs/2006.02559v4",
+      "http_status": 200,
+      "summary": "Ouyang, Tao, Milzarek, and Deng (arXiv:2006.02559v4, Eq. 7) and Ouyang, Liu, and Milzarek (arXiv:2206.01372v2) study adaptive coefficient-norm regularization and restarting descent properties for Anderson-accelerated gradient methods.",
+      "notes": "Credited in Theorems 2 and 4; penalizes coefficient norm ||gamma||^2 rather than deriving exact closed-form LDL^T ceilings C_RNA(alpha, Lambda; lambda)^2 for the Step-Norm Tikhonov penalty ||Delta X_k gamma||^2."
+    },
+    {
+      "id": "anderson_1965_pedigree",
+      "venue": "B",
+      "url": "https://doi.org/10.1145/321296.321305",
+      "http_status": 200,
+      "summary": "Anderson (J. ACM 1965, OpenAlex cited_by 1355 on 2026-12-07) introduces Anderson mixing for fixed-point equations.",
+      "notes": "Foundational pedigree anchor for all five theorems; no PEP certificates, exact non-monotonicity ceilings, or C^{1,1} cycle thresholds."
+    },
+    {
+      "id": "fang_saad_2009_multisecant",
+      "venue": "B",
+      "url": "https://doi.org/10.1002/nla.617",
+      "http_status": 200,
+      "summary": "Fang and Saad (Numer. Linear Algebra Appl. 16(3), 2009, pp. 197-221, doi.org HTTP 200) formulate Type-I and Type-II Anderson acceleration as two classes of multisecant Broyden methods.",
+      "notes": "Primary Type-I/Type-II formulation anchor credited in Theorems 1 and 3."
+    },
+    {
+      "id": "walker_ni_2011_pedigree",
+      "venue": "B",
+      "url": "https://doi.org/10.1137/10078356X",
+      "http_status": 200,
+      "summary": "Walker and Ni (SINUM 2011, Thm. 2.2, OpenAlex cited_by 898 on 2026-12-07) prove exact equivalence of full-memory Anderson acceleration and GMRES on linear systems in the non-stagnating regime.",
+      "notes": "Directly credited in Theorem 5(a) (via GMRES non-stagnation on SPD B) and Theorem 5(c), where we certify the exact Walker-Ni equivalence over Q alongside the skipped-acceleration witness and exact closed-form Theta((1-rho)^{-2}) windowed AA(1)-vs-AA(2)/GMRES(2) gap on M_rho = rho P_3."
+    },
+    {
+      "id": "evans_pollock_rebholz_xiao_2020_pedigree",
+      "venue": "B",
+      "url": "https://doi.org/10.1137/19M1245384",
+      "http_status": 200,
+      "summary": "Evans, Pollock, Rebholz, and Xiao (SINUM 2020, Crossref cited_by 122 and OpenAlex cited_by 182 on 2026-12-07) and Pollock-Rebholz (IMAJNA 2021, OpenAlex cited_by 113) prove one-step residual bounds scaled by the optimization gain theta_k for damped AA.",
+      "notes": "Directly credited in Theorem 1; their analysis bounds general nonlinear residual steps via theta_k and Lipschitz constants, whereas Theorem 1 proves exact worst-case 1-step arbitrary-history and 2-step Picard-initialized PEP minimax saddle-points on Q_{mu,L}(H) with exact rationalized LDL^T certificates and exact beta over-mixing rebound transitions."
+    },
+    {
+      "id": "scieur_daspremont_bach_2020_pedigree",
+      "venue": "B",
+      "url": "https://doi.org/10.1007/s10107-018-1319-8",
+      "http_status": 200,
+      "summary": "Scieur, d'Aspremont, and Bach (Math. Program. 2020, Alg. 2, arXiv:1606.04133v3, OpenAlex cited_by 41 on 2026-12-07) introduce Regularized Nonlinear Acceleration (RNA) penalizing weight-vector norm ||c||^2.",
+      "notes": "Directly credited in Theorem 2 alongside Bollapragada-Scieur-d'Aspremont (Math. Program. 198, 2023) and the classical Kantorovich-Wielandt inequality (Zhang 2001); Theorem 2 derives the exact closed-form worst-case distance ceiling C_RNA(alpha, Lambda; lambda)^2 via 2x2 LDL^T certificates for the Step-Norm Tikhonov penalty ||Delta X_k gamma||^2 and the exact Euclidean-contraction criterion lambda >= 0, lambda > lambda_raw(alpha, Lambda)."
+    },
+    {
+      "id": "bollapragada_scieur_daspremont_2023",
+      "venue": "B",
+      "url": "https://doi.org/10.1007/s10107-022-01775-x",
+      "http_status": 200,
+      "summary": "Bollapragada, Scieur, and d'Aspremont (Math. Program. 198(1), 2023, pp. 325-362, doi.org HTTP 200) publish the journal version analyzing nonlinear acceleration of momentum and primal-dual algorithms.",
+      "notes": "Journal citation credited in Theorems 2 and 5."
+    },
+    {
+      "id": "zhang_odonoghue_boyd_2020_pedigree",
+      "venue": "B",
+      "url": "https://doi.org/10.1137/18M1232772",
+      "http_status": 200,
+      "summary": "Zhang, O'Donoghue, and Boyd (SIOPT 2020, arXiv:1808.03971v1, OpenAlex cited_by 199 on 2026-12-07) introduce safeguarded Type-I Anderson acceleration with Powell regularization and prove global convergence for nonexpansive operators.",
+      "notes": "Directly credited in Theorems 3 and 4; motivates both our exact Type-I pole-free symmetric-part spectral boundary and our scoped golden-ratio safeguarding bifurcation on F_{mu,L}(R)."
+    },
+    {
+      "id": "pepit_github_tree_audit_2026",
+      "venue": "C",
+      "url": "https://github.com/PerformanceEstimation/PEPit",
+      "http_status": 200,
+      "summary": "Live GitHub recursive tree inspection of PerformanceEstimation/PEPit on 2026-12-07 (299 entries; fixed_point_problems lists only Halpern and Krasnoselskii-Mann variants) and targeted issue search confirmed zero matching Anderson Acceleration, RNA, RRE, MPE, Broyden, or GMRES module paths.",
+      "notes": "Establishes zero matching module paths or issues in PEPit's public repository as of 2026-12-07; tree-path and issue searches do not exhaustively audit unlabeled internal helpers."
+    },
+    {
+      "id": "autolyap_github_tree_audit_2026",
+      "venue": "C",
+      "url": "https://github.com/AutoLyap/AutoLyap",
+      "http_status": 200,
+      "summary": "Live GitHub recursive tree inspection of AutoLyap/AutoLyap on 2026-12-07 (381 entries; fixed-point residual data is solely for Chambolle-Pock) and targeted issue search confirmed zero matching Anderson Acceleration, RNA, RRE, or MPE module paths.",
+      "notes": "Establishes zero matching module paths or issues in AutoLyap's public repository as of 2026-12-07."
+    },
+    {
+      "id": "zenodo_anderson_sweep_2026",
+      "venue": "D",
+      "url": "https://zenodo.org/api/records?q=%22Anderson+acceleration%22&sort=mostrecent&size=10",
+      "http_status": 200,
+      "summary": "Live Zenodo REST API queries on 2026-12-07 returned 19 records for \"Anderson acceleration\" (applied PDE/calibration/chemistry software packages), 0 records for \"regularized nonlinear acceleration\", and 153 fuzzy records for \"Anderson acceleration\" \"performance estimation\" with 0 exact PEP matches (partial coverage; independent follow-up queries observed HTTP 403).",
+      "notes": "No Zenodo preprint in the completed queries duplicated our exact Anderson Acceleration / Step-Norm RNA rationalized PEP frontier theorems."
+    },
+    {
+      "id": "openalex_pedigree_and_rate_limit_audit_2026",
+      "venue": "E",
+      "url": "https://api.openalex.org/works/https://doi.org/10.1007/s10107-016-1009-3",
+      "http_status": 200,
+      "summary": "Live OpenAlex single-DOI queries on 2026-12-07 verified all 8 core anchors (HTTP 200, totaling 3,441 OpenAlex citations across the 8 anchors including Taylor-Hendrickx-Glineur 2017 at 363), while unauthenticated OpenAlex search and Semantic Scholar search returned HTTP 429 and OpenCitations (485 Walker-Ni, 36 Scieur records) was sampled rather than exhaustively screened.",
+      "notes": "Documents exact partial live verification status for Venue E and logs rate limits and sampling transparently in unresolved_gaps."
+    }
+  ],
+  "theorem_novelty": {
+    "Theorem_1_exact_damped_aa1_pep_frontiers_and_saddle_point_damping": {
+      "classification": "PARTIAL_OVERLAP",
+      "rationale": "Explicitly credits Walker-Ni (2011), Toth-Kelley (2015), Evans-Pollock-Rebholz-Xiao (2020), Pollock-Rebholz (2021), Chen-Vuik (2022, per-iteration optimized damping), Garner-Lerman-Zhang (2023), Krzysik-De Sterck-Smith (2023), Lerman-Zhang (2026), and Taylor-Hendrickx-Glineur (2017). Novel contributions within the searched sources: exact closed-form 1-step arbitrary-history damped AA(1) worst-case PEP contraction frontier max(|1-beta*alpha|, |1-beta*Lambda|) with three-phase damping diagram and contraction-breaking bifurcation beta_crit = 2/Lambda (strictly below 2 at eta = 2/(L+mu)), exact 2-step Picard-initialized minimax saddle-point theorem min_beta sup ||r_2(beta)||/||r_0|| = rho^2 uniquely at beta* = 2/(Lambda+alpha) certified by a two-part exact rationalized LDL^T PSD certificate, exact quadratic penalty identity rho^2*(rho^2 + alpha*Lambda*(beta - beta*)^2) on the attaining 2D witness, and explicit 2-step residual rebound ||r_2|| > ||r_0|| strictly inside beta in (0, 2)."
+    },
+    "Theorem_2_exact_nonmonotonicity_rebound_ceilings_and_rna_regularization_threshold": {
+      "classification": "PARTIAL_OVERLAP",
+      "rationale": "Explicitly credits the classical Kantorovich-Wielandt inequality (Zhang 2001) for the unregularized (lambda = 0) upper-bound ratios (kappa + kappa^{-1})/2 (H = B^2) and (kappa+1)^2/(4*kappa) (H = A in A^{1/2} coordinates), alongside Scieur-d'Aspremont-Bach (2020, Alg. 2, ||c||^2 penalty), Scieur (2019), Bollapragada-Scieur-d'Aspremont (Math. Program. 198, 2023), and Ouyang-Tao-Milzarek-Deng (2020, Eq. 7, ||gamma||^2 penalty). Novel contributions within the searched sources: explicit zero-gap 2D AA(1) attaining witnesses with strict residual decrease (including full-step blowup ||e_{k+1}|| > ||e_k|| at eta = 1/L for all kappa >= 3), plus the exact closed-form Step-Norm Tikhonov-RNA (||Delta X_k gamma||^2 penalty) distance ceiling C_RNA(alpha, Lambda; lambda)^2 = 1 + (Lambda^2-alpha^2)^2/(4*(alpha^2*Lambda^2 + lambda*(alpha^2+Lambda^2))) certified by 2x2 LDL^T and spectral functional calculus with Q(sqrt(D)) attaining witnesses, and the exact necessary and sufficient 1-step Euclidean-contraction criterion lambda >= 0 and lambda > lambda_raw(alpha, Lambda) with cubic monotonicity boundary kappa^3 - 3*kappa^2 - kappa - 1 = 0."
+    },
+    "Theorem_3_exact_type1_vs_type2_singularity_bifurcation_and_bidirectional_separation": {
+      "classification": "PARTIAL_OVERLAP",
+      "rationale": "Explicitly credits Anderson (1965), Fang-Saad (2009, multisecant Type-I/II formulation), Walker-Ni (2011), Scieur (2019), Zhang-O'Donoghue-Boyd (2020), and Pollock-Rebholz (2021). Novel contributions within the searched sources: exact pole-free symmetric-part characterization distinguishing pointwise positivity from uniform coercivity sup sigma((M+M*)/2) < 1 on infinite-dimensional Hilbert spaces (with explicit direct-sum nilpotent counterexample), exact LDL^T nilpotent bifurcation at |a| = 2 and closed-form gamma_1^I = -a/eps, ||x_2^I||^2 = a^4/eps^2 Type-I blowup at beta = 1 vs uniform Type-II boundedness, and exact bidirectional separation on Q_{mu,L}(H) where Type-I strictly beats Type-II in all 3 metrics simultaneously at eta = 1/L on every 2-eigenvalue quadratic while Type-II strictly dominates in minimal residual norm and avoids Type-I's full-step residual rebound."
+    },
+    "Theorem_4_exact_c11_strongly_convex_obstructions_and_golden_ratio_safeguarding": {
+      "classification": "PARTIAL_OVERLAP",
+      "rationale": "Explicitly credits exact parameter overlaps in Mai-Johansson (ICML 2020, arXiv:1910.08590v2, Eq. 16, Prop. 1, App. B at A = 249 with clean Picard trapping, golden-ratio amplitudes, and 4-step return T^2) and Quartz-Liu-De Sterck (2026, arXiv:2612.02735v1, Sec. 4.1 at eta = 2/(L+mu), kappa = 3 + sqrt(5) with the same cycle, scalar secant reduction, and golden-ratio residual jump, and Rem. 2 smooth strongly convex examples), as well as Garijo-Jarque (Nonlinearity 2019, Thm. B, real secant period-2 exclusion), Burdakov-Dai-Huang (JCM 2019, C^2 quadratic-tail/quartic-center BB/secant 4-cycle), Zhang-O'Donoghue-Boyd (2020), and Bian-Li (2026). Novel contributions within the searched sources: exact fixed-pair damping-beta invariance across all beta in R, the parameter-uniform constructive trapping interval I(kappa) = [T(T(1)), T(1)] and |T'| < 4/9 geometric convergence-to-cycle proof across all kappa > 3 + sqrt(5) (including the monotone eta = 1/L GD operator), and the explicitly scoped safeguarding bifurcation separating the exact periodic-orbit threshold phi from incoming-trajectory thresholds (tau_inc = 13/8 and |gamma_1| = 5 from x_0 = 5/2; Gamma_inc = 34/21 from basin pair (5, 13/11))."
+    },
+    "Theorem_5_exact_bidirectional_four_way_aa_gd_hb_nag_gmres_separations": {
+      "classification": "PARTIAL_OVERLAP",
+      "rationale": "Explicitly credits Walker-Ni (2011, Thm. 2.2) for linear AA-GMRES equivalence, De Sterck-He (2021/2022) and De Sterck-He-Krzysik (2021, distinguishing genuine stagnation from skipped acceleration), Garner-Lerman-Zhang (2023), Bollapragada-Scieur-d'Aspremont (2023), and Lerman-Zhang (2026). Novel contributions within the searched sources: exact zero-float rational witnesses with explicit metrics and iteration indices certifying finite-step AA(2) termination at k = 3 vs non-terminating root-linear decay of GD/HB/NAG (with exact closed-form coordinates), bidirectional squared-error separation between parameter-free AA(1) and optimal HB/NAG (including >44x and >456x at k = 5 vs GD/NAG hitting exact 0 at k = 3 and HB < 10^{-4} at k = 14 on f_{1,9} while AA(1) cycles at |x_{2j}| = 8), exact rational certification of Walker-Ni equivalence alongside a skipped-acceleration witness (gamma_1 = 0) on M = diag(1/4, -1/2), and an exact symbolic polynomial proof on M_rho = rho P_3 that lim_{rho -> 1^-} (1-rho)^2 * ||r_3^{AA(1)}||^2 / ||r_3^{AA(2)}||^2 = 3/2."
+    }
+  },
+  "unresolved_gaps": [
+    "Partial search coverage across registry endpoints: Crossref API returned HTTP 429 on burst DOI lookups (metadata was verified with HTTP 200 via OpenAlex single-work endpoints and doi.org CSL-JSON); unauthenticated OpenAlex works search and Semantic Scholar Graph API v1 search returned HTTP 429; targeted Zenodo queries returned intermittent HTTP 403 on follow-up probes; aiXiv was unreachable; and OpenCitations returned 485 Walker-Ni and 36 Scieur records that were sampled rather than exhaustively screened.",
+    "ArXiv API queries search metadata (titles, authors, abstracts) rather than every full PDF body (though key anchors including arXiv:1910.08590v2 and arXiv:2612.02735v1 were inspected directly at section/equation level); GitHub tree and issue inspections verify module paths and issues rather than every line of internal library helpers; paywalled journal articles without open preprints were verified from bibliographic metadata and abstracts.",
+    "Determining the exact closed-form multi-step (k >= 3) worst-case damped AA(1) residual contraction frontier over all symmetric B in [alpha*I, Lambda*I] for arbitrary damping beta != 2/(Lambda+alpha) remains an open PEP problem beyond our exact 1-step arbitrary-history frontier and 2-step Picard-initialized minimax saddle-point theorem."
+  ],
+  "recall_caveat": "PARTIAL_OVERLAP reflects verified overlap with foundational Anderson acceleration, Kantorovich-Wielandt bounds, RNA, Type-I globalization, linear Krylov equivalence, Mai-Johansson (2020, Eq. 16/Prop. 1/App. B), Burdakov-Dai-Huang (2019), Garijo-Jarque (2019), and recent 2026 arXiv preprints (Quartz-Liu-De Sterck arXiv:2612.02735v1 Sec. 4.1/Rem. 2, Lerman-Zhang arXiv:2610.30073v1, Bian-Li arXiv:2609.28950v1). All negative findings are qualified strictly by the partial searches actually completed and do not mathematically guarantee novelty outside unscreened, rate-limited, or paywalled repositories."
+}
