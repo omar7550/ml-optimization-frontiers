@@ -1,0 +1,462 @@
+{
+  "schema_version": "step0-prior-art-v2",
+  "sweep_date": "2026-12-07",
+  "problem_slug": "bfgs_lbfgs_exact_frontiers",
+  "problem_title": "Exact Performance Estimation, Unit-Step and Wolfe Phase Transitions, Spectral-Conditioning Minimax Frontiers, Two-Sided BFGS/L-BFGS/DFP Separations, and Powell-Damping Thresholds for Smooth Quasi-Newton Methods",
+  "exact_match": false,
+  "verdict": "PARTIAL_OVERLAP",
+  "angles_completed": ["A", "B", "C", "D", "E"],
+  "primary_anchors": [
+    {
+      "id": "davidon_1959_1991",
+      "authors": "William C. Davidon",
+      "year": 1959,
+      "title": "Variable Metric Method for Minimization",
+      "venue": "AEC Research and Development Report ANL-5990 (1959); reprinted in SIAM Journal on Optimization, Vol. 1, No. 1, pp. 1-17 (1991)",
+      "doi": "10.1137/0801001",
+      "openalex_citations_verified_2026_12_07": 792
+    },
+    {
+      "id": "fletcher_powell_1963",
+      "authors": "Roger Fletcher and Michael J. D. Powell",
+      "year": 1963,
+      "title": "A Rapidly Convergent Descent Method for Minimization",
+      "venue": "The Computer Journal, Vol. 6, No. 2, pp. 163-168",
+      "doi": "10.1093/comjnl/6.2.163",
+      "openalex_citations_verified_2026_12_07": 5398
+    },
+    {
+      "id": "broyden_1970",
+      "authors": "Charles G. Broyden",
+      "year": 1970,
+      "title": "The Convergence of a Class of Double-rank Minimization Algorithms 1. General Considerations",
+      "venue": "IMA Journal of Applied Mathematics, Vol. 6, No. 1, pp. 76-90",
+      "doi": "10.1093/imamat/6.1.76",
+      "crossref_citations_verified_2026_12_07": 2691,
+      "openalex_citations_verified_2026_12_07": 4122
+    },
+    {
+      "id": "fletcher_1970",
+      "authors": "Roger Fletcher",
+      "year": 1970,
+      "title": "A new approach to variable metric algorithms",
+      "venue": "The Computer Journal, Vol. 13, No. 3, pp. 317-322",
+      "doi": "10.1093/comjnl/13.3.317",
+      "crossref_citations_verified_2026_12_07": 3514,
+      "openalex_citations_verified_2026_12_07": 5218
+    },
+    {
+      "id": "goldfarb_1970",
+      "authors": "Donald Goldfarb",
+      "year": 1970,
+      "title": "A Family of Variable-Metric Methods Derived by Variational Means",
+      "venue": "Mathematics of Computation, Vol. 24, No. 109, pp. 23-26",
+      "doi": "10.1090/s0025-5718-1970-0258249-6",
+      "crossref_citations_verified_2026_12_07": 2908,
+      "openalex_citations_verified_2026_12_07": 4433
+    },
+    {
+      "id": "shanno_1970",
+      "authors": "David F. Shanno",
+      "year": 1970,
+      "title": "Conditioning of Quasi-Newton Methods for Function Minimization",
+      "venue": "Mathematics of Computation, Vol. 24, No. 111, pp. 647-656",
+      "doi": "10.1090/s0025-5718-1970-0274029-x",
+      "openalex_citations_verified_2026_12_07": 4999
+    },
+    {
+      "id": "powell_1978_damped",
+      "authors": "Michael J. D. Powell",
+      "year": 1978,
+      "title": "A fast algorithm for nonlinearly constrained optimization calculations",
+      "venue": "Numerical Analysis (Dundee 1977), Lecture Notes in Mathematics, Vol. 630, pp. 144-157",
+      "doi": "10.1007/bfb0067703",
+      "openalex_citations_verified_2026_12_07": 1915
+    },
+    {
+      "id": "powell_1986_quadratic",
+      "authors": "Michael J. D. Powell",
+      "year": 1986,
+      "title": "How bad are the BFGS and DFP methods when the objective function is quadratic?",
+      "venue": "Mathematical Programming, Vol. 34, pp. 34-47",
+      "doi": "10.1007/bf01582161",
+      "crossref_citations_verified_2026_12_07": 80
+    },
+    {
+      "id": "byrd_nocedal_yuan_1987",
+      "authors": "Richard H. Byrd, Jorge Nocedal, and Ya-Xiang Yuan",
+      "year": 1987,
+      "title": "Global Convergence of a Class of Quasi-Newton Methods on Convex Problems",
+      "venue": "SIAM Journal on Numerical Analysis, Vol. 24, No. 5, pp. 1171-1190",
+      "doi": "10.1137/0724077",
+      "openalex_citations_verified_2026_12_07": 380
+    },
+    {
+      "id": "byrd_nocedal_1989",
+      "authors": "Richard H. Byrd and Jorge Nocedal",
+      "year": 1989,
+      "title": "A Tool for the Analysis of Quasi-Newton Methods with Application to Unconstrained Minimization",
+      "venue": "SIAM Journal on Numerical Analysis, Vol. 26, No. 3, pp. 727-739",
+      "doi": "10.1137/0726042",
+      "openalex_citations_verified_2026_12_07": 417
+    },
+    {
+      "id": "liu_nocedal_1989",
+      "authors": "Dong C. Liu and Jorge Nocedal",
+      "year": 1989,
+      "title": "On the limited memory BFGS method for large scale optimization",
+      "venue": "Mathematical Programming, Vol. 45, pp. 503-528",
+      "doi": "10.1007/bf01589116",
+      "crossref_citations_verified_2026_12_07": 7289,
+      "openalex_citations_verified_2026_12_07": 11157
+    },
+    {
+      "id": "dai_2002",
+      "authors": "Yu-Hong Dai",
+      "year": 2002,
+      "title": "Convergence Properties of the BFGS Algorithm",
+      "venue": "SIAM Journal on Optimization, Vol. 13, No. 3, pp. 693-701",
+      "doi": "10.1137/s1052623401383455",
+      "openalex_citations_verified_2026_12_07": 399
+    },
+    {
+      "id": "mascarenhas_2004",
+      "authors": "Walter F. Mascarenhas",
+      "year": 2004,
+      "title": "The BFGS method with exact line searches fails for non-convex objective functions",
+      "venue": "Mathematical Programming, Vol. 99, pp. 49-61",
+      "doi": "10.1007/s10107-003-0421-7",
+      "openalex_citations_verified_2026_12_07": 144
+    },
+    {
+      "id": "dai_2013",
+      "authors": "Yu-Hong Dai",
+      "year": 2013,
+      "title": "A perfect example for the BFGS method",
+      "venue": "Mathematical Programming, Vol. 138, pp. 501-530",
+      "doi": "10.1007/s10107-012-0522-2",
+      "crossref_citations_verified_2026_12_07": 70
+    },
+    {
+      "id": "rodomanov_nesterov_2021",
+      "authors": "Anton Rodomanov and Yurii Nesterov",
+      "year": 2021,
+      "title": "Rates of superlinear convergence for classical quasi-Newton methods",
+      "venue": "Mathematical Programming, Vol. 194, pp. 159-190",
+      "doi": "10.1007/s10107-021-01622-5",
+      "arxiv_id": "2003.09174v3",
+      "openalex_citations_verified_2026_12_07": 76
+    },
+    {
+      "id": "jin_mokhtari_2023",
+      "authors": "Qiujiang Jin and Aryan Mokhtari",
+      "year": 2023,
+      "title": "Non-asymptotic superlinear convergence of standard quasi-Newton methods",
+      "venue": "Mathematical Programming, Vol. 200, pp. 425-473",
+      "doi": "10.1007/s10107-022-01887-4",
+      "arxiv_id": "2003.13607v4",
+      "openalex_citations_verified_2026_12_07": 65
+    }
+  ],
+  "per_theorem_novelty": {
+    "theorem_1_unit_step_phase_transitions_and_period4_cycle": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "The fixed-step gradient-descent objective contraction factor max((1 - alpha*mu)^2, (1 - alpha*L)^2) on 0 < alpha < 2/L over F_{mu,L} is given by Taylor, Hendrickx, and Glineur (JOTA 2018, Theorem 2.1, specialized to a zero nonsmooth term), building on Drori and Teboulle (2014) and Taylor, Hendrickx, and Glineur (2017). For the 1D real secant method, Garijo and Jarque (Nonlinearity 2019, Theorem B and Eq. (21)) and Gardini, Garijo, and Jarque (Mediterr. J. Math. 2021) already established regular secant period-2/3 exclusion and an attracting period-4 cycle whose symmetric nodes yield adjacent slopes (1, 3 + sqrt(5), 1) after sign reversal (so piecewise-linear interpolation recovers the critical threshold witness). Adaptive-step line-search-free BFGS rates were analyzed by Gao and Goldfarb (2019) and Yu, Gao, and Luo (arXiv:2509.22508v1, 2025).",
+      "novel_contribution": "Establishes the complete exact unit-step (alpha_k = 1) phase portrait for all secant-based quasi-Newton methods (BFGS, DFP, and L-BFGS(m) for every m >= 1) on F_{mu,L}(R): (1) certifies the exact 1-step objective ratio (kappa - 1)^2 across ALL kappa > 1 (covering kappa >= 2 via a 2-line L-smoothness certificate and kappa < 2 via explicit closed-form rank-at-most-2 LDL^T Gram matrices) with exact matching equality at EVERY step k >= 1 via an explicit globally C^{1,1} piecewise-quadratic construction (reducing at k = 1 to the two-piece quadratic f_asym), pinpointing the exact monotonicity threshold kappa = 2; (2) proves period-2/3 exclusion directly for strictly convex f in F_{mu,L}(R); and (3) proves the universal slope-ratio lower bound kappa >= 3 + sqrt(5) = 2*phi^2 over ALL even functions f in F_{mu,L}(R) (equivalently odd derivative g), realizes it via the globally C^{1,1} even Huber-quadratic with exact cycle objective mu*(3*kappa^2 - 7*kappa + 4)/2, and derives the exact above-threshold forward-invariant trapping-basin analysis with universal Jacobian T'(b_*) = -phi^{-2} for every kappa > 3 + sqrt(5)."
+    },
+    "theorem_2_spectral_envelopes_minimax_scaling_and_duality": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "The Byrd-Nocedal trace-determinant potential Psi(B) = tr(B) - ln det(B) (Byrd and Nocedal, SINUM 1989) and qualitative BFGS vs. DFP self-correction asymmetry (Powell 1986; Nocedal and Wright Ch. 6) are classical; condition-number bounds for safeguarded L-BFGS inverse-Hessian approximations were recently studied by Don Li (arXiv:2607.05836v1, 2026).",
+      "novel_contribution": "Derives three sharp, zero-gap exact algebraic spectral laws over F_{mu,L}(R^d) (d >= 2): (1) proves the exact closed-form spectrum of standard Liu-Nocedal scaled memoryless BFGS H_+^{L1}, establishing both the sharp condition-number ceiling kappa(H_+^{L1}) = (sqrt(R) + sqrt(R-1))^2 <= kappa and the palindromic-quartic spectral overshoot envelope [lambda_min^*, lambda_max^*] with lambda_min^* * lambda_max^* = 1/(mu*L) and exact asymptotic factor-2 overshoot lim_{kappa->inf} L*lambda_min^* = 1/2, lim_{kappa->inf} mu*lambda_max^* = 2 (attaining exact golden-ratio eigenvalues (3 +/- sqrt(5))/4 at kappa = 4); (2) derives the exact 3-branch 1-step condition-number frontier F_max^{BFGS}(gamma; mu, L) from B_0 = gamma*I with 1-line exact positive factorizations in all three branches, proving the unique minimax-optimal initial scaling is the arithmetic mean gamma_{BFGS}^* = (L + mu)/2 (uniquely achieving kappa_max(B_1^{BFGS}) = kappa, whereas gamma = L gives (32/27)*kappa, gamma = sqrt(mu*L) blows up as (4/27)*kappa^{3/2}, and gamma = mu blows up as (4/27)*kappa^2) and establishing exact harmonic-mean duality gamma_{DFP}^* = 2*mu*L/(L + mu) for DFP; and (3) proves the exact closed-form 2D isotropic eigenvalue duality spec(B_+^{BFGS}) = {1, b_1*b_2/(p*b_1 + (1-p)*b_2)} vs. spec(B_+^{DFP}) = {1, p*b_2 + (1-p)*b_1} yielding symmetric Theta(M) 1-step condition-number separations in both directions."
+    },
+    "theorem_3_wolfe_phase_transitions_and_nonquadratic_els": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "The exact-line-search contraction factor ((kappa^2 - 1)/(kappa^2 + 1))^2 in Theorem 3B follows from de Klerk, Glineur, and Taylor (Optim. Lett. 2017, Theorem 5.1; implemented in PEPit's inexact_gradient_exact_line_search.py) once our relative direction error |sin theta_k^{L1}| <= (kappa - 1)/(kappa + 1) is substituted. Full Broyden-class iterate equivalence under exact line search was established by Dixon (Math. Program. 1972). From a steepest-descent start B_0 = gamma*I, the 2-step ELS trajectory coincides with Fletcher-Reeves and Polak-Ribiere-Polyak NCG, whose numerical 2-step ELS underperformance was studied by Das Gupta, Freund, Sun, and Taylor (Math. Program. 2025). Global non-asymptotic BFGS rates and 2026 ELS/Wolfe counterexamples appear in Jin, Jiang, and Mokhtari (arXiv:2404.01267v2, arXiv:2404.16731v2), Liu, Li, and Wen (arXiv:2609.00596v1), Xu and Hu (arXiv:2611.02719v1), Liu, Wang, Wen, Zhang, and Yuan (arXiv:2608.21708v1), and Diao (arXiv:2609.09686v1).",
+      "novel_contribution": "Establishes three exact Wolfe and exact-line-search frontiers for quasi-Newton methods on F_{mu,L}(H): (1) derives the exact universal unit-step acceptance boundary kappa <= 2(1 - c_1)/(1 - c_2) (weak Wolfe) and kappa <= min(2(1 - c_1)/(1 - c_2), (1 + c_2)/(1 - c_2)) (strong Wolfe) with exact phase-boundary elbow 2*c_1 + c_2 = 1; (2) combines Theorem 2A's universal condition bound kappa(H_k^{L1}) <= kappa with Kantorovich's inequality to derive the sharp descent cosine floor cos theta_k^{L1} >= 2*sqrt(kappa)/(kappa + 1) and explicit non-asymptotic global Q-linear contraction for scaled memoryless BFGS at every step k >= 1 (1 - 8*c_1*(1 - c_2)/(kappa + 1)^2 under weak/strong Wolfe and an explicit closed-form rank-2 LDL^T Gram certificate matching de Klerk-Glineur-Taylor's factor under exact line search); and (3) provides an explicit exact-rational 4-point THG-certified 2D non-quadratic witness (ratio 985419/850934 at kappa = 2) and a closed-form parameterized epsilon-family proof (asymptotic ratio 4 as kappa -> 1^+) for 2-step ELS anti-acceleration, contrasted with an existential exact-rational step-1 direction separation among BFGS, DFP, and L-BFGS(m=1) under inexact strong Wolfe (tau_0 != 0)."
+    },
+    "theorem_4_two_sided_bfgs_lbfgs_dfp_separations": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "Slow transient behavior of BFGS and DFP on 2D quadratics was studied by Powell (Math. Program. 1986), and limited-memory BFGS convergence was established by Liu and Nocedal (Math. Program. 1989).",
+      "novel_contribution": "Establishes three exact, zero-float, non-asymptotic multi-way separations on strongly convex quadratics Q_{1,kappa}(R^2) and Q_{1,kappa}(R^3) under unit steps: (1) on f(x) = (1/2)(x_1^2 + kappa*x_2^2) with B_0 = kappa*I and x_0 = (1, 1), exact symbolic rational functions over Q(kappa) prove the 3-step exact asymptotic laws f(x_3^{BFGS}) ~ (1/2)*kappa^{-3}, f(x_3^{DFP}) ~ (1/8)*kappa^{-1}, and f(x_3^{L1}) ~ (1/8)*kappa (strict ascent by Theta(kappa) from curvature forgetting), yielding exact leading asymptotic separation ratios 1/4*kappa^2 (DFP/BFGS), 1/4*kappa^4 (L1/BFGS), and 1*kappa^2 (L1/DFP) (normalized limits 1/4, 1/4, 1); (2) on the dual initialization B_0 = I, x_0 = (1, 1/kappa), exact closed-form rational formulas valid for ALL kappa > 1 prove the reversed 2-step ratios f(x_2^{BFGS})/f(x_2^{DFP}) = ((kappa^2 + 1)/(kappa + 1))^2 > 1, f(x_2^{L1})/f(x_2^{DFP}) = (kappa - 1)^2 (so DFP beats L1 for all kappa > 2, ties at kappa = 2, and L1 beats DFP for 1 < kappa < 2), and f(x_2^{BFGS})/f(x_2^{L1}) = ((kappa^2 + 1)/(kappa^2 - 1))^2 > 1; and (3) on 3D quadratics diag(1, m, kappa) with B_0 = kappa*I, exact rational 5-step trajectories certify >970x separation of L-BFGS(m=2) vs. full-memory scaled BFGS (with strict ascent at step 5) and >1009x for L-BFGS(m=1)."
+    },
+    "theorem_5_powell_damping_and_inexact_secant_frontiers": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "Powell's damped BFGS update with theta_P = 1/5 was introduced by Powell (LNM 630, 1978) to preserve positive definiteness in SQP; damped L-BFGS variants for stochastic and nonconvex optimization have been analyzed in the modern literature (e.g., Wang et al. 2017; arXiv:2012.05783v1), and noisy BFGS with bounded gradient errors was analyzed by Xie, Byrd, and Nocedal (SIOPT 2020, arXiv:1901.09063v1).",
+      "novel_contribution": "Establishes three exact, zero-gap algebraic phase transitions for Powell-damped and inexact-secant BFGS: (1) over ALL L-smooth nonconvex functions (||y|| <= L*||s||, allowing arbitrary negative curvature s^T y <= 0) with B_0 = gamma*I and Lambda = L/gamma > 0, derives the exact universal two-branch condition-number ceiling F_max^{PBFGS}(Lambda, theta_P) with exact phase transition at Lambda = sqrt(theta_P) (where F_max = 4/theta_P, kappa_max = (2 - theta_P + 2*sqrt(1 - theta_P))/theta_P, and the damped and undamped ceilings tie), certified by exact rational SOS identities in both branches and matched with equality on explicit indefinite L-smooth 2D quadratics with spectrum {-L, +L} (including Pythagorean rational witnesses in both branches); (2) proves the exact geometric conditioning blowup kappa(B_k) = theta_P^{-k} of Powell-damped BFGS on negative-curvature saddle manifolds for any positive step sequence alpha_k > 0 (driving super-exponential divergence under unit steps alpha_k = 1); and (3) establishes the exact curvature-noise breakdown threshold delta < mu for undamped BFGS on F_{mu,L} vs. unconditional PD preservation and universal condition bound F_max^{PBFGS}((L + delta)/gamma, theta_P) for Powell-damped BFGS updated from B_0 = gamma*I."
+    }
+  },
+  "evidence": [
+    {
+      "venue": "A",
+      "id": "davidon_1959_1991_siopt",
+      "url": "https://doi.org/10.1137/0801001",
+      "summary": "William C. Davidon (1959/1991), Variable Metric Method for Minimization, ANL-5990 / SIOPT 1(1):1-17 (OpenAlex verified 792 citations).",
+      "notes": "Originates the variable-metric quasi-Newton framework (DFP update); does not establish exact 1-step spectral minimax scaling or finite-step non-asymptotic separations."
+    },
+    {
+      "venue": "A",
+      "id": "fletcher_powell_1963_cj",
+      "url": "https://doi.org/10.1093/comjnl/6.2.163",
+      "summary": "Roger Fletcher and Michael J. D. Powell (1963), A Rapidly Convergent Descent Method for Minimization, Comput. J. 6(2):163-168 (OpenAlex verified 5398 citations).",
+      "notes": "Formalizes the DFP quasi-Newton method and proves quadratic termination under exact line search; does not analyze unit-step 1D period-4 transitions or exact 1-step conditioning minimax."
+    },
+    {
+      "venue": "A",
+      "id": "broyden_1970_ima",
+      "url": "https://doi.org/10.1093/imamat/6.1.76",
+      "summary": "Charles G. Broyden (1970), The Convergence of a Class of Double-rank Minimization Algorithms 1. General Considerations, IMA J. Appl. Math. 6(1):76-90 (Crossref 2691 / OpenAlex 4122 citations).",
+      "notes": "Introduces the BFGS rank-2 Hessian update within Broyden's convex class."
+    },
+    {
+      "venue": "A",
+      "id": "fletcher_1970_cj",
+      "url": "https://doi.org/10.1093/comjnl/13.3.317",
+      "summary": "Roger Fletcher (1970), A new approach to variable metric algorithms, Comput. J. 13(3):317-322 (Crossref 3514 / OpenAlex 5218 citations).",
+      "notes": "Independently derives the BFGS update and studies convex-class variable metric updates."
+    },
+    {
+      "venue": "A",
+      "id": "goldfarb_1970_mcomp",
+      "url": "https://doi.org/10.1090/s0025-5718-1970-0258249-6",
+      "summary": "Donald Goldfarb (1970), A Family of Variable-Metric Methods Derived by Variational Means, Math. Comp. 24(109):23-26 (Crossref 2908 / OpenAlex 4433 citations).",
+      "notes": "Variational derivation of the BFGS update as minimum-Frobenius-norm secant projection."
+    },
+    {
+      "venue": "A",
+      "id": "shanno_1970_mcomp",
+      "url": "https://doi.org/10.1090/s0025-5718-1970-0274029-x",
+      "summary": "David F. Shanno (1970), Conditioning of Quasi-Newton Methods for Function Minimization, Math. Comp. 24(111):647-656 (OpenAlex 4999 citations).",
+      "notes": "Independently derives BFGS via conditioning analysis; does not derive the exact 3-branch F_{mu,L} 1-step condition ceiling or arithmetic-mean minimax theorem."
+    },
+    {
+      "venue": "A",
+      "id": "powell_1978_damped_lnm",
+      "url": "https://doi.org/10.1007/bfb0067703",
+      "summary": "Michael J. D. Powell (1978), A fast algorithm for nonlinearly constrained optimization calculations, LNM 630:144-157 (OpenAlex 1915 citations).",
+      "notes": "Introduces Powell damping for BFGS with theta_P = 1/5 to preserve positive definiteness; Theorem 5 derives the exact nonconvex two-branch condition ceiling and Lambda = sqrt(theta_P) phase transition."
+    },
+    {
+      "venue": "A",
+      "id": "powell_1986_mp",
+      "url": "https://doi.org/10.1007/bf01582161",
+      "summary": "Michael J. D. Powell (1986), How bad are the BFGS and DFP methods when the objective function is quadratic?, Math. Program. 34:34-47 (Crossref 80 citations).",
+      "notes": "Analyzes transient eigenvalue dynamics of BFGS and DFP on 2D quadratics under exact line search and unit steps; Theorems 2C and 4 complement this with closed-form 1-step, 2-step, and 3-step exact rational separations."
+    },
+    {
+      "venue": "A",
+      "id": "byrd_nocedal_yuan_1987_sinum",
+      "url": "https://doi.org/10.1137/0724077",
+      "summary": "Richard H. Byrd, Jorge Nocedal, and Ya-Xiang Yuan (1987), Global Convergence of a Class of Quasi-Newton Methods on Convex Problems, SINUM 24(5):1171-1190 (OpenAlex 380 citations).",
+      "notes": "Proves asymptotic global convergence of the restricted Broyden class (excluding DFP) on convex problems under Wolfe line search."
+    },
+    {
+      "venue": "A",
+      "id": "byrd_nocedal_1989_sinum",
+      "url": "https://doi.org/10.1137/0726042",
+      "summary": "Richard H. Byrd and Jorge Nocedal (1989), A Tool for the Analysis of Quasi-Newton Methods with Application to Unconstrained Minimization, SINUM 26(3):727-739 (OpenAlex 417 citations).",
+      "notes": "Introduces the trace-logdet potential Psi(B) = tr(B) - ln det(B) for BFGS global convergence; Theorem 2C certifies exact rational envelopes for Psi(B_+) - Psi(B)."
+    },
+    {
+      "venue": "A",
+      "id": "liu_nocedal_1989_mp",
+      "url": "https://doi.org/10.1007/bf01589116",
+      "summary": "Dong C. Liu and Jorge Nocedal (1989), On the limited memory BFGS method for large scale optimization, Math. Program. 45:503-528 (Crossref 7289 / OpenAlex 11157 citations).",
+      "notes": "Introduces L-BFGS with dynamic scaling sigma_k = (s_{k-1}^T y_{k-1})/||y_{k-1}||^2 and proves R-linear convergence on strongly convex functions; Theorems 2A, 3B, and 4 establish exact spectral envelopes, explicit non-asymptotic Q-linear rates, and exact 2D/3D separations."
+    },
+    {
+      "venue": "A",
+      "id": "xu_hu_2026_arxiv",
+      "url": "https://arxiv.org/abs/2611.02719v1",
+      "summary": "Jiawei Xu and Jiang Hu (2026-11-02), A counterexample to a three-step convergence bound for BFGS with exact line search, arXiv:2611.02719v1.",
+      "notes": "Constructs a globally strongly convex C^infty(R^3) function with (1/2)I <= nabla^2 f <= (3/2)I disproving the 3-step superlinear error estimate ||x_{k+3}|| / (||x_{k+2}|| ||x_k||) bounded; strictly complementary to our 1-step/2-step exact PEP frontiers and unit-step period-4 transitions."
+    },
+    {
+      "venue": "A",
+      "id": "xie_2026_arxiv",
+      "url": "https://arxiv.org/abs/2611.39599v1",
+      "summary": "Yuchen Xie (2026-11-29), BFGS on Convex Nonsmooth Functions: Convergence and Failure, arXiv:2611.39599v1.",
+      "notes": "Analyzes full BFGS with Armijo-weak-Wolfe line search on nonsmooth convex functions via principal minors of H_k; our theorems focus strictly on smooth F_{mu,L} and L-smooth nonconvex classes."
+    },
+    {
+      "venue": "A",
+      "id": "asl_overton_2026_arxiv",
+      "url": "https://arxiv.org/abs/2611.10284v1",
+      "summary": "Azam Asl and Michael L. Overton (2026-11-06), Memoryless BFGS on a nonsmooth convex function: two new results, arXiv:2611.10284v1.",
+      "notes": "Studies scaled memoryless BFGS (L-BFGS-1) with Armijo-Wolfe line search on unbounded-below nonsmooth convex functions; complementary to our smooth F_{mu,L} spectral envelope and Q-linear contraction laws."
+    },
+    {
+      "venue": "A",
+      "id": "lai_2026_arxiv",
+      "url": "https://arxiv.org/abs/2610.34087v2",
+      "summary": "Lexiao Lai (2026-10-25, rev. 2026-11-04), BFGS can converge to non-Clarke-stationary points with positive probability, arXiv:2610.34087v2.",
+      "notes": "Constructs a locally Lipschitz semialgebraic function on R^2 where Armijo-Wolfe BFGS converges to a non-Clarke-stationary point from an open set of initializations, disproving the 2013 Lewis-Overton almost-sure stationarity conjecture."
+    },
+    {
+      "venue": "A",
+      "id": "li_2026_arxiv",
+      "url": "https://arxiv.org/abs/2607.05836v1",
+      "summary": "Don Li (2026-07-07), On the Condition Number Upper Bound of the L-BFGS Inverse Hessian Approximation Matrix with a Two-Sided Geometric Envelope Safeguarding Mechanism, arXiv:2607.05836v1.",
+      "notes": "Proposes Two-Sided L-BFGS with explicit eigenvalue safeguarding to bound kappa(H_k); our Theorem 2A proves exact unsafeguarded 1-step spectral overshoot and sharp condition number kappa(H_+^{L1}) <= kappa over F_{mu,L}."
+    },
+    {
+      "venue": "B",
+      "id": "dai_2002_siopt",
+      "url": "https://doi.org/10.1137/s1052623401383455",
+      "summary": "Yu-Hong Dai (2002), Convergence Properties of the BFGS Algorithm, SIOPT 13(3):693-701 (OpenAlex 399 citations).",
+      "notes": "Forward citation to Byrd-Nocedal (1989) establishing the first nonconvex Wolfe BFGS non-convergence counterexample (for small Armijo c_1)."
+    },
+    {
+      "venue": "B",
+      "id": "mascarenhas_2004_mp",
+      "url": "https://doi.org/10.1007/s10107-003-0421-7",
+      "summary": "Walter F. Mascarenhas (2004), The BFGS method with exact line searches fails for non-convex objective functions, Math. Program. 99:49-61 (OpenAlex 144 citations).",
+      "notes": "Forward citation proving exact-line-search BFGS fails on smooth nonconvex objectives in R^4."
+    },
+    {
+      "venue": "B",
+      "id": "dai_2013_mp",
+      "url": "https://doi.org/10.1007/s10107-012-0522-2",
+      "summary": "Yu-Hong Dai (2013), A perfect example for the BFGS method, Math. Program. 138:501-530 (Crossref 70 citations).",
+      "notes": "Forward citation analyzing BFGS non-convergence mechanisms on nonconvex functions."
+    },
+    {
+      "venue": "B",
+      "id": "rodomanov_nesterov_2021_mp",
+      "url": "https://doi.org/10.1007/s10107-021-01622-5",
+      "summary": "Anton Rodomanov and Yurii Nesterov (2021/2022), Rates of superlinear convergence for classical quasi-Newton methods, Math. Program. 194:159-190 (arXiv:2003.09174v3; OpenAlex 76 citations; distinct from their greedy quasi-Newton paper arXiv:2002.00657v3).",
+      "notes": "Forward citation establishing the first local non-asymptotic superlinear convergence rates for classical BFGS and DFP."
+    },
+    {
+      "venue": "B",
+      "id": "dixon_1972_mp",
+      "url": "https://doi.org/10.1007/BF01584554",
+      "summary": "L. C. W. Dixon (1972), Quasi-newton algorithms generate identical points, Math. Program. 2:383-387.",
+      "notes": "Establishes full Broyden-class iterate equivalence under exact line search, explaining the step-1 coincidence of BFGS and DFP in Theorem 3C."
+    },
+    {
+      "venue": "B",
+      "id": "de_klerk_glineur_taylor_2017_ol",
+      "url": "https://doi.org/10.1007/s11590-016-1087-4",
+      "summary": "Etienne de Klerk, Francois Glineur, and Adrien B. Taylor (2017), On the worst-case complexity of the gradient method with exact line search for smooth strongly convex functions, Optim. Lett. 11(6):1185-1199.",
+      "notes": "Theorem 5.1 proves the exact-line-search contraction rate under bounded relative gradient/direction error, directly recovering Theorem 3B(2)'s factor ((kappa^2 - 1)/(kappa^2 + 1))^2 upon substituting Theorem 2A + Kantorovich's floor |sin theta_k^{L1}| <= (kappa - 1)/(kappa + 1)."
+    },
+    {
+      "venue": "B",
+      "id": "taylor_hendrickx_glineur_2018_jota",
+      "url": "https://doi.org/10.1007/s10957-018-1298-1",
+      "summary": "Adrien B. Taylor, Julien M. Hendrickx, and Francois Glineur (2018), Exact Worst-Case Convergence Rates of the Proximal Gradient Method for Composite Convex Minimization, J. Optim. Theory Appl. 178(2):455-476.",
+      "notes": "Theorem 2.1 yields the fixed-step objective contraction factor max((1 - alpha*mu)^2, (1 - alpha*L)^2) on 0 < alpha < 2/L when specialized to a zero nonsmooth term, directly credited in Theorem 1A."
+    },
+    {
+      "venue": "B",
+      "id": "garijo_jarque_2019_nonlinearity",
+      "url": "https://doi.org/10.1088/1361-6544/ab2f55",
+      "summary": "Antonio Garijo and Xavier Jarque (2019), Global dynamics of the real secant method, Nonlinearity 32(8):2941-2959.",
+      "notes": "Theorem B and Eq. (21) establish regular secant period-2/3 exclusion and an attracting period-4 cycle whose symmetric nodes give adjacent slopes (1, 3 + sqrt(5), 1) after sign reversal; Theorem 1C credits this geometry and adds the universal slope-ratio lower bound kappa >= 3 + sqrt(5) over all even f in F_{mu,L}(R) and above-threshold trapping basins."
+    },
+    {
+      "venue": "B",
+      "id": "gardini_garijo_jarque_2021_mjm",
+      "url": "https://doi.org/10.1007/s00009-021-01845-y",
+      "summary": "Laura Gardini, Antonio Garijo, and Xavier Jarque (2021), Topological Properties of the Immediate Basins of Attraction for the Secant Method, Mediterr. J. Math. 18:170.",
+      "notes": "Analyzes immediate basins of attraction of the real secant method including period-4 dynamics; credited alongside Garijo and Jarque (2019) in Theorem 1C."
+    },
+    {
+      "venue": "B",
+      "id": "das_gupta_freund_sun_taylor_2025_mp",
+      "url": "https://doi.org/10.1007/s10107-024-02127-7",
+      "summary": "Shuvomoy Das Gupta, Robert M. Freund, Xu Andy Sun, and Adrien B. Taylor (2025), Nonlinear conjugate gradient methods: worst-case convergence rates via computer-assisted analyses, Math. Program.",
+      "notes": "Studies exact-line-search worst-case behavior of Fletcher-Reeves and Polak-Ribiere-Polyak NCG numerically (which coincide at step 1 with ELS BFGS/DFP/L1 from B_0 = gamma*I); Theorem 3C contributes exact rational THG witnesses and a closed-form parameterized epsilon-family proof."
+    },
+    {
+      "venue": "C",
+      "id": "xie_byrd_nocedal_2019_arxiv",
+      "url": "https://arxiv.org/abs/1901.09063v1",
+      "summary": "Yuchen Xie, Richard Byrd, and Jorge Nocedal (2019-01-25; SIOPT 2020), Analysis of the BFGS Method with Errors, arXiv:1901.09063v1.",
+      "notes": "Analyzes BFGS under bounded gradient/function noise with lengthened secant intervals; directly relevant context for Theorem 5C's exact curvature-noise threshold delta < mu and Powell-damped noise ceiling."
+    },
+    {
+      "venue": "B",
+      "id": "jin_mokhtari_2023_mp",
+      "url": "https://doi.org/10.1007/s10107-022-01887-4",
+      "summary": "Qiujiang Jin and Aryan Mokhtari (2023), Non-asymptotic superlinear convergence of standard quasi-Newton methods, Math. Program. 200:425-473 (arXiv:2003.13607v4; OpenAlex 65 citations).",
+      "notes": "Forward citation establishing condition-number-free local non-asymptotic superlinear rates for classical BFGS and DFP."
+    },
+    {
+      "venue": "C",
+      "id": "jin_jiang_mokhtari_2024_els",
+      "url": "https://arxiv.org/abs/2404.01267v2",
+      "summary": "Qiujiang Jin, Ruichen Jiang, and Aryan Mokhtari (2024-04-01), Non-asymptotic Global Convergence Rates of BFGS with Exact Line Search, arXiv:2404.01267v2.",
+      "notes": "Targeted arXiv sweep hit: derives global three-phase linear and superlinear convergence rates for exact-line-search BFGS and DFP; does not give exact PEP Gram certificates, unit-step period-4 phase transitions, or exact 1-step minimax conditioning."
+    },
+    {
+      "venue": "C",
+      "id": "jin_jiang_mokhtari_2024_wolfe",
+      "url": "https://arxiv.org/abs/2404.16731v2",
+      "summary": "Qiujiang Jin, Ruichen Jiang, and Aryan Mokhtari (2024-04-25), Non-asymptotic Global Convergence Analysis of BFGS with the Armijo-Wolfe Line Search, arXiv:2404.16731v2.",
+      "notes": "Targeted arXiv sweep hit: proves explicit global linear (1 - 1/kappa)^t and superlinear O((1/t)^t) rates for Armijo-Wolfe BFGS; does not derive exact unit-step acceptance boundaries, memoryless L-BFGS spectral overshoot, or exact 2-step/3-step separations."
+    },
+    {
+      "venue": "C",
+      "id": "yu_gao_luo_2025_arxiv",
+      "url": "https://arxiv.org/abs/2509.22508v1",
+      "summary": "Jianjiang Yu, Weiguo Gao, and Luo Luo (2025-09-26), Explicit Global Convergence Rates of BFGS without Line Search, arXiv:2509.22508v1.",
+      "notes": "Targeted arXiv sweep hit: analyzes adaptive-step line-search-free BFGS (following Gao and Goldfarb 2019); complementary to our Theorem 1 exact unit-step (alpha_k = 1) monotonicity threshold kappa = 2 and universal period-4 cycle threshold kappa = 3 + sqrt(5)."
+    },
+    {
+      "venue": "D",
+      "id": "pepit_github_audit_2026",
+      "url": "https://github.com/PerformanceEstimation/PEPit",
+      "summary": "Live GitHub tree audit of PerformanceEstimation/PEPit (default branch master, pushed 2026-05-21) verified 2026-12-07.",
+      "notes": "PEPit includes inexact_gradient_exact_line_search.py implementing de Klerk, Glineur, and Taylor (2017, Theorem 5.1) for noisy exact line search (credited in Theorem 3B); zero BFGS, L-BFGS, DFP, Powell-damping, or quasi-Newton PEP examples exist in PEPit as of 2026-12-07."
+    },
+    {
+      "venue": "D",
+      "id": "autolyap_github_audit_2026",
+      "url": "https://github.com/AutoLyap/AutoLyap",
+      "summary": "Live GitHub tree audit of AutoLyap/AutoLyap (default branch main, pushed 2026-10-12) verified 2026-12-07.",
+      "notes": "Zero BFGS, L-BFGS, DFP, or quasi-Newton Lyapunov modules exist in AutoLyap as of 2026-12-07."
+    },
+    {
+      "venue": "E",
+      "id": "liu_li_wen_2026_els_qorder",
+      "url": "https://arxiv.org/abs/2609.00596v1",
+      "summary": "Benqi Liu, Chenyi Li, and Zaiwen Wen (2026-09-01), The Minimum Q-Order of BFGS with Exact Line Search Is One, arXiv:2609.00596v1.",
+      "notes": "Recent 2026 preprint analyzing exact-line-search BFGS local convergence Q-order; complements Xu and Hu (arXiv:2611.02719v1) and our Theorem 3C non-quadratic 2-step ELS analysis."
+    },
+    {
+      "venue": "E",
+      "id": "diao_2026_strong_wolfe_bfgs",
+      "url": "https://arxiv.org/abs/2609.09686v1",
+      "summary": "Rui Diao (2026-09-09), Counterexamples for BFGS-type methods under arbitrary strong Wolfe constants, arXiv:2609.09686v1.",
+      "notes": "Recent 2026 preprint: constructs bounded-below nonconvex C^infty(R^2) counterexamples for BFGS, L-BFGS, and Broyden positive class under arbitrary strong Wolfe parameters 0 < c_1 < c_2 < 1, resolving Dai's 2002 open question; strictly nonconvex, whereas our Theorems 1-4 study F_{mu,L} and Theorem 5 studies Powell-damped conditioning."
+    },
+    {
+      "venue": "E",
+      "id": "liu_wang_wen_zhang_yuan_2026_dfp",
+      "url": "https://arxiv.org/abs/2608.21708v1",
+      "summary": "Benqi Liu, Zichen Wang, Zaiwen Wen, Liwei Zhang, and Yaxiang Yuan (2026-08-22), A counterexample to global convergence of classical DFP under the standard strong Wolfe conditions, arXiv:2608.21708v1.",
+      "notes": "Recent 2026 preprint: disproves global convergence of classical DFP on uniformly convex C^2(R^2) functions with (1/2)I <= nabla^2 f <= (3/2)I under strong Wolfe conditions with 0 < c_1 < 2/3 <= c_2 < 1; strictly complementary to our exact unit-step, 1-step minimax conditioning, and finite-step BFGS/DFP/L-BFGS separations."
+    },
+    {
+      "venue": "E",
+      "id": "jin_mokhtari_2025_self_concordant",
+      "url": "https://arxiv.org/abs/2507.00361v2",
+      "summary": "Qiujiang Jin and Aryan Mokhtari (2025-07-01), Affine-Invariant Global Non-Asymptotic Convergence Analysis of BFGS under Self-Concordance, arXiv:2507.00361v2.",
+      "notes": "Recent 2025 preprint: proves affine-invariant global linear and superlinear rates for weak-Wolfe BFGS on strongly self-concordant convex functions."
+    },
+    {
+      "venue": "E",
+      "id": "zenodo_sweep_2026",
+      "url": "https://zenodo.org/api/records",
+      "summary": "Attempted Zenodo API check on 2026-12-07 for exact PEP, phase-transition, and minimax conditioning records on BFGS, L-BFGS, and DFP.",
+      "notes": "Zenodo API endpoints experienced access denial / rate limiting on compound queries; absence of Zenodo hits is therefore recorded as an unresolved coverage caveat rather than a negative confirmation."
+    }
+  ],
+  "unresolved_gaps": [
+    "Paywalled historical proceedings for Powell (1976, SIAM-AMS Proceedings Vol. 9) and older printed volumes of Numerical Analysis (Dundee) were verified through secondary citations and Crossref/OpenAlex metadata rather than full-text PDF inspection.",
+    "Non-English optimization journals and unindexed institutional technical reports from 1970-1990 were not exhaustively full-text searched.",
+    "Zenodo API access denial / rate limiting and Crossref / citation-API rate limits restricted automated full-coverage negative searches across Zenodo and some DOI metadata endpoints."
+  ],
+  "recall_caveat": "PARTIAL_OVERLAP reflects honest attribution of all classical baselines (Davidon 1959, Fletcher-Powell 1963, BFGS 1970, Dixon 1972, Powell 1978/1986, Byrd-Nocedal 1989, Liu-Nocedal 1989), direct PEP/secant/noisy-BFGS overlaps (de Klerk-Glineur-Taylor 2017, Taylor-Hendrickx-Glineur 2018, Garijo-Jarque 2019, Gardini-Garijo-Jarque 2021, Xie-Byrd-Nocedal 2019/2020, Das Gupta-Freund-Sun-Taylor 2025), and recent 2021-2026 non-asymptotic/counterexample preprints (Rodomanov-Nesterov arXiv:2003.09174v3, Jin-Jiang-Mokhtari, Liu-Li-Wen arXiv:2609.00596v1, Xu-Hu, Liu-Wang-Wen-Zhang-Yuan, Diao, Li, Xie, Asl-Overton, Lai). Absence of exact matches for our novel frontiers across venues A-E does not mathematically guarantee that an equivalent identity has never appeared in unindexed lecture notes or monographs."
+}
