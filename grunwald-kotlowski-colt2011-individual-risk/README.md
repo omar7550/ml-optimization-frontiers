@@ -28,7 +28,7 @@ Requires only Python 3 (pure standard library: `int` and `fractions.Fraction`, A
 
 ## Files
 
-- `proof.md` — Complete mathematical proofs, exact scope, and verification table.
+- `proof.pdf` — Complete mathematical proofs, exact scope, and verification table.
 - `verify.py` — Standalone zero-float exact-rational verifier (7 suites, 13,740 exhaustive Theorem 1 sequences, 1,024 Theorem 2 pairs, strict outward-rounded interval bounds).
 - `prior-art.json` — Structured prior-art and OpenAlex forward-citation record.
 - `verify.sh` — One-command reproducibility wrapper.

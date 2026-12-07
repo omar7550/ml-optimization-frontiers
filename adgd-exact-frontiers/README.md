@@ -30,7 +30,7 @@ Expected output: `ALL CHECKS PASSED: 6507 passed, 0 failed.`
 
 ## Files
 
-- `proof.md` — Complete mathematical proofs, exact literature attribution, and open-scope caveats.
+- `proof.pdf` — Complete mathematical proofs, exact literature attribution, and open-scope caveats.
 - `verify.py` — Standalone exact rational & certified interval verifier (`6,507/6,507` passing checks).
 - `prior-art.json` — Literature verification and overlap ledger.
 - `verify.sh` — Reproducible verification entrypoint.

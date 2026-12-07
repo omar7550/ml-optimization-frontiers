@@ -7,7 +7,7 @@ Self-contained proofs and an exact, zero-float, pure-stdlib Python verifier reso
   - J.-B. Hiriart-Urruty & A. Seeger, *A Variational Approach to Copositive Matrices*, *SIAM Review* **52**(4):593–629, 2010 (`DOI:10.1137/090750391`).
   - F. Goldberg & N. Shaked-Monderer, *On the maximal angle between copositive matrices*, *Electronic Journal of Linear Algebra* **27**:837–850, 2014 (`DOI:10.13001/1081-3810.2842`, `arXiv:1307.7519v2`), Section 6, Remark 2.
 
-## Main Results (`proof.md`)
+## Main Results (`proof.pdf`)
 
 1. **Theorem 1 (Universal Maximal-Angle Reduction for Sums of Acute Cones):**
    For any two nonempty acute convex cones $K_1, K_2$ in any real inner product space with non-acute sum ($c_* > 0$), $\theta_{\max}(K_1 + K_2) = \gamma(K_1, K_2) = \arccos(-c_*)$; in finite dimension with closed $K_1, K_2$ and pointed non-acute $K_1 + K_2$, $\theta_{\max}(K_1 + K_2)$ is always attained at a pure pair $(u, v) \in K_1 \times K_2$. Proposition 1.1 proves sharpness of both hypotheses via exact rational 3D counterexamples.
@@ -38,7 +38,7 @@ Run the standalone pure-stdlib exact verifier (Python 3.10+, zero third-party de
 
 ## Files
 
-- `proof.md` — Complete self-contained proofs of Theorems 1–4 and all supporting lemmas.
+- `proof.pdf` — Complete self-contained proofs of Theorems 1–4 and all supporting lemmas.
 - `verify.py` — Standalone exact verifier (1,240 checks).
 - `prior-art.json` — Literature survey and prior-art attribution record.
 - `verify.sh` — Reproducible verification entry point.

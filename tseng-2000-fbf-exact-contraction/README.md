@@ -2,7 +2,7 @@
 
 Exact closed-form performance-estimation theorems and machine-verified rational sum-of-squares ($LDL^\top$) proofs for Paul Tseng's Forward–Backward–Forward (FBF) splitting method (*SIAM J. Control Optim.* 38(2):431–446, 2000, DOI `10.1137/S0363012998338806`) on monotone inclusions $0 \in A(x) + B(x)$ with $A \in \mathcal{M}_{\mu_A}(\mathcal{H})$ and $B \in \mathcal{M}_{\mu_B}(\mathcal{H}) \cap \mathcal{L}_L(\mathcal{H})$.
 
-## Main Results (`proof.md`)
+## Main Results (`proof.pdf`)
 
 1. **Theorem 1 — Universal Exact 1-Step Contraction of Tseng's FBF:**
    For all $\mu_A \ge 0$, $0 \le \mu_B \le L$, $\mu = \mu_A + \mu_B > 0$, and $\gamma \in (0, 1/L)$, the exact worst-case 1-step contraction factor is
@@ -30,7 +30,7 @@ Exact closed-form performance-estimation theorems and machine-verified rational 
 
 ## Files
 
-- `proof.md` — Complete self-contained proofs, honest scope, open questions, and references.
+- `proof.pdf` — Complete self-contained proofs, honest scope, open questions, and references.
 - `verify.py` — Standalone exact rational verification suite (`python3 -I -O verify.py`).
 - `prior-art.json` — Live citation pedigree and literature/repository prior-art audit log.
 - `verify.sh` — Reproducible verification entry point.

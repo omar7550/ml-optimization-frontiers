@@ -8,7 +8,7 @@ Analytic proof and standalone zero-float rational verifier addressing both open 
 - **Measured VIQs:** Adaptive $\Omega((k \log k)/\varepsilon^2)$ lower bound via telescoping $SO(2, \mathbb{Q})$ rotations.
 - **Structural Barriers:** Legal 3-wire padded $m$-wire full-$\rho$ ($4m - 2$ gates, Theorem 4b) and $2m$-qubit GHZ phase-erasure (Theorem 4c) barriers.
 
-All scope qualifications (exact complex state-vector oracle and query-label ancilla ordering) are stated explicitly in `proof.md`.
+All scope qualifications (exact complex state-vector oracle and query-label ancilla ordering) are stated explicitly in `proof.pdf`.
 
 ## Reproduction
 
@@ -20,7 +20,7 @@ Requires Python 3.10+ (standard library only; zero floating-point arithmetic):
 
 ## Contents
 
-- `proof.md` — Complete proof and scope statement.
+- `proof.pdf` — Complete proof and scope statement.
 - `verify.py` — Standalone AST-audited zero-float verifier.
 - `prior-art.json` — Literature check record.
 - `verify.sh` — One-command verification entry point.

@@ -1,6 +1,6 @@
 # Exact PEP, 3D Linearized-ALM Stability Region, Critical-Damping PMM Acceleration, and Weakly Convex Penalty-Threshold Frontiers
 
-Self-contained mathematical proofs (`proof.md`), prior-art audit (`prior-art.json`), and zero-float pure-stdlib rational verifier (`verify.py`) establishing four exact, zero-gap theorems for equality-constrained optimization with Exact Augmented Lagrangian Method (`ALM`), Linearized Augmented Lagrangian Method (`L-ALM`), and the Proximal Method of Multipliers (`PMM`).
+Self-contained mathematical proofs (`proof.pdf`), prior-art audit (`prior-art.json`), and zero-float pure-stdlib rational verifier (`verify.py`) establishing four exact, zero-gap theorems for equality-constrained optimization with Exact Augmented Lagrangian Method (`ALM`), Linearized Augmented Lagrangian Method (`L-ALM`), and the Proximal Method of Multipliers (`PMM`).
 
 ## Main Results
 
@@ -31,7 +31,7 @@ Runs **868 exact checks** across five sections (`222, 134, 96, 102, 314`) includ
 
 ## Files
 
-- `proof.md` — Full self-contained theorem statements and proofs.
+- `proof.pdf` — Full self-contained theorem statements and proofs.
 - `verify.py` — Standalone zero-float Python 3 standard-library verifier.
 - `prior-art.json` — Structured five-venue literature audit and per-theorem novelty classification.
 - `verify.sh` — Reproducible verification entry point.

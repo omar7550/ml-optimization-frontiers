@@ -30,7 +30,7 @@ Requires only Python 3.10+ (standard library only; zero floating-point arithmeti
 
 ## Files
 
-- [`proof.md`](proof.md) — Complete proofs of Theorems 1–4, predecessor attribution, and oracle-model scope notes.
+- [`proof.pdf`](proof.pdf) — Complete proofs of Theorems 1–4, predecessor attribution, and oracle-model scope notes.
 - [`verify.py`](verify.py) — Zero-float exact-rational verifier checking 8 suites across Theorems 1–4 (including exact rank-1/rank-2 `LDL^T` duals, span & non-span resisting oracles, all 5 regimes of $N=2$ GPPM, $N=3$ $\mathbb{Q}(\sqrt{7})$ & all-$N \ge 3$ $\mathbb{Q}(i)$ Standard PPM witnesses, PDHG, ADMM lifted initialization, and Huber cocoercive witnesses).
 - [`prior-art.json`](prior-art.json) — Literature and prior-art sweep record.
 - [`verify.sh`](verify.sh) — One-command reproduction entry point.

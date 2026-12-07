@@ -1,6 +1,6 @@
 # Exact Polyhedral Embedding Dimension, Golden-Ratio Sub-$\log_2 n$ Embeddings, and Neighborly Phase Transitions for Multiclass Classification with an Abstain Option
 
-This repository contains a self-contained mathematical proof (`proof.md`), a standalone zero-dependency exact verifier (`verify.py`, pure Python 3 standard library using `fractions.Fraction` and exact ordered $\mathbb{Q}(\sqrt{5})$ arithmetic, zero `assert` statements, zero floating-point operations in any mathematical certificate check), and a structured prior-art record (`prior-art.json`) studying the polyhedral embedding dimension $\operatorname{embdim}(\ell_\alpha^{(n)})$ of the $n$-class classification loss with an abstain option across $\alpha \in (0, 1 - 1/n)$, anchored to:
+This repository contains a self-contained mathematical proof (`proof.pdf`), a standalone zero-dependency exact verifier (`verify.py`, pure Python 3 standard library using `fractions.Fraction` and exact ordered $\mathbb{Q}(\sqrt{5})$ arithmetic, zero `assert` statements, zero floating-point operations in any mathematical certificate check), and a structured prior-art record (`prior-art.json`) studying the polyhedral embedding dimension $\operatorname{embdim}(\ell_\alpha^{(n)})$ of the $n$-class classification loss with an abstain option across $\alpha \in (0, 1 - 1/n)$, anchored to:
 
 - **H. G. Ramaswamy, A. Tewari, and S. Agarwal (2018)**, *"Consistent Algorithms for Multiclass Classification with an Abstain Option"*, *Electron. J. Stat.* **12**(1):530–554, DOI `10.1214/17-EJS1388` (`arXiv:1505.04137`);
 - **H. G. Ramaswamy and S. Agarwal (2016)**, *"Convex Calibration Dimension for Multiclass Loss Matrices"*, *JMLR* **17**(14):1–45 (`arXiv:1408.2764`);
@@ -31,7 +31,7 @@ Runs `python3 -I -O verify.py` (Python 3.10+ standard library only: `fractions.F
 
 ## Files
 
-- `proof.md` — Complete self-contained proofs of Lemma 1, Theorems 1–3, Corollary 1.1, and honest scope caveats.
+- `proof.pdf` — Complete self-contained proofs of Lemma 1, Theorems 1–3, Corollary 1.1, and honest scope caveats.
 - `verify.py` — Standalone pure-stdlib exact `Fraction` / $\mathbb{Q}(\sqrt{5})$ verifier (61,176 checks).
 - `verify.sh` — Reproducible verification entry point (`python3 -I -O verify.py`).
 - `prior-art.json` — Structured five-angle prior-art and citation record.

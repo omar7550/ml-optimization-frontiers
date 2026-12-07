@@ -30,7 +30,7 @@ Requires only Python 3.10+ (standard library only; zero floating-point arithmeti
 
 ## Files
 
-- [`proof.md`](proof.md) — Complete self-contained proofs of Theorems 1–3, predecessor attribution, and scope notes.
+- [`proof.pdf`](proof.pdf) — Complete self-contained proofs of Theorems 1–3, predecessor attribution, and scope notes.
 - [`verify.py`](verify.py) — Zero-float exact-rational verifier checking 873 gates across Theorems 1–3 (including exact `LDL^T`, exact C-CD cycles, exact `B_6` projection & normality, concrete `(C_1, C_2)` refutation witnesses, and negative controls).
 - [`prior-art.json`](prior-art.json) — Literature and prior-art sweep record.
 - [`verify.sh`](verify.sh) — One-command reproduction entry point.

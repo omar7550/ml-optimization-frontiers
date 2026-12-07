@@ -23,7 +23,7 @@ Requires Python 3.10+ (standard library only; zero floating-point arithmetic):
 
 ## Contents
 
-- `proof.md` — Complete mathematical proof, exact identities, and scope statement.
+- `proof.pdf` — Complete mathematical proof, exact identities, and scope statement.
 - `verify.py` — Standalone zero-float Python verifier.
 - `prior-art.json` — Literature check record.
 - `verify.sh` — One-command verification entry point.

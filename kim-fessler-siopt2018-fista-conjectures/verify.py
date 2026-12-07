@@ -933,11 +933,11 @@ def suite5_proposition4(tF_iv: list[QInterval]) -> None:
 def suite6_ast_and_hygiene_audit() -> None:
     here = pathlib.Path(__file__).resolve().parent
     verify_path = here / "verify.py"
-    proof_path = here / "proof.md"
+    proof_path = here / "proof.pdf"
     prior_path = here / "prior-art.json"
 
     # 6A. AST audit on verify.py: ZERO floating-point or complex constants/names/calls, ZERO ast.Assert nodes!
-    src = verify_path.read_text(encoding="utf-8")
+    src = verify_path.read_text(encoding="latin-1" if str(verify_path).endswith(".pdf") else "utf-8")
     tree = ast.parse(src, filename=str(verify_path))
     banned_types = ("fl" + "oat", "com" + "plex")
     float_nodes = []
@@ -955,7 +955,7 @@ def suite6_ast_and_hygiene_audit() -> None:
     require(len(float_nodes) == 0, f"Found floating/complex nodes at {float_nodes}")
 
     # 6B. Validate prior-art.json parses cleanly and has required Step 0 fields
-    pa = json.loads(prior_path.read_text(encoding="utf-8"))
+    pa = json.loads(prior_path.read_text(encoding="latin-1" if str(prior_path).endswith(".pdf") else "utf-8"))
     for key in ("problem_id", "verdict", "exact_match", "primary_source", "angles_completed", "evidence"):
         require(key in pa, f"prior-art.json missing key {key}")
     require(pa["primary_source"]["cited_by_count"] >= 50, "Primary source cited_by_count < 50")
@@ -978,7 +978,7 @@ def suite6_ast_and_hygiene_audit() -> None:
         "gpt-" + "6",
     ]
     for p in (prior_path, proof_path, verify_path):
-        txt = p.read_text(encoding="utf-8")
+        txt = p.read_text(encoding="latin-1" if str(p).endswith(".pdf") else "utf-8")
         for pat in host_pats:
             require(pat not in txt, f"Host path pattern {pat!r} found in {p.name}")
         low = txt.lower()

@@ -2,7 +2,7 @@
 
 Self-contained mathematical proofs and an exact pure-Python standard-library rational verifier (`0` floating-point operations, `0` `assert` statements, `-I -O` safe) resolving the step-size relaxation open problem for **standard Primal–Dual Three-Operator (PD3O)** splitting introduced by **Ming Yan** (*J. Sci. Comput.* **76**(3):1698–1717, 2018; DOI `10.1007/s10915-018-0680-3`, `arXiv:1611.09805v4`) and explicitly posed in **S. Dai & M. Yan** (`arXiv:2606.21482v1`, 2026, §7) and **M. Yan & Y. Li** (*J. Sci. Comput.* **99**(3):74, 2024, `arXiv:2201.00139v1`, §5).
 
-## Main Results (`proof.md`)
+## Main Results (`proof.pdf`)
 
 Let $\alpha := \tau L / 2 \in [0, 1)$ and $\beta := \tau\eta\|A\|^2 \ge 0$.
 
@@ -26,7 +26,7 @@ This runs `python3 -I -O verify.py` and checks all **1,242** exact rational alge
 
 ## Files
 
-- `proof.md` — Full self-contained proofs of Lemmas 1–2 and Theorems 1–5, plus scope boundaries and open questions.
+- `proof.pdf` — Full self-contained proofs of Lemmas 1–2 and Theorems 1–5, plus scope boundaries and open questions.
 - `verify.py` — Standalone pure-stdlib exact rational verifier (`1,242` checks).
 - `prior-art.json` — Structured five-angle prior-art record and primary citations.
 - `verify.sh` — One-command verification entry point.

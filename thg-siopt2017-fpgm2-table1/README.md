@@ -26,7 +26,7 @@ Requires only Python 3 standard library (`fractions`, `time`), with zero floatin
 
 ## Files
 
-- `proof.md` — Complete mathematical proof of Lemmas 1.1–1.3 and Theorems 1–3.
+- `proof.pdf` — Complete mathematical proof of Lemmas 1.1–1.3 and Theorems 1–3.
 - `verify.py` — Standalone exact rational symbolic + finite-horizon (`N = 1..12` global PEP `LDL^T`, `N = 1..25` witnesses) verifier.
 - `prior-art.json` — Literature survey and scope notes through December 3, 2026.
 - `verify.sh` — One-command reproduction entry point.

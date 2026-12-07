@@ -7,7 +7,7 @@ Self-contained Hilbert-space proofs and an exact, zero-float, pure-stdlib Python
   - D. Kovalev, S. Horváth, & P. Richtárik, *Don't Jump Through Hoops and Remove Those Loops: SVRG and Katyusha are Better Without the Outer Loop*, *ALT 2020*, PMLR 117:451–467 (`arXiv:1901.08689v2`).
   - T. Hofmann, A. Lucchi, S. Lacoste-Julien, & B. McWilliams, *Variance Reduced Stochastic Gradient Descent with Neighbors*, *NeurIPS 2015* (`arXiv:1506.03662v4`).
 
-## Main Results (`proof.md`)
+## Main Results (`proof.pdf`)
 
 1. **Theorem 1 (Exact Necessary & Sufficient Nonlinear Stability Frontier of L-SVRG across All $p \in (0, 1]$):**
    Establishes the exact step-size stability frontier (uniformly over varying finite-sum sizes $n \ge 2$)
@@ -42,7 +42,7 @@ Run the standalone pure-stdlib exact symbolic/rational verifier (Python 3.10+, z
 
 ## Files
 
-- `proof.md` — Complete self-contained proofs of Theorems 1–4 and all supporting lemmas.
+- `proof.pdf` — Complete self-contained proofs of Theorems 1–4 and all supporting lemmas.
 - `verify.py` — Standalone exact verifier (892 checks).
 - `prior-art.json` — Literature survey and prior-art attribution record.
 - `verify.sh` — Reproducible verification entry point.

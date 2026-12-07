@@ -21,7 +21,7 @@ Requires only Python 3 standard library (zero external dependencies, zero floati
 
 ## Files
 
-- `proof.md` — Complete self-contained proofs of Theorems 1–4 and Propositions 1.2–2.4.
+- `proof.pdf` — Complete self-contained proofs of Theorems 1–4 and Propositions 1.2–2.4.
 - `verify.py` — Standalone exact-rational / interval verifier (`419` exact checks, zero floating-point operations).
 - `prior-art.json` — Five-angle prior-art survey and exact primary-source attributions.
 - `verify.sh` — One-command verification wrapper (`python3 -I -O -W error verify.py`).

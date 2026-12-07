@@ -21,7 +21,7 @@ Pure Python 3 standard library (`int`, `fractions.Fraction`, exact quadratic-fie
 ```
 
 ## Files
-- `proof.md` — Complete mathematical proofs.
+- `proof.pdf` — Complete mathematical proofs.
 - `verify.py` — Standalone zero-float verifier.
 - `prior-art.json` — Literature and prior-art record.
 - `verify.sh` — Reproducible verification entry point.

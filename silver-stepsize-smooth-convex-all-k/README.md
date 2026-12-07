@@ -2,7 +2,7 @@
 
 Algebraic proofs, exact `Q(sqrt(2))` finite replay verifier, and prior-art ledger for the unmodified infinite smooth-convex Silver Stepsize Schedule `h_i = 1 + rho^{nu_2(i) - 1}` (`rho = 1 + sqrt(2)`, `a = 1/rho = sqrt(2) - 1`) of Altschuler and Parrilo ([arXiv:2309.16530](https://arxiv.org/abs/2309.16530)).
 
-## Main Results (`proof.md`)
+## Main Results (`proof.pdf`)
 
 Let `tau(n) = sup (f(x_n) - f*) / (L ||x_0 - x*||^2)` over all `L`-smooth convex functions `F_{0, L}`:
 
@@ -32,7 +32,7 @@ Runs an isolated, `-O`-safe Python 3.12 finite exact replay expanding **76** PEP
 
 ## Files
 
-- `proof.md` — Algebraic proofs, scope, and priority attribution.
+- `proof.pdf` — Algebraic proofs, scope, and priority attribution.
 - `verify.py` — Exact `Q(sqrt(2))` (`sympy`) finite replay of 76 PEP certificates, rank checks, and 1D witnesses.
 - `prior-art.json` — Literature survey and attribution record (cutoff December 3, 2026).
 - `verify.sh` — Reproducible verification entry point.

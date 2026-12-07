@@ -1,6 +1,6 @@
 # Joint Differential Privacy for Free in Adversarial Linear Contextual Bandits (COLT 2024 Open Problem)
 
-This repository contains a self-contained mathematical manuscript ([`proof.md`](./proof.md)), a zero-float Python 3 standard-library verifier ([`verify.py`](./verify.py)), and a literature record ([`prior-art.json`](./prior-art.json)) addressing the COLT 2024 open problem of Achraf Azize and Debabrota Basu, *"Open Problem: What is the Complexity of Joint Differential Privacy in Linear Contextual Bandits?"* (PMLR 247:5306–5311).
+This repository contains a self-contained mathematical manuscript ([`proof.pdf`](./proof.pdf)), a zero-float Python 3 standard-library verifier ([`verify.py`](./verify.py)), and a literature record ([`prior-art.json`](./prior-art.json)) addressing the COLT 2024 open problem of Achraf Azize and Debabrota Basu, *"Open Problem: What is the Complexity of Joint Differential Privacy in Linear Contextual Bandits?"* (PMLR 247:5306–5311).
 
 ## Summary of Main Results
 
@@ -19,7 +19,7 @@ This repository contains a self-contained mathematical manuscript ([`proof.md`](
 
 ## Concurrent & Related Literature Attribution
 
-As documented in [`proof.md`](./proof.md) and [`prior-art.json`](./prior-art.json), concurrent preprints by Zhou (`arXiv:2612.04644`, Dec. 2026; see also `arXiv:2605.23131`) and Saha, Abernethy, Li, and Ziani (`arXiv:2611.40126`, Nov. 2026) already establish approximate $(\varepsilon, \delta)$-JDP for free (with tighter $d$-dependence in approximate JDP), while He, Zhang, and Zhang (ICML 2022, Proposition 4.3) establish stochastic-context lower bounds using Gaussian actions. Neither Zhou (`arXiv:2612.04644`) nor Saha et al. (`arXiv:2611.40126`) establishes **pure $\varepsilon$-JDP ($\delta = 0$)** for free, which is established here alongside the centered bucketed `PMS-AdaC-OFUL` mechanism, the exact un-whitened surrogate lower bounds, and the bounded-action direct JDP sequential-coupling lower bounds.
+As documented in [`proof.pdf`](./proof.pdf) and [`prior-art.json`](./prior-art.json), concurrent preprints by Zhou (`arXiv:2612.04644`, Dec. 2026; see also `arXiv:2605.23131`) and Saha, Abernethy, Li, and Ziani (`arXiv:2611.40126`, Nov. 2026) already establish approximate $(\varepsilon, \delta)$-JDP for free (with tighter $d$-dependence in approximate JDP), while He, Zhang, and Zhang (ICML 2022, Proposition 4.3) establish stochastic-context lower bounds using Gaussian actions. Neither Zhou (`arXiv:2612.04644`) nor Saha et al. (`arXiv:2611.40126`) establishes **pure $\varepsilon$-JDP ($\delta = 0$)** for free, which is established here alongside the centered bucketed `PMS-AdaC-OFUL` mechanism, the exact un-whitened surrogate lower bounds, and the bounded-action direct JDP sequential-coupling lower bounds.
 
 ## Verification
 

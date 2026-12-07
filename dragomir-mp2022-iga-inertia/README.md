@@ -2,7 +2,7 @@
 
 Exact resolution of the Section 4.5.3 conjecture (*"IGA in the general relatively-smooth case: failure of inertia"*) of Radu-Alexandru Dragomir, Adrien Taylor, Alexandre d'Aspremont, and Jérôme Bolte (*"Optimal complexity and certification of Bregman first-order methods"*, *Mathematical Programming* **194**(1–2), 41–83, 2022; DOI [`10.1007/s10107-021-01618-1`](https://doi.org/10.1007/s10107-021-01618-1), [`arXiv:1911.08510v3`](https://arxiv.org/abs/1911.08510)).
 
-## Main Results (`proof.md`)
+## Main Results (`proof.pdf`)
 
 For $L > 0$, $N \ge 1$, $\lambda > 0$, weights $t = (t_0, \dots, t_{N-1}) \in [1, \infty)^N$, $S_m := \sum_{k=0}^{m-1} \lambda t_k$, and general normalization $\alpha D_h(x_*, x_0) + \beta (f(x_0) - f(x_*))$ ($\alpha > 0, \beta \ge 0$):
 
@@ -26,7 +26,7 @@ Requires only Python 3 standard library (`fractions`), zero external dependencie
 
 ## Files
 
-- `proof.md` — Complete mathematical proof of Theorems 1–3, Remark 1, and Proposition 4.
+- `proof.pdf` — Complete mathematical proof of Theorems 1–3, Remark 1, and Proposition 4.
 - `verify.py` — Standalone zero-float, `-O`-safe exact rational verifier (5 suites).
 - `prior-art.json` — Literature audit record through December 3, 2026.
 - `verify.sh` — One-command reproducible verification entrypoint (`python3 -I -O verify.py`).

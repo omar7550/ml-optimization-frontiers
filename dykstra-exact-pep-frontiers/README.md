@@ -1,6 +1,6 @@
 # Exact Worst-Case Rates, Non-Monotonicity Rebound Ceilings, and Over-Relaxation Obstructions for Dykstra's Algorithm
 
-This repository contains the complete proofs ([proof.md](proof.md)), zero-float exact rational verification suite ([verify.py](verify.py)), and literature review ([prior-art.json](prior-art.json)) for four theorems characterizing the non-asymptotic worst-case complexity, distance non-monotonicity, subspace-vs-convex separation, and over-relaxation stability frontiers of Dykstra's cyclic projections algorithm (Boyle & Dykstra, 1986; Bauschke & Borwein, 1996).
+This repository contains the complete proofs ([proof.pdf](proof.pdf)), zero-float exact rational verification suite ([verify.py](verify.py)), and literature review ([prior-art.json](prior-art.json)) for four theorems characterizing the non-asymptotic worst-case complexity, distance non-monotonicity, subspace-vs-convex separation, and over-relaxation stability frontiers of Dykstra's cyclic projections algorithm (Boyle & Dykstra, 1986; Bauschke & Borwein, 1996).
 
 ## Main Results
 

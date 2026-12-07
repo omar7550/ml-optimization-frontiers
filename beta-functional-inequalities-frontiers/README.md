@@ -28,7 +28,7 @@ Expected output: `Summary: 1478/1478 checks passed, 0 failed.`
 
 ## Files
 
-- `proof.md` — Complete mathematical proofs, exact literature attribution, and open-scope caveats.
+- `proof.pdf` — Complete mathematical proofs, exact literature attribution, and open-scope caveats.
 - `verify.py` — Standalone exact rational interval verifier (`1,478/1,478` passing checks).
 - `prior-art.json` — Literature verification and overlap ledger.
 - `verify.sh` — Reproducible verification entrypoint.

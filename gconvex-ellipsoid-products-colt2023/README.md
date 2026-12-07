@@ -19,7 +19,7 @@ Open Question 1 in full generality (linear in $\log(1/\varepsilon)$ queries with
 
 ## Files
 
-- `proof.md` — Complete self-contained proofs of Lemma 1.1, Theorems 1–5, and Corollary 2.3.
+- `proof.pdf` — Complete self-contained proofs of Lemma 1.1, Theorems 1–5, and Corollary 2.3.
 - `verify.py` — Standalone pure-stdlib exact rational/integer verifier (73 exact checks across 5 sections; AST-checked exact import allowlist, zero floats/complex literals, zero `assert`, strict UTF-8 JSON validation).
 - `prior-art.json` — Structured literature survey and per-theorem novelty classification.
 - `verify.sh` — Reproducible verification entrypoint.

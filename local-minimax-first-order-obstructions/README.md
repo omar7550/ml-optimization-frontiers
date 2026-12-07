@@ -1,6 +1,6 @@
 # Spectral Obstructions, Exact Degenerate Barriers, and Local Optimality Taxonomy for First-Order Minimax Optimization
 
-Complete self-contained mathematical proofs (`proof.md`), prior-art attribution (`prior-art.json`), and a standalone zero-float pure-rational Python verification suite (`verify.py`) addressing the open problem of Jiseok Chae, Kyuwon Kim, and Donghwan Kim:
+Complete self-contained mathematical proofs (`proof.pdf`), prior-art attribution (`prior-art.json`), and a standalone zero-float pure-rational Python verification suite (`verify.py`) addressing the open problem of Jiseok Chae, Kyuwon Kim, and Donghwan Kim:
 
 > *"Open Problem: Is There a First-Order Method that Only Converges to Local Minimax Optima?"*
 > Proceedings of Thirty Sixth Conference on Learning Theory (COLT 2023), PMLR 195:5957–5964.

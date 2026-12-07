@@ -19,7 +19,7 @@ Requires only Python 3 standard library (`fractions`), zero floats, zero externa
 
 ## Files
 
-- `proof.md` — Full self-contained mathematical proofs, scope caveats, and references.
+- `proof.pdf` — Full self-contained mathematical proofs, scope caveats, and references.
 - `verify.py` — Standalone zero-float exact `Fraction`, $\mathbb{Q}(\sqrt{2})$, and certified rational interval (`Iv`) verifier (**3,953** checks).
 - `prior-art.json` — Literature comparison and pedigree record.
 - `verify.sh` — Reproducible verification entry point (`python3 -I -O verify.py`).

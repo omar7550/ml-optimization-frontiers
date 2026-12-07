@@ -42,7 +42,7 @@ ALL EXACT ZERO-FLOAT VERIFICATION CHECKS PASSED
 
 ## Files
 
-- `proof.md` — Full self-contained mathematical proofs and prior-art attribution.
+- `proof.pdf` — Full self-contained mathematical proofs and prior-art attribution.
 - `verify.py` — Pure-stdlib exact rational verification suite (`fractions.Fraction`, `LDL^T`, integer-polynomial THG certificates, strict JSON schema validator with `urlsplit`, and fail-closed negative controls).
 - `prior-art.json` — Structured five-venue prior-art audit and per-theorem novelty classification.
 - `verify.sh` — Reproducible verification entry point (`python3 -B -I -O -W error verify.py`).

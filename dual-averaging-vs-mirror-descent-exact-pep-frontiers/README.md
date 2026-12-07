@@ -1,6 +1,6 @@
 # Exact PEP, Constrained-Face Separations, Relative-Smoothness Frontiers, Support-Identification Phase Transitions, and Entropic Simplex Phase Diagrams for Dual Averaging vs. Mirror Descent
 
-Self-contained mathematical proofs (`proof.md`), prior-art audit (`prior-art.json`), and zero-float pure-stdlib rational verifier (`verify.py`) establishing five exact, zero-gap theorems separating Nesterov's Dual Averaging (`DA` / `RDA`) and Mirror Descent (`MD` / `ProxMD` / `EG`).
+Self-contained mathematical proofs (`proof.pdf`), prior-art audit (`prior-art.json`), and zero-float pure-stdlib rational verifier (`verify.py`) establishing five exact, zero-gap theorems separating Nesterov's Dual Averaging (`DA` / `RDA`) and Mirror Descent (`MD` / `ProxMD` / `EG`).
 
 ## Main Results
 
@@ -33,7 +33,7 @@ Runs **1,857 exact checks** across six sections (`409, 198, 705, 442, 52, 51`) i
 
 ## Files
 
-- `proof.md` — Full self-contained theorem statements and proofs.
+- `proof.pdf` — Full self-contained theorem statements and proofs.
 - `verify.py` — Standalone zero-float Python 3 standard-library verifier.
 - `prior-art.json` — Structured five-venue literature audit and per-theorem novelty classification.
 - `verify.sh` — Reproducible verification entry point.

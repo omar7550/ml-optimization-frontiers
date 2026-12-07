@@ -1,6 +1,6 @@
 # Nonconvex Inertial Proximal Methods (iPiano, PGE, and iPALM): Exact Step-Size Frontiers, Super-$2/L$ Lifted Lyapunov Theory, Multi-Block Optimal Gradient Inertia, and Coercive Converses
 
-This repository contains a self-contained mathematical proof ([`proof.md`](proof.md)), a pure-stdlib exact rational machine verifier ([`verify.py`](verify.py)), and a literature record ([`prior-art.json`](prior-art.json)) for constant-parameter nonconvex inertial proximal methods (unconstrained PGE/Heavy Ball, composite convex-prox iPiano, and multi-block alternating iPALM) on weakly convex smooth functions $h \in \mathcal{F}_{-l, L}$ ($0 \le l \le L$, $r := l / L \in [0, 1]$).
+This repository contains a self-contained mathematical proof ([`proof.pdf`](proof.pdf)), a pure-stdlib exact rational machine verifier ([`verify.py`](verify.py)), and a literature record ([`prior-art.json`](prior-art.json)) for constant-parameter nonconvex inertial proximal methods (unconstrained PGE/Heavy Ball, composite convex-prox iPiano, and multi-block alternating iPALM) on weakly convex smooth functions $h \in \mathcal{F}_{-l, L}$ ($0 \le l \le L$, $r := l / L \in [0, 1]$).
 
 ## Main Results
 

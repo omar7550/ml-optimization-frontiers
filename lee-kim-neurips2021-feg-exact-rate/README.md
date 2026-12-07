@@ -30,7 +30,7 @@ Requires only Python 3.10+ (standard library only; zero floating-point arithmeti
 
 ## Files
 
-- [`proof.md`](proof.md) — Complete proofs of Theorems 1–4, open-complement scope discussion, and prior-art comparison.
+- [`proof.pdf`](proof.pdf) — Complete proofs of Theorems 1–4, open-complement scope discussion, and prior-art comparison.
 - [`verify.py`](verify.py) — Zero-float exact-rational verifier checking AST hygiene (`0` floats, `0` asserts), Theorems 1–4 (`456+` exact checks), and `10` adversarial negative controls.
 - [`prior-art.json`](prior-art.json) — Literature and prior-art sweep record.
 - [`verify.sh`](verify.sh) — One-command reproduction entry point.

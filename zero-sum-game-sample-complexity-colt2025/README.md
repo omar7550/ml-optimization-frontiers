@@ -1,6 +1,6 @@
 # Optimal Instance-Dependent Sample Complexity for Two-Player Zero-Sum Matrix Games (COLT 2025 Open Problem)
 
-This repository contains a self-contained mathematical manuscript ([`proof.md`](./proof.md)), a zero-float Python 3 standard-library verifier ([`verify.py`](./verify.py)), and a literature record ([`prior-art.json`](./prior-art.json)) addressing the COLT 2025 open problem of Arnab Maiti, *"Open Problem: Optimal Instance-Dependent Sample Complexity for finding Nash Equilibrium in Two Player Zero-Sum Matrix games"* (PMLR 291:6230–6234).
+This repository contains a self-contained mathematical manuscript ([`proof.pdf`](./proof.pdf)), a zero-float Python 3 standard-library verifier ([`verify.py`](./verify.py)), and a literature record ([`prior-art.json`](./prior-art.json)) addressing the COLT 2025 open problem of Arnab Maiti, *"Open Problem: Optimal Instance-Dependent Sample Complexity for finding Nash Equilibrium in Two Player Zero-Sum Matrix games"* (PMLR 291:6230–6234).
 
 ## Summary of Main Results
 
@@ -19,7 +19,7 @@ This repository contains a self-contained mathematical manuscript ([`proof.md`](
 
 ## Literature Attribution
 
-As documented in [`proof.md`](./proof.md) and [`prior-art.json`](./prior-art.json), **Riccardo Poiani, Martino Bernasconi, and Andrea Celli** (*"Pure Exploration with Infinite Answers"*, AISTATS 2026, PMLR 300:2989–2997, `arXiv:2505.22473`, Appendix A.4 & Theorems 2–4; see also `arXiv:2505.22475`) already established the general infinite-answer characteristic-time lower bound and matching Sticky Sequence Track-and-Stop upper bound under the **sum-gap** criterion $\mathrm{gap}_r + \mathrm{gap}_c \le \varepsilon$ on bounded games ($T_{\mathrm{sum}}(\varepsilon) \ge T_{\mathrm{max}}(\varepsilon) \ge T_{\mathrm{sum}}(2\varepsilon)$ on a common domain, with no equality of leading constants). Proposition 5.2 explicitly credits their compact-covering lower-bound method; Maiti's non-asymptotic $\Theta(H_1\ln(1/\delta) + H_2)$ characterization and non-empirical-average uncoupled dynamics remain open.
+As documented in [`proof.pdf`](./proof.pdf) and [`prior-art.json`](./prior-art.json), **Riccardo Poiani, Martino Bernasconi, and Andrea Celli** (*"Pure Exploration with Infinite Answers"*, AISTATS 2026, PMLR 300:2989–2997, `arXiv:2505.22473`, Appendix A.4 & Theorems 2–4; see also `arXiv:2505.22475`) already established the general infinite-answer characteristic-time lower bound and matching Sticky Sequence Track-and-Stop upper bound under the **sum-gap** criterion $\mathrm{gap}_r + \mathrm{gap}_c \le \varepsilon$ on bounded games ($T_{\mathrm{sum}}(\varepsilon) \ge T_{\mathrm{max}}(\varepsilon) \ge T_{\mathrm{sum}}(2\varepsilon)$ on a common domain, with no equality of leading constants). Proposition 5.2 explicitly credits their compact-covering lower-bound method; Maiti's non-asymptotic $\Theta(H_1\ln(1/\delta) + H_2)$ characterization and non-empirical-average uncoupled dynamics remain open.
 
 ## Verification
 

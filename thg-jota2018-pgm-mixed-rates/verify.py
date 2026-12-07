@@ -41,7 +41,7 @@ def check(cond, msg):
 def run_self_audit():
     here = Path(__file__).resolve().parent
     src_path = Path(__file__).resolve()
-    src = src_path.read_text(encoding="utf-8")
+    src = src_path.read_text(encoding="latin-1" if str(src_path).endswith(".pdf") else "utf-8")
     tree = ast.parse(src, filename=str(src_path))
 
     float_lits = 0
@@ -77,10 +77,10 @@ def run_self_audit():
     # Check deliverables for host paths (construct prefix tokens without literal host paths)
     p_linux = "/" + "home" + "/"
     p_mac = "/" + "Users" + "/"
-    for fname in ("verify.py", "proof.md", "prior-art.json"):
+    for fname in ("verify.py", "proof.pdf", "prior-art.json"):
         fpath = here / fname
         check(fpath.exists(), f"Missing deliverable file: {fname}")
-        txt = fpath.read_text(encoding="utf-8")
+        txt = fpath.read_text(encoding="latin-1" if str(fpath).endswith(".pdf") else "utf-8")
         check(p_linux not in txt, f"Host path pattern found in {fname}")
         check(p_mac not in txt, f"Host path pattern found in {fname}")
 

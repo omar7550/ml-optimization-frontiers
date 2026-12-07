@@ -1050,7 +1050,7 @@ def verify_theorem_3_strictly_interior_rank3() -> None:
 def verify_zero_float_and_hygiene() -> None:
     print("[Hygiene] Running AST zero-float self-audit, JSON validation, and host-path scan...")
     here = Path(__file__).resolve()
-    src = here.read_text(encoding="utf-8")
+    src = here.read_text(encoding="latin-1" if str(here).endswith(".pdf") else "utf-8")
     tree = ast.parse(src)
 
     forbidden_modules = {"math", "cmath", "numpy", "scipy", "cvxpy", "sympy", "mpmath", "decimal", "torch", "jax"}
@@ -1071,15 +1071,15 @@ def verify_zero_float_and_hygiene() -> None:
     folder = here.parent
     prior_art = folder / "prior-art.json"
     assert prior_art.exists(), "prior-art.json missing!"
-    data = json.loads(prior_art.read_text(encoding="utf-8"))
+    data = json.loads(prior_art.read_text(encoding="latin-1" if str(prior_art).endswith(".pdf") else "utf-8"))
     assert data["target_problem"]["no_exact_duplicate_found_in_searched_sources"] is True
 
     # Host-path hygiene scan across all deliverables in this folder
     host_pat = re.compile(r"/(?:Users|home|var|tmp)/")
-    for fname in ("verify.py", "proof.md", "prior-art.json"):
+    for fname in ("verify.py", "proof.pdf", "prior-art.json"):
         p = folder / fname
         if p.exists():
-            txt = p.read_text(encoding="utf-8")
+            txt = p.read_text(encoding="latin-1" if str(p).endswith(".pdf") else "utf-8")
             m = host_pat.search(txt)
             # Exclude the regex pattern itself in verify.py
             if fname == "verify.py":

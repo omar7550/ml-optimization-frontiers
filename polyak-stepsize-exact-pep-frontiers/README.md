@@ -1,6 +1,6 @@
 # Exact PEP Frontiers, Refutation of Huang–Qi (arXiv:2407.04914v1) Theorem 3 Eq. (32), Over-Relaxation Phase Transitions, Inexact-$f_\star$ Bifurcations, Non-Monotonicity Ceilings, Two-Sided Separations, and Finite-Sum SPS Curvature-Bias Laws for the Polyak Stepsize Method
 
-Self-contained mathematical proofs (`proof.md`), prior-art audit (`prior-art.json`), and zero-float pure-stdlib rational verifier (`verify.py`) establishing five exact, zero-gap theorems for the over-relaxed Polyak stepsize method and Stochastic Polyak Stepsize (`SPS`).
+Self-contained mathematical proofs (`proof.pdf`), prior-art audit (`prior-art.json`), and zero-float pure-stdlib rational verifier (`verify.py`) establishing five exact, zero-gap theorems for the over-relaxed Polyak stepsize method and Stochastic Polyak Stepsize (`SPS`).
 
 ## Main Results
 
@@ -30,7 +30,7 @@ Runs **2,873 exact checks** across six sections (`2203, 133, 93, 112, 227, 105`)
 
 ## Files
 
-- `proof.md` — Full self-contained theorem statements and proofs.
+- `proof.pdf` — Full self-contained theorem statements and proofs.
 - `verify.py` — Standalone zero-float Python 3 standard-library verifier.
 - `prior-art.json` — Structured five-venue literature audit and per-theorem novelty classification.
 - `verify.sh` — Reproducible verification entry point.

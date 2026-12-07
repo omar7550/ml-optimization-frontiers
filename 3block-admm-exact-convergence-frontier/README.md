@@ -1,6 +1,6 @@
 # Exact Convergence Frontiers and Convex-vs-Monotone Separation for Direct 3-Block ADMM
 
-This repository contains the complete analytical proof ([`proof.md`](proof.md)), prior-art record ([`prior-art.json`](prior-art.json)), and zero-dependency exact-rational / symbolic-$\mathbb{Q}(\tau)$ companion verifier ([`verify.py`](verify.py)) for **direct 3-block ADMM** (anchored to Chen, He, Ye, & Yuan, *Math. Program.* **155**:57–79, 2016; `DOI: 10.1007/s10107-014-0826-5`).
+This repository contains the complete analytical proof ([`proof.pdf`](proof.pdf)), prior-art record ([`prior-art.json`](prior-art.json)), and zero-dependency exact-rational / symbolic-$\mathbb{Q}(\tau)$ companion verifier ([`verify.py`](verify.py)) for **direct 3-block ADMM** (anchored to Chen, He, Ye, & Yuan, *Math. Program.* **155**:57–79, 2016; `DOI: 10.1007/s10107-014-0826-5`).
 
 ## Main Results
 

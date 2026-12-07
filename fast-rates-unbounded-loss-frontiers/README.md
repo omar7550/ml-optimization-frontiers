@@ -19,7 +19,7 @@ Requires only Python 3 standard library (zero external dependencies, zero floati
 
 ## Files
 
-- `proof.md` — Complete self-contained proofs of Theorems 1–4, explicit scope boundaries, and prior-art attributions.
+- `proof.pdf` — Complete self-contained proofs of Theorems 1–4, explicit scope boundaries, and prior-art attributions.
 - `verify.py` — Standalone exact-rational / outward-rounded interval verifier (`1,982` exact checks across Sections 0–5).
 - `prior-art.json` — Five-angle prior-art survey and exact bibliographic metadata.
 - `verify.sh` — One-command verification wrapper (`python3 -I -O -W error verify.py`).

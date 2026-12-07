@@ -21,7 +21,7 @@ Requires only Python 3 standard library (`fractions.Fraction` and exact integers
 
 ## Files
 
-- `proof.md` — Complete mathematical proofs, sector-class conventions, prior-art boundary, and references.
+- `proof.pdf` — Complete mathematical proofs, sector-class conventions, prior-art boundary, and references.
 - `verify.py` — Pure-stdlib zero-float `-O`-safe exact rational & number-field ($\mathbb{Q}(\sqrt{2})$, $\mathbb{Q}[a]/(f_6(a))$) verifier + Dedekind mod-$p$ Rabin checks + negative controls.
 - `prior-art.json` — Structured 5-angle prior-art audit and bibliography record.
 - `verify.sh` — Reproducible verification entry point (`python3 -I -O verify.py`).

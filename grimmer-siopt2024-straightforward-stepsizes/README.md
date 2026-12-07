@@ -6,7 +6,7 @@ Complete resolution of the Section 3.3 Conjecture of Benjamin Grimmer (*"Provabl
 
 > *"Based on numerical exploration, we conjecture that patterns of the form $(3 - \eta, 1.5)$ are the longest straightforward patterns of length two and $(1.5, 5 - \eta, 1.5)$ are the longest of length three."* — Grimmer (SIOPT 2024, `arXiv:2307.06324v5`, Section 3.3, p. 14).
 
-## Main Results (`proof.md`)
+## Main Results (`proof.pdf`)
 
 1. **Master Reduction Theorem (Theorem 2.2, arbitrary $t \ge 1$, real domain $h \in \mathbb{R}^t$ with $S(h) > 0$):** Any nonnegative flow $\lambda$ on $\{0,\dots,t\}^2$ with $\sum_{i,j}\lambda_{i,j}(e_j - e_i) = e_t - e_0$, $M_h(\lambda) \succ 0$, and $c := 2 M_h(\lambda)\mathbf{1} \ge 0$ lifts via $\gamma_{\star,0} = c_0$, $\gamma_{\star,k} = \gamma_{k,0} = c_k$ ($1 \le k \le t$) to an entrywise-nonnegative certificate $(\lambda, \gamma) \in S_{h,0,\Delta}$ with explicit positive real threshold $\Delta \in (0, 1/2]$ (rational whenever $h, \lambda$ are rational), certifying $h \in \mathcal{S}_t$.
 2. **Theorem 1 ($t = 2$, Exact Positive-Orthant Characterization & Full Real-Domain Optimality):**
@@ -33,7 +33,7 @@ Requires only Python 3 standard library (`fractions`, `itertools`), zero externa
 
 ## Files
 
-- `proof.md` — Complete mathematical proof of Theorems 2.2, 1, 2, Lemma 5.0, and Theorem 3.
+- `proof.pdf` — Complete mathematical proof of Theorems 2.2, 1, 2, Lemma 5.0, and Theorem 3.
 - `verify.py` — Standalone zero-float, `-O`-safe exact rational/symbolic verifier (9 suites).
 - `prior-art.json` — Literature audit record through December 3, 2026.
 - `verify.sh` — One-command reproducible verification entrypoint (`python3 -I -O verify.py`).

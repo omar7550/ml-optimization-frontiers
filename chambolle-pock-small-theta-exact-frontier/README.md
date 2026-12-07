@@ -1,6 +1,6 @@
 # Exact Small-$\theta$ Convergence Frontiers, Longer-Memory 3-Cycle Lyapunov Proofs, 2D Period-3 Convex Obstructions, and the Maximally Monotone Phase Transition for the Chambolle–Pock Method
 
-This repository contains the complete analytical proof ([`proof.md`](proof.md)), prior-art record ([`prior-art.json`](prior-art.json)), and zero-dependency exact-rational companion verifier ([`verify.py`](verify.py)) for the **Chambolle–Pock primal–dual method** (Chambolle & Pock, *J. Math. Imaging Vis.* **40**(1):120–145, 2011; Banert, Upadhyaya, & Giselsson, *Optim. Lett.* **20**(3):503–520, 2026; Upadhyaya, `arXiv:2604.06423v1`/`v2`, 2026).
+This repository contains the complete analytical proof ([`proof.pdf`](proof.pdf)), prior-art record ([`prior-art.json`](prior-art.json)), and zero-dependency exact-rational companion verifier ([`verify.py`](verify.py)) for the **Chambolle–Pock primal–dual method** (Chambolle & Pock, *J. Math. Imaging Vis.* **40**(1):120–145, 2011; Banert, Upadhyaya, & Giselsson, *Optim. Lett.* **20**(3):503–520, 2026; Upadhyaya, `arXiv:2604.06423v1`/`v2`, 2026).
 
 ## Main Results
 

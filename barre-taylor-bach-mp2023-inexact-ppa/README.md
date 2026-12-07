@@ -33,7 +33,7 @@ Requires only Python 3.10+ (standard library only; zero floating-point arithmeti
 
 ## Files
 
-- [`proof.md`](proof.md) — Complete self-contained proofs of Theorems 1–4 and comparison against Figure 1 of Barré–Taylor–Bach (2023).
+- [`proof.pdf`](proof.pdf) — Complete self-contained proofs of Theorems 1–4 and comparison against Figure 1 of Barré–Taylor–Bach (2023).
 - [`verify.py`](verify.py) — Zero-float exact-rational and 50-digit integer-interval verifier (symbolic polynomial identities over $\mathbb{Q}$, exact zero-radical primal+dual Gram checks, Figure 1 $\lambda=1$ panel checks, Pythagorean-triple checks, and explicit multidimensional witnesses).
 - [`prior-art.json`](prior-art.json) — Literature and prior-art sweep record.
 - [`verify.sh`](verify.sh) — One-command reproduction entry point.

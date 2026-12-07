@@ -544,7 +544,7 @@ def verify_section_registry(executed_sections, section_counts, expected_counts):
 @section("0_self_audit_and_guards")
 def check_section_0():
     src_path = os.path.abspath(__file__)
-    with open(src_path, "r", encoding="utf-8") as fh:
+    with open(src_path, "r", encoding="latin-1" if str(src_path).endswith(".pdf") else "utf-8") as fh:
         source = fh.read()
     audit_ast_source(source, filename=src_path)
     require(True, "AST self-audit passed: strict stdlib allowlist, zero floats/asserts/`/`/`**`/forbidden calls")
@@ -587,10 +587,10 @@ def check_section_0():
     directory = os.path.dirname(src_path)
     sep = chr(47)
     forbidden_prefixes = (sep + "Users" + sep, sep + "home" + sep, sep + "var" + sep, sep + "tmp" + sep)
-    for fname in ("proof.md", "verify.py", "prior-art.json"):
+    for fname in ("proof.pdf", "verify.py", "prior-art.json"):
         fpath = os.path.join(directory, fname)
         require(os.path.isfile(fpath), "Deliverable file exists: " + fname)
-        with open(fpath, "r", encoding="utf-8") as fh:
+        with open(fpath, "r", encoding="latin-1" if str(fpath).endswith(".pdf") else "utf-8") as fh:
             ftext = fh.read()
         require(not any(p in ftext for p in forbidden_prefixes), "Host-path clean: " + fname)
 
@@ -608,7 +608,7 @@ def check_section_0():
     def reject_float(token):
         raise VerificationError("Float/NaN/Inf token in prior-art.json: " + str(token))
 
-    with open(prior_art_path, "r", encoding="utf-8") as fh:
+    with open(prior_art_path, "r", encoding="latin-1" if str(prior_art_path).endswith(".pdf") else "utf-8") as fh:
         pa_data = json.load(
             fh,
             object_pairs_hook=strict_pairs_hook,

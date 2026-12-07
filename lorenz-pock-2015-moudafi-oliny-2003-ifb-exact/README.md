@@ -6,7 +6,7 @@ Self-contained mathematical proofs and an exact, zero-float, pure-stdlib Python 
   - D. A. Lorenz & T. Pock, *An Inertial Forward–Backward Algorithm for Monotone Inclusions*, *J. Math. Imaging Vis.* **51**(2):311–325, 2015 (`DOI:10.1007/s10851-014-0523-2`, `arXiv:1403.3522v2`).
   - A. Moudafi & M. Oliny, *Convergence of a splitting inertial proximal method for monotone operators*, *J. Comput. Appl. Math.* **155**(2):447–454, 2003 (`DOI:10.1016/S0377-0427(02)00906-8`).
 
-## Main Results (`proof.md`)
+## Main Results (`proof.pdf`)
 
 1. **Theorem 1 — Unified Two-Branch Frontier, Fourth-Power Ridge Coercivity, and Super-$2/L$ Barrier Breaking:**
    For every $\alpha \in (-1, 1/3)$ and $\beta \in \mathbb{R}$, establishes weak Hilbert-space convergence on $0 < \gamma L < c_{\mathrm{Lyap}}(\alpha, \beta) := \min\!\bigl(\frac{2(1 - 3\alpha)}{(1 - \beta)^2}, \frac{2(1 + \alpha)}{(1 + \beta)^2}\bigr)$ via an explicit three-term quadratic Lyapunov functional with exact fourth-power coercivity determinant identity along the ridge $\beta^*(\alpha)$ and direct coercivity on $|\beta| \ge 1$. Negative inertia breaks the classical $\gamma L < 2$ ceiling globally, reaching $\gamma L = 9/4$ for Lorenz–Pock ($\beta = \alpha = -1/3$) and uniquely peaking at $\gamma L = 8/3$ for DiFB at $(\alpha^*, \beta^*) = (-2/3, -1/2)$, enlarging Lorenz–Pock preconditioned primal–dual splitting by factors $9/8$ and $4/3$.
@@ -33,7 +33,7 @@ Run the standalone pure-stdlib exact verifier (Python 3.10+, zero third-party de
 
 ## Files
 
-- `proof.md` — Complete self-contained proofs of Theorems 1–4 and all supporting lemmas.
+- `proof.pdf` — Complete self-contained proofs of Theorems 1–4 and all supporting lemmas.
 - `verify.py` — Standalone exact rational/interval/SOS/Schur–Cohn verifier (2,539 checks).
 - `prior-art.json` — Literature survey and prior-art attribution record.
 - `verify.sh` — Reproducible verification entry point.

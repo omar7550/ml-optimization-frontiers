@@ -19,7 +19,7 @@ Requires Python 3.10+ (standard library only; zero floating-point arithmetic):
 
 ## Contents
 
-- `proof.md` — Complete mathematical proofs and explicit priority attribution to Wu (2026).
+- `proof.pdf` — Complete mathematical proofs and explicit priority attribution to Wu (2026).
 - `verify.py` — Standalone AST-audited zero-float verifier (8,008-subset orbits, odd-$k$ doubled matrices, exact $t = 16{,}384$ Subcase 2b tail).
 - `prior-art.json` — Literature check and priority attribution record.
 - `verify.sh` — One-command verification entry point.

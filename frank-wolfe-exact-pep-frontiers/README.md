@@ -41,7 +41,7 @@ EXACT VERIFICATION PASSED (1269 checks): {'S0': 160, 'S1': 203, 'S2': 163, 'S3':
 
 ## Files
 
-- `proof.md` — Full self-contained mathematical proofs and exact prior-art attribution.
+- `proof.pdf` — Full self-contained mathematical proofs and exact prior-art attribution.
 - `verify.py` — Pure-stdlib exact rational verification suite (`fractions.Fraction`, exact `LDL^T`, THG interpolation, polynomial identities, strict JSON schema audit, and fail-closed negative controls).
 - `prior-art.json` — Structured five-venue prior-art audit and per-theorem novelty classification.
 - `verify.sh` — Reproducible verification entry point (`python3 -B -I -O -W error verify.py`).

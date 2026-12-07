@@ -4,7 +4,7 @@ Self-contained mathematical proof and standalone pure-Python exact integer/ratio
 
 - **T. Fritz & R. Chaves**, *"Entropic Inequalities and Marginal Problems"*, *IEEE Transactions on Information Theory* **59**(2):803–817, 2013 (DOI: `10.1109/TIT.2012.2222863`; `arXiv:1112.4788v2`, Section 8, p. 23).
 
-## Main Results (`proof.md`)
+## Main Results (`proof.pdf`)
 
 1. **Theorem 1 (Complete Global Characterization — Resolution of Open Problem 1):**
    For any finite ground set $V$ and marginal scenario $\mathcal{M} \subseteq 2^V$ with maximal facets $\mathcal{F} = \max(\mathcal{M})$, every partial polymatroid on $\mathcal{M}$ is non-contextual ($P(\mathcal{M}) = \pi_{\mathcal{M}}(\Gamma_V)$) **if and only if**:
@@ -32,7 +32,7 @@ Self-contained mathematical proof and standalone pure-Python exact integer/ratio
 
 ## Contents
 
-- `proof.md` — Full self-contained proofs, honest scope caveats, and prior-art attributions.
+- `proof.pdf` — Full self-contained proofs, honest scope caveats, and prior-art attributions.
 - `verify.py` — Standalone exact integer/rational/$\mathbb{F}_2$ machine verifier.
 - `prior-art.json` — Structured 5-angle prior-art audit record.
 - `verify.sh` — Reproducible entry point (`python3 -I -O verify.py`).

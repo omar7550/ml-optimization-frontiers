@@ -24,7 +24,7 @@ ALL 701 EXACT RATIONAL CHECKS PASSED in ...
 
 ## Files
 
-- `proof.md` — Complete proofs of Lemma 1.1, Theorems 1–5, and verification map.
+- `proof.pdf` — Complete proofs of Lemma 1.1, Theorems 1–5, and verification map.
 - `verify.py` — Standalone exact rational verifier (`701` checks).
 - `verify.sh` — Reproducible verification entry point (`python3 -I -O verify.py`).
 - `prior-art.json` — Structured prior-art record.

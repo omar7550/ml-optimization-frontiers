@@ -18,7 +18,7 @@ Requires Python 3.10+ (standard library only; zero floating-point arithmetic):
 
 ## Contents
 
-- `proof.md` — Complete elementary mathematical proof.
+- `proof.pdf` — Complete elementary mathematical proof.
 - `verify.py` — Standalone AST-audited zero-float rational verifier.
 - `prior-art.json` — Literature check record.
 - `verify.sh` — One-command verification entry point.

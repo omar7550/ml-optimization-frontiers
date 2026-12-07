@@ -2,7 +2,7 @@
 
 Self-contained mathematical proofs and a zero-float exact rational / $\mathbb{Q}(\sqrt{5})$ verification suite for Barzilai–Borwein (`BB1` and `BB2`) gradient methods on general non-quadratic $\mu$-strongly convex, $L$-smooth functions $\mathcal{F}_{\mu, L}(\mathcal{H})$ (anchored in Barzilai & Borwein, *IMA J. Numer. Anal.* 1988, and Burdakov, Dai, & Huang, *J. Comput. Math.* 2019).
 
-## Main Results (see [proof.md](proof.md))
+## Main Results (see [proof.pdf](proof.pdf))
 
 1. **Theorem 1 (Universal Hilbert-Space Global $R$-Linear Convergence Strictly Past $\kappa = 2$ + 1-Step Sharpness):**
    - Both pure BB1 and pure BB2 satisfy $\alpha_{k+1}\|g_{k+1}\|^2 \le \frac{(\kappa - 1)^2}{\kappa}\alpha_k\|g_k\|^2$ on every $f \in \mathcal{F}_{\mu, L}(\mathcal{H})$ (and every operator satisfying the two-sided sector inequality), proving global $R$-linear convergence strictly past the fixed-step barrier $\kappa = 2$ all the way to $\kappa < \varphi^2 = \frac{3 + \sqrt{5}}{2} \approx 2.618034$ (exact factor $\frac{1}{2}$ at $\kappa = 2$).
@@ -33,7 +33,7 @@ Expected result: `2,529` exact zero-float checks passing across all 9 sections (
 
 ## Files
 
-- [proof.md](proof.md) — Complete definitions, theorem statements, and proofs.
+- [proof.pdf](proof.pdf) — Complete definitions, theorem statements, and proofs.
 - [verify.py](verify.py) — Zero-float exact rational and $\mathbb{Q}(\sqrt{5})$ verification suite.
 - [prior-art.json](prior-art.json) — Structured literature positioning and primary citations.
 - [verify.sh](verify.sh) — Reproducible verification entry point.

@@ -4,7 +4,7 @@ Self-contained mathematical proofs, prior-art ledger, and zero-float exact ratio
 
 > Rong Ge, Prateek Jain, Sham M. Kakade, Rahul Kidambi, Dheeraj M. Nagaraj, and Praneeth Netrapalli, *"Open Problem: Do Good Algorithms Necessarily Query Bad Points?"*, Proceedings of the 32nd Annual Conference on Learning Theory (COLT 2019), PMLR Vol. 99, pp. 3190–3193 ([PMLR](https://proceedings.mlr.press/v99/ge19b.html)).
 
-## Main Results (`proof.md`)
+## Main Results (`proof.pdf`)
 
 1. **Theorem 1 (Discrete Query-Point Failure of Schedule-Free, Primal Averaging, and Cutkosky's Algorithm 2 on Special Case 2):**
    - For constant-step Schedule-Free SGD (`beta < 1`), proves an unconditional query-point lower bound `>= (1/2)(1 - beta)^2 gamma^2 h^2 sigma^2`, exact `Theta(1)` stability on `0 < gamma h (1 - beta) < 2`, `Omega(t)` / quadratic `>= (2/9) t^2` divergence at the boundary `gamma h (1 - beta) = 2`, and exponential divergence for `gamma h (1 - beta) > 2`.
@@ -31,7 +31,7 @@ Requires only Python 3.12+ (pure standard library, zero third-party packages, ze
 
 ## Files
 
-- `proof.md` — Complete mathematical proofs, scope statements, and open frontier.
+- `proof.pdf` — Complete mathematical proofs, scope statements, and open frontier.
 - `verify.py` — Pure-stdlib exact `int` / `fractions.Fraction` verification suite (Checks 0–6, AST zero-float self-audit).
 - `prior-art.json` — Literature survey and attribution ledger (cutoff December 2, 2026).
 - `verify.sh` — Reproducible verification entry point.

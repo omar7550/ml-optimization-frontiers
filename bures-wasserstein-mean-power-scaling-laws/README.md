@@ -1,6 +1,6 @@
 # Resolution of the Gan–Kim Weak Log-Majorization Conjecture and Sharp Power-Scaling Laws for the Bures–Wasserstein Matrix Mean
 
-This repository contains the complete analytical proof ([`proof.md`](proof.md)), prior-art record ([`prior-art.json`](prior-art.json)), and zero-dependency exact-rational / interval companion verifier ([`verify.py`](verify.py)) for power-scaling laws of the **Bures–Wasserstein matrix mean** (anchored to Bhatia, Jain, & Lim, *Expos. Math.* **37**(2):165–191, 2019 and *Linear Algebra Appl.* **576**:108–123, 2019, `arXiv:1803.03357`; and Gan & Kim, *J. Math. Anal. Appl.* **530**(2):127711, 2024, §5 Conjecture 5.7).
+This repository contains the complete analytical proof ([`proof.pdf`](proof.pdf)), prior-art record ([`prior-art.json`](prior-art.json)), and zero-dependency exact-rational / interval companion verifier ([`verify.py`](verify.py)) for power-scaling laws of the **Bures–Wasserstein matrix mean** (anchored to Bhatia, Jain, & Lim, *Expos. Math.* **37**(2):165–191, 2019 and *Linear Algebra Appl.* **576**:108–123, 2019, `arXiv:1803.03357`; and Gan & Kim, *J. Math. Anal. Appl.* **530**(2):127711, 2024, §5 Conjecture 5.7).
 
 ## Main Results
 

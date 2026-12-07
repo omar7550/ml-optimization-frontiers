@@ -1,6 +1,6 @@
 # Exact Step-Size Frontiers, Bregman–Popov Separation, Strongly Convex Overshooting Acceleration, and Indefinite Exact Diffusion Phase Diagram for Generalized EXTRA
 
-This repository contains a self-contained mathematical proof (`proof.md`), a standalone zero-dependency exact verifier (`verify.py`, pure Python 3 standard library, zero `assert` statements, exact `Fraction`/`Q(sqrt(D))`/Bernstein/`LDL^T` arithmetic), and a structured prior-art record (`prior-art.json`) resolving Assumption 1's $\widetilde{W} \succ 0$ and $\widetilde{W} \preceq \frac{I+W}{2}$ restrictions, **Remark 2** (*"Acceleration by overshooting $\widetilde{W}$"*), and **Remark 3** (*"Step size optimization"*) of:
+This repository contains a self-contained mathematical proof (`proof.pdf`), a standalone zero-dependency exact verifier (`verify.py`, pure Python 3 standard library, zero `assert` statements, exact `Fraction`/`Q(sqrt(D))`/Bernstein/`LDL^T` arithmetic), and a structured prior-art record (`prior-art.json`) resolving Assumption 1's $\widetilde{W} \succ 0$ and $\widetilde{W} \preceq \frac{I+W}{2}$ restrictions, **Remark 2** (*"Acceleration by overshooting $\widetilde{W}$"*), and **Remark 3** (*"Step size optimization"*) of:
 
 > **W. Shi, Q. Ling, G. Wu, and W. Yin (2015)**, *"EXTRA: An Exact First-Order Algorithm for Decentralized Consensus Optimization"*, *SIAM Journal on Optimization* **25**(2):944–966, DOI `10.1137/14096668X` (`arXiv:1404.6264v4`).
 
@@ -31,7 +31,7 @@ Runs `python3 -I -O verify.py` (Python 3.10+ standard library only: `fractions.F
 
 ## Files
 
-- `proof.md` — Complete self-contained proofs of Theorems 1–4 and honest scope caveats.
+- `proof.pdf` — Complete self-contained proofs of Theorems 1–4 and honest scope caveats.
 - `verify.py` — Standalone pure-stdlib exact verifier (185 checks).
 - `verify.sh` — Reproducible verification entry point (`python3 -I -O verify.py`).
 - `prior-art.json` — Structured five-angle prior-art and citation record.

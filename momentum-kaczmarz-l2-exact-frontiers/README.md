@@ -1,6 +1,6 @@
 # Momentum Randomized Kaczmarz and Sketch-and-Project: Exact $L^2$ Stability Frontier, Zero-Slack Spectral Obstruction, Batch-Size-1 $\sqrt{\kappa}$ Acceleration, and Universal Anisotropy Law
 
-This repository contains a self-contained mathematical proof ([`proof.md`](proof.md)), a pure-stdlib exact rational machine verifier ([`verify.py`](verify.py)), and a literature record ([`prior-art.json`](prior-art.json)) addressing the $L^2$ convergence and acceleration open problem of **Loizou & Richtárik** (*Comput. Optim. Appl.* **77**(3):653–710, 2020; `doi:10.1007/s10589-020-00220-z`; `arXiv:1712.09677v2`, Section 4.1) for heavy-ball momentum Randomized Kaczmarz (`mRK`) and sketch-and-project (`mSGD` / `mSN` / `mSPP` / `mSDSA`).
+This repository contains a self-contained mathematical proof ([`proof.pdf`](proof.pdf)), a pure-stdlib exact rational machine verifier ([`verify.py`](verify.py)), and a literature record ([`prior-art.json`](prior-art.json)) addressing the $L^2$ convergence and acceleration open problem of **Loizou & Richtárik** (*Comput. Optim. Appl.* **77**(3):653–710, 2020; `doi:10.1007/s10589-020-00220-z`; `arXiv:1712.09677v2`, Section 4.1) for heavy-ball momentum Randomized Kaczmarz (`mRK`) and sketch-and-project (`mSGD` / `mSN` / `mSPP` / `mSDSA`).
 
 ## Main Results
 

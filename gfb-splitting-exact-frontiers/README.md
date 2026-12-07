@@ -20,7 +20,7 @@ Requires only Python 3 standard library (zero external dependencies, zero floati
 
 ## Files
 
-- `proof.md` — Complete self-contained proofs of Theorems 1–5 and explicit prior-art attributions.
+- `proof.pdf` — Complete self-contained proofs of Theorems 1–5 and explicit prior-art attributions.
 - `verify.py` — Standalone exact-rational verifier (`1,341` exact checks, zero floating-point operations).
 - `prior-art.json` — Five-angle prior-art survey and exact versioned citation metadata.
 - `verify.sh` — One-command verification wrapper (`python3 -I -O -W error verify.py`).

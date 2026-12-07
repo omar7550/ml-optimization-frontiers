@@ -1,6 +1,6 @@
 # Exact Convex, PL, Nonconvex, and Epoch-Based Step-Size Frontiers for SARAH, L2S, and PAGE
 
-This repository contains a self-contained mathematical proof (`proof.md`), a standalone zero-dependency exact symbolic verifier (`verify.py`, pure Python 3 standard library, zero floating-point operations, zero `assert` statements), and a structured prior-art record (`prior-art.json`) resolving exact nonlinear step-size stability frontiers, Polyak–Łojasiewicz (PL) linear convergence beyond $\eta = 1/L$, nonconvex $L$-smooth separation, and finite-$m$/infinite-$m$ epoch-based SARAH stability anchored to:
+This repository contains a self-contained mathematical proof (`proof.pdf`), a standalone zero-dependency exact symbolic verifier (`verify.py`, pure Python 3 standard library, zero floating-point operations, zero `assert` statements), and a structured prior-art record (`prior-art.json`) resolving exact nonlinear step-size stability frontiers, Polyak–Łojasiewicz (PL) linear convergence beyond $\eta = 1/L$, nonconvex $L$-smooth separation, and finite-$m$/infinite-$m$ epoch-based SARAH stability anchored to:
 
 - **L. M. Nguyen, J. Liu, K. Scheinberg, and M. Takáč (2017)**, *"SARAH: A Novel Method for Machine Learning Problems Using Stochastic Recursive Gradient"*, **ICML 2017**, PMLR 70:2613–2621 (`arXiv:1703.00102`);
 - **B. Li, M. Ma, and G. B. Giannakis (2020)**, *"On the Convergence of SARAH and Beyond"*, **AISTATS 2020**, PMLR 108:223–233 (`arXiv:1906.02351`, L2S);
@@ -29,7 +29,7 @@ Runs `python3 -I -O verify.py` (Python 3.10+ standard library only: `fractions.F
 
 ## Files
 
-- `proof.md` — Complete self-contained proofs of Theorems 1–4 and honest scope caveats.
+- `proof.pdf` — Complete self-contained proofs of Theorems 1–4 and honest scope caveats.
 - `verify.py` — Standalone pure-stdlib exact rational/polynomial/Bernstein/Schur verifier (733 checks).
 - `verify.sh` — Reproducible verification entry point (`python3 -I -O verify.py`).
 - `prior-art.json` — Structured five-angle prior-art and citation record.

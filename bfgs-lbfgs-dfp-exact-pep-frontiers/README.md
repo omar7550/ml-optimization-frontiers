@@ -22,7 +22,7 @@ Requires Python 3.12+ (standard library only; zero floating-point operations, ze
 
 ## Files
 
-- `proof.md` — Complete mathematical statements, proofs, and prior-art demarcation.
+- `proof.pdf` — Complete mathematical statements, proofs, and prior-art demarcation.
 - `verify.py` — Standalone zero-float pure-stdlib exact verifier (`1,037` checks).
 - `prior-art.json` — Structured 5-venue prior-art and pedigree manifest.
 - `verify.sh` — Reproducible verification entry point.

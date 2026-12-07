@@ -11,7 +11,7 @@ Exact self-contained proof and pure-Python exact rational verifier resolving the
 
 ## Files
 
-- `proof.md` — Complete self-contained proofs and attributed prior-art boundaries.
+- `proof.pdf` — Complete self-contained proofs and attributed prior-art boundaries.
 - `verify.py` — Pure Python 3 standard-library exact rational verifier (`fractions.Fraction` and `int` only, zero floats, zero `assert` statements).
 - `prior-art.json` — Structured prior-art ledger and scope breakdown.
 - `verify.sh` — Reproducibility entry point (`python3 -I -O verify.py`).

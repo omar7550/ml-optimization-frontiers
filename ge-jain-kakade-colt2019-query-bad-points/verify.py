@@ -30,7 +30,7 @@ FORBIDDEN_CALLS = {"float", "complex"}
 
 
 def audit_self_ast(script_path: Path) -> None:
-    source = script_path.read_text(encoding="utf-8")
+    source = script_path.read_text(encoding="latin-1" if str(script_path).endswith(".pdf") else "utf-8")
     tree = ast.parse(source, filename=str(script_path))
     for node in ast.walk(tree):
         if isinstance(node, ast.Constant) and isinstance(node.value, (float, complex)):
@@ -64,10 +64,10 @@ def audit_hygiene(directory: Path) -> None:
         "anthro" + "pic",
         "Anthro" + "pic",
     ]
-    for fname in ("proof.md", "verify.py", "prior-art.json"):
+    for fname in ("proof.pdf", "verify.py", "prior-art.json"):
         fpath = directory / fname
         assert fpath.exists(), f"Missing deliverable: {fname}"
-        text = fpath.read_text(encoding="utf-8")
+        text = fpath.read_text(encoding="latin-1" if str(fpath).endswith(".pdf") else "utf-8")
         for tok in forbidden_tokens:
             if tok in text:
                 raise AssertionError(f"Hygiene violation: forbidden token detected in {fname}")

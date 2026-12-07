@@ -5,7 +5,7 @@ Self-contained mathematical proofs and standalone pure-Python exact rational/qua
 - **E. K. Ryu**, *"Uniqueness of DRS as the 2 operator resolvent-splitting and impossibility of 3 operator resolvent-splitting"*, *Mathematical Programming* **182**(1–2):233–273, 2020 (DOI `10.1007/s10107-019-01403-1`, `arXiv:1802.07534`, Theorem 4, §4.1).
 - **Y. Malitsky & M. K. Tam**, *"Resolvent splitting for sums of monotone operators with minimal lifting"*, *Mathematical Programming* **201**(1–2):231–262, 2023 (DOI `10.1007/s10107-022-01906-4`, `arXiv:2108.02897v2`, Lemma 4.2, Remark 4.4, Theorems 4.5 & 4.9).
 
-## Main Results (`proof.md`)
+## Main Results (`proof.pdf`)
 
 1. **Theorem 1 (Hyperbolic Block-Relaxation Frontier, Universal Spectral-Divergence Converse, and Chiral Boundary Dichotomy):**
    - Builds on the weighted-matrix sufficiency criterion implied by Åkerman–Chenchene–Giselsson–Naldi (`arXiv:2504.10999`, Thm. 4.5 / Rem. 4.4) and Zelazo–Bürger (`arXiv:1408.2187`, Thm. III.3) to give the full real Hilbert-space weak-convergence extension across $\mathcal{R}_n$ (with coordinate supremum $\frac{n}{n-1}$, reaching $\frac{3}{2}$ for $n = 3$ with zero strong monotonicity).
@@ -33,7 +33,7 @@ Self-contained mathematical proofs and standalone pure-Python exact rational/qua
 
 ## Contents
 
-- `proof.md` — Full self-contained proofs, honest scope caveats, and prior-art attributions.
+- `proof.pdf` — Full self-contained proofs, honest scope caveats, and prior-art attributions.
 - `verify.py` — Standalone exact rational / quadratic-field / Sturm machine verifier.
 - `prior-art.json` — Structured 5-angle prior-art audit record (`PARTIAL_OVERLAP`).
 - `verify.sh` — Reproducible entry point (`python3 -I -O verify.py`).

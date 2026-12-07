@@ -2,7 +2,7 @@
 
 Exact performance estimation (PEP) theorems, sharp witnesses, and pure-Python zero-float rational/quadratic-field verification certificates for **Cubic-Regularized Newton (`CRN`)** (Nesterov & Polyak, *Math. Program.* 2006) and **Gradient-Regularized Newton (`GRN`)** (Mishchenko, *SIOPT* 2023; Doikov & Nesterov, *Math. Program.* 2024) on Hessian-Lipschitz nonconvex ($C^{2,1}_M$), convex ($\mathcal{F}_{0,M}^{(2)}$), and strongly convex ($\mathcal{F}_{\mu,M}^{(2)}$) objectives.
 
-## Headline Results (`proof.md`)
+## Headline Results (`proof.pdf`)
 
 1. **Theorem 1 — Refutation of the Multivariate Factor-5 Conjecture (Rubbens et al., `arXiv:2506.22764v1`, Remark 16) & Universal Hilbert-Space Improved `CRN` Descent Lemma:**
    - **Refutes Remark 16 in every dimension $d \ge 2$:** constructs the $C^\infty$ rotated harmonic cubic $f_\theta(x, y) = -\frac{1}{4} x^2 + \frac{1}{6}\operatorname{Re}(e^{i\theta}(x+iy)^3)$ with exact global Hessian Lipschitz constant $M = 1$ attaining descent-to-gradient ratio $\frac{2\sqrt{2}}{3^{7/4}} \approx 0.4136 < \frac{5}{12} \approx 0.4167$, plus an exact rational Pythagorean witness $f_{\mathrm{rat}}$ with strictly unique global `CRN` minimizer certified by pivoted $LDL^\top$ ($324 \cdot 701^4 < 5 \cdot 2000^4$).
@@ -43,7 +43,7 @@ ALL VERIFICATION CHECKS PASSED.
 
 ## Files
 
-- `proof.md` — Complete self-contained proofs of Theorems 1–5 and explicit prior-art positioning.
+- `proof.pdf` — Complete self-contained proofs of Theorems 1–5 and explicit prior-art positioning.
 - `verify.py` — Standalone zero-float `-O`-safe exact rational/quadratic-field verifier (`2,320` checks).
 - `prior-art.json` — Structured 5-angle prior-art audit metadata (`step0-prior-art-v2`).
 - `verify.sh` — Reproducible verification entry point.

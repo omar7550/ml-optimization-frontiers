@@ -17,7 +17,7 @@ All theorems are explicitly positioned against Hu & Simchi-Levi (`arXiv:2610.340
 
 ## Files
 
-- `proof.md` — Complete self-contained proofs of Theorems 1–6 and Proposition 1.2.
+- `proof.pdf` — Complete self-contained proofs of Theorems 1–6 and Proposition 1.2.
 - `verify.py` — Standalone pure-stdlib exact rational/integer verifier (384 exact checks across 9 sections; AST-enforced exact stdlib import allowlist, zero floats/complex literals, zero `assert`, strict UTF-8 JSON validation).
 - `prior-art.json` — Structured literature survey and per-theorem novelty classification.
 - `verify.sh` — Reproducible verification entrypoint.

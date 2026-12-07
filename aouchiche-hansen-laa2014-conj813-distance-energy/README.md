@@ -2,7 +2,7 @@
 
 Complete refutation, universal path–complete asymptotics, unbounded $\Theta(n^{1/6})$ Paley-complement failure ratio, sharp diameter-2 phase transition, and exact rational verification for **Conjecture 8.13** of Aouchiche & Hansen (*Linear Algebra and its Applications* 458:301–386, 2014, p. 377, DOI `10.1016/j.laa.2014.06.010`; numbered **Conjecture 8.12**, p. 52 in GERAD `G-2013-81`), quoting **Conjecture 4** of Caporossi, Chasset & Furtula (*Les Cahiers du GERAD* `G-2009-64`, 2009, p. 6), together with **Companion Conjecture 5** (`G-2009-64`, p. 6).
 
-## Main Results (`proof.md`)
+## Main Results (`proof.pdf`)
 
 1. **Theorem 1 — All-$n \ge 12$ Refutation via Complete Multipartite Graphs:**
    For every integer $n \ge 12$, explicit complete multipartite graphs $G_n = K_{p_1,\dots,p_{\gamma_n}}$ (parts in $\{3,4,5,6\}$, plus $K_{5,5,2}$ alongside $K_{6,3,3}$ at $n=12, m=45$) satisfy $n \le m_n \le \binom{n-2}{2}$ and $E_D(G_n) = 4(n - \gamma_n) > E_D(PK_{n, m_n})$. Certified by exact rational Sylvester inertia on the $5 \times 5$ equitable pencil $(SQ, S)$ for all $46$ finite cases across $12 \le n \le 56$, and proved analytically for all $n \ge 57$ via $9n^2 - 524n + 841 \ge 214 > 0$.
@@ -32,7 +32,7 @@ Complete refutation, universal path–complete asymptotics, unbounded $\Theta(n^
 
 ## Files
 
-- `proof.md` — Complete self-contained proofs, honest scope, open frontier, and references.
+- `proof.pdf` — Complete self-contained proofs, honest scope, open frontier, and references.
 - `verify.py` — Standalone exact rational verification suite (`python3 -I -O verify.py`).
 - `prior-art.json` — Live citation pedigree and literature/repository prior-art audit log.
 - `verify.sh` — Reproducible verification entry point.

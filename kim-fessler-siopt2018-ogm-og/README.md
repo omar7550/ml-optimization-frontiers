@@ -20,7 +20,7 @@ Requires only Python 3 standard library (`fractions`, `math`, `time`; zero exter
 
 ## Files
 
-- `proof.md` — Complete mathematical proofs of Lemma 1, Theorems 1–3, and Proposition 4.
+- `proof.pdf` — Complete mathematical proofs of Lemma 1, Theorems 1–3, and Proposition 4.
 - `verify.py` — Pure-stdlib zero-float `-O`-safe verifier covering all 6 computational/algebraic certification stages.
 - `prior-art.json` — Structured prior-art sweep record through December 3, 2026.
 - `verify.sh` — Reproducible verification entrypoint.

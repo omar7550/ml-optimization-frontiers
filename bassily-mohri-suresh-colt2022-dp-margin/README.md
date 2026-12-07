@@ -8,7 +8,7 @@ Analytic proofs and standalone zero-float verifier providing a substantial parti
 2. **Width- and Dimension-Independent Pure $(\varepsilon, 0)$-DP Bounds for Deep ReLU Networks (Theorem 2):** Arbitrary-depth $L$ ReLU networks via Hilbert/Maurey sparsification, Gaussian Johnson–Lindenstrauss projection, and GRS mechanism.
 3. **Width- and Dimension-Independent Pure $(\varepsilon, 0)$-DP Bounds for Companion Sigmoid Networks (Theorem 3):** Exact $\tanh(\eta a / 4)$ networks via layerwise cubic-Taylor expansion, $8/\eta$ nuclear-norm-conserving balanced SVD, and direct finite-cover Hoeffding union bound.
 
-Remaining gaps relative to COLT 2022's displayed target rates (quartic margin dependence in Theorem 2; finite-cover statistical term in Theorem 3) are stated explicitly in `proof.md`.
+Remaining gaps relative to COLT 2022's displayed target rates (quartic margin dependence in Theorem 2; finite-cover statistical term in Theorem 3) are stated explicitly in `proof.pdf`.
 
 ## Reproduction
 
@@ -20,7 +20,7 @@ Requires Python 3.10+ (standard library only; zero floating-point arithmetic):
 
 ## Contents
 
-- `proof.md` — Complete mathematical proofs and explicit scope qualifications.
+- `proof.pdf` — Complete mathematical proofs and explicit scope qualifications.
 - `verify.py` — Standalone AST-audited zero-float verifier (5 suites).
 - `prior-art.json` — Literature check record.
 - `verify.sh` — One-command verification entry point.

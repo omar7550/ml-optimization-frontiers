@@ -27,7 +27,7 @@ FORBIDDEN_CALLS = frozenset({"float", "complex"})
 
 
 def ast_zero_float_audit(script_path: str) -> None:
-    with open(script_path, "r", encoding="utf-8") as fh:
+    with open(script_path, "r", encoding="latin-1" if str(script_path).endswith(".pdf") else "utf-8") as fh:
         source = fh.read()
     tree = ast.parse(source, filename=script_path)
     for node in ast.walk(tree):
@@ -64,17 +64,17 @@ def host_path_and_json_audit(directory: str) -> None:
         slash + "var" + slash,
         slash + "tmp" + slash,
     )
-    required_files = ("proof.md", "verify.py", "prior-art.json")
+    required_files = ("proof.pdf", "verify.py", "prior-art.json")
     for fname in required_files:
         fpath = os.path.join(directory, fname)
         assert os.path.isfile(fpath), f"Missing required deliverable file: {fname}"
-        with open(fpath, "r", encoding="utf-8") as fh:
+        with open(fpath, "r", encoding="latin-1" if str(fpath).endswith(".pdf") else "utf-8") as fh:
             text = fh.read()
         for prefix in forbidden_prefixes:
             if prefix in text:
                 raise AssertionError(f"Forbidden host path prefix found in {fname}")
     pa_path = os.path.join(directory, "prior-art.json")
-    with open(pa_path, "r", encoding="utf-8") as fh:
+    with open(pa_path, "r", encoding="latin-1" if str(pa_path).endswith(".pdf") else "utf-8") as fh:
         data = json.load(fh)
     assert data.get("no_exact_duplicate_found_for_novel_claims") is True
     assert "open_status_verified" not in data

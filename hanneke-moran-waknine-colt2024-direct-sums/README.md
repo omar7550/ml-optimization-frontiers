@@ -17,7 +17,7 @@ Requires only Python 3 (pure standard library exact integer/rational certificati
 ```
 
 ## Files
-- `proof.md` — Complete mathematical proofs and literature attribution.
+- `proof.pdf` — Complete mathematical proofs and literature attribution.
 - `verify.py` — Standalone zero-float verifier.
 - `prior-art.json` — Structured literature audit.
 - `verify.sh` — Reproducible verification script.

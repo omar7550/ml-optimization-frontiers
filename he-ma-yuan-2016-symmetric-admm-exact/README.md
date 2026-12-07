@@ -21,7 +21,7 @@ Requires only Python 3 standard library (`fractions`, `math.isqrt`), zero floats
 
 ## Files
 
-- `proof.md` — Full self-contained mathematical proofs, scope caveats, and literature attribution.
+- `proof.pdf` — Full self-contained mathematical proofs, scope caveats, and literature attribution.
 - `verify.py` — Standalone zero-float exact rational, $\mathbb{Q}(\sqrt{5})$, $\mathbb{Q}(\sqrt{\varphi})[i]$, Sylvester minor, and `QInterval` verifier (**941** checks).
 - `prior-art.json` — Literature comparison and pedigree record.
 - `verify.sh` — Reproducible verification entry point (`python3 -I -O verify.py`).

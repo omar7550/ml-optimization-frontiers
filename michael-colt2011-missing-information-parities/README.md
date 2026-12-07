@@ -19,7 +19,7 @@ Requires only Python 3 (pure standard library `int` and `fractions.Fraction`, ze
 ```
 
 ## Files
-- `proof.md` — Complete proofs and prior-art attribution.
+- `proof.pdf` — Complete proofs and prior-art attribution.
 - `verify.py` — Standalone zero-float verifier (7 exact check groups).
 - `prior-art.json` — Literature audit record.
 - `verify.sh` — Reproducible verification entry point.

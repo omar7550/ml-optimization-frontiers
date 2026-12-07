@@ -1040,7 +1040,7 @@ def suite_4_exact_dp_exponential_mechanism():
 
 def suite_5_ast_zero_float_and_hygiene():
     filepath = os.path.abspath(__file__)
-    with open(filepath, "r", encoding="utf-8") as f:
+    with open(filepath, "r", encoding="latin-1" if str(filepath).endswith(".pdf") else "utf-8") as f:
         source = f.read()
     tree = ast.parse(source, filename=filepath)
     violations = []
@@ -1071,10 +1071,10 @@ def suite_5_ast_zero_float_and_hygiene():
         "/" + "var/",
         "/" + "tmp/",
     ]
-    for fname in ("proof.md", "verify.py", "prior-art.json"):
+    for fname in ("proof.pdf", "verify.py", "prior-art.json"):
         fpath = os.path.join(here, fname)
         assert os.path.exists(fpath), f"Missing required deliverable file: {fname}"
-        with open(fpath, "r", encoding="utf-8") as f:
+        with open(fpath, "r", encoding="latin-1" if str(fpath).endswith(".pdf") else "utf-8") as f:
             txt = f.read()
         for prefix in forbidden_prefixes:
             assert prefix not in txt, f"Forbidden host path prefix {prefix!r} found in {fname}"

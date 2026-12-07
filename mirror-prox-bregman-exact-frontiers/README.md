@@ -2,7 +2,7 @@
 
 Self-contained mathematical proofs and a zero-float exact rational / $\mathbb{Q}(\sqrt{3}, i)$ verification suite for Mirror-Prox (Nemirovski, *SIOPT* 2004) and Optimistic Mirror Descent / Popov Mirror-Prox (Popov 1980; Rakhlin & Sridharan, *NeurIPS* 2013).
 
-## Main Results (see [proof.md](proof.md))
+## Main Results (see [proof.pdf](proof.pdf))
 
 1. **Theorem 1 (Asymmetric Bregman-vs-Euclidean Step-Size Frontiers):**
    - Exact asymmetric constrained Bregman OMD lifted Lyapunov with optimal dual multiplier $\alpha^* = \lambda^* = \frac{\tau}{2 - \tau}$ ($\tau = \gamma_2 / \gamma_1 \in (0, 1]$), establishing the uniform ergodic $O(1/N)$ certificate across $0 < \gamma_2 \le \gamma_1 \le \frac{1}{2L}$ (sharp for the lifted SOS relaxation).
@@ -32,7 +32,7 @@ Expected result: `998` exact zero-float checks passing across all 5 sections (`1
 
 ## Files
 
-- [proof.md](proof.md) — Complete definitions, theorem statements, and proofs.
+- [proof.pdf](proof.pdf) — Complete definitions, theorem statements, and proofs.
 - [verify.py](verify.py) — Zero-float exact rational and $\mathbb{Q}(\sqrt{3}, i)$ verification suite.
 - [prior-art.json](prior-art.json) — Structured literature positioning and primary citations.
 - [verify.sh](verify.sh) — Reproducible verification entry point.

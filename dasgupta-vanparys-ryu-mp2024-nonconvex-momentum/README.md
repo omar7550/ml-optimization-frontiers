@@ -25,7 +25,7 @@ Requires only Python 3 standard library (`fractions.Fraction`, zero floating-poi
 
 ## Files
 
-- `proof.md` — Complete mathematical proof of Theorems 1–4 and exact algebraic derivations.
+- `proof.pdf` — Complete mathematical proof of Theorems 1–4 and exact algebraic derivations.
 - `verify.py` — Self-contained zero-float exact rational (`fractions.Fraction`) verification suite with negative controls `NC1`–`NC6`.
 - `prior-art.json` — Structured prior-art verification record.
 - `verify.sh` — Reproducible verification entry point (`python3 -I -O verify.py`).

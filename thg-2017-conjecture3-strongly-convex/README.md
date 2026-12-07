@@ -18,7 +18,7 @@ where $\phi_N(\kappa, h) = \dfrac{\kappa\rho^N}{1 - (1-\kappa)\rho^N}$ with $\rh
 
 ## Scope & Attribution
 - At the isolated smooth crossing stepsize $h = h_N(0)$ and on Lieder's high-step tail $[1 + \sqrt{N/(N+1)}, 2]$, the sharp oscillation bound transfers to $\kappa > 0$ by class inclusion $\mathcal{F}_{\mu, L} \subset \mathcal{F}_{0, L}$ and quadratic attainment from Jinze Zhao (`arXiv:2609.11784v1`), Salah R. Chikhi (`arXiv:2609.13765v2`), and Felix Lieder (PhD dissertation 2018, Theorem 4.9).
-- See `prior-art.json` and `proof.md` Section 1 for full literature attribution (including Wang–Ma–Yang–Zhou 2024, Teboulle–Vaisbourd 2023, Kim 2025, Rotaru–Glineur–Patrinos 2026, Shu–Wang 2026, and Taylor–Hendrickx–Glineur 2018).
+- See `prior-art.json` and `proof.pdf` Section 1 for full literature attribution (including Wang–Ma–Yang–Zhou 2024, Teboulle–Vaisbourd 2023, Kim 2025, Rotaru–Glineur–Patrinos 2026, Shu–Wang 2026, and Taylor–Hendrickx–Glineur 2018).
 
 ## Independent Verification
 
@@ -31,7 +31,7 @@ Requires only Python 3 (pure standard library: `int`, `fractions.Fraction`, exac
 Verifies 454 exact zero-float cases (448 parameter cases + 6 multivariate symbolic identities), AST zero-float self-audit, and hygiene checks.
 
 ## Files
-- `proof.md` — Complete mathematical proof across all $(N, \kappa, h)$ and RPP corollary.
+- `proof.pdf` — Complete mathematical proof across all $(N, \kappa, h)$ and RPP corollary.
 - `verify.py` — Standalone zero-float verifier (454 exact checks).
 - `prior-art.json` — Structured literature and attribution audit.
 - `verify.sh` — Reproducible verification entry point.

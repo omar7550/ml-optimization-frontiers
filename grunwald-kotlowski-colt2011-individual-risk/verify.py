@@ -29,7 +29,7 @@ HOST_PATH_PREFIXES = tuple("/" + seg + "/" for seg in ("Users", "home", "var", "
 
 def audit_zero_floats_and_hygiene():
     this_file = os.path.abspath(__file__)
-    with open(this_file, "r", encoding="utf-8") as f:
+    with open(this_file, "r", encoding="latin-1" if str(this_file).endswith(".pdf") else "utf-8") as f:
         src = f.read()
     tree = ast.parse(src, filename=this_file)
 
@@ -65,10 +65,10 @@ def audit_zero_floats_and_hygiene():
 
     # Hygiene scan of all deliverable files in this directory
     here = os.path.dirname(this_file)
-    for fname in ("proof.md", "verify.py", "prior-art.json"):
+    for fname in ("proof.pdf", "verify.py", "prior-art.json"):
         fpath = os.path.join(here, fname)
         assert os.path.isfile(fpath), f"Missing deliverable file: {fname}"
-        with open(fpath, "r", encoding="utf-8") as f:
+        with open(fpath, "r", encoding="latin-1" if str(fpath).endswith(".pdf") else "utf-8") as f:
             txt = f.read()
         for prefix in HOST_PATH_PREFIXES:
             for lineno, line in enumerate(txt.splitlines(), 1):
@@ -79,7 +79,7 @@ def audit_zero_floats_and_hygiene():
 
     # Validate prior-art.json
     pa_path = os.path.join(here, "prior-art.json")
-    with open(pa_path, "r", encoding="utf-8") as f:
+    with open(pa_path, "r", encoding="latin-1" if str(pa_path).endswith(".pdf") else "utf-8") as f:
         pa = json.load(f)
     assert pa.get("no_exact_duplicate_found_in_searched_sources") is True
     assert "open_status_verified" not in pa

@@ -21,7 +21,7 @@ Exact proofs, prior-art synthesis, and zero-float exact rational / Gaussian-rati
 
 ## Verification
 
-Requires only Python 3 standard library (`fractions.Fraction`, zero floats, zero `assert` statements, `-O`-safe). Certifies all six explicit finite CND counterexamples, algebraic identities on exact rational/Gaussian-rational examples, exact $\mathbb{Q}[t]/(t^5)$ Taylor coefficients, and four negative controls (general analytic/Fourier steps are proved in `proof.md`).
+Requires only Python 3 standard library (`fractions.Fraction`, zero floats, zero `assert` statements, `-O`-safe). Certifies all six explicit finite CND counterexamples, algebraic identities on exact rational/Gaussian-rational examples, exact $\mathbb{Q}[t]/(t^5)$ Taylor coefficients, and four negative controls (general analytic/Fourier steps are proved in `proof.pdf`).
 
 ```bash
 ./verify.sh
@@ -29,7 +29,7 @@ Requires only Python 3 standard library (`fractions.Fraction`, zero floats, zero
 
 ## Files
 
-- `proof.md` — Complete mathematical proofs, attribution, and honest scope.
+- `proof.pdf` — Complete mathematical proofs, attribution, and honest scope.
 - `verify.py` — Pure-stdlib zero-float `-O`-safe exact rational / Gaussian-rational verifier (`10` checks + `4` negative controls).
 - `prior-art.json` — Structured prior-art verification and bibliography record.
 - `verify.sh` — Reproducible verification entry point (`python3 -I -O verify.py`).

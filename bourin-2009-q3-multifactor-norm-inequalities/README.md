@@ -26,7 +26,7 @@ Requires only Python 3 standard library (`fractions.Fraction`, zero floats, zero
 
 ## Files
 
-- `proof.md` — Complete mathematical proofs, historical credits, and open frontier.
+- `proof.pdf` — Complete mathematical proofs, historical credits, and open frontier.
 - `verify.py` — Pure-stdlib zero-float `-O`-safe verifier checking finite exact rational instances + negative controls.
 - `prior-art.json` — Structured 5-angle prior-art audit and bibliography record.
 - `verify.sh` — Reproducible verification entry point (`python3 -I -O verify.py`).

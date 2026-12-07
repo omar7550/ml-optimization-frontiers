@@ -4,7 +4,7 @@ Self-contained mathematical proofs, prior-art ledger, and zero-float exact ratio
 
 > Kamyar Azizzadenesheli, Alessandro Lazaric, and Animashree Anandkumar, *"Open Problem: Approximate Planning of POMDPs in the class of Memoryless Policies"*, Proceedings of the 29th Annual Conference on Learning Theory (COLT 2016), PMLR Vol. 49, pp. 1639–1642 ([PMLR](https://proceedings.mlr.press/v49/azizzadenesheli16b.html), [arXiv:1608.04996](https://arxiv.org/abs/1608.04996)).
 
-## Main Results (`proof.md`)
+## Main Results (`proof.pdf`)
 
 1. **Theorem 1 (Strong Additive & Multiplicative Inapproximability via Elementary 3-SAT — No PCP Required):** For every polynomial-time computable rational revealing parameter `sigma in (0, 1)` (and separately at deterministic observations `sigma = 0`) and rational `delta in (0, 1/2)` with `poly(X)` encoding length, both policy-output approximation (`eta(pi; M) >= eta*(M) - (1 - 3*delta/2)` or `>= delta * eta*(M)`) and promise-value decision (`eta*(M) > 1 - delta` vs. `< delta/2`, with consequences ruling out two-sided numerical error `< (1/2)(1 - 3*delta/2)` and sound lower estimation within `1 - 3*delta/2`; parameter-choice corollary `< 1/2 - eps'` for any constant `eps' in (0, 1/2)`) are **NP-hard** on **strictly ergodic**, **`sigma`-state-revealing** (`sigma_min(O) >= sigma` and `||Ov||_1 >= sigma ||v||_1`), binary-action, binary-reward average-reward POMDPs with polynomial mixing time and every positive transition probability `>= Theta((1 - sigma)^3 eps^2 / X^2)`.
 2. **Theorem 2 (Uniformly Constant Mixing Time & Constant Bias Span Inapproximability):** Pairing Lemma 1's gap-preserving distinct-variable padding with Håstad's (JACM 2001, Theorem 6.5) Gap-E3SAT yields a distinct-variable gap of `1` vs. `1 - 1/64`, establishing `(1 - eps)`-additive policy-output NP-hardness and promise-value decision hardness even under uniform `X`-independent 5-step Doeblin minorization `rho_0 = (1 - sigma)^3 delta^2 / 32768`, mixing time `tau_mix(1/4) <= 5 ceil(3 / rho_0) = O_{sigma, eps}(1)`, and bias span `sp(h_pi) <= 5 / rho_0 = 163840 / ((1 - sigma)^3 delta^2) = O_{sigma, eps}(1)`.
@@ -27,7 +27,7 @@ Requires only Python 3.12+ (pure standard library, zero third-party packages, ze
 
 ## Files
 
-- `proof.md` — Complete mathematical proofs, scope statements, and prior-art positioning.
+- `proof.pdf` — Complete mathematical proofs, scope statements, and prior-art positioning.
 - `verify.py` — Pure-stdlib exact `int` / `fractions.Fraction` finite-instance verification suite (Checks 1–6).
 - `prior-art.json` — Literature survey and attribution ledger (cutoff December 2, 2026).
 - `verify.sh` — Reproducible verification entry point.

@@ -32,7 +32,7 @@ Requires Python 3.10+ (standard library only; zero floating-point arithmetic):
 
 ## Contents
 
-- `proof.md` — Complete mathematical proof and scope statement.
+- `proof.pdf` — Complete mathematical proof and scope statement.
 - `verify.py` — Standalone zero-float Python verifier.
 - `prior-art.json` — Literature check and prior-art attribution record.
 - `verify.sh` — One-command verification entry point.

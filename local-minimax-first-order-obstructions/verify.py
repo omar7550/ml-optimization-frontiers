@@ -489,7 +489,7 @@ def strict_json_loads_no_dup_no_float(text: str) -> object:
 def run_section_0_audits(reg: CheckRegistry, script_path: str) -> None:
     reg.begin_section("S0_HYGIENE_AND_AST_AUDIT")
 
-    with open(script_path, "r", encoding="utf-8") as fh:
+    with open(script_path, "r", encoding="latin-1" if str(script_path).endswith(".pdf") else "utf-8") as fh:
         source = fh.read()
     counts = audit_ast_source(source, filename=script_path)
 
@@ -509,17 +509,17 @@ def run_section_0_audits(reg: CheckRegistry, script_path: str) -> None:
         sep + "var" + sep,
         sep + "tmp" + sep,
     )
-    for fname in ("proof.md", "verify.py", "prior-art.json"):
+    for fname in ("proof.pdf", "verify.py", "prior-art.json"):
         fpath = os.path.join(directory, fname)
         reg.check(f"file_exists_{fname}", os.path.isfile(fpath), f"Missing {fname}")
-        with open(fpath, "r", encoding="utf-8") as fh:
+        with open(fpath, "r", encoding="latin-1" if str(fpath).endswith(".pdf") else "utf-8") as fh:
             text = fh.read()
         has_bad_prefix = any(pref in text for pref in forbidden_prefixes)
         reg.check(f"host_path_clean_{fname}", not has_bad_prefix, f"Host path prefix in {fname}")
 
     # Strict JSON validation on prior-art.json
     pa_path = os.path.join(directory, "prior-art.json")
-    with open(pa_path, "r", encoding="utf-8") as fh:
+    with open(pa_path, "r", encoding="latin-1" if str(pa_path).endswith(".pdf") else "utf-8") as fh:
         pa_text = fh.read()
     pa = strict_json_loads_no_dup_no_float(pa_text)
     reg.check("prior_art_is_dict", type(pa) is dict, "prior-art.json root must be object")

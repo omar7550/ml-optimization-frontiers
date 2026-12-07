@@ -4,7 +4,7 @@ Self-contained mathematical proofs and an exact, zero-float, pure-stdlib Python 
 
 - **Primary anchor:** D. Reeb & M. M. Wolf, *Tight Bound on Relative Entropy by Entropy Difference*, *IEEE Trans. Inform. Theory* **61**(3):1458–1473, 2015 (`DOI:10.1109/TIT.2014.2387822`; `arXiv:1304.0036v3`, §3.2.1 p. 14 & p. 15).
 
-## Main Results (`proof.md`)
+## Main Results (`proof.pdf`)
 
 1. **Theorem 1 (Affirmative Strict Resolution of Conjecture 12):**
    For every real $d > 1$ and every $\Delta \in (0, \ln d]$,
@@ -33,7 +33,7 @@ Run the standalone pure-stdlib exact rational-interval verifier (Python 3.10+, z
 
 ## Files
 
-- `proof.md` — Complete self-contained proofs of Theorems 1–4 and all supporting lemmas.
+- `proof.pdf` — Complete self-contained proofs of Theorems 1–4 and all supporting lemmas.
 - `verify.py` — Standalone exact rational-interval verifier (349 certified checks).
 - `prior-art.json` — Literature survey and prior-art attribution record.
 - `verify.sh` — Reproducible verification entry point.

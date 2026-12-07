@@ -1,6 +1,6 @@
 # Exact Option I vs. Option II Separation and Deterministic $O(\sqrt{\kappa}\log(1/\varepsilon))$ Acceleration for SCAFFOLD and Periodic-$K$ ProxSkip
 
-This repository contains the complete analytical proof ([`proof.md`](proof.md)), prior-art record ([`prior-art.json`](prior-art.json)), and zero-dependency exact-rational companion verifier ([`verify.py`](verify.py)) for deterministic full-participation **SCAFFOLD** (Karimireddy et al., *ICML* 2020, PMLR 119:5132–5143) and **Relaxed Periodic-$K$ ProxSkip** (cf. Mishchenko et al., *ICML* 2022, PMLR 162:15750–15769).
+This repository contains the complete analytical proof ([`proof.pdf`](proof.pdf)), prior-art record ([`prior-art.json`](prior-art.json)), and zero-dependency exact-rational companion verifier ([`verify.py`](verify.py)) for deterministic full-participation **SCAFFOLD** (Karimireddy et al., *ICML* 2020, PMLR 119:5132–5143) and **Relaxed Periodic-$K$ ProxSkip** (cf. Mishchenko et al., *ICML* 2022, PMLR 162:15750–15769).
 
 ## Main Results
 

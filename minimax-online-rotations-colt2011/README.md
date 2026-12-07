@@ -28,7 +28,7 @@ Expected output: `ALL 7 SUITES PASSED (3199 exact checks, 0 floats, 0 asserts, 0
 
 ## Files
 
-- `proof.md` — Complete mathematical proofs, exact literature attribution, and open-scope caveats.
+- `proof.pdf` — Complete mathematical proofs, exact literature attribution, and open-scope caveats.
 - `verify.py` — Standalone exact rational verifier (`3,199/3,199` passing checks across 7 suites).
 - `prior-art.json` — Literature verification and overlap ledger.
 - `verify.sh` — Reproducible verification entrypoint.

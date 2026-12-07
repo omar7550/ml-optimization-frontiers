@@ -5,7 +5,7 @@ Complete analytical resolution of both open conjectures of Donghwan Kim and Jeff
 - **Conjecture 1 (Section 3.4, `(HD)`):** **CONFIRMED with strict global uniqueness** — FISTA is the unique global minimizer of `(HD)` on all active step coefficients $\mathbf{h}_{\mathrm{act}}$ for every $N \ge 1$.
 - **Conjecture 2 (Section 4.3, `(HD')` / `FPGM-OCG`):** **REFUTED for every even $N \ge 26$ and every odd $N \ge 217$** (valid on **exact 120 horizons** $N \in \{1,\dots,25\} \cup \{27,29,\dots,215\}$!), with exact unique global optimizer **FPGM-OCG$^\star$**.
 
-## Main Results (`proof.md`)
+## Main Results (`proof.pdf`)
 
 1. **Theorem 1 (Confirmation + Strict Global Uniqueness for `(HD)`):** For every $N \ge 1$, $\mathbf{h}^{\mathrm{FISTA}}$ uniquely minimizes `(HD)` on $\mathbf{h}_{\mathrm{act}} \in \mathbb{R}^{N(N-1)/2}$ with optimal value $\frac{L R^2}{2(t_{N-1}^{\mathrm{F}})^2}$, unique dual certificate, explicit positive uniqueness gap, and strict Slater strong duality with `(P2)`.
 2. **Theorem 2 (Exact Zero-Gap `(HD')` $\leftrightarrow$ `(QP)` Reduction & Unique Optimizer FPGM-OCG$^\star$):** For every $N \ge 1$, $\min_{\mathbf{h}} \mathcal{B}_{\mathrm{D'}}(\mathbf{h}, N, L, R) = L^2 R^2 / Q_N^*$, where $Q_N^* = \max_{\mathbf{t} \in \mathcal{T}_N} \sum_{i=0}^{N-1}((N - i + 1)t_i - t_i^2)$. Its unique global maximizer $\mathbf{t}^*$ switches from $t_i^{\mathrm{F}}$ to $\frac{N - i + 1}{2}$ at
@@ -26,7 +26,7 @@ Requires only Python 3 standard library (`fractions`), zero external dependencie
 
 ## Files
 
-- `proof.md` — Complete mathematical proof of Theorems 1–3 and Proposition 4.
+- `proof.pdf` — Complete mathematical proof of Theorems 1–3 and Proposition 4.
 - `verify.py` — Standalone zero-float, `-O`-safe exact rational/$\mathbb{Q}(\sqrt{5})$/outward-interval verifier (6 suites).
 - `prior-art.json` — Literature audit record through December 3, 2026.
 - `verify.sh` — One-command reproducible verification entrypoint.

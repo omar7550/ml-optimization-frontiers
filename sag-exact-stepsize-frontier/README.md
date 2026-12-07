@@ -24,7 +24,7 @@ ALL 3266/3266 EXACT CHECKS PASSED (0 failures).
 
 ## Files
 
-- `proof.md` — Complete proofs of Theorems 1–5, corollaries, and prior-art discussion.
+- `proof.pdf` — Complete proofs of Theorems 1–5, corollaries, and prior-art discussion.
 - `verify.py` — Standalone exact rational verifier (`3,266` checks).
 - `verify.sh` — Reproducible verification entry point (`python3 -I -O verify.py`).
 - `prior-art.json` — Structured prior-art record.

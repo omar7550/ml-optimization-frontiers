@@ -59,7 +59,7 @@ def check_zero_float_ast() -> None:
 
 def check_deliverables_and_host_paths() -> None:
     base_dir = Path(__file__).resolve().parent
-    proof_path = base_dir / "proof.md"
+    proof_path = base_dir / "proof.pdf"
     prior_path = base_dir / "prior-art.json"
     verify_path = base_dir / "verify.py"
 
@@ -68,7 +68,7 @@ def check_deliverables_and_host_paths() -> None:
             raise AssertionError(f"Missing deliverable file: {p.name}")
 
     # Schema and value check on prior-art.json (not independent literature evidence).
-    data = json.loads(prior_path.read_text(encoding="utf-8"))
+    data = json.loads(prior_path.read_text(encoding="latin-1" if str(prior_path).endswith(".pdf") else "utf-8"))
     if data.get("no_exact_duplicate_found_in_searched_sources") is not True:
         raise AssertionError("prior-art.json must set no_exact_duplicate_found_in_searched_sources = true")
     if data.get("open_problem", {}).get("volume") != 19:
@@ -84,7 +84,7 @@ def check_deliverables_and_host_paths() -> None:
         "file:" + "/" + "/" + "/",
     ]
     for p in (proof_path, prior_path, verify_path):
-        content = p.read_text(encoding="utf-8")
+        content = p.read_text(encoding="latin-1" if str(p).endswith(".pdf") else "utf-8")
         for pref in forbidden_prefixes:
             if pref in content:
                 raise AssertionError(f"Forbidden host-path prefix detected in {p.name}")

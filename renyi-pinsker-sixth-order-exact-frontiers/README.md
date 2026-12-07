@@ -1,6 +1,6 @@
 # Exact Rényi–Pinsker Phase Transitions and Sixth-Order Rational Lower Bounds: Complete Resolution of Gilardoni's Open Questions
 
-This repository contains a self-contained mathematical proof ([`proof.md`](proof.md)), a pure-stdlib exact rational machine verifier ([`verify.py`](verify.py)), and a literature record ([`prior-art.json`](prior-art.json)) resolving all three open problems of **Gustavo L. Gilardoni** (*IEEE Trans. Inf. Theory* **56**(11):5377–5386, 2010, `doi:10.1109/TIT.2010.2068710`; preprint `arXiv:cs/0603097v2`, 2006) — Remark 2 and Section 5 Conjectures (`ineq.log.6` and `eqn.surplus`) — and determining the complete three-phase classification of the optimal Rényi–Pinsker constant $c(\alpha) := \inf_{P \neq Q} D_\alpha(P \| Q) / V(P, Q)^2$ across all orders $\alpha \in (0, \infty]$.
+This repository contains a self-contained mathematical proof ([`proof.pdf`](proof.pdf)), a pure-stdlib exact rational machine verifier ([`verify.py`](verify.py)), and a literature record ([`prior-art.json`](prior-art.json)) resolving all three open problems of **Gustavo L. Gilardoni** (*IEEE Trans. Inf. Theory* **56**(11):5377–5386, 2010, `doi:10.1109/TIT.2010.2068710`; preprint `arXiv:cs/0603097v2`, 2006) — Remark 2 and Section 5 Conjectures (`ineq.log.6` and `eqn.surplus`) — and determining the complete three-phase classification of the optimal Rényi–Pinsker constant $c(\alpha) := \inf_{P \neq Q} D_\alpha(P \| Q) / V(P, Q)^2$ across all orders $\alpha \in (0, \infty]$.
 
 ## Main Results
 

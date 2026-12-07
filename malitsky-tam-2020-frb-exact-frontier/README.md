@@ -2,7 +2,7 @@
 
 Exact algebraic Schur–Cohn and sum-of-squares (SOS) Lyapunov proofs and matching operator witnesses characterizing the **Forward–Reflected–Backward (FRB)** splitting algorithm of **Y. Malitsky and M. K. Tam** (*SIAM Journal on Optimization* 30(2):1451–1472, 2020; DOI [`10.1137/18M1207260`](https://doi.org/10.1137/18M1207260); [`arXiv:1808.04162v4`](https://arxiv.org/abs/1808.04162v4)).
 
-## Main Results (`proof.md`)
+## Main Results (`proof.pdf`)
 
 1. **Lemma 2.1 — Exact Quadratic Schur–Cohn Identity:**
    $\mathcal{J}(D, P, Q) := (|D|^2 - |Q|^2)^2 - |P\bar{D} - \bar{P} Q|^2 = |D|^4(1 - |z_1|^2)(1 - |z_2|^2)|1 - z_1\bar{z}_2|^2$.
@@ -29,7 +29,7 @@ All 180 verification checks run in pure Python 3 stdlib using exact `fractions.F
 
 ## Files
 
-- `proof.md` — Complete mathematical proofs, Schur–Cohn & SOS identities, operator witnesses, scope boundaries, and verified references.
+- `proof.pdf` — Complete mathematical proofs, Schur–Cohn & SOS identities, operator witnesses, scope boundaries, and verified references.
 - `verify.py` — Standalone zero-float exact rational/symbolic verification suite (180 checks).
 - `prior-art.json` — Literature verification and explicit partial-overlap attribution record.
 - `verify.sh` — Reproducible one-command verification runner (`python3 -I -O verify.py`).

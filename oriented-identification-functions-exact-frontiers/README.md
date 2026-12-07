@@ -1,6 +1,6 @@
 # Oriented Strict Identification Functions: Pointwise Characterizations, Sharp Universal $\mathrm{GL}_k^+$ Local Phase Transitions, and Four-Way Independence from Elicitability
 
-This repository contains the complete analytical proof ([`proof.md`](proof.md)), prior-art record ([`prior-art.json`](prior-art.json)), and zero-dependency exact-rational companion verifier ([`verify.py`](verify.py)) addressing the open question on oriented strict identification functions posed in **T. Fissler & J. F. Ziegel** (*Higher order elicitability and Osband's principle*, `arXiv:1503.08123v3`, §2.1, pp. 5–6; companion preprint to *The Annals of Statistics* **44**(4):1680–1707, 2016).
+This repository contains the complete analytical proof ([`proof.pdf`](proof.pdf)), prior-art record ([`prior-art.json`](prior-art.json)), and zero-dependency exact-rational companion verifier ([`verify.py`](verify.py)) addressing the open question on oriented strict identification functions posed in **T. Fissler & J. F. Ziegel** (*Higher order elicitability and Osband's principle*, `arXiv:1503.08123v3`, §2.1, pp. 5–6; companion preprint to *The Annals of Statistics* **44**(4):1680–1707, 2016).
 
 ## Main Results
 

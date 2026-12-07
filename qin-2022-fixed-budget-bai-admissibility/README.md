@@ -2,7 +2,7 @@
 
 Self-contained large-deviation proofs and exact zero-float rational-interval verification resolving **Chao Qin (COLT 2022) Open Problem 2** (*Optimal Best Arm Identification with Fixed Budget*, PMLR Vol. 178, pp. 5650–5654, [`arXiv:2303.00950`](https://arxiv.org/abs/2303.00950)) and the open multi-arm Bernoulli question of **Wang, Ariu, and Proutiere (ICML 2024)** ([`arXiv:2308.12000`](https://arxiv.org/abs/2308.12000)) affirmatively with **strict pointwise dominance everywhere** on all $K \ge 3$ Bernoulli and $\mathrm{Binomial}(M, p)$ bandits, together with exact unconditional batched-elimination and open-gate elimination characterizations across one-parameter natural exponential families (NEFs).
 
-## Main Results (`proof.md`)
+## Main Results (`proof.pdf`)
 
 1. **Theorem 1 & Corollary 1.1 — Unconditional BAE Collapse & Compact-Domain Bound:**
    - Defines $\kappa_K(\mathcal{F}) := \inf_{\mu \in \mathcal{S}_K(\mathcal{F})} \Gamma_K(\mu)/\Gamma_2(\mu) \in [1, \frac{2(K-1)}{K}]$ and proves $\kappa_K(\mathcal{F}) = 1$ for **Bernoulli, Binomial$(M, p)$, Poisson, Exponential, Gamma$(r)$, Geometric, and Negative Binomial$(r)$** bandits ($K \ge 3$). Consequently, **every** unconditional Batched Arm Elimination schedule with first-batch fraction $\beta_K < 1$ fails to perform uniformly no worse than uniform sampling on all seven families.
@@ -28,7 +28,7 @@ All 1,582 verification checks run in pure Python 3 stdlib using exact outward-ro
 
 ## Files
 
-- `proof.md` — Complete mathematical proofs, algorithm definition, scope boundaries, and references.
+- `proof.pdf` — Complete mathematical proofs, algorithm definition, scope boundaries, and references.
 - `verify.py` — Standalone zero-float exact rational-interval verification suite (1,582 checks across 8 suites).
 - `prior-art.json` — Literature verification and explicit partial-overlap attribution record.
 - `verify.sh` — Reproducible one-command verification runner (`python3 -I -O verify.py`).

@@ -2,7 +2,7 @@
 
 Exact closed-form proofs and zero-float symbolic + rational PEP certificates for the mixed-measure worst-case convergence rate conjectures of Adrien B. Taylor, Julien M. Hendrickx, and François Glineur (*"Exact Worst-Case Convergence Rates of the Proximal Gradient Method for Composite Convex Minimization"*, *Journal of Optimization Theory and Applications* **178**(2), 455–476, 2018; DOI [`10.1007/s10957-018-1298-1`](https://doi.org/10.1007/s10957-018-1298-1), [`arXiv:1705.04398v4`](https://arxiv.org/abs/1705.04398), Section 4, Tables 2–3).
 
-## Novel Main Results (`proof.md`)
+## Novel Main Results (`proof.pdf`)
 
 For the Proximal Gradient Method (PGM) $x_{k+1} = \operatorname{prox}_{\gamma h}(x_k - \gamma \nabla f(x_k))$ on $F = f + h$ ($f \in \mathcal{F}_{\mu, L}(\mathbb{R}^d)$, $h \in \mathcal{F}_{0, \infty}(\mathbb{R}^d)$, canonical residual $r_N = \nabla f(x_N) + s_N$, $\rho = 1 - \mu\gamma$) and every horizon $N \ge 1$:
 
@@ -29,7 +29,7 @@ Zero floating-point literals, zero `assert` statements (`-O` safe), verifying al
 
 ## Files
 
-- `proof.md` — Complete mathematical proofs of Theorems 1–5.
+- `proof.pdf` — Complete mathematical proofs of Theorems 1–5.
 - `verify.py` — Standalone zero-float, `-O`-safe symbolic & exact-rational verifier.
 - `prior-art.json` — Literature audit record through December 3, 2026.
 - `verify.sh` — One-command reproducible verification entrypoint.

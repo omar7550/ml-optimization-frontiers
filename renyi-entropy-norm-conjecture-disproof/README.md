@@ -1,6 +1,6 @@
 # Disproof of Madiman–Melbourne–Xu Conjecture 3.22 on Rényi Entropy-Power Norms for $\kappa$-Concave Random Vectors
 
-This repository contains a self-contained mathematical proof ([`proof.md`](proof.md)), a pure-stdlib exact rational machine verifier ([`verify.py`](verify.py)), and a literature record ([`prior-art.json`](prior-art.json)) disproving **Conjecture 3.22** of **Mokshay Madiman, James Melbourne, and Peng Xu** (*Convexity and Concentration*, IMA Vol. 161, Springer, 2017, pp. 427–485; `doi:10.1007/978-1-4939-7005-6_14`; `arXiv:1604.04225v2`, §3.3.3, p. 29) for **every finite Rényi order $p \in [1, \infty)$** and **every dimension $d \ge 2$**.
+This repository contains a self-contained mathematical proof ([`proof.pdf`](proof.pdf)), a pure-stdlib exact rational machine verifier ([`verify.py`](verify.py)), and a literature record ([`prior-art.json`](prior-art.json)) disproving **Conjecture 3.22** of **Mokshay Madiman, James Melbourne, and Peng Xu** (*Convexity and Concentration*, IMA Vol. 161, Springer, 2017, pp. 427–485; `doi:10.1007/978-1-4939-7005-6_14`; `arXiv:1604.04225v2`, §3.3.3, p. 29) for **every finite Rényi order $p \in [1, \infty)$** and **every dimension $d \ge 2$**.
 
 ## Main Results
 

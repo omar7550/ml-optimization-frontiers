@@ -1,6 +1,6 @@
 # Analytic Proof of Tian's Two-ReLU Cone Conjecture, Unconditional Critical-Point Exclusion, and Interlacing Saddle Structure
 
-This repository contains a self-contained mathematical proof (`proof.md`), a standalone zero-dependency exact rational-interval verifier (`verify.py`, pure Python 3 standard library, zero floating-point operations, zero `assert` statements), and a structured prior-art record (`prior-art.json`) resolving **Conjecture 1**, upgrading **Theorem 4** unconditionally, and settling the **open interlacing critical-point question** of:
+This repository contains a self-contained mathematical proof (`proof.pdf`), a standalone zero-dependency exact rational-interval verifier (`verify.py`, pure Python 3 standard library, zero floating-point operations, zero `assert` statements), and a structured prior-art record (`prior-art.json`) resolving **Conjecture 1**, upgrading **Theorem 4** unconditionally, and settling the **open interlacing critical-point question** of:
 
 > **Yuandong Tian (2017)**, *"An Analytical Formula of Population Gradient for two-layered ReLU network and its Applications in Convergence and Critical Point Analysis"*, Proceedings of the 34th International Conference on Machine Learning (**ICML 2017**), PMLR Vol. 70, pp. 3404–3413; `arXiv:1703.00560v2`.
 
@@ -29,7 +29,7 @@ Runs `python3 -I -O verify.py` (Python 3.10+ standard library only; zero externa
 
 ## Files
 
-- `proof.md` — Complete self-contained proofs of Theorems 1–4, Lemma 5.1, and honest scope caveats.
+- `proof.pdf` — Complete self-contained proofs of Theorems 1–4, Lemma 5.1, and honest scope caveats.
 - `verify.py` — Standalone pure-stdlib exact `Fraction` interval verifier (707 checks).
 - `verify.sh` — Reproducible verification entry point (`python3 -I -O verify.py`).
 - `prior-art.json` — Structured five-angle prior-art and citation record.

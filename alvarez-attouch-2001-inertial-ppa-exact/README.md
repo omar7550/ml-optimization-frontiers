@@ -2,7 +2,7 @@
 
 Exact closed-form Lyapunov proofs, tight worst-case contraction factors, transfer-function minimax uniqueness, and pure-stdlib rational verification for the **Inertial Proximal Point Algorithm (iPPA)** of Felipe Alvarez & Hédy Attouch (*Set-Valued Analysis*, Vol. 9, Issue 1–2, pp. 3–11, 2001, DOI `10.1023/A:1011253113155`) and its relaxed inertial extensions (RIPA / iKM).
 
-## Main Results (`proof.md`)
+## Main Results (`proof.pdf`)
 
 1. **Theorem 1 — Complete $(\alpha, \rho)$-Plane Weak-Convergence & Stability Classification on $\mathcal{M}_0$, plus Super-Over-Relaxation ($\rho > 2$):**
    - *Interior weak convergence & negative-inertia super-over-relaxation:* For every $\alpha \in (-1, 1)$ and $0 < \rho < \rho_{\mathrm{crit}}(\alpha) := \frac{2(1-\alpha)^2}{1-\alpha+2\alpha^2}$, an explicit positive-definite quadratic Lyapunov function $\tilde{V}_k$ with factored dissipation determinant certifies weak convergence and $O(1/N)$ residual rate across all nonlinear $A \in \mathcal{M}_0(\mathcal{H})$. Negative inertia $\alpha \in (-1, 0)$ breaks the classical $\rho < 2$ Krasnosel'skii–Mann relaxation barrier, peaking at $\rho_{\mathrm{crit}}(-1/3) = \frac{16}{7} > 2$.
@@ -30,7 +30,7 @@ Exact closed-form Lyapunov proofs, tight worst-case contraction factors, transfe
 
 ## Files
 
-- `proof.md` — Complete self-contained proofs, honest scope, open frontier, and references.
+- `proof.pdf` — Complete self-contained proofs, honest scope, open frontier, and references.
 - `verify.py` — Standalone exact rational verification suite (`python3 -I -O verify.py`).
 - `prior-art.json` — Live citation pedigree and literature/repository prior-art audit log.
 - `verify.sh` — Reproducible verification entry point.

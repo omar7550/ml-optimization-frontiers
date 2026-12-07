@@ -2,7 +2,7 @@
 
 Exact deterministic performance estimation (PEP) theorems, sharp witnesses, and pure-Python zero-float rational/interval verification certificates for **AdaGrad-Norm** (Ward, Wu, & Bottou, *ICML* 2019 / *JMLR* 2020) and **Coordinate AdaGrad** (Duchi, Hazan, & Singer, *JMLR* 2011; McMahan & Streeter, *COLT* 2010) on smooth convex ($\mathcal{F}_{0,L}$) and smooth strongly convex ($\mathcal{F}_{\mu,L}$) functions.
 
-## Headline Results (`proof.md`)
+## Headline Results (`proof.pdf`)
 
 1. **Theorem 1 — Exact 1-Step PEP Frontiers, Overshoot-to-Descent Phase Transition, & Blowup Separations:**
    - Proves the exact 1-step smooth-convex worst-case function-ratio ceiling and overshoot-to-descent threshold at $b_{\mathrm{crit}} = \frac{\eta L}{2}$, distinguishing 1D vs. $d \ge 2$ and post-update vs. pre-update AdaGrad-Norm conventions.
@@ -43,7 +43,7 @@ ALL VERIFICATION CHECKS PASSED.
 
 ## Files
 
-- `proof.md` — Complete self-contained proofs of Theorems 1–5 and explicit prior-art positioning.
+- `proof.pdf` — Complete self-contained proofs of Theorems 1–5 and explicit prior-art positioning.
 - `verify.py` — Standalone zero-float `-O`-safe exact rational/interval verification suite (`1,324` checks).
 - `prior-art.json` — Structured 5-angle prior-art audit metadata (`step0-prior-art-v2`).
 - `verify.sh` — Reproducible verification entry point.

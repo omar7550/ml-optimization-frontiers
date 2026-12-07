@@ -29,7 +29,7 @@ Expected output: `ALL CHECKS PASSED: 980 passed, 0 failed.`
 
 ## Files
 
-- `proof.md` — Complete mathematical proofs, exact literature attribution, and open-scope caveats.
+- `proof.pdf` — Complete mathematical proofs, exact literature attribution, and open-scope caveats.
 - `verify.py` — Standalone exact rational verifier (`980/980` passing checks).
 - `prior-art.json` — Literature verification and overlap ledger.
 - `verify.sh` — Reproducible verification entrypoint.

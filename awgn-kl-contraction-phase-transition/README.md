@@ -19,7 +19,7 @@ Requires only Python 3 standard library (zero external dependencies, zero floati
 
 ## Files
 
-- `proof.md` — Complete self-contained proofs of Lemma 1 and Theorems 1–4.
+- `proof.pdf` — Complete self-contained proofs of Lemma 1 and Theorems 1–4.
 - `verify.py` — Standalone exact-rational / outward-rounded interval verifier (`1,616` exact checks across Sections 0–4, with immutable `Interval` and exact-type validation before every fast path).
 - `prior-art.json` — Five-angle prior-art survey and exact primary-source attributions.
 - `verify.sh` — One-command verification wrapper (`python3 -I -O -W error verify.py`).

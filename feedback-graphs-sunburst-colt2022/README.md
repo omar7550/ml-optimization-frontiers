@@ -17,7 +17,7 @@ Self-contained mathematical proof and standalone zero-float exact rational verif
 
 ## Files
 
-- `proof.md` — Complete self-contained proofs of Theorems 1–4 and all supporting lemmas.
+- `proof.pdf` — Complete self-contained proofs of Theorems 1–4 and all supporting lemmas.
 - `verify.py` — Standalone pure-stdlib exact rational/integer verifier (157 exact checks across 6 sections; AST-enforced exact import allowlist, zero floats/complex literals, zero `assert`, strict UTF-8 JSON validation, rational KL/Pinsker/TV bounds).
 - `prior-art.json` — Structured literature survey and novelty positioning.
 - `verify.sh` — Reproducible verification entrypoint.

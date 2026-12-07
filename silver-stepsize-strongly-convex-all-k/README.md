@@ -17,7 +17,7 @@ Pure Python 3 standard library (`int`, `fractions.Fraction`, recursive `QuadFiel
 ```
 
 ## Files
-- `proof.md` — Complete mathematical proofs and prior-art attribution.
+- `proof.pdf` — Complete mathematical proofs and prior-art attribution.
 - `verify.py` — Standalone zero-float verifier (131 exact checks + full $42\times 42$ Case 3B PEP).
 - `prior-art.json` — Structured literature audit.
 - `verify.sh` — Reproducible verification script.

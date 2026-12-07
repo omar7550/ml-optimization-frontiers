@@ -1,6 +1,6 @@
 # Exact Step-Size Frontiers, Coupled Over-Relaxation, Three-Operator Semi-RFB Simplex, and Super-$1/(2L)$ Strongly Monotone $R$-Linear Convergence for Malitsky PRG and Cevher–Vũ RFB
 
-This repository contains the complete analytical proof ([`proof.md`](proof.md)), prior-art record ([`prior-art.json`](prior-art.json)), and zero-dependency exact-rational / symbolic-polynomial companion verifier ([`verify.py`](verify.py)) for **Malitsky's Projected Reflected Gradient (PRG)** (*SIOPT* **25**(1):502–520, 2015, Theorems 3.2–3.3) and **Cevher–Vũ's Reflected Forward–Backward (RFB) & Semi-RFB** (*Set-Valued Var. Anal.* **29**:163–174, 2021, Theorems 2.1 & 3.3).
+This repository contains the complete analytical proof ([`proof.pdf`](proof.pdf)), prior-art record ([`prior-art.json`](prior-art.json)), and zero-dependency exact-rational / symbolic-polynomial companion verifier ([`verify.py`](verify.py)) for **Malitsky's Projected Reflected Gradient (PRG)** (*SIOPT* **25**(1):502–520, 2015, Theorems 3.2–3.3) and **Cevher–Vũ's Reflected Forward–Backward (RFB) & Semi-RFB** (*Set-Valued Var. Anal.* **29**:163–174, 2021, Theorems 2.1 & 3.3).
 
 ## Main Results
 

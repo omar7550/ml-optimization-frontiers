@@ -1354,7 +1354,7 @@ def verify_primal_witnesses():
 
 def ast_zero_float_self_audit(script_path):
     """Fail if verify.py contains any float literal, float() call, or banned import."""
-    src = script_path.read_text(encoding="utf-8")
+    src = script_path.read_text(encoding="latin-1" if str(script_path).endswith(".pdf") else "utf-8")
     tree = ast.parse(src)
     banned_imports = {"math", "cmath", "numpy", "scipy", "cvxpy", "sympy", "mpmath", "decimal"}
     for node in ast.walk(tree):
@@ -1376,16 +1376,16 @@ def ast_zero_float_self_audit(script_path):
 def host_path_and_json_audit(directory):
     """Ensure zero literal host-path strings in all deliverables and valid prior-art.json."""
     forbidden = ["/" + "Users/", "/" + "home/"]
-    for fname in ["verify.py", "proof.md", "prior-art.json"]:
+    for fname in ["verify.py", "proof.pdf", "prior-art.json"]:
         fpath = directory / fname
         if not fpath.exists():
             continue
-        txt = fpath.read_text(encoding="utf-8")
+        txt = fpath.read_text(encoding="latin-1" if str(fpath).endswith(".pdf") else "utf-8")
         for pat in forbidden:
             assert pat not in txt, f"Forbidden host-path substring found in {fname}"
     pa = directory / "prior-art.json"
     if pa.exists():
-        data = json.loads(pa.read_text(encoding="utf-8"))
+        data = json.loads(pa.read_text(encoding="latin-1" if str(pa).endswith(".pdf") else "utf-8"))
         assert data.get("no_exact_duplicate_found_in_searched_sources") is True
 
 

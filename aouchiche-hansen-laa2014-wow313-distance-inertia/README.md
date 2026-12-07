@@ -33,7 +33,7 @@ Requires only Python 3 standard library (`fractions.Fraction`, zero floats, zero
 
 ## Files
 
-- `proof.md` — Complete mathematical proofs, version-of-record concordance, predecessor credits, and open frontier ($n_{\min} \le 80$).
+- `proof.pdf` — Complete mathematical proofs, version-of-record concordance, predecessor credits, and open frontier ($n_{\min} \le 80$).
 - `verify.py` — Pure-stdlib zero-float `-O`-safe exact rational congruence verifier ($P D P^T = L B L^T$ over $\mathbb{Q}$) + negative controls `NC1`–`NC5`.
 - `prior-art.json` — Structured 5-angle prior-art audit and bibliography record.
 - `verify.sh` — Reproducible verification entry point (`python3 -I -O verify.py`).
