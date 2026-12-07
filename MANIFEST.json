@@ -1,6 +1,6 @@
 {
   "repository": "omar7550/ml-optimization-frontiers",
-  "module_count": 100,
+  "module_count": 101,
   "modules": [
     {
       "folder": "3block-admm-exact-convergence-frontier",
@@ -207,6 +207,12 @@
       "file_count": 6,
       "has_verify_sh": true,
       "has_checksums": false
+    },
+    {
+      "folder": "coordinate-descent-exact-pep-frontiers",
+      "file_count": 7,
+      "has_verify_sh": true,
+      "has_checksums": true
     },
     {
       "folder": "cubic-reg-newton-exact-pep-frontiers",

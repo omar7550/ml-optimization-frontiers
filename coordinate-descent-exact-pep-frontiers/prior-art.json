@@ -1,0 +1,663 @@
+{
+  "schema_version": "step0-prior-art-v2",
+  "sweep_date": "2026-12-07",
+  "problem_slug": "coordinate_descent_exact_frontiers",
+  "problem": "Coordinate Descent (CCD vs. RCD vs. Gauss-Southwell GS-s/GS-r/GS-q vs. RP-CD and Over-Relaxed SOR/SSOR): Exact PEP Frontiers, Finite-d Sun-Ye and Over-Relaxation Phase Transitions, Gradient-Norm Spike Ceilings, Non-Quadratic Stability Collapse and 3D Order-Dependent Blowup, and Complete Bidirectional Four-Way Separations",
+  "verdict": "PARTIAL_OVERLAP",
+  "exact_match": false,
+  "angles_completed": ["A", "B", "C", "D", "E"],
+  "pedigree_verification": [
+    {
+      "id": "nesterov_2012",
+      "authors": "Yurii Nesterov",
+      "year": 2012,
+      "title": "Efficiency of Coordinate Descent Methods on Huge-Scale Optimization Problems",
+      "venue": "SIAM Journal on Optimization, Vol. 22, No. 2, pp. 341-362",
+      "doi": "10.1137/100802001",
+      "url": "https://doi.org/10.1137/100802001",
+      "http_status": 200,
+      "crossref_citations_2026_12_07": 753,
+      "openalex_id": "W2095984592",
+      "openalex_citations_2026_12_07": 1561,
+      "opencitations_2026_12_07": 694
+    },
+    {
+      "id": "wright_2015",
+      "authors": "Stephen J. Wright",
+      "year": 2015,
+      "title": "Coordinate Descent Algorithms",
+      "venue": "Mathematical Programming, Vol. 151, pp. 3-34",
+      "doi": "10.1007/s10107-015-0892-3",
+      "url": "https://doi.org/10.1007/s10107-015-0892-3",
+      "http_status": 200,
+      "crossref_citations_2026_12_07": 1238,
+      "openalex_id": "W2000769684",
+      "openalex_citations_2026_12_07": 1904,
+      "opencitations_2026_12_07": 1073
+    },
+    {
+      "id": "beck_tetruashvili_2013",
+      "authors": "Amir Beck and Luba Tetruashvili",
+      "year": 2013,
+      "title": "On the Convergence of Block Coordinate Descent Type Methods",
+      "venue": "SIAM Journal on Optimization, Vol. 23, No. 4, pp. 2037-2060",
+      "doi": "10.1137/120887679",
+      "url": "https://doi.org/10.1137/120887679",
+      "http_status": 200,
+      "crossref_citations_2026_12_07": 457,
+      "openalex_id": "W2023901033",
+      "openalex_citations_2026_12_07": 750
+    },
+    {
+      "id": "nutini_schmidt_laradji_friedlander_koepke_2015",
+      "authors": "Julie Nutini, Mark Schmidt, Issam Laradji, Michael Friedlander, and Hoyt Koepke",
+      "year": 2015,
+      "title": "Coordinate Descent Converges Faster with the Gauss-Southwell Rule Than Random Selection",
+      "venue": "Proceedings of the 32nd International Conference on Machine Learning (ICML 2015), PMLR 37:1632-1640",
+      "arxiv_id": "1506.00552v2",
+      "url": "https://proceedings.mlr.press/v37/nutini15.html",
+      "http_status": 200
+    },
+    {
+      "id": "sun_ye_2021",
+      "authors": "Ruoyu Sun and Yinyu Ye",
+      "year": 2021,
+      "title": "Worst-case complexity of cyclic coordinate descent: O(n^2) gap with randomized version",
+      "venue": "Mathematical Programming, Vol. 185, pp. 487-520",
+      "doi": "10.1007/s10107-019-01437-5",
+      "arxiv_id": "1604.07130v2",
+      "url": "https://doi.org/10.1007/s10107-019-01437-5",
+      "http_status": 200,
+      "crossref_citations_2026_12_07": 22,
+      "openalex_id": "W2979298859",
+      "openalex_citations_2026_12_07": 71,
+      "opencitations_2026_12_07": 16
+    },
+    {
+      "id": "young_1954",
+      "authors": "David Young",
+      "year": 1954,
+      "title": "Iterative methods for solving partial difference equations of elliptic type",
+      "venue": "Transactions of the American Mathematical Society, Vol. 76, No. 1, pp. 92-111",
+      "doi": "10.1090/S0002-9947-1954-0059635-7",
+      "url": "https://doi.org/10.1090/S0002-9947-1954-0059635-7",
+      "http_status": 200,
+      "crossref_citations_2026_12_07": 550,
+      "openalex_id": "W1972616929",
+      "openalex_citations_2026_12_07": 846
+    },
+    {
+      "id": "powell_1973",
+      "authors": "Michael J. D. Powell",
+      "year": 1973,
+      "title": "On search directions for minimization algorithms",
+      "venue": "Mathematical Programming, Vol. 4, pp. 193-201",
+      "doi": "10.1007/BF01584660",
+      "url": "https://doi.org/10.1007/BF01584660",
+      "http_status": 200,
+      "crossref_citations_2026_12_07": 260,
+      "openalex_id": "W1979089199",
+      "openalex_citations_2026_12_07": 405
+    },
+    {
+      "id": "taylor_hendrickx_glineur_2017",
+      "authors": "Adrien B. Taylor, Julien M. Hendrickx, and Francois Glineur",
+      "year": 2017,
+      "title": "Smooth strongly convex interpolation and exact worst-case performance of first-order methods",
+      "venue": "Mathematical Programming, Vol. 161, pp. 307-345",
+      "doi": "10.1007/s10107-016-1009-3",
+      "url": "https://doi.org/10.1007/s10107-016-1009-3",
+      "http_status": 200,
+      "crossref_citations_2026_12_07": 134,
+      "openalex_id": "W1962121538",
+      "openalex_citations_2026_12_07": 363
+    },
+    {
+      "id": "lee_wright_2019",
+      "authors": "Ching-Pei Lee and Stephen J. Wright",
+      "year": 2019,
+      "title": "Random permutations fix a worst case for cyclic coordinate descent",
+      "venue": "IMA Journal of Numerical Analysis, Vol. 39, No. 3, pp. 1246-1275",
+      "doi": "10.1093/imanum/dry040",
+      "arxiv_id": "1607.08320v5",
+      "url": "https://doi.org/10.1093/imanum/dry040",
+      "http_status": 200,
+      "crossref_citations_2026_12_07": 18
+    },
+    {
+      "id": "wright_lee_2020",
+      "authors": "Stephen J. Wright and Ching-Pei Lee",
+      "year": 2020,
+      "title": "Analyzing random permutations for cyclic coordinate descent",
+      "venue": "Mathematics of Computation, Vol. 89, pp. 2217-2248",
+      "doi": "10.1090/mcom/3530",
+      "arxiv_id": "1706.00908v4",
+      "url": "https://doi.org/10.1090/mcom/3530",
+      "http_status": 200,
+      "crossref_citations_2026_12_07": 15
+    },
+    {
+      "id": "xiao_xiao_sun_2021",
+      "authors": "Peijun Xiao, Zhisheng Xiao, and Ruoyu Sun",
+      "year": 2021,
+      "title": "Two Symmetrized Coordinate Descent Methods Can Be O(n^2) Times Slower Than the Randomized Version",
+      "venue": "SIAM Journal on Optimization, Vol. 31, No. 4, pp. 2726-2752",
+      "doi": "10.1137/19M1292473",
+      "arxiv_id": "1910.04366v2",
+      "url": "https://doi.org/10.1137/19M1292473",
+      "http_status": 200
+    },
+    {
+      "id": "gurbuzbalaban_ozdaglar_vanli_wright_2020",
+      "authors": "Mert Gurbuzbalaban, Asuman Ozdaglar, Nuri Denizcan Vanli, and Stephen J. Wright",
+      "year": 2020,
+      "title": "Randomness and permutations in coordinate descent methods",
+      "venue": "Mathematical Programming, Vol. 181, No. 2, pp. 349-376",
+      "doi": "10.1007/s10107-019-01438-4",
+      "arxiv_id": "1803.08200v1",
+      "url": "https://doi.org/10.1007/s10107-019-01438-4",
+      "http_status": 200
+    },
+    {
+      "id": "kamri_hendrickx_glineur_2023",
+      "authors": "Yassine Kamri, Julien M. Hendrickx, and Francois Glineur",
+      "year": 2023,
+      "title": "On the Worst-Case Analysis of Cyclic Coordinate-Wise Algorithms on Smooth Convex Functions",
+      "venue": "2023 European Control Conference (ECC), pp. 1-6",
+      "doi": "10.23919/ECC57647.2023.10178198",
+      "arxiv_id": "2211.17018v1",
+      "url": "https://doi.org/10.23919/ECC57647.2023.10178198",
+      "http_status": 200,
+      "crossref_citations_2026_12_07": 3
+    },
+    {
+      "id": "abbaszadehpeivasti_deklerk_zamani_2023",
+      "authors": "Hadi Abbaszadehpeivasti, Etienne de Klerk, and Moslem Zamani",
+      "year": 2023,
+      "title": "Convergence rate analysis of randomized and cyclic coordinate descent for convex optimization through semidefinite programming",
+      "venue": "Applied Set-Valued Analysis and Optimization, Vol. 5, No. 2, pp. 147-162",
+      "doi": "10.23952/asvao.5.2023.2.02",
+      "arxiv_id": "2212.12384v1",
+      "url": "https://doi.org/10.23952/asvao.5.2023.2.02",
+      "http_status": 200
+    }
+  ],
+  "primary_sources": [
+    {
+      "authors": "Yurii Nesterov",
+      "year": 2012,
+      "title": "Efficiency of Coordinate Descent Methods on Huge-Scale Optimization Problems",
+      "venue": "SIAM J. Optim. 22(2):341-362",
+      "url": "https://doi.org/10.1137/100802001",
+      "http_status": 200,
+      "relevance": "Establishes importance-sampled L_i-RCD and uniform RCD complexity bounds for smooth convex and strongly convex functions."
+    },
+    {
+      "authors": "Stephen J. Wright",
+      "year": 2015,
+      "title": "Coordinate Descent Algorithms",
+      "venue": "Math. Program. 151:3-34",
+      "url": "https://doi.org/10.1007/s10107-015-0892-3",
+      "http_status": 200,
+      "relevance": "Comprehensive survey of CCD, RCD, RP-CD, and Gauss-Southwell variants, framing the open questions on deterministic vs. randomized orders."
+    },
+    {
+      "authors": "Amir Beck and Luba Tetruashvili",
+      "year": 2013,
+      "title": "On the Convergence of Block Coordinate Descent Type Methods",
+      "venue": "SIAM J. Optim. 23(4):2037-2060",
+      "url": "https://doi.org/10.1137/120887679",
+      "http_status": 200,
+      "relevance": "First global sublinear and linear worst-case rates for cyclic BCD with dimension-dependent O(d) / O(d^2) factors."
+    },
+    {
+      "authors": "Ruoyu Sun and Yinyu Ye",
+      "year": 2021,
+      "title": "Worst-case complexity of cyclic coordinate descent: O(n^2) gap with randomized version",
+      "venue": "Math. Program. 185:487-520",
+      "url": "https://doi.org/10.1007/s10107-019-01437-5",
+      "http_status": 200,
+      "relevance": "Introduces the equi-correlated quadratic witness proving an O(d^2) worst-case gap between unrelaxed CCD (omega=1) and RCD."
+    },
+    {
+      "authors": "Peijun Xiao, Zhisheng Xiao, and Ruoyu Sun",
+      "year": 2021,
+      "title": "Two Symmetrized Coordinate Descent Methods Can Be O(n^2) Times Slower Than the Randomized Version",
+      "venue": "SIAM J. Optim. 31(4):2726-2752",
+      "url": "https://doi.org/10.1137/19M1292473",
+      "http_status": 200,
+      "relevance": "Proves symmetric Gauss-Seidel (SSOR at omega=1) and symmetrized orders retain an O(d^2) slowdown relative to RCD; directly related to our Theorem 1B exact finite-d all-omega SSOR slope and equal-work factor-8 slowdown law."
+    },
+    {
+      "authors": "Julie Nutini, Mark Schmidt, Issam Laradji, Michael Friedlander, and Hoyt Koepke",
+      "year": 2015,
+      "title": "Coordinate Descent Converges Faster with the Gauss-Southwell Rule Than Random Selection",
+      "venue": "ICML 2015, PMLR 37:1632-1640",
+      "url": "https://proceedings.mlr.press/v37/nutini15.html",
+      "http_status": 200,
+      "relevance": "Proves Gauss-Southwell beats uniform RCD under L1 strong convexity and compares GS-s, GS-r, and GS-q rules."
+    },
+    {
+      "authors": "Julie Nutini, Issam Laradji, and Mark Schmidt",
+      "year": 2022,
+      "title": "Let's Make Block Coordinate Descent Converge Faster: Faster Greedy Rules, Message-Passing, Active-Set Complexity, and Superlinear Convergence",
+      "venue": "JMLR 23(131):1-74",
+      "url": "https://jmlr.org/papers/v23/18-045.html",
+      "http_status": 200,
+      "relevance": "Systematizes GS-s, GS-r, and GS-q greedy rules and active-set complexity for block coordinate descent."
+    },
+    {
+      "authors": "Adrien Taylor and Francis Bach",
+      "year": 2019,
+      "title": "Stochastic first-order methods: non-asymptotic and computer-aided analyses via potential functions",
+      "venue": "COLT 2019, PMLR 99:2934-2992",
+      "url": "https://proceedings.mlr.press/v99/taylor19a.html",
+      "http_status": 200,
+      "relevance": "Appendix I Theorem 17 already establishes the full-range isotropic RCD distance contraction frontier (both branches and breakpoint 2/(L+mu), implemented unrestricted in PEPit); re-certified over Q via rational LDL^T in Theorem 2A."
+    },
+    {
+      "authors": "Werner Greub and Werner Rheinboldt",
+      "year": 1959,
+      "title": "On a generalization of an inequality of L. V. Kantorovich",
+      "venue": "Proc. Amer. Math. Soc. 10(3):407-415",
+      "url": "https://doi.org/10.1090/S0002-9939-1959-0105028-3",
+      "http_status": 200,
+      "relevance": "Sharp Kantorovich inequality yielding the quadratic specialization of Theorem 2C(1) for exact coordinate minimization."
+    },
+    {
+      "authors": "Mert Gurbuzbalaban, Asuman Ozdaglar, Pablo A. Parrilo, and Nuri Denizcan Vanli",
+      "year": 2017,
+      "title": "When Cyclic Coordinate Descent Outperforms Randomized Coordinate Descent",
+      "venue": "NeurIPS 2017, pp. 6999-7007",
+      "url": "https://papers.nips.cc/paper_files/paper/2017/hash/0e7c7d6c41c76b9ee6445ae01cc0181d-Abstract.html",
+      "http_status": 200,
+      "relevance": "Establishes classes of strongly convex quadratics where cyclic CD provably outperforms randomized CD."
+    },
+    {
+      "authors": "Mert Gurbuzbalaban, Asuman Ozdaglar, Nuri Denizcan Vanli, and Stephen J. Wright",
+      "year": 2020,
+      "title": "Randomness and permutations in coordinate descent methods",
+      "venue": "Math. Program. 181(2):349-376",
+      "url": "https://doi.org/10.1007/s10107-019-01438-4",
+      "http_status": 200,
+      "relevance": "Proves fixed-order, RP-CD, and RCD comparisons on diagonally dominant quadratics with exact line search (arXiv:1803.08200v1)."
+    },
+    {
+      "authors": "Zehua Lai and Lek-Heng Lim",
+      "year": 2020,
+      "title": "Recht-Re Noncommutative Arithmetic-Geometric Mean Conjecture is False",
+      "venue": "ICML 2020 / arXiv:2006.01510",
+      "url": "https://arxiv.org/abs/2006.01510",
+      "http_status": 200,
+      "relevance": "Relevant context for with- vs. without-replacement sampling reversals in noncommutative matrix products."
+    },
+    {
+      "authors": "Ching-Pei Lee and Stephen J. Wright",
+      "year": 2019,
+      "title": "Random permutations fix a worst case for cyclic coordinate descent",
+      "venue": "IMA J. Numer. Anal. 39(3):1246-1275",
+      "url": "https://doi.org/10.1093/imanum/dry040",
+      "http_status": 200,
+      "relevance": "Shows RP-CD eliminates the O(d^2) worst-case CCD slowdown on the Sun-Ye equi-correlated quadratic."
+    },
+    {
+      "authors": "Stephen J. Wright and Ching-Pei Lee",
+      "year": 2020,
+      "title": "Analyzing random permutations for cyclic coordinate descent",
+      "venue": "Math. Comp. 89:2217-2248",
+      "url": "https://doi.org/10.1090/mcom/3530",
+      "http_status": 200,
+      "relevance": "Develops expected-value analysis of RP-CD on convex quadratics compared against CCD and RCD."
+    },
+    {
+      "authors": "Yassine Kamri, Francois Glineur, Julien M. Hendrickx, and Ion Necoara",
+      "year": 2025,
+      "title": "On the Worst-Case Analysis of Cyclic Block Coordinate Descent type Algorithms",
+      "venue": "arXiv preprint arXiv:2507.16675v2",
+      "url": "https://arxiv.org/abs/2507.16675",
+      "http_status": 200,
+      "relevance": "Extends PEP with necessary interpolation conditions to smooth convex (mu=0) cyclic block coordinate descent; complementary to our exact strongly convex rational LDL^T certificates and non-quadratic collapse theorems."
+    },
+    {
+      "authors": "Hadi Abbaszadehpeivasti, Etienne de Klerk, and Moslem Zamani",
+      "year": 2023,
+      "title": "Convergence rate analysis of randomized and cyclic coordinate descent for convex optimization through semidefinite programming",
+      "venue": "Applied Set-Valued Analysis and Optimization 5(2):147-162",
+      "url": "https://doi.org/10.23952/asvao.5.2023.2.02",
+      "http_status": 200,
+      "relevance": "Uses numerical SDP PEP to tighten convergence rates for RCD and CCD on convex objectives."
+    },
+    {
+      "authors": "Edgar Reich",
+      "year": 1949,
+      "title": "On the Convergence of the Classical Iterative Method of Solving Linear Simultaneous Equations",
+      "venue": "Ann. Math. Stat. 20(3):448-451",
+      "url": "https://doi.org/10.1214/aoms/1177729998",
+      "http_status": 200,
+      "relevance": "Proves Gauss-Seidel/SOR convergence on SPD linear systems for omega in (0, 2)."
+    },
+    {
+      "authors": "David Young",
+      "year": 1954,
+      "title": "Iterative methods for solving partial difference equations of elliptic type",
+      "venue": "Trans. Amer. Math. Soc. 76(1):92-111",
+      "url": "https://doi.org/10.1090/S0002-9947-1954-0059635-7",
+      "http_status": 200,
+      "relevance": "Establishes SOR spectral theory for consistently ordered Property-A matrices and optimal over-relaxation omega* = 2/(1 + sqrt(1 - rho^2))."
+    },
+    {
+      "authors": "David M. Young",
+      "year": 1970,
+      "title": "Convergence properties of the symmetric and unsymmetric successive overrelaxation methods and related methods",
+      "venue": "Math. Comp. 24(112):793-807",
+      "url": "https://doi.org/10.1090/S0025-5718-1970-0281331-4",
+      "http_status": 200,
+      "relevance": "Classical SSOR/USSOR energy and two-cyclic convergence analysis preceding Theorem 1A and 1C."
+    },
+    {
+      "authors": "Samuel Schechter",
+      "year": 1968,
+      "title": "Relaxation Methods for Convex Problems",
+      "venue": "SIAM J. Numer. Anal. 5(3):601-612",
+      "url": "https://doi.org/10.1137/0705048",
+      "http_status": 200,
+      "relevance": "Classical nonlinear relaxation / nonlinear SOR analysis for strictly convex minimization problems."
+    },
+    {
+      "authors": "M. E. Brewster and R. Kannan",
+      "year": 1984,
+      "title": "Nonlinear successive over-relaxation",
+      "venue": "Numer. Math. 44(2):309-315",
+      "url": "https://doi.org/10.1007/BF01410114",
+      "http_status": 200,
+      "relevance": "Studies nonlinear SOR for minimizing strictly convex functionals and derives sufficient relaxation parameter bounds for convergence."
+    },
+    {
+      "authors": "M. E. Brewster and R. Kannan",
+      "year": 1986,
+      "title": "A computational process for choosing the relaxation parameter in nonlinear SOR",
+      "venue": "Computing 37(1):19-29",
+      "url": "https://doi.org/10.1007/BF02252731",
+      "http_status": 200,
+      "relevance": "Computes relaxation parameter regimes guaranteeing convergence of nonlinear SOR for convex problems."
+    },
+    {
+      "authors": "Kazuo Ishihara and Tetsuro Yamamoto",
+      "year": 1998,
+      "title": "On nonlinear SOR-like methods, III - Global convergence of SOR, SSOR and USSOR methods for convex problems",
+      "venue": "Japan J. Indust. Appl. Math. 15(1):135-145",
+      "url": "https://doi.org/10.1007/BF03167399",
+      "http_status": 200,
+      "relevance": "Global convergence analysis of nonlinear SOR, SSOR, and USSOR methods for convex problems."
+    },
+    {
+      "authors": "Michael J. D. Powell",
+      "year": 1973,
+      "title": "On search directions for minimization algorithms",
+      "venue": "Math. Program. 4:193-201",
+      "url": "https://doi.org/10.1007/BF01584660",
+      "http_status": 200,
+      "relevance": "Constructs the classical non-convex smooth 3D example where exact cyclic coordinate descent cycles without converging to a stationary point."
+    }
+  ],
+  "theorem_novelty": {
+    "theorem_1_exact_finite_d_sor_ssor_phase_transitions_and_sun_ye_gap": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "Reich (1949) and Ostrowski (1954) established quadratic SOR convergence for omega in (0, 2); Young (1954, 1970, 1971) and Oswald-Zhou (2015) cover SOR/SSOR structural energy identities and optimal Property-A over-relaxation omega* = 2/(1 + sqrt(1 - rho^2)) (matching our d=2 spectral branch); Sun and Ye (Math. Program. 2021, arXiv:1604.07130, Lemmas 6.1-6.2 & Eq. (29)) already gave the omega=1 spectral equation and finite-d spectral slope on Q_d(1-eps); Xiao, Xiao, and Sun (SIOPT 2021, arXiv:1910.04366) proved symmetric Gauss-Seidel (SSOR at omega=1) also suffers an O(d^2) gap vs. RCD.",
+      "novel_contribution": "Extends Sun-Ye's omega=1 equation to the exact finite-d, all-omega monic characteristic polynomial (lam*(lam - 1 + w*(1-rho))^d - (lam*(1-w*rho) - (1-w))^d)/(lam - 1) on Q_d(rho), derives via a 6-line Dirichlet-Laplacian proof the closed-form all-d, all-omega asymptotic spectral slope 4*w*(2-w)*sin^2(pi/d)/(w^2 + 4*(1-w)*sin^2(pi/d)) and 1-cycle energy / SSOR slope 4*w*(2-w)*sin^2(pi/(2d))/(w^2 + 4*(1-w)*sin^2(pi/(2d))), discovers the sharp dimension-4 over/under-relaxation phase transition w*_spec(d) = 2*sin(pi/d)/(cos(pi/d)+sin(pi/d)) (>1 for d in {2,3}, =1 at d=4, <1 for all d >= 5) collapsing the Sun-Ye Theta(d^2) gap to Theta(d) with exact speedup 1/sin(2*pi/d), derives the exact 2x2 S_d-symmetric RCD super-operator and all-d all-omega 1-epoch RCD slope 2*w - (w^2/d)*sum_{k=0}^{d-1}(1-w)^{2k} (2 - 1/d at w=1, giving sharp crossovers at d=5 asymptotic and d=3 1-cycle), proves the exact equal-work factor 8*cos^2(pi/(2d)) -> 8 slowdown of SSOR vs. asymptotic CCD, and proves exact d=2 energy symmetry ||G_{2-w}||_Q^2 = ||G_w||_Q^2 uniquely minimized at w=1."
+    },
+    "theorem_2_exact_pep_ldlt_rcd_contraction_and_gradient_spike_ceilings": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "Taylor and Bach (COLT 2019, arXiv:1902.00947, Appendix I Theorem 17; evaluated unrestricted in PEPit randomized_coordinate_descent_smooth_strongly_convex.py even though the docstring states gamma <= 1/L) already proved the exact full-range isotropic 1-step RCD distance contraction frontier and breakpoint 2/(L+mu); Nesterov (2012) established the 1 - mu*gamma*(2-gamma*L)/d objective descent upper bound; Greub and Rheinboldt (1959, Kantorovich inequality) yields the quadratic specialization of Theorem 2C(1).",
+      "novel_contribution": "Provides an independent zero-float rational 2x2 LDL^T re-certification of Taylor-Bach Theorem 17 over Q across all gamma > 0 together with the explicit closed-form 2x asymptotic speedup factor at gamma* = 2/(L+mu), proves two zero-gap exact squared gradient-norm spike ceilings on all non-quadratic F_{mu,L} via exact rank-1 co-coercivity LDL^T certificates matched by 2D quadratics—(i) fixed-step CD (gamma = w/L, w in (0, 2]) obeys sup ||g_1||^2/||g_0||^2 = 4*k*(k+1-w)/((k+1)*(4*k - w*(k+1))) -> 4/(4-w) (bounded by 4/3 at w=1), whereas (ii) exact coordinate minimization extends the quadratic Kantorovich bound to all of F_{mu,L} with unbounded Theta(k) squared-norm spike (k+1)^2/(4*k)—and proves the exact 3-regime bifurcation (kappa = 1+sqrt(2) and kappa = 2+sqrt(5) = phi^3) for 2D uniform exact-RCD expected squared gradient-norm spikes."
+    },
+    "theorem_3_exact_gauss_southwell_anisotropic_phase_diagram_and_reversals": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "Nutini, Schmidt, Laradji, Friedlander, and Koepke (ICML 2015, §§4.1 & 6.1) already gave the diagonal GS-s and L-RCD bounds and discussed the one-stiff / one-flat reversal including the d=2 tie; Nutini, Laradji, and Schmidt (JMLR 2022) systematized GS-r and GS-q greedy rules.",
+      "novel_contribution": "Provides exact zero-gap attainment (tied witnesses plus strict-argmax perturbations) across all five coordinate selection rules (GS-q, u-RCD, GS-s, GS-r, L-RCD) on (1/2)*sum_i L_i x_i^2, displays the exact reversal boundary L_max*sum(1/L_j) <> (1/L_min)*sum(L_j) with closed-form factor ((d-1)*R+1)/(R+d-1) -> d-1 for d >= 3 (tie at d=2), and certifies an exact all-k coupled Theta(d) trajectory witness separating GS-q from RCD."
+    },
+    "theorem_4_exact_nonquadratic_c11_overrelaxation_collapse_and_3d_order_breaking": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "The fixed-L_i descent lemma in Theorem 4A(1) is standard; Reich (1949) and Ostrowski (1954) guarantee SOR converges on SPD quadratics for omega in (0, 2); Schechter (1968), Brewster and Kannan (1984, 1986), and Ishihara and Yamamoto (1998) studied nonlinear SOR convergence and relaxation parameter selection for strictly convex problems; Powell (1973) constructed a non-convex 3D cycling counterexample for unrelaxed exact CD. Full-text inspection of the paywalled historical nonlinear SOR papers remains open; accessible records show no duplicate of our specific 2D collapse family or 3D LDL^T-certified order-breaking witness.",
+      "novel_contribution": "Contrasts standard fixed-step global-L_i CCD (monotone on (0, 2)) with Exact-SOR: (i) proves 1-step objective monotonicity breaks strictly above w = 1 + 1/sqrt(k); (ii) constructs the explicit 2D globally C^{1,1} strongly convex family f_{m,A} with exact 2-cycle trace 2*(w-1)^2 + w^2*(w-1)*p_2*(p_3 - p_1) proving exponential blowup for EVERY w in (1, 2) (w_crit(k) -> 1+) with exact eigenvector-in-cone proof and exact period-2 orbit ray; and (iii) proves d=3 is the exact minimal dimension for cyclic order-dependent stability breaking (impossible in d=2 by homeomorphism conjugacy for w != 1 and interleaving continuity at w = 1, and on quadratics in any d by Q-adjointness), exhibiting an explicit 3D globally C^{1,1} strongly convex function at w = 29/20 where forward order (1,2,3) diverges exponentially on an explicit 3-ray real cone while reverse order (3,2,1) contracts globally on all of R^3 via a continuous piecewise-quadratic Lyapunov function certified by 10 exact rational 3x3 LDL^T factorizations."
+    },
+    "theorem_5_exact_complete_bidirectional_four_way_separations": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "Individual one-way quadratic gaps were established by Sun-Ye (2021) for RCD > CCD, Gurbuzbalaban-Ozdaglar-Parrilo-Vanli (NeurIPS 2017) for CCD > RCD, Gurbuzbalaban-Ozdaglar-Vanli-Wright (Math. Program. 2020, arXiv:1803.08200v1) for fixed-order/RP-CD/RCD comparisons on diagonally dominant quadratics, Nutini et al. (2015) for GS > RCD, Lee-Wright (2019) / Wright-Lee (2020) for RP-CD > CCD, and Lai-Lim (2020) for noncommutative sampling reversals.",
+      "novel_contribution": "Certifies all 12 strict pairwise separations (all 6 unordered pairs among CCD, RCD, RP-CD, and GS-q in both directions) via exact rational trajectories and LDL^T certificates, including new exact rational reverse separations: (i) an exact exponential 339*16^m/(21168*m^2 - 2520*m + 663) separation for all m >= 2 (with m=1 ratio 1808/6437) where CCD strictly beats GS-q on the 3x3 Kac-Murdock-Szego Toeplitz matrix Q_{ij} = 2^{-|i-j|} from exact integer period-4 eigen-ray x0 = (8, -23, 14); (ii) an exact rational 1-epoch separation where RCD strictly beats RP-CD on Q_4(4/5) at x0 = (1, 1, 1, 1); (iii) the universal all-rho Q_2(rho) identity proving RP-CD (exact ratio rho^2*(1+|rho|)/2) strictly beats 2-step RCD (exact ratio (1+|rho|)*(1+rho^2)/4) by (1+|rho|)*(1-rho^2)/4 > 0; and (iv) a single 3D path-graph witness Q_path(7/10) at x0 = (1, -1, 1) where all three of CCD, RP-CD, and RCD strictly beat GS-q at steps 6, 9, and 12."
+    }
+  },
+  "evidence": [
+    {
+      "venue": "A",
+      "id": "arxiv_2212_12384",
+      "url": "https://arxiv.org/abs/2212.12384",
+      "http_status": 200,
+      "summary": "Abbaszadehpeivasti, de Klerk, and Zamani (2022), Convergence rate analysis of randomized and cyclic coordinate descent for convex optimization through semidefinite programming (arXiv:2212.12384v1; live arXiv query totalResults=5).",
+      "notes": "Numerical SDP PEP for smooth convex and strongly convex RCD/CCD; does not derive our closed-form all-d SOR/SSOR phase transition, exact rank-1 gradient-spike ceilings, or non-quadratic C^{1,1} 3D order breaking."
+    },
+    {
+      "venue": "A",
+      "id": "arxiv_2507_16675",
+      "url": "https://arxiv.org/abs/2507.16675",
+      "http_status": 200,
+      "summary": "Kamri, Glineur, Hendrickx, and Necoara (2025), On the Worst-Case Analysis of Cyclic Block Coordinate Descent type Algorithms (arXiv:2507.16675v2).",
+      "notes": "Proposes necessary PEP interpolation conditions for smooth convex (mu=0) cyclic BCD; complementary to our strongly convex rational LDL^T certificates and over-relaxation collapse theorems."
+    },
+    {
+      "venue": "A",
+      "id": "arxiv_2211_17018",
+      "url": "https://arxiv.org/abs/2211.17018",
+      "http_status": 200,
+      "summary": "Kamri, Hendrickx, and Glineur (2022), On the Worst-Case Analysis of Cyclic Coordinate-Wise Algorithms on Smooth Convex Functions (arXiv:2211.17018v1, ECC 2023).",
+      "notes": "Computes exact sublinear PEP bounds for smooth convex (mu=0) CCD and alternating minimization; does not study strongly convex SOR/SSOR phase transitions or gradient-norm spikes."
+    },
+    {
+      "venue": "A",
+      "id": "arxiv_1604_07130",
+      "url": "https://arxiv.org/abs/1604.07130",
+      "http_status": 200,
+      "summary": "Sun and Ye (2016/2021), Worst-case Complexity of Cyclic Coordinate Descent: O(n^2) Gap with Randomized Version (arXiv:1604.07130v2).",
+      "notes": "Establishes the asymptotic O(d^2) gap between unrelaxed CCD (omega=1) and RCD on Q_d(1-eps); our Theorem 1 derives the exact finite-d all-omega characteristic polynomial and discovers the d=4 under-relaxation phase transition collapsing Theta(d^2) to Theta(d)."
+    },
+    {
+      "venue": "A",
+      "id": "arxiv_1910_04366",
+      "url": "https://arxiv.org/abs/1910.04366",
+      "http_status": 200,
+      "summary": "Xiao, Xiao, and Sun (2019/2021), Understanding Limitation of Two Symmetrized Orders by Worst-case Complexity (arXiv:1910.04366v2, SIOPT 2021).",
+      "notes": "Proves symmetric Gauss-Seidel (SSOR at omega=1) retains an O(d^2) worst-case gap against RCD; our Theorem 1B proves the exact all-d all-omega SSOR slope and exact equal-work factor 8*cos^2(pi/(2d)) -> 8 slowdown vs. asymptotic CCD."
+    },
+    {
+      "venue": "A",
+      "id": "arxiv_1506_00552",
+      "url": "https://arxiv.org/abs/1506.00552",
+      "http_status": 200,
+      "summary": "Nutini, Schmidt, Laradji, Friedlander, and Koepke (2015), Coordinate Descent Converges Faster with the Gauss-Southwell Rule Than Random Selection (arXiv:1506.00552v2, ICML 2015).",
+      "notes": "Establishes L1 strong-convexity speedup of Gauss-Southwell over RCD; our Theorem 3 proves exact zero-gap anisotropic diagonal laws and exact GS-s vs. GS-r/L-RCD reversal boundaries."
+    },
+    {
+      "venue": "A",
+      "id": "arxiv_1712_08859",
+      "url": "https://arxiv.org/abs/1712.08859",
+      "http_status": 200,
+      "summary": "Nutini, Laradji, and Schmidt (2017/2022), Let's Make Block Coordinate Descent Converge Faster (arXiv:1712.08859v3, JMLR 2022).",
+      "notes": "Formalizes GS-r and GS-q greedy rules; our Theorem 3 supplies exact zero-gap closed-form anisotropic contraction laws and reversal thresholds."
+    },
+    {
+      "venue": "A",
+      "id": "arxiv_1607_08320",
+      "url": "https://arxiv.org/abs/1607.08320",
+      "http_status": 200,
+      "summary": "Lee and Wright (2016/2019), Random Permutations Fix a Worst Case for Cyclic Coordinate Descent (arXiv:1607.08320v5, IMA J. Numer. Anal. 2019).",
+      "notes": "Proves RP-CD eliminates the Sun-Ye O(d^2) slowdown; our Theorem 5 complements this with exact rational witnesses where CCD beats RP-CD and where RCD beats RP-CD."
+    },
+    {
+      "venue": "A",
+      "id": "arxiv_1706_00908",
+      "url": "https://arxiv.org/abs/1706.00908",
+      "http_status": 200,
+      "summary": "Wright and Lee (2017/2020), Analyzing Random Permutations for Cyclic Coordinate Descent (arXiv:1706.00908v4, Math. Comp. 2020).",
+      "notes": "Analyzes expected convergence of RP-CD on convex quadratics; directly relevant to our Theorem 5 RP-CD comparisons."
+    },
+    {
+      "venue": "A",
+      "id": "arxiv_1902_00947",
+      "url": "https://arxiv.org/abs/1902.00947",
+      "http_status": 200,
+      "summary": "Taylor and Bach (2019), Stochastic first-order methods: non-asymptotic and computer-aided analyses via potential functions (arXiv:1902.00947v6, COLT 2019).",
+      "notes": "Appendix I Theorem 17 proves the tight isotropic RCD distance contraction factor; re-certified across all gamma in (0, 2/L) via rational 2x2 LDL^T in Theorem 2A."
+    },
+    {
+      "venue": "A",
+      "id": "arxiv_1503_06387",
+      "url": "https://arxiv.org/abs/1503.06387",
+      "http_status": 200,
+      "summary": "Sun, Luo, and Ye (2015), On the Efficiency of Random Permutation for ADMM and Coordinate Descent (arXiv:1503.06387v3).",
+      "notes": "Early analysis of random permutation for quadratic CD and ADMM; does not establish our exact rational 4-way separations or non-quadratic 3D order breaking."
+    },
+    {
+      "venue": "A",
+      "id": "arxiv_1803_08200",
+      "url": "https://arxiv.org/abs/1803.08200",
+      "http_status": 200,
+      "summary": "Gurbuzbalaban, Ozdaglar, Vanli, and Wright (2018/2020), Randomness and Permutations in Coordinate Descent Methods (arXiv:1803.08200v1, Math. Program. 181(2):349-376, DOI 10.1007/s10107-019-01438-4).",
+      "notes": "Compares cyclic, random-permutation, and randomized CD on diagonally dominant quadratics with exact line search; complemented by our Theorem 5 complete 12-direction rational witnesses."
+    },
+    {
+      "venue": "A",
+      "id": "arxiv_2006_01510",
+      "url": "https://arxiv.org/abs/2006.01510",
+      "http_status": 200,
+      "summary": "Lai and Lim (2020), Recht-Re Noncommutative Arithmetic-Geometric Mean Conjecture is False (arXiv:2006.01510, ICML 2020).",
+      "notes": "Relevant context for with- vs. without-replacement sampling reversals in noncommutative matrix products."
+    },
+    {
+      "venue": "B",
+      "id": "crossref_nesterov_2012",
+      "url": "https://doi.org/10.1137/100802001",
+      "http_status": 200,
+      "summary": "Crossref and OpenAlex verification of Nesterov (SIOPT 2012): Crossref 753 citations, OpenAlex W2095984592 1561 citations, OpenCitations 694 citations (verified 2026-12-07).",
+      "notes": "Foundational RCD anchor establishing uniform and L_i-weighted coordinate descent rates."
+    },
+    {
+      "venue": "B",
+      "id": "crossref_wright_2015",
+      "url": "https://doi.org/10.1007/s10107-015-0892-3",
+      "http_status": 200,
+      "summary": "Crossref and OpenAlex verification of Wright (Math. Program. 2015): Crossref 1238 citations, OpenAlex W2000769684 1904 citations, OpenCitations 1073 citations (verified 2026-12-07).",
+      "notes": "Canonical survey of coordinate descent algorithms and cyclic vs. randomized complexity gaps."
+    },
+    {
+      "venue": "B",
+      "id": "crossref_beck_tetruashvili_2013",
+      "url": "https://doi.org/10.1137/120887679",
+      "http_status": 200,
+      "summary": "Crossref and OpenAlex verification of Beck and Tetruashvili (SIOPT 2013): Crossref 457 citations, OpenAlex W2023901033 750 citations (verified 2026-12-07).",
+      "notes": "Foundational global convergence analysis of cyclic block coordinate descent."
+    },
+    {
+      "venue": "B",
+      "id": "crossref_sun_ye_2021",
+      "url": "https://doi.org/10.1007/s10107-019-01437-5",
+      "http_status": 200,
+      "summary": "Crossref, OpenAlex, and OpenCitations forward-citation check of Sun and Ye (Math. Program. 2021): Crossref 22, OpenAlex W2979298859 71, OpenCitations 16 citing DOIs inspected (verified 2026-12-07).",
+      "notes": "Forward citations surfaced Xiao-Xiao-Sun (SIOPT 2021, 10.1137/19M1292473), Altschuler-Parrilo (2023), Necoara-Takac (2021), and Mazumder-Wang (2024); none proves our Theorem 1B under-relaxation collapse or Theorem 4 non-quadratic order breaking."
+    },
+    {
+      "venue": "B",
+      "id": "crossref_young_1954",
+      "url": "https://doi.org/10.1090/S0002-9947-1954-0059635-7",
+      "http_status": 200,
+      "summary": "Crossref and OpenAlex verification of Young (Trans. AMS 1954): Crossref 550 citations, OpenAlex W1972616929 846 citations (verified 2026-12-07).",
+      "notes": "Classical SOR over-relaxation theory for Property-A matrices contrasted with our Theorem 1B d >= 5 under-relaxation optimum on Q_d(1-eps) and Theorem 1C d=2 energy symmetry."
+    },
+    {
+      "venue": "B",
+      "id": "crossref_powell_1973",
+      "url": "https://doi.org/10.1007/BF01584660",
+      "http_status": 200,
+      "summary": "Crossref and OpenAlex verification of Powell (Math. Program. 1973): Crossref 260 citations, OpenAlex W1979089199 405 citations (verified 2026-12-07).",
+      "notes": "Classical non-convex 3D exact CD cycling counterexample; our Theorem 4 establishes strongly convex C^{1,1} Exact-SOR blowup and 3D order-dependent stability breaking."
+    },
+    {
+      "venue": "B",
+      "id": "crossref_thg_2017",
+      "url": "https://doi.org/10.1007/s10107-016-1009-3",
+      "http_status": 200,
+      "summary": "Crossref and OpenAlex verification of Taylor, Hendrickx, and Glineur (Math. Program. 2017): Crossref 134 citations, OpenAlex W1962121538 363 citations (verified 2026-12-07).",
+      "notes": "Exact F_{mu,L} interpolation framework underlying our rational LDL^T co-coercivity proofs in Theorem 2."
+    },
+    {
+      "venue": "B",
+      "id": "crossref_kamri_ecc_2023",
+      "url": "https://doi.org/10.23919/ECC57647.2023.10178198",
+      "http_status": 200,
+      "summary": "Crossref verification of Kamri, Hendrickx, and Glineur (ECC 2023): 3 citations (verified 2026-12-07).",
+      "notes": "Conference publication of smooth convex cyclic coordinate-wise PEP."
+    },
+    {
+      "venue": "C",
+      "id": "github_pepit_rcd_strongly_convex",
+      "url": "https://github.com/PerformanceEstimation/PEPit/blob/master/PEPit/examples/stochastic_and_randomized_convex_minimization/randomized_coordinate_descent_smooth_strongly_convex.py",
+      "http_status": 200,
+      "summary": "Live inspection of PerformanceEstimation/PEPit repository (299 files, 13 coordinate/block modules): randomized_coordinate_descent_smooth_strongly_convex.py encodes Taylor-Bach (2019) Theorem 17 (whose prose notes gamma <= 1/L while its code evaluates the full-range formula and its example uses 2/(L+mu)).",
+      "notes": "Credited directly in Theorem 2A, which provides an independent zero-float rational LDL^T re-certification over Q across all gamma > 0 and pairs it with our new exact squared gradient-norm spike ceilings in Theorems 2B-2C."
+    },
+    {
+      "venue": "C",
+      "id": "github_pepit_cyclic_cd",
+      "url": "https://github.com/PerformanceEstimation/PEPit/blob/master/PEPit/examples/unconstrained_convex_minimization/cyclic_coordinate_descent.py",
+      "http_status": 200,
+      "summary": "Live inspection of PerformanceEstimation/PEPit cyclic_coordinate_descent.py: returns theoretical_tau = None and evaluates only smooth convex (mu=0) fixed-step 1/L_i cyclic CD numerically.",
+      "notes": "Confirms PEPit has no closed-form strongly convex CCD, SOR, SSOR, or Gauss-Southwell PEP theorems."
+    },
+    {
+      "venue": "C",
+      "id": "github_autolyap_tree",
+      "url": "https://github.com/AutoLyap/AutoLyap",
+      "http_status": 200,
+      "summary": "Live inspection of AutoLyap/AutoLyap repository tree (381 files): zero coordinate descent, Gauss-Southwell, SOR, or SSOR Lyapunov modules found.",
+      "notes": "Confirms no automated coordinate-descent Lyapunov module overlaps our Theorem 1 and Theorem 4B piecewise-quadratic LDL^T certificates."
+    },
+    {
+      "venue": "D",
+      "id": "zenodo_cd_pep_search",
+      "url": "https://zenodo.org/api/records?q=%22coordinate+descent%22+%22performance+estimation%22&size=5",
+      "http_status": 200,
+      "summary": "Live Zenodo API sweep on 2026-12-07 returned 213 hits for coordinate descent + performance estimation, 79 hits for coordinate descent + Gauss-Southwell, and 2241 hits for cyclic coordinate descent + worst-case; top hits are unrelated software/WCET/network deposits (e.g. record 5524786, 1159828, 24805003).",
+      "notes": "No Zenodo deposit proves our exact finite-d SOR under-relaxation transition, rank-1 gradient-spike ceilings, or 3D C^{1,1} order-breaking theorem."
+    },
+    {
+      "venue": "E",
+      "id": "neurips_2017_gopv",
+      "url": "https://papers.nips.cc/paper_files/paper/2017/hash/0e7c7d6c41c76b9ee6445ae01cc0181d-Abstract.html",
+      "http_status": 200,
+      "summary": "Primary proceedings record for Gurbuzbalaban, Ozdaglar, Parrilo, and Vanli (NeurIPS 2017), When Cyclic Coordinate Descent Outperforms Randomized Coordinate Descent (verified HTTP 200; Semantic Scholar and OpenAlex keyword search APIs returned HTTP 429 rate-limit responses on 2026-12-07).",
+      "notes": "Credited in Theorem 5 for CCD > RCD quadratic constructions; Semantic Scholar and OpenAlex keyword rate limits are documented honestly in unresolved_gaps."
+    },
+    {
+      "venue": "E",
+      "id": "pmlr_v37_nutini15",
+      "url": "https://proceedings.mlr.press/v37/nutini15.html",
+      "http_status": 200,
+      "summary": "Primary PMLR record for Nutini, Schmidt, Laradji, Friedlander, and Koepke (ICML 2015, PMLR 37:1632-1640), verified HTTP 200 on 2026-12-07.",
+      "notes": "Credited in Theorem 3 and Theorem 5 as the primary Gauss-Southwell vs. RCD anchor."
+    },
+    {
+      "venue": "E",
+      "id": "jmlr_v23_nutini22",
+      "url": "https://jmlr.org/papers/v23/18-045.html",
+      "http_status": 200,
+      "summary": "Primary JMLR record for Nutini, Laradji, and Schmidt (JMLR 2022), Let's Make Block Coordinate Descent Converge Faster, verified HTTP 200 on 2026-12-07.",
+      "notes": "Credited in Theorem 3 for formalizing GS-r and GS-q greedy selection rules."
+    }
+  ],
+  "unresolved_gaps": [
+    "Semantic Scholar Graph API returned HTTP 429 Too Many Requests without an API key across all three Angle E keyword queries on 2026-12-07.",
+    "OpenAlex keyword search and cites:W2979298859 endpoints returned HTTP 429 (shared IP daily budget exhausted) after initial DOI lookups succeeded; forward citation coverage for Sun-Ye (2021) was instead audited via OpenCitations v2 (16 citing DOIs inspected) plus Crossref lookups.",
+    "Crossref returned transient HTTP 429 on three burst title searches (Lee-Wright 2019 direct DOI, Gurbuzbalaban 2018 MP, Nutini 2022 JMLR); those items were verified via Crossref title search, arXiv, JMLR, and NeurIPS primary pages.",
+    "Paywalled full texts of several journal versions and historical nonlinear SOR papers (e.g., Xiao-Xiao-Sun SIOPT 2021, Abbaszadehpeivasti-de Klerk-Zamani ASVAO 2023, Kamri-Hendrickx-Glineur ECC 2023, Schechter 1968, Brewster-Kannan 1984/1986, Ishihara-Yamamoto 1998, and Young 1971) were audited via public arXiv preprints, DOI metadata, and abstracts rather than publisher PDFs, leaving negative novelty findings provisional with respect to inaccessible full texts."
+  ],
+  "recall_caveat": "This five-venue audit combined live arXiv, Crossref, OpenAlex, OpenCitations, GitHub (PEPit and AutoLyap), Zenodo, PMLR, JMLR, and NeurIPS lookups on 2026-12-07, but cannot guarantee exhaustive recall of paywalled numerical linear algebra monographs, non-indexed technical reports, or papers indexed solely under Semantic Scholar while its unauthenticated API returned HTTP 429."
+}
