@@ -1,0 +1,376 @@
+{
+  "schema_version": "step0-prior-art-v2",
+  "problem_id": "adagrad_exact_frontiers",
+  "problem": "Exact deterministic 1-step PEP worst-case frontiers (dim >= 2), overshoot-to-descent phase transition at b_crit = eta*L/2, dimensional (1D vs multi-D) and convention (post-update vs pre-update) blowup separations, limiting-accumulator b_infinity two-sided sandwich and frozen-class under-damped vs over-damped asymptotic phase diagram, explicit last-iterate O(1/T) smooth-convex rate with simultaneous non-monotonicity obstructions, and two-sided Theta(kappa) Coordinate-AdaGrad vs AdaGrad-Norm separations on F_{0,L} and F_{mu,L}.",
+  "verdict": "PARTIAL_OVERLAP",
+  "exact_match": false,
+  "step0_sweep_date": "2026-12-07",
+  "angles_completed": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "no_exact_duplicate_found_in_searched_sources": true,
+  "pedigree_verification": {
+    "anchor_1_duchi_hazan_singer_2011": {
+      "url": "https://jmlr.org/papers/v12/duchi11a.html",
+      "venue_tier": "Journal of Machine Learning Research, Vol. 12, No. 61, pp. 2121-2159, 2011 (preliminary COLT 2010)",
+      "citation_note": "Landmark diagonal and full-matrix AdaGrad paper (>17,500 Google Scholar citations, web search verified 2026-12-07)",
+      "verified_date": "2026-12-07"
+    },
+    "anchor_2_mcmahan_streeter_2010": {
+      "arxiv_id": "1002.4908v2",
+      "venue_tier": "COLT 2010 (Adaptive Bound Optimization for Online Convex Optimization)",
+      "verified_date": "2026-12-07"
+    },
+    "anchor_3_ward_wu_bottou_2020": {
+      "arxiv_id": "1806.01811v8",
+      "url": "https://jmlr.org/papers/v21/18-352.html",
+      "venue_tier": "ICML 2019 / Journal of Machine Learning Research, Vol. 21, No. 219, pp. 1-30, 2020 (direct scalar AdaGrad-Norm anchor)",
+      "verified_date": "2026-12-07"
+    },
+    "anchor_4_xie_wu_ward_2020": {
+      "arxiv_id": "1908.10525v2",
+      "venue_tier": "AISTATS 2020 (Linear Convergence of Adaptive Stochastic Gradient Descent)",
+      "verified_date": "2026-12-07"
+    },
+    "anchor_5_traore_pauwels_2021": {
+      "doi": "10.1016/j.orl.2021.04.011",
+      "arxiv_id": "2011.12341v3",
+      "crossref_cited_by_count": 30,
+      "venue_tier": "Operations Research Letters, Vol. 49, No. 4, pp. 452-458, 2021",
+      "verified_date": "2026-12-07"
+    }
+  },
+  "primary_sources": [
+    {
+      "authors": ["George E. Forsythe", "Ernst G. Straus"],
+      "title": "On Best Conditioned Matrices",
+      "venue": "Proceedings of the American Mathematical Society, Vol. 6, No. 3, pp. 340-345",
+      "year": 1955,
+      "doi": "10.1090/S0002-9939-1955-0069585-4",
+      "target_claim": "Establishes optimal diagonal scaling for Property-A (in particular 2x2) symmetric positive-definite matrices (attained when scaled diagonal entries are equal), of which Theorem 5(a) is the explicit 2x2 rotated expression."
+    },
+    {
+      "authors": ["Boris T. Polyak"],
+      "title": "Introduction to Optimization",
+      "venue": "Optimization Software, New York",
+      "year": 1987,
+      "target_claim": "Classical quadratic and strongly convex fixed-step contraction factor max(|1 - mu*eta|, |1 - L*eta|) and optimal step 2/(L + mu)."
+    },
+    {
+      "authors": ["H. Brendan McMahan", "Matthew Streeter"],
+      "title": "Adaptive Bound Optimization for Online Convex Optimization",
+      "venue": "COLT 2010",
+      "year": 2010,
+      "arxiv_id": "1002.4908v2",
+      "target_claim": "Independently introduces per-coordinate adaptive gradient regularization in online convex optimization with competitive regret bounds."
+    },
+    {
+      "authors": ["John Duchi", "Elad Hazan", "Yoram Singer"],
+      "title": "Adaptive Subgradient Methods for Online Learning and Stochastic Optimization",
+      "venue": "Journal of Machine Learning Research, Vol. 12, No. 61, pp. 2121-2159",
+      "year": 2011,
+      "url": "https://jmlr.org/papers/v12/duchi11a.html",
+      "target_claim": "Introduces diagonal and full-matrix AdaGrad and proves data-dependent O(sqrt(T)) regret bounds in online and stochastic convex optimization."
+    },
+    {
+      "authors": ["Yoel Drori", "Marc Teboulle"],
+      "title": "Performance of First-Order Methods for Smooth Convex Minimization: A Novel Approach",
+      "venue": "Mathematical Programming, Vol. 145, pp. 451-482",
+      "year": 2014,
+      "arxiv_id": "1206.3209",
+      "target_claim": "Theorem 3.1 establishes the tight L*D_0^2/(4*T + 2) PEP worst-case bound for fixed-step 1/L gradient descent on F_{0,L}."
+    },
+    {
+      "authors": ["Adrien B. Taylor", "Julien M. Hendrickx", "Francois Glineur"],
+      "title": "Smooth Strongly Convex Interpolation and Exact Worst-Case Performance of First-Order Methods",
+      "venue": "Mathematical Programming, Vol. 161, pp. 307-345",
+      "year": 2017,
+      "doi": "10.1007/s10107-016-1009-3",
+      "arxiv_id": "1502.05666",
+      "target_claim": "Establishes necessary and sufficient interpolation conditions for F_{mu,L} and the exact Performance Estimation Problem (PEP) framework."
+    },
+    {
+      "authors": ["Xiaoyu Li", "Francesco Orabona"],
+      "title": "On the Convergence of Stochastic Gradient Descent with Adaptive Stepsizes",
+      "venue": "AISTATS 2019",
+      "year": 2019,
+      "arxiv_id": "1805.08114v3",
+      "target_claim": "Analyzes generalized lagged/pre-update AdaGrad stepsizes (with exponent 1/2 + eps, eps > 0 in Theorem 1) in convex and non-convex stochastic optimization; eq. (1.4) is the eps = 0 square-root specialization."
+    },
+    {
+      "authors": ["Rachel Ward", "Xiaoxia Wu", "Leon Bottou"],
+      "title": "AdaGrad stepsizes: Sharp convergence over nonconvex landscapes",
+      "venue": "ICML 2019 / Journal of Machine Learning Research, Vol. 21, No. 219, pp. 1-30",
+      "year": 2020,
+      "arxiv_id": "1806.01811v8",
+      "target_claim": "Direct scalar AdaGrad-Norm anchor proving O(log(N)/sqrt(N)) stochastic and O(1/N) deterministic stationary-point convergence on smooth nonconvex objectives without knowing L."
+    },
+    {
+      "authors": ["Yuege Xie", "Xiaoxia Wu", "Rachel Ward"],
+      "title": "Linear Convergence of Adaptive Stochastic Gradient Descent",
+      "venue": "AISTATS 2020",
+      "year": 2020,
+      "arxiv_id": "1908.10525v2",
+      "target_claim": "Proves linear convergence of post-update AdaGrad-Norm on strongly convex and PL objectives, including Lemma descent (once b_j > eta*L/2 distance decreases), Lemma boundset (O(eta^2 log(C^2/b_0^2)) overshoot bound), and Lemma bmax."
+    },
+    {
+      "authors": ["Alina Ene", "Huy L. Nguyen", "Adrian Vladu"],
+      "title": "Adaptive Gradient Methods for Constrained Convex Optimization and Variational Inequalities",
+      "venue": "AAAI 2021 / arXiv preprint",
+      "year": 2021,
+      "arxiv_id": "2007.08840v3",
+      "target_claim": "Develops adaptive gradient methods for constrained smooth convex optimization and variational inequalities."
+    },
+    {
+      "authors": ["Cheik Traore", "Edouard Pauwels"],
+      "title": "Sequential convergence of AdaGrad algorithm for smooth convex optimization",
+      "venue": "Operations Research Letters, Vol. 49, No. 4, pp. 452-458",
+      "year": 2021,
+      "doi": "10.1016/j.orl.2021.04.011",
+      "arxiv_id": "2011.12341v3",
+      "target_claim": "Proves sequential iterate convergence and square-summability of gradients for deterministic AdaGrad-Norm and Coordinate AdaGrad on smooth convex functions in R^n via variable-metric quasi-Fejer monotonicity."
+    },
+    {
+      "authors": ["Alexandre Defossez", "Leon Bottou", "Francis Bach", "Nicolas Usunier"],
+      "title": "A Simple Convergence Proof of Adam and Adagrad",
+      "venue": "Transactions on Machine Learning Research",
+      "year": 2022,
+      "arxiv_id": "2003.02395",
+      "target_claim": "Establishes simplified nonconvex and smooth convergence proofs for coordinate AdaGrad and Adam, including analysis of coordinate gradient accumulation and distance from initialization."
+    },
+    {
+      "authors": ["Matthew Faw", "Isidoros Tziotis", "Constantine Caramanis", "Aryan Mokhtari", "Sanjay Shakkottai", "Rachel Ward"],
+      "title": "The Power of Adaptivity in SGD: Self-Tuning Step Sizes with Unbounded Gradients and Affine Variance",
+      "venue": "COLT 2022",
+      "year": 2022,
+      "arxiv_id": "2202.05791v2",
+      "target_claim": "Proves high-probability adaptive convergence of AdaGrad-Norm under unbounded gradients and affine variance noise."
+    },
+    {
+      "authors": ["Zijian Liu", "Ta Duy Nguyen", "Alina Ene", "Huy L. Nguyen"],
+      "title": "On the Convergence of AdaGrad(Norm) on R^d: Beyond Convexity, Non-Asymptotic Rate and Acceleration",
+      "venue": "ICLR 2023",
+      "year": 2023,
+      "arxiv_id": "2209.14827v4",
+      "target_claim": "Appendix A.1 derives explicit deterministic b_T <= b_0 + 2*Delta_0/eta + 2*eta*L*log_+(eta*L/b_0) (already logarithm-free for b_0 >= eta*L) and Theorem A.1 explicit O(1/T) ergodic rates on unconstrained F_{0,L}(R^d), plus modified weighted-denominator last-iterate variants."
+    },
+    {
+      "authors": ["Amit Attia", "Tomer Koren"],
+      "title": "SGD with AdaGrad Stepsizes: Full Adaptivity with High Probability to Unknown Parameters, Unbounded Gradients and Affine Variance",
+      "venue": "COLT 2023",
+      "year": 2023,
+      "arxiv_id": "2302.08783v2",
+      "target_claim": "Proves high-probability fully adaptive convergence rates for stochastic AdaGrad-Norm in convex and non-convex smooth optimization."
+    },
+    {
+      "authors": ["Moslem Zamani", "Francois Glineur"],
+      "title": "Exact Convergence Rate of the Last Iterate in Subgradient Methods",
+      "venue": "arXiv preprint",
+      "year": 2023,
+      "arxiv_id": "2307.11134",
+      "target_claim": "Establishes exact PEP last-iterate convergence rates for nonsmooth convex subgradient methods, directly underpinning recent last-iterate nonsmooth AdaGrad-Norm analyses such as Preobrazhenskaia et al. (2026)."
+    },
+    {
+      "authors": ["Elizabeth Collins-Woodfin", "Inbar Seroussi", "Begona Garcia Malaxechebarria", "Andrew W. Mackenzie", "Elliot Paquette", "Courtney Paquette"],
+      "title": "The High Line: Exact Risk and Learning Rate Curves of Stochastic Adaptive Learning Rate Algorithms",
+      "venue": "arXiv preprint",
+      "year": 2024,
+      "arxiv_id": "2405.19585v2",
+      "target_claim": "Derives high-dimensional one-pass stochastic least-squares ODE limits where AdaGrad-Norm learning rate converges to a constant inversely proportional to average covariance eigenvalue."
+    },
+    {
+      "authors": ["Ruichen Jiang", "Devyani Maladkar", "Aryan Mokhtari"],
+      "title": "Provable Complexity Improvement of AdaGrad over SGD: Upper and Lower Bounds in Stochastic Non-Convex Optimization",
+      "venue": "arXiv preprint",
+      "year": 2024,
+      "arxiv_id": "2406.04592v3",
+      "target_claim": "Proves dimensional complexity advantage of coordinate AdaGrad over SGD under anisotropic smoothness and l_1 stationarity in stochastic non-convex optimization."
+    },
+    {
+      "authors": ["Yuxing Liu", "Rui Pan", "Tong Zhang"],
+      "title": "AdaGrad under Anisotropic Smoothness",
+      "venue": "arXiv preprint",
+      "year": 2024,
+      "arxiv_id": "2406.15244v2",
+      "target_claim": "Analyzes coordinate AdaGrad under anisotropic generalized smoothness, showing improved dimensional dependence over uniform-stepsize SGD."
+    },
+    {
+      "authors": ["Ruinan Jin", "Xiaoyu Wang"],
+      "title": "Long-Run Dynamics of AdaGrad-Norm: Trajectory Stability and Asymptotic Stationarity",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "arxiv_id": "2601.01853v2",
+      "target_claim": "Establishes trajectory stability and full-sequence asymptotic stationarity for stochastic same-step AdaGrad-Norm on smooth nonconvex objectives."
+    },
+    {
+      "authors": ["Margarita Preobrazhenskaia", "Makar Sidorov", "Igor Preobrazhenskii", "Eduard Gorbunov"],
+      "title": "Last Iterate Convergence of AdaGrad-Norm for Convex Non-Smooth Optimization",
+      "venue": "arXiv preprint / MOTOR 2026",
+      "year": 2026,
+      "arxiv_id": "2604.10728v1",
+      "target_claim": "Proves tight O(1/N^{1/4}) last-iterate upper and lower bounds for projected, bounded-subgradient, horizon-tuned AdaGrad-Norm on convex non-smooth Lipschitz objectives (building on Zamani-Glineur 2023)."
+    },
+    {
+      "authors": ["Alokendu Mazumder", "Ayaan Mohd", "Harshit Rawat", "Arnab Roy", "Mayank Baranwal", "Punit Rathore"],
+      "title": "Why Clipping Matters in AdaGrad? Toward a High-Probability Theory under Generalized Smoothness",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "arxiv_id": "2609.30276v1",
+      "target_claim": "Shows unclipped coordinate AdaGrad can become anisotropically miscalibrated under heavy-tailed noise and generalized smoothness, and proves clipping restores high-probability guarantees."
+    },
+    {
+      "authors": ["Weiming Ou", "Xiao Wang"],
+      "title": "Revisiting AdaGrad in Stochastic Convex Optimization: Last Iterates, High Probability, and Lower Bounds",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "arxiv_id": "2609.32729v1",
+      "target_claim": "Establishes lack of universal last-iterate rates and tight Omega(log T / sqrt(T)) lower bounds for AdaGrad and AdaGrad-Norm in stochastic convex optimization."
+    }
+  ],
+  "searched_sources": [
+    "Angle A: Direct TeX/PDF inspection of Xie-Wu-Ward (arXiv:1908.10525v2), Traore-Pauwels (arXiv:2011.12341v3, ORL 2021), Liu-Nguyen-Ene-Nguyen (ICLR 2023, arXiv:2209.14827v4, Appendix A.1 and Theorem A.1), and Liu-Pan-Zhang (arXiv:2406.15244v2), plus primary records of Duchi-Hazan-Singer (JMLR 2011), McMahan-Streeter (arXiv:1002.4908v2), Li-Orabona (arXiv:1805.08114v3), Ward-Wu-Bottou (JMLR 2020, arXiv:1806.01811v8), Defossez et al. (TMLR 2022, arXiv:2003.02395), Ene-Nguyen-Vladu (arXiv:2007.08840v3), Faw et al. (arXiv:2202.05791v2), and Attia-Koren (arXiv:2302.08783v2).",
+    "Angle B: Classical matrix-conditioning, PEP, and citation pedigree checks via Crossref API (Forsythe-Straus 1955 DOI 10.1090/S0002-9939-1955-0069585-4, Taylor-Hendrickx-Glineur 2017 DOI 10.1007/s10107-016-1009-3, Traore-Pauwels 2021 DOI 10.1016/j.orl.2021.04.011 cited_by_count 30), Drori-Teboulle (2014, arXiv:1206.3209), Zamani-Glineur (2023, arXiv:2307.11134), and JMLR primary pages for Duchi-Hazan-Singer (2011) and Ward-Wu-Bottou (2020). Note: OpenAlex and Semantic Scholar forward-citation APIs were rate-limited/unavailable during the sweep.",
+    "Angle C: Targeted arXiv API title/abstract metadata queries (not full-body PDF indexing) across math.OC and cs.LG for AdaGrad/AdaGrad-Norm combined with performance estimation, Lyapunov, exact worst-case rates, deterministic strongly convex convergence, overshoot, phase transition, non-monotonicity, limiting stepsize, coordinate vs norm, and rotated quadratics.",
+    "Angle D: Live GitHub tree inspections on 2026-12-07 of PerformanceEstimation/PEPit (299 entries; adaptive_methods contains only polyak_steps_in_distance_to_optimum.py and polyak_steps_in_function_value.py, 0 AdaGrad filenames) and AutoLyap/AutoLyap (381 entries; 0 AdaGrad filenames). Note: tree-path inspection alone does not exhaustively rule out unlabeled internal helper code.",
+    "Angle E: Live screening of 2024-2026 arXiv preprints (Collins-Woodfin et al. arXiv:2405.19585v2, Jiang-Maladkar-Mokhtari arXiv:2406.04592v3, Liu-Pan-Zhang arXiv:2406.15244v2, Jin-Wang arXiv:2601.01853v2, Preobrazhenskaia et al. arXiv:2604.10728v1, Mazumder et al. arXiv:2609.30276v1, Ou-Wang arXiv:2609.32729v1) and one targeted Zenodo API query for exact phrase \"AdaGrad-Norm\" (HTTP 200, 0 matching records)."
+  ],
+  "evidence": [
+    {
+      "id": "xie_wu_ward_2020_aistats",
+      "venue": "A",
+      "url": "https://arxiv.org/abs/1908.10525",
+      "summary": "Xie, Wu, and Ward (AISTATS 2020, arXiv:1908.10525v2) prove Lemma descent (distance decreases once b_j > eta*L/2), Lemma boundset (O(eta^2 log(C^2/b_0^2)) overshoot distance bound), Lemma bmax, and deterministic linear convergence of post-update AdaGrad-Norm on strongly convex and PL functions.",
+      "notes": "Direct primary anchor for Theorem 1 and Theorem 2. Does not derive exact dim >= 2 coupled 1-step PEP worst-case formulas, the 1D-vs-multi-D blowup separation with matching Omega(eta^2 log rho_0) relay lower bound, the pre-update vs post-update 2-step blowup separation, the universal convexity lower bound on b_infinity, or the rational quadratic-potential upper bound eliminating logs for b_0 >= eta*L/2."
+    },
+    {
+      "id": "traore_pauwels_2021_orl",
+      "venue": "A",
+      "url": "https://arxiv.org/abs/2011.12341",
+      "summary": "Traore and Pauwels (ORL 2021, arXiv:2011.12341v3, Theorem 3.1) prove sequential iterate convergence and square-summability of gradients for deterministic AdaGrad-Norm and Coordinate AdaGrad on smooth convex functions in R^n.",
+      "notes": "Establishes qualitative convergence in R^n without explicit O(1/T) constants, limiting-stepsize phase diagrams, or quantitative coordinate-vs-norm separations. Theorem 2(a) proves f(x_k) -> f^* directly in arbitrary real Hilbert spaces from (2.6) and (3.3) rather than relying on this R^n result."
+    },
+    {
+      "id": "liu_nguyen_ene_nguyen_2023_iclr",
+      "venue": "A",
+      "url": "https://arxiv.org/abs/2209.14827",
+      "summary": "Liu, Nguyen, Ene, and Nguyen (ICLR 2023, arXiv:2209.14827v4, Appendix A.1 and Theorem A.1) prove deterministic b_T <= b_0 + 2*Delta_0/eta + 2*eta*L*log_+(eta*L/b_0) (already logarithm-free for b_0 >= eta*L) and an explicit unconstrained O(1/T) ergodic rate on F_{0,L}(R^d), plus modified weighted-denominator last-iterate variants.",
+      "notes": "Primary quantitative baseline for Theorems 2 and 3. Note their ergodic rate combined with descent already yields a vanilla last-iterate O(1/T) rate in the safe regime; our Theorems 2(b) and 3(b) extend the logarithm-free accumulator bound down to b_0 >= eta*L/2, halve the large-Delta_0 leading slope to 1/eta, and strictly beat Theorem A.1 by >3x for every u = D_0^2/eta^2 > 0 (diverging as 4*ln(2)/u as u -> 0+)."
+    },
+    {
+      "id": "ward_wu_bottou_2020_jmlr",
+      "venue": "A",
+      "url": "https://jmlr.org/papers/v21/18-352.html",
+      "summary": "Ward, Wu, and Bottou (ICML 2019 / JMLR 2020, arXiv:1806.01811v8) introduce and analyze scalar AdaGrad-Norm, proving O(log(N)/sqrt(N)) stochastic and O(1/N) deterministic stationary-point convergence on smooth nonconvex objectives.",
+      "notes": "Direct foundational anchor for scalar post-update AdaGrad-Norm (1.3); does not analyze exact F_{mu,L} PEP frontiers, limiting-accumulator phase diagrams, or coordinate-vs-norm separations."
+    },
+    {
+      "id": "li_orabona_2019_aistats",
+      "venue": "A",
+      "url": "https://arxiv.org/abs/1805.08114",
+      "summary": "Li and Orabona (AISTATS 2019, arXiv:1805.08114v3, Theorem 1) analyze lagged/pre-update adaptive stepsizes with denominator exponent 1/2 + eps (requiring eps > 0 for almost-sure convergence).",
+      "notes": "Primary source for the lagged update convention; eq. (1.4) is the canonical square-root (eps = 0) specialization whose 2-step Theta(rho_0^2) blowup is separated from post-update AdaGrad-Norm in Theorem 1(d)."
+    },
+    {
+      "id": "forsythe_straus_1955_pams",
+      "venue": "B",
+      "url": "https://doi.org/10.1090/S0002-9939-1955-0069585-4",
+      "summary": "Forsythe and Straus (Proc. AMS 1955) prove optimal diagonal scaling for Property-A (in particular 2x2) symmetric positive-definite matrices is attained by equalizing scaled diagonal entries (d_1*h_11 = d_2*h_22 in 2D).",
+      "notes": "Classical matrix-conditioning anchor directly overlapped by Theorem 5(a); Theorem 5 is accordingly classified PARTIAL_OVERLAP with Parts (b)-(d) carrying the novel adaptive trajectory reversals."
+    },
+    {
+      "id": "drori_teboulle_2014_mp",
+      "venue": "B",
+      "url": "https://arxiv.org/abs/1206.3209",
+      "summary": "Drori and Teboulle (Math. Program. 2014, Theorem 3.1) establish the tight L*D_0^2/(4*T + 2) worst-case PEP bound for fixed-step 1/L gradient descent on F_{0,L}.",
+      "notes": "Benchmarks Theorem 3(b): eq. (4.3) recovers the standard L*D_0^2/(2*T) GD Lyapunov constant as eta/D_0 -> infinity (within 2x of Drori-Teboulle's tight PEP constant)."
+    },
+    {
+      "id": "defossez_bottou_bach_usunier_2022_tmlr",
+      "venue": "B",
+      "url": "https://arxiv.org/abs/2003.02395",
+      "summary": "Defossez, Bottou, Bach, and Usunier (TMLR 2022, arXiv:2003.02395) give simplified convergence proofs for coordinate AdaGrad and Adam, including coordinate-accumulator bounds and iterate distance analysis.",
+      "notes": "Key coordinate-AdaGrad convergence anchor complementary to our deterministic strongly convex F_{mu,L} rescaling and rotated-basis reversals in Theorems 4 and 5."
+    },
+    {
+      "id": "zamani_glineur_2023_pep_last_iterate",
+      "venue": "B",
+      "url": "https://arxiv.org/abs/2307.11134",
+      "summary": "Zamani and Glineur (2023, arXiv:2307.11134) derive exact PEP last-iterate convergence rates for subgradient methods on nonsmooth convex functions.",
+      "notes": "PEP last-iterate methodology anchor directly related to Preobrazhenskaia et al. (2026); disjoint from our smooth F_{0,L} unmodified post-update AdaGrad-Norm last-iterate bound in Theorem 3(b)."
+    },
+    {
+      "id": "arxiv_api_pep_adagrad_sweep_2026",
+      "venue": "C",
+      "url": "https://export.arxiv.org/api/query?search_query=all:AdaGrad+AND+all:PEP",
+      "summary": "Targeted arXiv API title/abstract metadata queries on 2026-12-07 across math.OC and cs.LG for AdaGrad/AdaGrad-Norm combined with performance estimation, Lyapunov, exact worst-case, limiting stepsize, and rotated quadratics.",
+      "notes": "Returned no paper establishing the dim >= 2 coupled post-update 1-step PEP frontier, the K-step diagonal-quadratic relay lower bound, or the Pythagorean-rotated invariant-cone reversal. Scope caveat: API metadata queries do not perform exhaustive full-text paper-body searches."
+    },
+    {
+      "id": "pepit_autolyap_tree_audit_2026",
+      "venue": "D",
+      "url": "https://github.com/PerformanceEstimation/PEPit",
+      "summary": "Live GitHub tree inspection on 2026-12-07 of PerformanceEstimation/PEPit (299 entries; adaptive_methods contains only polyak_steps files, 0 AdaGrad filenames) and AutoLyap/AutoLyap (381 entries; 0 AdaGrad filenames).",
+      "notes": "No AdaGrad or AdaGrad-Norm modules appear by filename/path in either PEPit or AutoLyap; tree-path inspection alone does not exhaustively audit unlabeled helper files."
+    },
+    {
+      "id": "liu_pan_zhang_jiang_2024_anisotropic",
+      "venue": "E",
+      "url": "https://arxiv.org/abs/2406.15244",
+      "summary": "Liu, Pan, and Zhang (arXiv:2406.15244v2) and Jiang, Maladkar, and Mokhtari (arXiv:2406.04592v3) show coordinate AdaGrad achieves better dimensional dependence than uniform-stepsize SGD under anisotropic smoothness in stochastic convex and nonconvex optimization.",
+      "notes": "Complementary to Theorems 4 and 5, which establish exact deterministic strongly-convex limiting-stepsize curvature rescaling and exact two-sided Theta(kappa) separations between Coordinate AdaGrad and AdaGrad-Norm on axis-aligned and Pythagorean-rotated quadratics."
+    },
+    {
+      "id": "collins_woodfin_2024_high_line",
+      "venue": "E",
+      "url": "https://arxiv.org/abs/2405.19585",
+      "summary": "Collins-Woodfin et al. (arXiv:2405.19585v2) analyze high-dimensional one-pass stochastic least squares via deterministic ODE limits, characterizing limiting AdaGrad-Norm learning rates in the high-dimensional stochastic regime.",
+      "notes": "Distinct from our finite-dimensional deterministic F_{mu,L} exact two-sided b_infinity sandwich, strict universal top-eigenmode lower bound b_infinity > eta*L/2, and frozen-class asymptotic phase diagram."
+    },
+    {
+      "id": "preobrazhenskaia_et_al_2026_nonsmooth",
+      "venue": "E",
+      "url": "https://arxiv.org/abs/2604.10728",
+      "summary": "Preobrazhenskaia, Sidorov, Preobrazhenskii, and Gorbunov (April 2026, arXiv:2604.10728v1) prove tight O(1/N^{1/4}) last-iterate rates for projected, bounded-subgradient, horizon-tuned AdaGrad-Norm on nonsmooth convex objectives; Ou and Wang (arXiv:2609.32729v1) study stochastic convex AdaGrad last iterates.",
+      "notes": "Disjoint from our deterministic smooth unconstrained F_{0,L}/F_{mu,L} exact PEP frontiers and unmodified last-iterate O(1/T) rate in Theorem 3(b)."
+    },
+    {
+      "id": "zenodo_single_phrase_check_2026",
+      "venue": "E",
+      "url": "https://zenodo.org/api/records?q=%22AdaGrad-Norm%22&sort=mostrecent",
+      "summary": "Single targeted Zenodo REST API query on 2026-12-07 for exact phrase \"AdaGrad-Norm\" returned HTTP 200 with 0 matching records.",
+      "notes": "Supports only the absence of exact-phrase \"AdaGrad-Norm\" Zenodo records; does not rule out records using alternate terminology."
+    }
+  ],
+  "theorem_novelty": {
+    "Theorem_1_exact_1step_pep_phase_transition_and_blowup_separations": {
+      "classification": "PARTIAL_OVERLAP",
+      "rationale": "Credits Polyak (1987), Taylor-Hendrickx-Glineur (2017), and Xie-Wu-Ward (AISTATS 2020, arXiv:1908.10525v2, Lemma descent and Lemma boundset) for classical fixed-step contraction, the qualitative post-update distance-descent threshold b > eta*L/2, and the O(eta^2 log(C^2/b_0^2)) overshoot bound. Novel contributions: (i) exact dim >= 2 coupled post-update 1-step blowup law eta^2 * max_z (1-z^2)(1 - 2/(rho_0*z)) < eta^2 attained on 2D quadratics; (ii) exact 1D-vs-multi-D dimensional phase separation for post-update AdaGrad-Norm (|x_k - x^*| <= max(|x_0 - x^*|, eta) in 1D vs matching Omega(eta^2 log rho_0) lower bound in R^K via the Brouwer-fixed-point K-step sequential-freeze diagonal quadratic relay); (iii) smooth all-time function-value blowup upper bound f(x_T)-f^* <= f(x_0)-f^* + eta^2*L*(ln(rho_0/2) - 1 + 2/rho_0) vanishing to second order at rho_0 = 2; and (iv) exact post-update vs pre-update separation showing pre-update suffers Theta(rho_0^2 * eta^2) blowup in 2 steps even in 1D from D_0 = 3*eta/(4*rho_0) via an exact Pythagorean witness."
+    },
+    "Theorem_2_exact_limiting_accumulator_sandwich_and_asymptotic_phase_diagram": {
+      "classification": "PARTIAL_OVERLAP",
+      "rationale": "Credits Polyak (1987), Xie-Wu-Ward (2020, Lemma bmax), Traore-Pauwels (2021), and Liu-Nguyen-Ene-Nguyen (ICLR 2023, arXiv:2209.14827v4, Appendix A.1) for classical minimax multipliers, finiteness, and prior upper bounds on b_infinity (already logarithm-free for b_0 >= eta*L in Appendix A.1). Novel contributions: (i) self-contained Hilbert-space proof of f(x_k) -> f^* and universal 1-line convexity lower bound b_infinity >= b_0 + (f(x_0)-f^*)/(2*eta); (ii) exact rational quadratic-potential identity and crossing-step cancellation yielding (b_infinity - c)_+^2 / b_infinity <= S_ub (extending the logarithm-free regime down to b_0 >= eta*L/2 and halving the large-Delta_0 leading slope to 1/eta, giving an asymptotic factor-of-2 sandwich as Delta_0 -> infinity at fixed eta, L, b_0); (iii) universal strict top-eigenmode lower bound b_infinity > eta*L/2 on every quadratic with P_{E_L}(x_0 - x^*) != 0 (exact infimum over b_0 > 0); and (iv) frozen-class under-damped vs over-damped asymptotic phase diagram around b_opt = eta*(L+mu)/2 with closed-form sufficient conditions, far-initialization class penalty, and critical initial radius r_opt."
+    },
+    "Theorem_3_sharp_last_iterate_smooth_convex_rate_and_nonmonotonicity": {
+      "classification": "PARTIAL_OVERLAP",
+      "rationale": "Credits Drori-Teboulle (2014, Thm. 3.1), Ward-Wu-Bottou (2020), Traore-Pauwels (2021), Liu-Nguyen-Ene-Nguyen (ICLR 2023, Thm. A.1, whose ergodic rate plus descent also yields a vanilla last-iterate O(1/T) rate in the safe regime), Zamani-Glineur (2023), and Preobrazhenskaia et al. (2026). Novel contributions: (i) exact LDL^T-certified 1-step progress inequality ||x_k-x^*||^2 - ||x_{k+1}-x^*||^2 >= 2*alpha_k*min(1, 2 - L*alpha_k)*(f(x_k)-f^*) across b_0 > eta*L/2; (ii) explicit last-iterate O(1/T) rate directly for unmodified post-update AdaGrad-Norm strictly beating Liu et al. Thm. A.1 by >3x for all u = D_0^2/eta^2 > 0 (diverging as 4*ln(2)/u as u -> 0+) and recovering the standard L*D_0^2/(2T) GD Lyapunov constant as eta/D_0 -> infinity at b_0 = eta*L; and (iii) exact rank-1 LDL^T proof of simultaneous monotonicity restoration for b_0 >= eta*L/2 paired with explicit rational multi-step simultaneous strict-increase witnesses for any M >= 1 whenever b_0 < eta*L/2."
+    },
+    "Theorem_4_axis_aligned_coordinate_adagrad_theta_kappa_speedup": {
+      "classification": "PARTIAL_OVERLAP",
+      "rationale": "Credits Duchi-Hazan-Singer (2011), Defossez et al. (TMLR 2022), Liu-Pan-Zhang (arXiv:2406.15244v2), and Jiang-Maladkar-Mokhtari (arXiv:2406.04592v3) for stochastic/online anisotropic advantages and coordinate-AdaGrad distance analyses. Novel contribution: exact deterministic strongly-convex limiting-stepsize curvature rescaling eta_{infinity,x}/eta_{infinity,y} in (2/(3*kappa), 5/(3*kappa)) and exact two-sided Theta(kappa) spectral-gap speedup (1 - rho_inf^coord)/(1 - rho_inf^norm) in ((3/5)*kappa, (9/4)*kappa) on f_diag(x,y) = (L/2)x^2 + (mu/2)y^2 from identical (x_0, y_0) = (eta, eta) and b_0 = eta*mu (Coordinate AdaGrad <= sqrt(2)*eta*(2/5)^k for k >= 0 vs AdaGrad-Norm > eta*(1 - 1/kappa)^k for k >= 1 and universal rho_inf^norm >= (kappa-1)/(kappa+1))."
+    },
+    "Theorem_5_rotated_basis_collapse_and_exact_theta_kappa_reversal": {
+      "classification": "PARTIAL_OVERLAP",
+      "rationale": "Credits Forsythe and Straus (Proc. AMS 1955) for optimal diagonal scaling of 2x2 (and Property-A) symmetric positive-definite matrices, of which Part (a)'s rotated 2x2 collapse inequality (kappa_eff(D)-1)^2/kappa_eff(D) >= sin^2(2*theta)*(kappa-1)^2/kappa is the explicit 2D specialization. Novel adaptive trajectory contributions: (b) exact 1-step transient blowup reversal on H_{pi/4} where AdaGrad-Norm strictly decreases f, ||z||^2, ||g||^2 for all k >= 0 (certified via b_inf < 12) while Coordinate AdaGrad strictly increases all three by 49/25; (c) exact all-kappa >= 2 trajectory contraction reversal on H_{4/5,3/5} via an exact invariant-cone induction (AdaGrad-Norm <= eta*(2/5)^k vs Coordinate AdaGrad > (eta/28)*(1 - 1/kappa)^{k-1} for all k >= 1, giving strict superiority for all k >= 12 and Omega(kappa) speedup at tolerance eps < eta/28); and (d) an exact 1-step termination vs rotational symmetry-breaking slow-mode injection witness."
+    }
+  },
+  "unresolved_gaps": [
+    "OpenAlex and Semantic Scholar forward-citation APIs returned rate-limit/connection errors during the sweep; citation counts and DOIs were verified via Crossref API, JMLR primary pages, and arXiv records instead.",
+    "ArXiv API queries inspect titles and abstracts rather than full paper bodies, GitHub repository tree audits inspect filenames/paths rather than every internal helper line, and only a single exact-phrase Zenodo query was executed.",
+    "Whether a fixed-dimension (d = 2) non-quadratic smooth convex function in F_{0,L}(R^2) can also attain Omega(eta^2 log rho_0) distance-squared blowup for post-update AdaGrad-Norm (as opposed to our R^K diagonal quadratic relay with K = Theta(log rho_0)) remains open."
+  ],
+  "recall_caveat": "PARTIAL_OVERLAP reflects verified partial overlap with classical diagonal-scaling/PEP baselines and prior AdaGrad-Norm convergence results (Xie-Wu-Ward 2020, Traore-Pauwels 2021, Liu-Nguyen-Ene-Nguyen ICLR 2023); absence of an exact match in these five searched venues does not mathematically guarantee novelty outside indexed or paywalled repositories."
+}
