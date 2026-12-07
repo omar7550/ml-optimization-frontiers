@@ -1,0 +1,120 @@
+{
+  "problem_id": "malitsky_tam_2020_frb_exact_frontier",
+  "problem": "Exact stability frontier, unique relaxation-reflection coupling law (rho*theta = 1, rho in (0, 2)), over-relaxation extension (rho in (1, 2)), three-operator sharpness for 2*lambda*L_1 + (1/2)*lambda*L_2 < 1, generalized-reflection A = 0 vs. maximally monotone A dichotomy with half-golden-ratio maximizer theta* = (1 + sqrt(5))/4, and weighted-cross-term super-1/(2L) R-linear convergence for the Malitsky-Tam (SIOPT 2020) Forward-Reflected-Backward (FRB) splitting algorithm.",
+  "verdict": "PARTIAL_OVERLAP",
+  "exact_match": "partial",
+  "step0_sweep_date": "2026-12-04",
+  "angles_completed": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "no_exact_duplicate_found_in_searched_sources": true,
+  "novelty_scope_breakdown": {
+    "newly_proved_in_this_package": [
+      "Theorem 1(a): Exact necessary coupling law rho in (0, 2) and rho*theta = 1 across the entire two-parameter Relaxed Generalized FRB plane (rho, theta) in R^2; explicit non-asymptotic Jury-certified 2D skew-linear divergence witnesses prove that every (rho, theta) outside the hyperbola arc {(rho, 1/rho) : rho in (0, 2)} — including naive uncoupled relaxation (theta = 1, rho != 1) and unrelaxed non-unit reflection (rho = 1, theta != 1) — admits zero positive uniform step-size bound.",
+      "Theorem 1(b): Over-relaxation global weak Hilbert-space convergence of Coupled Relaxed FRB (theta = 1/rho) across the entire over-relaxation interval rho in (1, 2) on the exact frontier 0 < lambda*L < (2 - rho)/2 via a monotone-term-free Lyapunov functional, extending Malitsky & Tam (arXiv:1808.04162v4, Theorem 4.3 at alpha = 0, which restricted beta to (0, 1] and carried a redundant 1/(beta*L) cap) and unifying all rho in (0, 2) plus exact boundary boundedness/increment-regularity at lambda*L = (2 - rho)/2.",
+      "Theorem 1(c): Complete exact sharpness of lambda*L < (2 - rho)/2 at every relaxation parameter rho in (0, 2) via the closed-form 2D skew-ratio family A = (rho/(2 - rho))*L*J, B = L*J, with exact Schur-Cohn factorization J(rho, g, u) = rho*(g + 1)^2*u^2*((2 - rho) + u^2*((2 - rho)*g^2 - 2*rho*g - (2 + rho))), exact period-4 rotation orbit z_1 = -i at u = (2 - rho)/2, and exponential divergence for all u > (2 - rho)/2 (generalizing Shehu 2026 from rho = 1 to all rho in (0, 2)).",
+      "Theorem 2(a)-(c): Relaxed three-operator FRB (0 in A + B + C with L_1-Lipschitz monotone B and L_2^{-1}-cocoercive C) weak Hilbert-space convergence on 2*lambda*L_1 + (1/2)*lambda*L_2 < 2 - rho for all rho in (0, 2); complete pointwise sharpness of Malitsky & Tam (arXiv:1808.04162v4, Theorem 5.2, rho = 1) at every (L_1, L_2) != (0, 0) via the explicit 2D triple A = -L_1*J, B = -L_1*J, C = (L_2/2)*(I - J) whose exact Jury determinant is -(s^2 - 1) - (s - 1)^2*(2*b + 1)^2 < 0 for all s := 2*lambda*L_1 + (1/2)*lambda*L_2 > 1 (with exact period-4 orbit z_1 = +i at s = 1); explicit rational 2D cocoercive divergence witness and exact polynomial identity (2.4) for the L_1 = 0 endpoint lambda*L_2 < 2*(2 - rho) for all rho in (0, 2) (separating from symmetric gradients C = grad f with A = 0 where lambda*L_2 < 2/rho), plus an explicit 2D witness family exhibiting the period-4 instability locus 2*b/(2 - rho) + (rho/2)*c = 1 strictly outside 2*b + c/2 = 2 - rho when rho != 1 (while leaving the exact uniform linear/nonlinear interior boundary for rho != 1 open).",
+      "Theorem 3: Exact structural dichotomy between general maximally monotone A (where theta = 1 is unique) and scalar symmetric A = a*I >= 0 (including A = 0, generalized Popov/OGDA) paired with normal L-Lipschitz monotone B on R^d satisfying ker(A + B) = {0}: linear stability holds if and only if theta > 1/2 and 0 < lambda*L < (1/theta)*sqrt((2*theta - 1)/(2*theta + 1)), certified by an exact Jury positivity proof over all a >= 0 and normal blocks (with both negative-theta regimes |theta|*u > 1 and |theta|*u <= 1 proved) and uniquely maximized at half the golden ratio theta* = (1 + sqrt(5))/4 = phi/2 with ceiling u* = 2*phi^{-5/2} = sqrt(10*sqrt(5) - 22) > 1/sqrt(3).",
+      "Theorem 4: Exact zero-slack SOS weighted-cross-term Lyapunov theorem for strongly monotone Malitsky-Tam FRB (joint mu = mu_A + mu_B > 0) yielding the exact quartic contraction criterion (1 + 2*lambda*mu - s^2)*s*(s - 2*lambda*L) >= (s^2 - 1)^2*(lambda*L)^2 (r = 1/s < 1), strictly dominating Malitsky & Tam (arXiv:1808.04162v4, Theorem 2.9) across all (0, 1/(2L)), achieving global nonlinear R-linear convergence at and strictly beyond the classical 1/(2L) ceiling on the explicit closed-form super-1/(2L) interval lambda*L in [1/2, (4 + q)/(8 + q)] (approaching 1/L as q = mu/L -> infinity) with explicit rate (8 + q)/(8 + 3*q), and matching 2-call Tseng FBF / Korpelevich EG first-order rate per operator call (r^2 = 1 - q + q^{3/2} + O(q^2))."
+    ],
+    "prior_art_partial_overlaps_attributed": [
+      "Y. Malitsky and M. K. Tam (SIAM J. Optim. 30(2):1451-1472, 2020; DOI 10.1137/18M1207260; arXiv:1808.04162v4) introduced FRB (arXiv v4 Corollary 2.6, lambda < 1/(2L)), proved R-linear convergence for strongly monotone A only on lambda < 1/(2L) with a conservative rate (arXiv v4 Theorem 2.9), introduced the relaxed inertial scheme with theta = 1/beta restricted to under-relaxation beta in (0, 1] (arXiv v4 Theorem 4.3, with redundant second cap 1/(beta*L) at alpha = 0), and proved three-operator FRB convergence for lambda < 2/(4*L_1 + L_2) without sharpness (arXiv v4 Theorem 5.2).",
+      "J. Rieger and M. K. Tam (Appl. Math. Comput. 381:125248, 2020; arXiv:2001.07327, eq. (16)) already derived the coupled recurrence for h > 0 and noted the prior convergence regime h in (0, 1]; our Theorem 1(a)-(c) proves necessity of rho*theta = 1 across R^2, global weak convergence across the full over-relaxation interval rho in (1, 2) on lambda*L < (2 - rho)/2, and full-curve sharpness across all rho in (0, 2).",
+      "Y. Shehu (arXiv:2609.18373v1, September 2026, 'The sharp step-size constant for one-call reflection splittings on monotone inclusions') proved sharpness of lambda < 1/(2L) for unrelaxed rho = 1, theta = 1 FRB via A = L*J, B = L*J and derived the exact skew-rotation curve lambda*(gamma) = 1/sqrt((1 + gamma)*(3 - gamma)) for 0 <= gamma < 3 (threshold +infty for gamma >= 3) and phase diagram for A = a*I + gamma*J, B = J at rho = 1, theta = 1. Our Theorem 1(c) generalizes Shehu's rho = 1 curve and matched-skew witness to all rho in (0, 2) via g*(rho) = rho/(2 - rho), and Theorem 2(b) recovers the L_2 = 0 endpoint as a boundary case.",
+      "A. Mokhtari, A. Ozdaglar, and S. Pattathil (AISTATS 2020, PMLR 108, Theorem 5) analyzed the A = 0 two-weight bilinear recurrence with (alpha, beta) = (lambda, lambda*theta); A. Alacaoglu, A. Böhm, and Y. Malitsky (JMLR 2023, Section 2.2) identified the fixed-step unconstrained GRAAL equivalence phi = 1 + 1/theta; É. de Montbrun and J. Renault (arXiv:2208.03085, 'Optimistic Gradient Descent Ascent in Zero-Sum and General-Sum Bilinear Games') analyzed the theta = 1 bilinear slice; and N. H. Nguyen, T. Q. Trinh, and P. T. Vuong (arXiv:2603.06442, March 2026) proved tightness of 1/(sqrt(3)*L) for nonlinear theta = 1 Popov / OGDA. Our Theorem 3 establishes the exact half-disk linear stability frontier across all normal monotone L-Lipschitz B and scalar A = a*I >= 0 with ker(A + B) = {0}, and identifies the unique half-golden-ratio maximizer theta* = (1 + sqrt(5))/4.",
+      "P. L. Combettes and V. R. Wajs (2005), P. L. Combettes and I. Yamada (JMAA 2015, arXiv:1407.5100), P. Giselsson and W. M. Moursi (arXiv:1912.13165, 'On compositions of special cases of Lipschitz continuous operators'), and X. Huang, E. K. Ryu, and W. Yin (JMAA 2020, arXiv:1912.01593, sharp product-of-disks characterization implying the c < 2 relaxation obstruction via complex scalar multipliers) characterize the relaxed forward-backward endpoint B = 0 (L_1 = 0); our Theorem 2(c) contributes the explicit rational 2D cocoercive divergence witness and exact polynomial identity (2.4) alongside the symmetric-gradient gap 2*(rho - 1)^2/rho.",
+      "G. D'Esposito (Univ. of Vienna MSc thesis, 2022, 'Deriving primal-dual splitting methods for nonsmooth optimization problems: theory and applications') treated variable-step FRB linear convergence and strong monotonicity of B via a changed splitting; M. Upadhyaya, S. Das Gupta, A. B. Taylor, S. Banert, and P. Giselsson (AutoLyap, arXiv:2506.24076, autolyap/algorithms/malitsky_tam_frb.py) implemented unrelaxed FRB as a numerical SDP Lyapunov certificate template. Neither gives our closed-form weighted-cross-term SOS Lyapunov theorem or explicit super-1/(2L) global R-linear convergence guarantee."
+    ]
+  },
+  "pedigree_verification": {
+    "primary_anchor": {
+      "citation": "Y. Malitsky and M. K. Tam (2020), 'A Forward-Backward Splitting Method for Monotone Inclusions Without Cocoercivity', SIAM Journal on Optimization 30(2):1451-1472",
+      "doi": "10.1137/18M1207260",
+      "arxiv_id": "1808.04162",
+      "openalex_id": "https://openalex.org/W3027891624",
+      "openalex_cited_by_count": 370,
+      "semantic_scholar_paper_id": "83afea9017ab2ad7f75e9f42e09129a75c1f3eee",
+      "semantic_scholar_citation_count": 305,
+      "semantic_scholar_influential_citation_count": 87,
+      "crossref_is_referenced_by_count": 232,
+      "opencitations_coci_count": 203,
+      "verified_date": "2026-12-04"
+    },
+    "related_anchor_ogda": {
+      "citation": "A. Mokhtari, A. Ozdaglar, and S. Pattathil (2020), 'A Unified Analysis of Extra-gradient and Optimistic Gradient Methods for Saddle Point Problems: Proximal Point Approach', AISTATS 2020 (PMLR 108:1497-1507; see also SIOPT 30(4):3230-3251, DOI 10.1137/19M127375X)",
+      "aistats_url": "https://proceedings.mlr.press/v108/mokhtari20a.html",
+      "siopt_doi": "10.1137/19M127375X",
+      "openalex_id": "https://openalex.org/W2960066928",
+      "openalex_cited_by_count": 200,
+      "verified_date": "2026-12-04"
+    },
+    "venue_tier": "SIAM Journal on Optimization (370 OpenAlex / 305 Semantic Scholar / 232 Crossref / 203 OpenCitations citations; 87 influential Semantic Scholar citations)"
+  },
+  "primary_source": {
+    "authors": [
+      "Yura Malitsky",
+      "Matthew K. Tam"
+    ],
+    "title": "A Forward-Backward Splitting Method for Monotone Inclusions Without Cocoercivity",
+    "journal": "SIAM Journal on Optimization",
+    "volume": "30",
+    "issue": "2",
+    "pages": "1451-1472",
+    "year": 2020,
+    "doi": "10.1137/18M1207260",
+    "arxiv_url": "https://arxiv.org/abs/1808.04162"
+  },
+  "evidence": [
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/1808.04162",
+      "quote": "Suppose alpha in [0,1), beta in (0,1], lambda > 0 and either (a) B is L-Lipschitz and lambda < min{(2 - beta - alpha*beta - 2*alpha)/(2L), (1 - alpha - alpha*beta)/(beta*L)} ... Theorem (Three operator splitting): Suppose that (A+B+C)^{-1}(0) != empty and lambda in (0, 2/(4L_1 + L_2)). ... Theorem (Linear Convergence): Let A be maximally monotone and m-strongly monotone, let B be monotone and L-Lipschitz ... Let lambda in (0, 1/(2L)) ... Then (x_k) converges R-linearly.",
+      "notes": "Verbatim inspection of arXiv:1808.04162 LaTeX source (OperatorSplitting.tex). Confirms Malitsky & Tam restricted relaxation beta to (0, 1] (missing over-relaxation beta in (1, 2)), carried a redundant 1/(beta*L) cap at alpha = 0, did not prove coupling necessity rho*theta = 1 or sharpness of (2 - beta)/(2L) or 2/(4L_1 + L_2), and restricted strong-monotonicity linear convergence to mu_B = 0 and lambda < 1/(2L) with a conservative rate."
+    },
+    {
+      "venue": "B",
+      "url": "https://api.semanticscholar.org/graph/v1/paper/83afea9017ab2ad7f75e9f42e09129a75c1f3eee/citations",
+      "quote": "305 citing papers indexed on Semantic Scholar (370 on OpenAlex); filtered 142 keyword-matching citing papers through December 2026 including Shehu (2609.18373), Soe-Vetrivel-Yao (2509.02005), Nguyen-Trinh-Vuong (2603.06442), and Upadhyaya et al. AutoLyap (2506.24076).",
+      "notes": "Checked recent 2022-2026 citing papers; none proves the (rho, theta) coupling uniqueness law, over-relaxation rho in (1, 2) on lambda*L < (2 - rho)/2 with full-curve sharpness, pointwise three-operator sharpness on 2*lambda*L_1 + (1/2)*lambda*L_2 = 1, the half-golden-ratio generalized-OGDA maximizer, or the weighted-cross-term super-1/(2L) R-linear convergence theorem."
+    },
+    {
+      "venue": "C",
+      "url": "https://arxiv.org/abs/2609.18373",
+      "quote": "For the matched-skew instance A = LJ, B = LJ (J the counterclockwise rotation by pi/2 in R^2), the iterates fail to converge for every lambda >= 1/(2L) and diverge for lambda > 1/(2L). More generally, for the skew-rotation family A = gamma J, B = J, the exact stability threshold is lambda*(gamma) = 1/sqrt((1+gamma)(3-gamma)).",
+      "notes": "Verbatim inspection of Y. Shehu (arXiv:2609.18373v1, September 2026) main.tex. Covers only unrelaxed rho = 1, theta = 1 two-operator FRB (L_2 = 0). Properly credited as the rho = 1 specialization of our Theorem 1(c) and L_2 = 0 endpoint of our Theorem 2(b)."
+    },
+    {
+      "venue": "C",
+      "url": "https://arxiv.org/abs/2509.02005",
+      "quote": "x_{k+1} = J_{lambda A}((1-alpha)x_k + alpha x_{k-1} - lambda(delta+2)B(x_k) + lambda(2*delta+1)B(x_{k-1}) - lambda*delta*B(x_{k-2})).",
+      "notes": "Verbatim inspection of Soe, Vetrivel & Yao (arXiv:2509.02005, September 2025). Studies a three-step (B(x_k), B(x_{k-1}), B(x_{k-2})) GFRB variant with non-decreasing stepsizes, distinct from our two-step (rho, theta) relaxed FRB coupling law, three-operator sharpness, and super-1/(2L) strong-monotonicity theorem."
+    },
+    {
+      "venue": "C",
+      "url": "https://arxiv.org/abs/2603.06442",
+      "quote": "For solving unconstrained generalized monotone variational inequality, we prove that the iterations generated by Popov algorithm converge to a solution when stepsize is smaller than 1/(sqrt(3) L) ... In addition, we prove that the upper bound 1/(sqrt(3) L) is tight.",
+      "notes": "Verbatim abstract of Nguyen, Trinh & Vuong (arXiv:2603.06442, March 2026). Covers standard theta = 1 Popov/OGDA; credited as the theta = 1 specialization of our Theorem 3."
+    },
+    {
+      "venue": "D",
+      "url": "https://github.com/AutoLyap/AutoLyap/blob/main/autolyap/algorithms/malitsky_tam_frb.py",
+      "quote": "class MalitskyTamFRB(Algorithm): ... x^{k+1} = J_{gamma G_2}(x^k - 2*gamma G_1(x^k) + gamma G_1(x^{k-1})). def __init__(self, gamma: float) -> None:",
+      "notes": "Verbatim inspection of AutoLyap repository (2025-2026) and PEPit repository (optimistic_gradient*.py, past_extragradient.py). AutoLyap encodes only unrelaxed rho = 1, theta = 1 two-operator FRB as a numerical SDP template; no symbolic closed-form frontier, coupling law, three-operator sharpness, or super-1/(2L) theorem is present."
+    },
+    {
+      "venue": "E",
+      "url": "https://zenodo.org/api/records?q=%22forward-reflected-backward%22+AND+%22relaxation%22&sort=mostrecent&size=5",
+      "quote": "Zenodo API returned 0 records for explicit AND queries ('forward-reflected-backward' AND 'relaxation', 'forward-reflected-backward' AND 'tight', 'forward-reflected-backward' AND 'Malitsky', 'Malitsky' AND 'Tam' AND '1/rho'); evidencepress.org, lefttosolve.com, rstation.ai, and aixiv.science returned zero matching entries for Malitsky-Tam FRB.",
+      "notes": "Checked Zenodo REST API and all four alternative preprint/conjecture trackers on 2026-12-04."
+    }
+  ],
+  "unresolved_gaps": [
+    "Paywalled publisher PDFs of 2025-2026 Springer/Elsevier journal articles without arXiv copies (e.g., 10.1007/s12215-026-01500-z, 10.1007/s10444-025-10265-5, 10.1016/j.cnsns.2026.109681) were screened by title and citation metadata only.",
+    "OpenAlex filtered citing-works search returned HTTP 429 after initial work-lookup calls; Angle B forward-citation sweep was completed via Semantic Scholar Citations API (300/305 citations retrieved) plus arXiv and web searches."
+  ],
+  "recall_caveat": "PARTIAL_OVERLAP reflects honest attribution of Malitsky & Tam (2020) for beta in (0, 1] and 3-operator sufficiency, Shehu (2026) for rho = 1 sharpness, Nguyen-Trinh-Vuong (2026) for theta = 1 Popov tightness, and Combettes-Wajs (2005) for L_1 = 0 relaxed FB sufficiency. Absence of prior proofs of the remaining results in the searched venues does not mathematically guarantee global novelty outside indexed sources."
+}
