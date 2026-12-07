@@ -1,0 +1,155 @@
+{
+  "problem_id": "malitsky_mishchenko_2020_2024_adgd_exact_frontiers",
+  "verdict": "PARTIAL_OVERLAP",
+  "overlap_classification": "PARTIAL_OVERLAP",
+  "exact_match": "partial",
+  "overlap_summary": {
+    "theorem_1": "PARTIAL_OVERLAP: Update (14) on the entire lambda in [1, 2] slice (under q = lambda(1+a)/2, r = lambda/2 >= 1/2), the (a, lambda) = (1, 1) sqrt(2) upgrade over adaPGM, the firm-nonexpansiveness composite inequality behind Lemma 1 (Lemma 2.1), the finite-dimensional convergence framework (Theorems 2.3-2.4), and the finite-step floor product (Definition 2.6) are already established in Latafat, Themelis, and Patrinos (arXiv:2311.18431v2); Oikonomidis et al. (ICML 2024, arXiv:2402.06271v2, Algorithm 1 and Lemma 3.3) also cover a = 1, lambda in [1, 2]. Incremental contributions in Theorem 1 are the sub-unit lambda in (1/(1+a), 1) (r < 1/2) regime pushing constant-curvature equilibrium to 2/L^-, unified infinite-dimensional Hilbert-space weak convergence on the x^0-inclusive local ball B, and strict composite enlargement of Malitsky-Mishchenko (arXiv:1910.09529v2) Algorithm 4's growth constant from 2(1-gamma) to 2(1-gamma^2).",
+    "theorem_2": "NO_EXACT_MATCH_LOCATED: Partially addresses MM24 Section 2 Q1 by establishing memoryless multiplicative convergence for Type-I (rho <= sqrt(2(1-gamma^2))) and coupled AdProxGD(a, lambda) (approaching 2/L^-) paired with the exact Huber multi-step divergence/limit-cycle windows gamma in [2/rho^m, 2(rho-1)/(rho^m - 1)) (including all rho > 2/gamma at m = 1, finite-m windows for 1 < rho < 2 such as (rho, gamma, m) = (9/5, 2/3, 2), and infinitely many windows accumulating at 0+ for all rho >= 2); the complementary intermediate region outside these multi-step windows remains explicitly open.",
+    "theorem_3": "NO_EXACT_MATCH_LOCATED: Plastic-number ceiling gamma_plastic = 2/rho_plastic for canonical Type-I AdGD, exact Viete half-angle closure of c*(d=1) = 2 (with all-m monotonicity extension to c > 2), explicit open divergence basin U_m, and universal c + 2d = 4 phase transition across all c, d >= 0.",
+    "theorem_4": "NO_EXACT_MATCH_LOCATED (related discussion in Oikonomidis et al., ICML 2024): Explicit lifted one-step composite Q-linear Lyapunov contraction without knowing mu or L under the positive-floor condition eta*c + tau > 1 (including memoryless tau = 0 when eta*c > 1), with explicit finite alpha_0-transient bound into the alpha_0-independent steady-state contraction regime.",
+    "theorem_5": "PARTIAL_OVERLAP on Part 1, NO_EXACT_MATCH_LOCATED on Part 2: Part 1's best-iterate O(1/sqrt(K)) composite gradient-mapping rate directly follows the weighted squared proximal-gradient-mapping summability argument of Malitsky and Mishchenko (arXiv:2308.02261v2, proof of Theorem 3) and matches the smooth best-iterate order and composite summability analogue of Zhou, Ma, and Yang (arXiv:2401.08024v1, Theorem 3.2 and Theorem 5.4, Eq. (82)); it does not resolve MM24 Section 5's open last-iterate O(1/k) question. Part 2's explicit M-fold 1-step Huber gradient-norm / M^2-fold suboptimality spike witness (for M >= 2 with theta_0 = 1 or canonical gamma = 1/2, and M >= 2 + sqrt(2) for AdGD-1 with theta_0 = 0) rules out monotone gradient-norm descent."
+  },
+  "scope_disclaimer": "This package analyzes composite AdProxGD(a, lambda), memoryless multiplicative AdProxGD, generalized Type-I AdGD, damped-growth composite AdProxGD under local strong convexity, and best-iterate gradient-mapping / 1-step spike bounds. It does not analyze ICML 2020 Algorithm 2, AdGD-accel, or supply a numerical PEP certificate.",
+  "anchor_papers": [
+    {
+      "authors": "Yura Malitsky and Konstantin Mishchenko",
+      "title": "Adaptive Gradient Descent without Descent",
+      "venue": "Proceedings of the 37th International Conference on Machine Learning (ICML 2020), PMLR 119:6702-6712 (expanded preprint arXiv:1910.09529v2)",
+      "year": 2020,
+      "arxiv": "1910.09529v2",
+      "arxiv_dates": {
+        "v1": "2019-10-21",
+        "v2": "2020-08-15"
+      },
+      "doi": "10.48550/arXiv.1910.09529",
+      "openalex_id": "W2980452942",
+      "live_citations": {
+        "openalex": 205,
+        "verified_date": "2026-12-04"
+      },
+      "explicit_open_questions": [
+        "Expanded arXiv:1910.09529v2, Section 7.1 (More general update; distinct from the ICML 2020 proceedings cut): 'One may wonder how flexible the update for lambda_k in Algorithm 1 is? For example, is it necessary to upper bound the stepsize with sqrt(1 + theta_k) lambda_{k-1} and put 2 in the denominator of ||x^k - x^{k-1}|| / (2 ||grad f(x^k) - grad f(x^{k-1})||)? Algorithm 4 that we present here partially answers this question.'"
+      ]
+    },
+    {
+      "authors": "Yura Malitsky and Konstantin Mishchenko",
+      "title": "Adaptive Proximal Gradient Method for Convex Optimization",
+      "venue": "Advances in Neural Information Processing Systems (NeurIPS 2024)",
+      "year": 2024,
+      "arxiv": "2308.02261v2",
+      "arxiv_dates": {
+        "v1": "2023-08-04",
+        "v2": "2024-02-12"
+      },
+      "doi": "10.52202/079017-3193",
+      "openalex_id": "W4415796096",
+      "live_citations": {
+        "openalex": 94,
+        "verified_date": "2026-12-04"
+      },
+      "explicit_open_questions": [
+        "Section 2: 'It is important to understand how essential these bounds are. Do we really need to control the growth rate of alpha_k or is it an artifact of our analysis? For the second bound, it is not clear whether 2 in the denominator is necessary.'",
+        "Section 3.2 Remark 5: 'It is obvious that our analysis was not optimal.'",
+        "Section 5 (Small gradient): 'The lack-of-descent property makes it hard to deduce the O(1/k) rate for the last-iterate ||grad f(x^k)||, which is known for GD with a fixed stepsize. We leave it as an open problem to establish a rate.'"
+      ]
+    },
+    {
+      "authors": "Puya Latafat, Andreas Themelis, Lorenzo Stella, and Panagiotis Patrinos",
+      "title": "Adaptive proximal algorithms for convex optimization under local Lipschitz continuity of the gradient",
+      "venue": "Mathematical Programming 213:433-471 (published online 2024, issue 2025)",
+      "year": 2025,
+      "online_year": 2024,
+      "arxiv": "2301.04431v4",
+      "arxiv_dates": {
+        "v1": "2023-01-11",
+        "v4": "2024-03-13"
+      },
+      "doi": "10.1007/s10107-024-02143-7",
+      "openalex_id": "W4403842409",
+      "live_citations": {
+        "openalex": 76,
+        "crossref": 25,
+        "opencitations": 11,
+        "verified_date": "2026-12-04"
+      },
+      "explicit_open_questions": [
+        "Section 2 (Remark 2.4) and Section 5: note oscillatory large-stepsize phases and fixed adaPGM curvature denominator 2*sqrt([gamma_k ell_k (gamma_k c_k - 1)]_+), leaving tighter theoretical stepsize characterizations open."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/html/1910.09529",
+      "quote": "Algorithm 4 that we present here partially answers this question... lambda_k = min{ sqrt(1/beta + theta_{k-1}) lambda_{k-1}, alpha ||x^k - x^{k-1}|| / ||grad f(x^k) - grad f(x^{k-1})|| }, with alpha in (0, 1) and beta = 1 / (2(1 - alpha)).",
+      "notes": "Expanded arXiv:1910.09529v2 (v1 2019-10-21, v2 2020-08-15; Section 7.1 and Algorithm 4 do not appear in the ICML 2020 proceedings cut) establishes smooth (g = 0) Type-I AdGD with growth constant c = 2(1 - gamma) for gamma in (0, 1), and Theorem 2 proves local linear convergence only for smooth g = 0. Our Theorem 1(4)(iv) strictly enlarges c to 2(1 - gamma^2) across (0, 1) and extends to composite F = f + g."
+    },
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/html/2308.02261",
+      "quote": "Do we really need to control the growth rate of alpha_k or is it an artifact of our analysis? For the second bound, it is not clear whether 2 in the denominator is necessary... Lemma 12. ||grad f(x^k) + tilde{grad} g(x^{k+1})|| <= ||grad f(x^k) + tilde{grad} g(x^k)||... Small gradient: last-iterate ||grad f(x^k)|| O(1/k) left as an open problem.",
+      "notes": "Malitsky and Mishchenko (NeurIPS 2024, arXiv:2308.02261v2, v1 2023-08-04, v2 2024-02-12) improve Type-I gamma to 1/sqrt(2) (Algorithm 1 with theta_0 = 0), introduce AdGD-2 and AdProxGD (pure L_k, equilibrium alpha*L = 1), refute only unbounded growth (rho = +infinity) in Theorem 1, prove Lemma 12, and prove weighted squared proximal-gradient-mapping summability in the proof of Theorem 3 (which directly yields the best-iterate O(1/sqrt(K)) order in our Theorem 5(1) once paired with a positive floor; explicitly credited). Section 5's last-iterate O(1/k) problem remains open."
+    },
+    {
+      "venue": "B",
+      "url": "https://arxiv.org/html/2301.04431",
+      "quote": "gamma_{k+1} = gamma_k min{ sqrt(1 + gamma_k/gamma_{k-1}), 1 / (2 sqrt([gamma_k ell_k (gamma_k c_k - 1)]_+)) }... U_k(x*) := (1/2)||x^k - x*||^2 + (1/4)||x^k - x^{k-1}||^2 + gamma_k (1 + rho_k) P_{k-1}.",
+      "notes": "Latafat, Themelis, Stella, and Patrinos (Mathematical Programming 213:433-471, online 2024, issue 2025; arXiv:2301.04431v4, v1 2023-01-11, v4 2024-03-13; Remark 2.4 in Section 2) introduce the local secant/cocoercivity pair (ell_k, c_k) and forward-operator identity (explicitly credited in Lemma 2), with fixed Lyapunov weight a = 1/2 and equilibrium (1 + sqrt(2))/(2L)."
+    },
+    {
+      "venue": "B",
+      "url": "https://arxiv.org/abs/2311.18431",
+      "quote": "P. Latafat, A. Themelis, and P. Patrinos, 'On the convergence of adaptive first order methods: proximal gradient and alternating minimization algorithms', arXiv:2311.18431v2 (v1 2023-11-30, v2 2024-05-15): Eq. (1.3a), Theorem 1.1, Lemma 2.1, Theorems 2.3-2.4, Definition 2.6.",
+      "notes": "DIRECT PARTIAL OVERLAP WITH THEOREM 1: Via the reparameterization q = lambda(1+a)/2 and r = lambda/2, Eq. (1.3a) and Theorem 1.1 already give our update (14) across the entire lambda in [1, 2] (r >= 1/2) slice and explicitly report the (a, lambda) = (1, 1) sqrt(2) upgrade over adaPGM. Lemma 2.1 gives the firm-nonexpansiveness composite inequality behind our Lemma 1, Theorems 2.3-2.4 give the curvature polynomial and finite-dimensional convergence framework on r >= 1/2, and Definition 2.6 gives the finite-step floor product Pi. Our Theorem 1's incremental contributions are extending into the sub-unit slice lambda in (1/(1+a), 1) (r < 1/2, attaining sup t_max = 2/L^-), unified infinite-dimensional Hilbert-space weak convergence on the x^0-inclusive local ball B, and strict composite enlargement of MM20 Algorithm 4."
+    },
+    {
+      "venue": "B",
+      "url": "https://arxiv.org/abs/2402.06271",
+      "quote": "K. A. Oikonomidis, E. Laude, P. Latafat, A. Themelis, and P. Patrinos, 'Adaptive proximal gradient methods are universal without approximation', ICML 2024, arXiv:2402.06271v2 (v1 2024-02-09, v2 2024-07-05): Algorithm 1 and Lemma 3.3.",
+      "notes": "PARTIAL OVERLAP WITH THEOREM 1 AND RELATED DISCUSSION FOR THEOREM 4: Algorithm 1 and Lemma 3.3 cover the a = 1, lambda in [1, 2] adaptive proximal gradient family (under local Holder gradient continuity) and discuss damped growth under strong convexity."
+    },
+    {
+      "venue": "B",
+      "url": "https://arxiv.org/abs/2401.08024",
+      "quote": "D. Zhou, S. Ma, and J. Yang, 'AdaBB: Adaptive Barzilai-Borwein Method for Convex Optimization', arXiv:2401.08024v1 (2024-01-16): Theorem 3.2 and Theorem 5.4, Eq. (82).",
+      "notes": "PARTIAL OVERLAP WITH THEOREM 5(1): Establishes the smooth best-iterate O(1/sqrt(K)) gradient-norm rate order (Theorem 3.2) and composite summability analogue (Theorem 5.4, Eq. (82)), matching the rate order of our Theorem 5(1)."
+    },
+    {
+      "venue": "B",
+      "url": "https://arxiv.org/html/2607.12478",
+      "quote": "Extension of the safeguarding stepsize interval in Adaptive Gradient Descent... u_k^{(1)} = min{ sqrt(1 + theta_{k-1}) t_{k-1}, (1/L_k) sqrt((1/2)(1 + gamma_k / ||x^k - x^{k-1}||^2)) } with sum gamma_k < infinity.",
+      "notes": "Kagawa and Yamashita (arXiv:2607.12478v1, Jul. 2026) add a summable perturbation sequence gamma_k to MM24 AdGD-1 and AdGD-2 upper bounds to project Barzilai-Borwein steps onto a safeguarded interval; leaves asymptotic curvature and growth ceilings unchanged."
+    },
+    {
+      "venue": "C",
+      "url": "https://export.arxiv.org/api/query?search_query=all:%22Adaptive+Gradient+Descent+without+Descent%22",
+      "quote": "Verified arXiv metadata (v1 / latest version dates): 2311.18431v2 (v1 2023-11-30, v2 2024-05-15); 2401.08024v1 (v1 2024-01-16); 2402.06271v2 (v1 2024-02-09, v2 2024-07-05); 2508.01353v2 (v1 2025-08-02, v2 2026-06-05): Linesearch-free adaptive Bregman proximal gradient; 2509.14969v2 (v1 2025-09-18, v2 2026-06-17): Stochastic Adaptive Gradient Descent Without Descent; 2604.13393v1 (v1 2026-04-15): near-linear convergence under fourth-order growth; 2608.03546v1 (v1 2026-08-04): quadratic optimization.",
+      "notes": "arXiv math.OC sweep identified partial overlaps in 2311.18431v2, 2402.06271v2, and 2401.08024v1 (all explicitly credited above), and found no prior match for the lambda < 1 approach to 2/L^-, the memoryless convergence + rho = 2 Huber wall (Theorem 2), the Viete (2, 1) / plastic-number / c + 2d = 4 Huber phase diagram (Theorem 3), the lifted one-step Q-linear contraction (Theorem 4), or the 1-step M-fold Huber spike witness (Theorem 5(2))."
+    },
+    {
+      "venue": "D",
+      "url": "https://github.com/ymalitsky/AdProxGD",
+      "quote": "Official repositories ymalitsky/adaptive_GD, ymalitsky/AdProxGD, PerformanceEstimation/PEPit, and AutoLyap/AutoLyap inspected via web search.",
+      "notes": "No repository note or module was located containing the lambda < 1 2/L-approaching regime, memoryless multiplicative AdProxGD + rho = 2 wall, Viete half-angle proof at (c, d) = (2, 1), plastic-number ceiling gamma_plastic = 2/rho_plastic, or 1-step M-fold Huber spike witness."
+    },
+    {
+      "venue": "E",
+      "url": "https://zenodo.org/api/records?q=%22Adaptive+Gradient+Descent+without+Descent%22&sort=mostrecent",
+      "quote": "Zenodo API queries returned no matching records for '\"Adaptive Gradient Descent without Descent\"', '\"adaPGM\"', or '\"AdProxGD\"'; unrelated records only for broader keyword queries.",
+      "notes": "Zenodo API sweep returned no matching preprints or notes."
+    }
+  ],
+  "angles_completed": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "unresolved_gaps": [
+    "OpenAlex forward-citation list endpoint (filter=cites:...) and Semantic Scholar search returned HTTP 429 rate limits during live queries; individual DOI/work OpenAlex lookups, Crossref, OpenCitations, arXiv API metadata lookups, arXiv HTML primary sources, Zenodo API, and web searches succeeded.",
+    "Paywalled closed-access journal articles without arXiv mirrors or OpenAlex metadata matches could not be full-text inspected."
+  ],
+  "recall_caveat": "PARTIAL_OVERLAP reflects verified overlaps in arXiv:2311.18431v2, arXiv:2402.06271v2, arXiv:2308.02261v2 (Theorem 3), and arXiv:2401.08024v1; absence of located prior art for the remaining incremental claims does not mathematically guarantee global novelty."
+}
