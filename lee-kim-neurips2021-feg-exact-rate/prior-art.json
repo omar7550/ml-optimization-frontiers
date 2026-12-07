@@ -1,0 +1,151 @@
+{
+  "problem_id": "lee_kim_2021_feg_exact_rate",
+  "problem": "Exact worst-case convergence rate and resolution of the open exactness question immediately following Theorem 4.1 (equation (3) / eq:feg, Section 4, Algorithm 1, Example 2) of Sucheol Lee and Donghwan Kim (NeurIPS 2021, Advances in Neural Information Processing Systems 34, pp. 22588-22600; arXiv:2106.02326v3) for the Fast Extragradient (FEG) method on L-Lipschitz continuous and rho-comonotone operators F with rho > -1/(2L): determine the exact bound and exactness locus of ||F z_K||^2 <= 4 ||z_0 - z_*||^2 / ((1/L + 2*rho)^2 K^2) across all K >= 1 and rho in (-1/(2L), infinity).",
+  "verdict": "NOT_FOUND",
+  "exact_match": "no",
+  "step0_sweep_date": "2026-12-03",
+  "angles_completed": ["A", "B", "C", "D", "E"],
+  "no_exact_duplicate_found_in_searched_sources": true,
+  "pedigree_verification": {
+    "doi": "10.48550/arXiv.2106.02326",
+    "openalex_id": "https://openalex.org/W3168449392",
+    "openalex_cited_by_count": 118,
+    "semantic_scholar_citation_count": 131,
+    "opencitations_coci_count": 0,
+    "verified_date": "2026-12-03",
+    "venue_tier": "NeurIPS 2021 (Advances in Neural Information Processing Systems 34, pp. 22588-22600; 118 live OpenAlex citations >= 50 bar)"
+  },
+  "primary_source": {
+    "authors": [
+      "Sucheol Lee",
+      "Donghwan Kim"
+    ],
+    "title": "Fast Extra Gradient Methods for Smooth Structured Nonconvex-Nonconcave Minimax Problems",
+    "venue": "Advances in Neural Information Processing Systems 34 (NeurIPS 2021), pp. 22588-22600",
+    "year": 2021,
+    "proceedings_url": "https://proceedings.neurips.cc/paper_files/paper/2021/hash/be767243ca8f574c740fb4c26cc6dceb-Abstract.html",
+    "proceedings_pdf": "https://proceedings.neurips.cc/paper_files/paper/2021/file/be767243ca8f574c740fb4c26cc6dceb-Paper.pdf",
+    "arxiv_id": "2106.02326v3",
+    "arxiv_published": "2021-06-04",
+    "arxiv_updated": "2021-11-19",
+    "target_claim": "Section 4, immediately following Theorem 4.1 (equation (3) / eq:feg, p. 22592 of NeurIPS 2021): 'The following example shows that the bound (3) of the FEG is exact for rho = 0 and k = 4l + 2. The bound (3) is not known to be exact in general, and we leave finding the exact bound as future work.'"
+  },
+  "searched_sources": [
+    "Angle A: Published NeurIPS 2021 PDF (be767243ca8f574c740fb4c26cc6dceb-Paper.pdf) and arXiv:2106.02326v3 full TeX source (neurips_2021.tex, Section 4, Algorithm 1, Theorem 4.1 / eq:feg, Example 2 / lem:worst_case, Section 4.3 Halpern comparison, Section 7.1 proof, Appendix B.1), plus subsequent arXiv publications by Sucheol Lee and Donghwan Kim through December 2026 (including arXiv:2609.35631v1, arXiv:2607.09167v1, arXiv:2402.05071v3).",
+    "Angle B: OpenAlex single-work record W3168449392 (118 live citations), Semantic Scholar Graph API full list of all 131 citing papers through December 2026 (direct TeX inspection of closest citing papers: arXiv:2606.26077, arXiv:2609.35631, arXiv:2404.13228v2, arXiv:2210.13831v3, arXiv:2206.05248v6, arXiv:2205.11093v2, arXiv:2301.03113, arXiv:2110.08150), and OpenCitations COCI API check.",
+    "Angle C: Exact phrase and formula searches across arXiv API and web search for 'Fast Extra Gradient', '2106.02326', 'comonotone' AND 'performance estimation', 'exact bound', 'tight', '3k+1', and '4/(3k+1)^2'.",
+    "Angle D: PEPit repository tree audit (PerformanceEstimation/PEPit master: only PEPit/operators/negatively_comonotone.py exists, referencing Gorbunov-Taylor-Horvath-Gidel ICML 2023; no FEG exact bound or comonotone FEG example), rstation.ai math papers index (https://rstation.ai/problems/math/papers, 28,663 bytes, 0 hits), lefttosolve.com (236,442 bytes, 0 hits).",
+    "Angle E: Zenodo REST API (https://zenodo.org/api/records) queried with 11 explicit AND queries (0 hits across all 11), GitHub repository search via gh CLI (0 relevant repos), evidencepress.org/sitemap.xml full scan (10,904 URLs; 2 unrelated alphanumeric ID substrings containing 'feg', 0 relevant hits), aixiv.science check (1,027 bytes, 0 hits)."
+  ],
+  "zenodo_search_log": [
+    {"query": "\"2106.02326\"", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"Fast Extra Gradient\"", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"Fast Extra Gradient\" AND \"comonotone\"", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"Fast Extra Gradient\" AND \"exact\"", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"Fast Extra Gradient\" AND \"tight\"", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"Fast Extra Gradient\" AND \"PEP\"", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"Lee\" AND \"Kim\" AND \"Fast Extra Gradient\"", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"Lee\" AND \"Kim\" AND \"comonotone\"", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"FEG\" AND \"comonotone\"", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"comonotone\" AND \"performance estimation\"", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"comonotone\" AND \"cocoercive\" AND \"exact\"", "total_hits": 0, "relevant_hits": 0}
+  ],
+  "github_and_alt_venue_log": {
+    "github_repo_queries": [
+      {"query": "\"2106.02326\"", "total_count": 0, "relevant_hits": 0},
+      {"query": "\"Fast Extra Gradient\"", "total_count": 1, "relevant_hits": 0, "notes": "Single unrelated repository matching generic words in description."},
+      {"query": "comonotone \"performance estimation\"", "total_count": 0, "relevant_hits": 0},
+      {"query": "\"Fast Extra Gradient\" comonotone", "total_count": 0, "relevant_hits": 0}
+    ],
+    "pepit_audit": {
+      "repo": "PerformanceEstimation/PEPit (branch master)",
+      "matching_files": ["PEPit/operators/negatively_comonotone.py"],
+      "relevant_hits": 0,
+      "notes": "Contains only the NegativelyComonotoneOperator class citing Gorbunov-Taylor-Horvath-Gidel (ICML 2023); contains no FEG example and no exact bound for FEG."
+    },
+    "evidencepress_sitemap": {"urls_scanned": 10904, "relevant_hits": 0, "notes": "Two URLs contain 'feg' inside random alphanumeric resource IDs (2f9EfEga4Oo, yUh1fEGGdl4)."},
+    "lefttosolve": {"bytes_scanned": 236442, "relevant_hits": 0},
+    "rstation_ai": {"url": "https://rstation.ai/problems/math/papers", "bytes_scanned": 28663, "relevant_hits": 0},
+    "aixiv": {"bytes_scanned": 1027, "relevant_hits": 0}
+  },
+  "evidence": [],
+  "closely_related_prior_work": [
+    {
+      "authors": ["Taeho Yoon", "Jaewook J. Suh", "Edward Duc Hien Nguyen", "Shiqian Ma", "Bicheng Ying"],
+      "title": "Toward a Systematic Understanding and Interactive Search of Lyapunov-Style Proofs in Optimization",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "arxiv_id": "2606.26077",
+      "relationship": "Directly inspected TeX source (Section 4.3.1, 'Fast extragradient') and accompanying PEPFlow artifact (examples_peppy/feg/state/feg_relaxed.json). Restricts to rho = 0 (monotone case), gives the monotone FEG certificate on the same sparse Lipschitz/monotonicity pair support, and reports a numerical sparse-relaxation value near 4/K^2 at K = 4, L = 1; does not derive the cocoercive rate 4/((1/L+2rho)K+1/L)^2, the three-piece K = 1 exact characterization, the general dense spectral locus, or the closed-form rank-2 witness and jump theorem across all (K, rho)."
+    },
+    {
+      "authors": ["Sucheol Lee", "Donghwan Kim"],
+      "title": "Fast Extra Gradient Methods for Smooth Structured Nonconvex-Nonconcave Minimax Problems (Section 4.4 & Example 2)",
+      "venue": "Advances in Neural Information Processing Systems 34 (NeurIPS 2021), pp. 22588-22600",
+      "year": 2021,
+      "arxiv_id": "2106.02326v3",
+      "relationship": "Primary source; Section 4.4 already introduces the parameterized 2D quadratic family used in Theorem 3, and Example 2 establishes the monotone (rho = 0, K = 4l + 2) attainment slice. Our Theorem 3 derives the closed-form spectral formula across all (K, rho) and proves density of the attainment locus."
+    },
+    {
+      "authors": ["Sucheol Lee", "Donghwan Kim"],
+      "title": "Accelerated Algorithms for Stochastic Monotone Inclusions with Fixed Queries",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "arxiv_id": "2609.35631v1",
+      "relationship": "Directly inspected TeX source. Studies variance-reduced anchored methods (VRAF) for stochastic monotone inclusions; cites Lee and Kim (2021) for FEG background and does not resolve the deterministic FEG exactness question."
+    },
+    {
+      "authors": ["Taeho Yoon", "Jaeyeon Kim", "Jaewook J. Suh", "Ernest K. Ryu"],
+      "title": "Optimal Acceleration for Minimax and Fixed-Point Problems is Not Unique",
+      "venue": "International Conference on Machine Learning (ICML 2024)",
+      "year": 2024,
+      "arxiv_id": "2404.13228v2",
+      "relationship": "Directly inspected TeX source. Constructs Dual-FEG and H-dual families achieving the same 4 L^2 / N^2 bound for monotone (rho = 0) operators and nonexpansive fixed-point problems; does not establish the exact FEG bound for general rho or K."
+    },
+    {
+      "authors": ["Eduard Gorbunov", "Adrien B. Taylor", "Samuel Horvath", "Gauthier Gidel"],
+      "title": "Convergence of Proximal Point and Extragradient-Based Methods Beyond Monotonicity: the Case of Negative Comonotonicity",
+      "venue": "International Conference on Machine Learning (ICML 2023), PMLR 202",
+      "year": 2023,
+      "arxiv_id": "2210.13831v3",
+      "relationship": "Directly inspected TeX source. Uses PEP to analyze unanchored proximal point, extragradient (EG), and optimistic gradient (OG) under negative comonotonicity; cites Lee and Kim (2021) for anchored FEG but does not derive exact bounds for FEG."
+    },
+    {
+      "authors": ["Yang Cai", "Argyris Oikonomou", "Weiqiang Zheng"],
+      "title": "Accelerated Algorithms for Constrained Nonconvex-Nonconcave Min-Max Optimization and Comonotone Inclusion",
+      "venue": "International Conference on Machine Learning (ICML 2024)",
+      "year": 2024,
+      "arxiv_id": "2206.05248v6",
+      "relationship": "Directly inspected TeX source. Extends FEG to constrained comonotone inclusions achieving the O(1/K^2) rate; does not study exactness or tighter bounds for unconstrained FEG."
+    },
+    {
+      "authors": ["Taeho Yoon", "Ernest K. Ryu"],
+      "title": "Accelerated Minimax Algorithms Flock Together",
+      "venue": "SIAM Journal on Optimization",
+      "year": 2025,
+      "doi": "10.1137/22M1504597",
+      "arxiv_id": "2205.11093v2",
+      "relationship": "Directly inspected TeX source. Proves trajectory merging among EAG, FEG, APS, and OHM for monotone L-Lipschitz operators (rho = 0); does not characterize the exact finite-K FEG worst-case rate."
+    },
+    {
+      "authors": ["Ernest K. Ryu", "Adrien B. Taylor", "Carolina Bergeling", "Pontus Giselsson"],
+      "title": "Operator Splitting Performance Estimation: Tight Contraction Factors and Optimal Parameter Selection",
+      "venue": "SIAM Journal on Optimization, 30(3), 2251-2271",
+      "year": 2020,
+      "doi": "10.1137/19M1304854",
+      "arxiv_id": "1812.00146",
+      "relationship": "Establishes exact interpolation conditions for cocoercive operators (Section 2.1, Proposition 2) and proves failure of pairwise interpolation for simultaneous monotone and Lipschitz operators (Section 2.2), motivating our explicit global operator witnesses."
+    },
+    {
+      "authors": ["Felix Lieder"],
+      "title": "On the convergence rate of the Halpern-iteration",
+      "venue": "Optimization Letters, 15(2), 405-418",
+      "year": 2021,
+      "relationship": "Proves the exact worst-case rate ||x_K - T x_K||^2 <= 4 ||x_0 - x_*||^2 / (K+1)^2 for Halpern iteration on nonexpansive operators (equivalently ||F x_K||^2 <= ||x_0 - x_*||^2 / (rho^2 (K+1)^2) for rho-cocoercive operators via T = I - 2 rho F), providing the exact cocoercive benchmark referenced in Section 4.3 of Lee and Kim (2021)."
+    }
+  ],
+  "unresolved_gaps": [
+    "Paywalled publisher PDFs without arXiv preprints cannot be full-text searched beyond OpenAlex/Semantic Scholar titles, abstracts, and metadata."
+  ],
+  "recall_caveat": "NOT_FOUND means no prior proof resolving the exact worst-case bound and exactness locus of Lee and Kim (NeurIPS 2021, Theorem 4.1 / eq. (3)) was located in the searched venues; it does not mathematically guarantee absence from unindexed private manuscripts."
+}
