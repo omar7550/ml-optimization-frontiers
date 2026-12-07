@@ -1,0 +1,151 @@
+{
+  "problem_id": "tian_2017_relu_population_gradient_conjecture1",
+  "audit_date": "2026-12-04",
+  "domain": "statistical_learning_theory_neural_network_optimization_convex_geometry",
+  "verdict": "PARTIAL_OVERLAP",
+  "exact_match": false,
+  "angles_completed": ["A", "B", "C", "D", "E"],
+  "no_exact_duplicate_found_in_searched_sources": true,
+  "novelty_scope_breakdown": {
+    "newly_proved_in_this_package": [
+      "Theorem 1 (Complete Analytic Proof of Conjecture 1 of Yuandong Tian, ICML 2017, PMLR 70:3404-3413; arXiv:1703.00560v2, Section 5.3 and Supplementary Material): establishes the exact strict sign trichotomy of both cross-coupling determinants L_{12}(e*, {e1, e2}) and L_{21}(e*, {e1, e2}) for every cone angle theta in (0, pi) and every unit vector e* in S^1 subset Pi_* (strictly positive on int Cone(e1, e2), zero on {e1, e2}, strictly negative on S^1 \\ Cone(e1, e2)), via an elementary, self-contained ReLU-kernel S^1 dual sign-matching proof requiring zero computer assistance; also diagnoses and corrects the sign error in Tian's Supplementary Material Eq. (45) (where (pi - theta_1*) sin(theta_1*) appeared in place of the signed (pi - theta_1*) sin(phi), giving the wrong sign on the lower exterior semicircle phi in (-pi, 0)), and derives exact boundary slopes F'_theta(0) = 4*pi * int_{pi-theta}^pi t sin^2(t) dt > 0 and F'_theta(theta) <= -pi*(pi - theta)*(sin(theta) - theta*cos(theta)) < 0.",
+      "Theorem 2 (Unconditional Resolution of Theorem 4 of Tian 2017 and Complete Degenerate-Boundary Classification): removes the conditional dependence on Conjecture 1 from Theorem 4 in the teacher plane for arbitrary nonzero teacher weights (arbitrary unequal magnitudes ||w1*||, ||w2*|| > 0 and arbitrary teacher angle alpha in [0, pi]), adds the boundary-mixed exclusion (one teacher on partial Cone(w1, w2) and the other off boundary), refines Tian's imprecise hypothesis 'w1 != w2' to the sharp geometric condition theta = angle(w1, w2) in (0, pi) by exhibiting explicit counterexamples with w1 != w2 at theta = 0 (both inside Cone(w1*, w2*) and strictly outside Cone(w1*, w2*) along the negative cone), proves strict uniqueness of the negative-cone collinear critical direction for all alpha in (0, pi) and all lambda > 0 alongside an elementary multi-root argument for obtuse alpha > alpha_star (attributing the equal-norm above-threshold collinear stationary families and offset uniqueness to Li, Li, Wu, and Wang, arXiv:2610.42118, Appendix C), and completely classifies the antiparallel boundary theta = pi (proving nonzero in-plane antiparallel critical points for alpha in (0, pi) exist if and only if ||w1*|| = ||w2*||, in which case the unique solution lies on the internal/external angle bisector with exact magnitudes (2/pi)*h(alpha/2)*r* and (2/pi)*h(pi - alpha/2)*r*).",
+      "Theorem 3 (Exact Algebraic Characterization and Constructive Resolution of Tian's Open Interlacing Critical-Point Problem): directly settles the explicit open question at the end of Section 5.3 of Tian (ICML 2017, p. 3409) ('When exact one w* is inside Cone(w1, w2), whether (w1, w2) is a critical point remains open') by establishing the exact necessary and sufficient algebraic criterion R(theta, phi_1) = R(theta, phi_2), lambda = ||w2*||/||w1*|| = -L_{12}(theta, phi_1)/L_{12}(theta, phi_2), and bar_w = M_r^{-1} M_r* bar_w* in R_{>0}^2; proves the closed-form opposite-bisector interlacing family for every theta in (0, pi) with exact asymmetric identity F_theta(theta/2) + F_theta(theta/2 - pi) = (pi - h(theta))*(pi - theta)*sin(theta/2)*(theta - sin(theta)) > 0 (forcing lambda(theta) > 1 strictly); and certifies via pure-Fraction interval IVT that genuine non-global, non-collinear, non-antiparallel interlacing critical points exist even for orthogonal teachers (angle = pi/2, unequal norms) and acute teachers (angle = pi/3, unequal norms).",
+      "Theorem 4 (Certified Equal-Norm Obtuse Interlacing Witness Beyond alpha_star and Exact 2d x 2d Hessian Strict-Saddle Certification): certifies via preconditioned 2D Poincare-Miranda theorem (8 subdivisions per face, 16 paired face-sign checks) in pure-Fraction interval arithmetic that equal-norm teachers (||w1*|| = ||w2*|| = 1) admit a genuine non-global, non-collinear, non-antiparallel interlacing in-plane critical point in the obtuse regime alpha in (alpha_star, pi) (explicitly certified at theta = pi/2 with alpha approx 156.124 deg > alpha_star approx 127.521 deg), complementing the acute/sub-threshold equal-norm classification of Li, Li, Wu, and Wang (2026); uses the exact O(d - 2)-block-diagonal 2d x 2d population Hessian nabla^2 J = H_in oplus H_out^{oplus (d-2)} for all d >= 2 (attributing the pairwise Hessian and repeated transverse-block structure to Arjevani and Field, arXiv:2008.01805); and certifies via exact rational test vectors that the orthogonal unequal-norm witness, acute unequal-norm witness, opposite-bisector witness, and equal-norm obtuse witness are all strict saddle points (strictly negative Hessian curvature) with strictly positive non-global loss J > 0."
+    ],
+    "prior_art_partial_overlaps_attributed": [
+      "Yuandong Tian (ICML 2017, PMLR 70:3404-3413; arXiv:1703.00560v2) derived the analytical population gradient formula for two-layer ReLU networks under isotropic Gaussian inputs, introduced M_r, h(theta) = (pi - theta)*cos(theta) + sin(theta), and the separable discriminant L_{jj'}, proved Theorem 3 (necessary condition for critical points) and the conditional Theorem 4 assuming Conjecture 1, verified Conjecture 1 only numerically on a 2D grid, noted the collinear bisector saddle at theta = 0 for equal norms, and explicitly left both Conjecture 1 and the single-teacher-inside-cone (interlacing) case open.",
+      "Binghua Li, Mengzhe Li, Denny Wu, and Tianhao Wang (arXiv:2610.42118, October 2026, 'Gradient Descent on Two ReLU Neurons: Global Landscape and Bifurcation Dynamics') unconditionally classified all nonzero critical points of the unconstrained population squared loss for k = 2 equal-norm unit teachers (||v1|| = ||v2|| = 1) with angle 0 < alpha <= alpha_star approx 127.521 deg (where tan(alpha_star/2) = pi - alpha_star/2), proving every nonzero critical point in that equal-norm sub-threshold regime is either a global minimum, a collinear bisector saddle, an antiparallel bisector saddle, or an out-of-plane saddle, and in Appendix C ('Additional stationary families above the threshold') proved the equal-norm above-threshold collinear stationary families (with exact offset uniqueness). As explicitly noted in their Section 3 Remark, they did NOT prove Tian's Conjecture 1 (L_{12} sign characterization), and they did not treat unequal teacher norms or non-collinear interlacing critical points. Our Theorem 1 proves Tian's Conjecture 1 analytically for all angles, Theorem 2 extends in-plane critical-point exclusion unconditionally to arbitrary unequal teacher norms and all angles alpha in [0, pi], and Theorems 3-4 exhibit the genuine non-collinear interlacing critical points that emerge both for unequal-norm orthogonal/acute teachers and for equal-norm obtuse teachers beyond alpha_star.",
+      "Chenwei Wu, Jiajun Luo, and Jason D. Lee (ICLR 2018 Workshop, OpenReview https://openreview.net/forum?id=B14uJzW0b, 'No Spurious Local Minima in a Two Hidden Unit ReLU Network') proved absence of spurious local minima for k = 2 orthogonal equal-norm teachers restricted to the unit-norm manifold; they did not prove Tian's Conjecture 1 or treat arbitrary unequal teacher norms or unconstrained non-orthogonal teachers.",
+      "Itay Safran and Ohad Shamir (ICML 2018, PMLR 80:4433-4441; arXiv:1712.08968, 'Spurious Local Minima are Common in Two-Layer ReLU Neural Networks') established computer-assisted spurious local minima for equal-norm orthogonal teachers with widths 6 <= k <= 20; they cite Tian (2017) as background and do not address Conjecture 1 or k = 2 interlacing critical points.",
+      "Yossi Arjevani and Michael Field (2020, arXiv:2008.01805, 'Analytic Characterization of the Hessian in Shallow ReLU Models: A Tale of Symmetry') derived the pairwise ReLU Hessian formulas and repeated transverse block structure in their symmetry setting; they do not address Tian's Conjecture 1 or k = 2 interlacing critical points.",
+      "Youngmin Cho and Lawrence K. Saul (NeurIPS 2009, 'Kernel Methods for Deep Learning') introduced the degree-1 arc-cosine kernel J_1(theta) = sin(theta) + (pi - theta)*cos(theta) = h(theta), which provides the Gaussian expectation inner product underlying Tian's population gradient formula."
+    ]
+  },
+  "primary_source": {
+    "authors": ["Yuandong Tian"],
+    "year": 2017,
+    "title": "An Analytical Formula of Population Gradient for two-layered ReLU network and its Applications in Convergence and Critical Point Analysis",
+    "venue": "Proceedings of the 34th International Conference on Machine Learning (ICML 2017), PMLR",
+    "volume": "70",
+    "pages": "3404-3413",
+    "arxiv_id": "1703.00560v2",
+    "doi": "10.48550/arXiv.1703.00560",
+    "url": "https://proceedings.mlr.press/v70/tian17a.html",
+    "pdf_url": "https://proceedings.mlr.press/v70/tian17a/tian17a.pdf",
+    "supp_pdf_url": "https://proceedings.mlr.press/v70/tian17a/tian17a-supp.pdf",
+    "arxiv_url": "https://arxiv.org/abs/1703.00560",
+    "exact_targets": [
+      {
+        "label": "Conjecture 1 (Main paper ICML 2017 §5.3 p. 3409 for interior/exterior L12; full boundary & L21 wording from Supplementary Material tian17a-supp.pdf / arXiv:1703.00560v2 supp.tex)",
+        "quote": "Main paper (§5.3): If e* is in Cone(e1, e2), then L12(e*, {e1, e2}) > 0; otherwise L12 < 0. Supplementary Material: If e* is in the interior of Cone(e1, e2), then L12(theta1*, theta2*, theta21) > 0. If e* is in the exterior, then L12 < 0. If e* is on the boundary then L12 = 0. Same for L21."
+      },
+      {
+        "label": "Conditional Theorem 4 (Section 5.3, ICML 2017 p. 3409; arXiv:1703.00560v2)",
+        "quote": "If Conjecture 1 is correct, then for 2 ReLU network, (w1, w2) (w1 != w2) is not a critical point, if they both are in Cone(w1*, w2*), or both out of it."
+      },
+      {
+        "label": "Open Interlacing Question (Section 5.3, ICML 2017 p. 3409)",
+        "quote": "When exact one w* is inside Cone(w1, w2), whether (w1, w2) is a critical point remains open."
+      }
+    ],
+    "pedigree_gate": {
+      "verified_date": "2026-12-04",
+      "official_colt_open_problem": false,
+      "peer_reviewed_venue": "Proceedings of the 34th International Conference on Machine Learning (ICML 2017), PMLR 70:3404-3413",
+      "openalex_id": "https://openalex.org/W2593709294",
+      "openalex_cited_by_count": 184,
+      "semantic_scholar_corpus_id": "14147309",
+      "semantic_scholar_web_index_estimate_unverified_api": ">220 (Graph API HTTP 429)",
+      "opencitations_arxiv_doi_count": 0,
+      "meets_pedigree_gate": true,
+      "pedigree_basis": "Peer-reviewed ICML 2017 (PMLR Vol. 70) paper with 184 live-verified OpenAlex API citations (W2593709294, well above the >= 50 citation gate); Semantic Scholar web-index estimate >220 on Corpus ID 14147309 was not directly verifiable via Graph API due to HTTP 429."
+    }
+  },
+  "step0_five_angle_audit": {
+    "angle_a_primary_and_author_followups": {
+      "status": "checked_verbatim",
+      "sources_read": [
+        "Y. Tian (2017), An Analytical Formula of Population Gradient for two-layered ReLU network and its Applications in Convergence and Critical Point Analysis, ICML 2017 (PMLR 70:3404-3413), tian17a.pdf and tian17a-supp.pdf, plus arXiv:1703.00560v2 (24 May 2017) LaTeX sources arxiv.tex and supp.tex. Read verbatim: Section 5 (Normal Equation, In-Plane Normal Equation, Separable Property, Case study K=2, Conjecture 1, Theorem 4) and Supplementary Material Remark around Eq. (40)-(46).",
+        "Y. Tian follow-up works (ICLR 2017 Workshop; ICML 2020 'Student Specialization in Deep Rectified Networks with Finite Width and Input Dimension') screened via web search; none resolves Conjecture 1."
+      ],
+      "search_summary": "Conjecture 1 and the open single-teacher-inside-cone question remain open in the final published ICML 2017 proceedings (PMLR 70) and latest arXiv revision (v2, 24 May 2017). Inspection of Supplementary Material Eq. (45) additionally revealed an unremarked sign typo ((pi - theta1*) sin(theta1*) instead of signed (pi - theta1*) sin(phi)) on the lower exterior semicircle."
+    },
+    "angle_b_live_citation_graph_and_citing_papers": {
+      "status": "checked",
+      "database_counts": {
+        "openalex_W2593709294": 184,
+        "semantic_scholar_14147309_web_estimate_unverified_api": ">220 (HTTP 429)",
+        "opencitations_doi_10.48550_arxiv.1703.00560": 0
+      },
+      "api_notes": "Single-work OpenAlex lookup (W2593709294) succeeded live on 2026-12-04 returning 184 citations across PMLR v70 and arXiv:1703.00560. Semantic Scholar Graph API returned HTTP 429 during direct API call; web indexing confirmed Corpus ID 14147309 with >220 citations. OpenCitations tracks journal DOIs rather than arXiv DataCite DOIs (hence 0 for 10.48550/arXiv.1703.00560).",
+      "key_citing_papers_audited": [
+        {
+          "authors": "Binghua Li, Mengzhe Li, Denny Wu, and Tianhao Wang",
+          "year": 2026,
+          "arxiv_id": "2610.42118",
+          "title": "Gradient Descent on Two ReLU Neurons: Global Landscape and Bifurcation Dynamics",
+          "quote": "Tian's own analysis was conditional on a numerically-verified inequality (Conjecture 1 of Tian, 2017) and resolved only the case where both student vectors lie inside or outside Cone(v1, v2).",
+          "search_summary": "Full LaTeX source of arXiv:2610.42118 downloaded and inspected verbatim (sections/01_introduction.tex, sections/03_landscape.tex, sections/C_squared_loss_landscape.tex). Zero occurrences of L_{12} or proof of Tian's Conjecture 1. Classifies nonzero critical points for equal-norm teachers (||v1|| = ||v2|| = 1) with angle 0 < alpha <= alpha_star approx 127.521 deg, and proves the equal-norm above-threshold collinear stationary families (with exact offset uniqueness) in Appendix C; confirms Tian's Conjecture 1 remained unproved analytically as of October 2026 and does not treat unequal teacher norms or non-collinear interlacing critical points."
+        },
+        {
+          "authors": "Itay Safran and Ohad Shamir",
+          "year": 2018,
+          "arxiv_id": "1712.08968",
+          "title": "Spurious Local Minima are Common in Two-Layer ReLU Neural Networks",
+          "search_summary": "Full LaTeX source of arXiv:1712.08968 inspected. Cites Tian (2017) once in introduction; studies widths 6 <= k <= 20 with equal-norm orthogonal teachers. Does not address Conjecture 1 or k = 2 critical points."
+        },
+        {
+          "authors": "Chenwei Wu, Jiajun Luo, and Jason D. Lee",
+          "year": 2018,
+          "openreview_url": "https://openreview.net/forum?id=B14uJzW0b",
+          "title": "No Spurious Local Minima in a Two Hidden Unit ReLU Network",
+          "search_summary": "ICLR 2018 Workshop paper (OpenReview B14uJzW0b) proving no spurious local minima for k = 2 orthogonal equal-norm teachers on the unit-norm manifold. Does not prove Tian's Conjecture 1 (L_{12} sign characterization) or treat unequal teacher norms or non-orthogonal unconstrained teachers."
+        },
+        {
+          "authors": "Yossi Arjevani and Michael Field",
+          "year": 2020,
+          "arxiv_id": "2008.01805",
+          "title": "Analytic Characterization of the Hessian in Shallow ReLU Models: A Tale of Symmetry",
+          "search_summary": "Symmetry-based Hessian analysis (arXiv:2008.01805) deriving pairwise ReLU Hessian formulas and the repeated transverse block in their setting; zero mentions of Tian's Conjecture 1 or L_{12}, and does not treat k = 2 interlacing critical points."
+        }
+      ]
+    },
+    "angle_c_exact_phrase_and_formula_searches": {
+      "status": "checked",
+      "queries": [
+        "Web search: \"An Analytical Formula of Population Gradient for Two-Layered ReLU Network\" \"Conjecture\" OR \"L_{12}\" OR \"Cone\" solved OR proved OR refuted OR open",
+        "Web search: \"Yuandong Tian\" \"Conjecture 1\" OR \"Conjecture~\\ref{conj:2d}\" OR \"L_{12}\" 2018..2026",
+        "Web search: \"L_{12}\" OR \"L12\" \"Cone\" \"ReLU\" \"Tian\" \"population gradient\"",
+        "Web search: \"Tian\" \"Theorem 4\" \"ReLU\" \"Cone\" OR \"critical point\" OR \"Conjecture 1\"",
+        "Web search: \"spurious local minima\" \"two-layer ReLU\" \"unequal\" OR \"different norms\" \"k = 2\" OR \"two neurons\""
+      ],
+      "search_summary": "No published paper or preprint proves Tian's Conjecture 1 analytically or constructs the unequal-norm orthogonal/acute and equal-norm obtuse interlacing critical-point families via L_{12}/L_{21}."
+    },
+    "angle_d_domain_databases_and_forums": {
+      "status": "checked",
+      "venues_checked": [
+        "PMLR v70 proceedings (tian17a.html, tian17a.pdf, tian17a-supp.pdf)",
+        "OpenReview / ICLR / NeurIPS landscape papers (Wu-Luo-Lee 2018, Zhou-Liang 2018, Li-Li-Wu-Wang 2026)",
+        "PotentialPaper / PotentialHedge index",
+        "rstation.ai, evidencepress.org, lefttosolve.com"
+      ],
+      "search_summary": "Zero matches for a proof of Tian (2017) Conjecture 1 on rstation.ai, evidencepress.org, or lefttosolve.com. PotentialPaper indexes Li et al. (2026) which explicitly notes Tian's Conjecture 1 was only numerically verified."
+    },
+    "angle_e_preprints_zenodo_github_aixiv": {
+      "status": "checked",
+      "queries": [
+        "Zenodo API: q=\"1703.00560\" -> 0 hits",
+        "Zenodo API: q=\"Population Gradient for Two-Layered ReLU\" -> 0 hits",
+        "GitHub Search API: repositories matching \"1703.00560\" OR \"Population Gradient for two-layered ReLU\" -> 0 hits",
+        "Web search: site:aixiv.science OR site:aixiv.org \"Tian\" OR \"ReLU\" \"Conjecture\" -> 0 proof hits",
+        "arXiv HTML title search for recent 2025-2026 preprints on two ReLU neurons -> located and inspected arXiv:2610.42118 verbatim"
+      ],
+      "search_summary": "No Zenodo deposit, GitHub repository, aiXiv note, or 2025-2026 arXiv preprint contains an analytic proof of Tian's Conjecture 1 or our Theorems 1-4."
+    }
+  },
+  "unresolved_gaps": [
+    "Semantic Scholar direct Graph API and bulk arXiv API returned HTTP 429 rate-limit responses during the audit; compensated via single-work OpenAlex API (W2593709294), arXiv HTML search and e-print source downloads, PMLR direct PDF inspection, Zenodo API, GitHub API, and targeted web searches through December 2026."
+  ],
+  "recall_caveat": "PARTIAL_OVERLAP / no_exact_duplicate_found_in_searched_sources reflects thorough verification across the five fixed venues through 2026-12-04; it does not mathematically guarantee absence of unindexed private manuscripts."
+}
