@@ -1,0 +1,358 @@
+{
+  "schema_version": "step0-prior-art-v2",
+  "sweep_date": "2026-12-07",
+  "problem_slug": "proximal_bundle_kelley_exact_frontiers",
+  "problem_title": "Exact PEP, Null-Step and Serious-Step Phase Transitions, Memory-Truncation Sharpness, Bidirectional Separations, Inexact-Oracle Thresholds, and Smooth Adaptation for Proximal Bundle, Kelley Cutting-Plane, and Subgradient Methods",
+  "exact_match": false,
+  "verdict": "PARTIAL_OVERLAP",
+  "angles_completed": ["A", "B", "C", "D", "E"],
+  "no_exact_duplicate_found_in_searched_sources": true,
+  "primary_anchors": [
+    {
+      "id": "kelley_1960",
+      "authors": "James E. Kelley Jr.",
+      "year": 1960,
+      "title": "The Cutting-Plane Method for Solving Convex Programs",
+      "venue": "Journal of the Society for Industrial and Applied Mathematics, Vol. 8, No. 4, pp. 703-712",
+      "doi": "10.1137/0108053",
+      "url": "https://doi.org/10.1137/0108053",
+      "opencitations_verified_2026_12_07": 891
+    },
+    {
+      "id": "lemarechal_1975",
+      "authors": "Claude Lemarechal",
+      "year": 1975,
+      "title": "An extension of Davidon methods to non differentiable problems",
+      "venue": "Mathematical Programming Study, Vol. 3, pp. 95-109",
+      "doi": "10.1007/BFb0120700",
+      "url": "https://doi.org/10.1007/BFb0120700",
+      "opencitations_verified_2026_12_07": 183
+    },
+    {
+      "id": "kiwiel_1983",
+      "authors": "Krzysztof C. Kiwiel",
+      "year": 1983,
+      "title": "An aggregate subgradient method for nonsmooth convex minimization",
+      "venue": "Mathematical Programming, Vol. 27, pp. 320-341",
+      "doi": "10.1007/BF02591907",
+      "url": "https://doi.org/10.1007/BF02591907",
+      "opencitations_verified_2026_12_07": 131
+    },
+    {
+      "id": "kiwiel_1990",
+      "authors": "Krzysztof C. Kiwiel",
+      "year": 1990,
+      "title": "Proximity control in bundle methods for convex nondifferentiable minimization",
+      "venue": "Mathematical Programming, Vol. 46, pp. 105-122",
+      "doi": "10.1007/BF01585731",
+      "url": "https://doi.org/10.1007/BF01585731",
+      "opencitations_verified_2026_12_07": 352
+    },
+    {
+      "id": "kiwiel_2000",
+      "authors": "Krzysztof C. Kiwiel",
+      "year": 2000,
+      "title": "Efficiency of proximal bundle methods",
+      "venue": "Journal of Optimization Theory and Applications, Vol. 104, pp. 589-603",
+      "doi": "10.1023/A:1004689609425",
+      "url": "https://doi.org/10.1023/A:1004689609425",
+      "opencitations_verified_2026_12_07": 38
+    },
+    {
+      "id": "kiwiel_2006",
+      "authors": "Krzysztof C. Kiwiel",
+      "year": 2006,
+      "title": "A Proximal Bundle Method with Approximate Subgradient Linearizations",
+      "venue": "SIAM Journal on Optimization, Vol. 16, No. 4, pp. 1007-1023",
+      "doi": "10.1137/040603929",
+      "url": "https://doi.org/10.1137/040603929",
+      "opencitations_verified_2026_12_07": 76
+    },
+    {
+      "id": "de_oliveira_sagastizabal_lemarechal_2014",
+      "authors": "Welington de Oliveira, Claudia Sagastizabal, and Claude Lemarechal",
+      "year": 2014,
+      "title": "Convex proximal bundle methods in depth: a unified analysis for inexact oracles",
+      "venue": "Mathematical Programming, Vol. 148, pp. 241-277",
+      "doi": "10.1007/s10107-014-0809-6",
+      "url": "https://doi.org/10.1007/s10107-014-0809-6",
+      "opencitations_verified_2026_12_07": 88
+    },
+    {
+      "id": "drori_teboulle_2016",
+      "authors": "Yoel Drori and Marc Teboulle",
+      "year": 2016,
+      "title": "An optimal variant of Kelley's cutting-plane method",
+      "venue": "Mathematical Programming, Vol. 160, pp. 321-351 / arXiv:1409.2636v2",
+      "doi": "10.1007/s10107-016-0985-7",
+      "arxiv_id": "1409.2636v2",
+      "url": "https://arxiv.org/abs/1409.2636",
+      "opencitations_verified_2026_12_07": 26
+    },
+    {
+      "id": "taylor_hendrickx_glineur_2017a",
+      "authors": "Adrien B. Taylor, Julien M. Hendrickx, and Francois Glineur",
+      "year": 2017,
+      "title": "Smooth strongly convex interpolation and exact worst-case performance of first-order methods",
+      "venue": "Mathematical Programming, Vol. 161, pp. 307-345 / arXiv:1502.05666v6",
+      "doi": "10.1007/s10107-016-1009-3",
+      "arxiv_id": "1502.05666v6",
+      "url": "https://arxiv.org/abs/1502.05666",
+      "opencitations_verified_2026_12_07": 118
+    },
+    {
+      "id": "taylor_hendrickx_glineur_2017b",
+      "authors": "Adrien B. Taylor, Julien M. Hendrickx, and Francois Glineur",
+      "year": 2017,
+      "title": "Exact Worst-Case Performance of First-Order Methods for Composite Convex Optimization",
+      "venue": "SIAM Journal on Optimization, Vol. 27, No. 3, pp. 1283-1313 / arXiv:1512.07516v4",
+      "doi": "10.1137/16M108104X",
+      "arxiv_id": "1512.07516v4",
+      "url": "https://arxiv.org/abs/1512.07516",
+      "crossref_verified_2026_12_07": 96,
+      "opencitations_verified_2026_12_07": 88
+    },
+    {
+      "id": "taylor_hendrickx_glineur_2018",
+      "authors": "Adrien B. Taylor, Julien M. Hendrickx, and Francois Glineur",
+      "year": 2018,
+      "title": "Exact worst-case convergence rates of the proximal gradient method for composite convex minimization",
+      "venue": "Journal of Optimization Theory and Applications, Vol. 178, pp. 455-476 / arXiv:1705.04398v4",
+      "doi": "10.1007/s10957-018-1298-1",
+      "arxiv_id": "1705.04398v4",
+      "url": "https://arxiv.org/abs/1705.04398"
+    },
+    {
+      "id": "millan_machado_2019",
+      "authors": "R. Diaz Millan and M. P. Machado",
+      "year": 2019,
+      "title": "Inexact proximal epsilon-subgradient methods for composite convex optimization problems",
+      "venue": "Journal of Global Optimization / arXiv:1805.10120",
+      "arxiv_id": "1805.10120",
+      "url": "https://arxiv.org/abs/1805.10120"
+    },
+    {
+      "id": "diaz_grimmer_2023",
+      "authors": "Mateo Diaz and Benjamin Grimmer",
+      "year": 2023,
+      "title": "Optimal Convergence Rates for the Proximal Bundle Method",
+      "venue": "SIAM Journal on Optimization, Vol. 33, No. 2, pp. 424-454 / arXiv:2105.07874v2",
+      "doi": "10.1137/21M1428601",
+      "arxiv_id": "2105.07874v2",
+      "url": "https://arxiv.org/abs/2105.07874",
+      "opencitations_verified_2026_12_07": 20
+    },
+    {
+      "id": "liang_monteiro_2021",
+      "authors": "Jiaming Liang and Renato D. C. Monteiro",
+      "year": 2021,
+      "title": "A proximal bundle variant with optimal iteration-complexity for a large range of prox stepsizes",
+      "venue": "SIAM Journal on Optimization / arXiv:2003.11457v5",
+      "arxiv_id": "2003.11457v5",
+      "url": "https://arxiv.org/abs/2003.11457"
+    },
+    {
+      "id": "liang_monteiro_2024",
+      "authors": "Jiaming Liang and Renato D. C. Monteiro",
+      "year": 2024,
+      "title": "A unified analysis of a class of proximal bundle methods for solving hybrid convex composite optimization problems",
+      "venue": "Mathematics of Operations Research, Vol. 49, No. 2, pp. 832-855 / arXiv:2110.01084v3",
+      "doi": "10.1287/moor.2023.1372",
+      "arxiv_id": "2110.01084v3",
+      "url": "https://arxiv.org/abs/2110.01084",
+      "opencitations_verified_2026_12_07": 8
+    },
+    {
+      "id": "lin_zhang_2026",
+      "authors": "Zhenwei Lin and Zhe Zhang",
+      "year": 2026,
+      "title": "Proximal Bundle Methods: Global Linear Convergence under Piecewise Smoothness and Universal Acceleration",
+      "venue": "arXiv preprint arXiv:2609.11480v2 (published 2026-09-10, updated 2026-12-02)",
+      "arxiv_id": "2609.11480v2",
+      "url": "https://arxiv.org/abs/2609.11480"
+    },
+    {
+      "id": "liao_zheng_2026",
+      "authors": "Feng-Yi Liao and Yang Zheng",
+      "year": 2026,
+      "title": "Revisiting Proximal Bundle Methods: Improved Rates under Holder Smoothness",
+      "venue": "arXiv preprint arXiv:2609.15806v1 (published 2026-09-14)",
+      "arxiv_id": "2609.15806v1",
+      "url": "https://arxiv.org/abs/2609.15806"
+    },
+    {
+      "id": "fersztand_sun_2025",
+      "authors": "David Fersztand and Xu Andy Sun",
+      "year": 2025,
+      "title": "On the Acceleration of Proximal Bundle Methods",
+      "venue": "arXiv preprint arXiv:2504.20351v1 (published 2025-04-29)",
+      "arxiv_id": "2504.20351v1",
+      "url": "https://arxiv.org/abs/2504.20351"
+    },
+    {
+      "id": "grimmer_wang_2025",
+      "authors": "Benjamin Grimmer and Alex L. Wang",
+      "year": 2025,
+      "title": "Subgame Perfect Methods in Nonsmooth Convex Optimization",
+      "venue": "arXiv preprint arXiv:2511.13639v2 (published 2025-11-17, updated 2026-10-20)",
+      "arxiv_id": "2511.13639v2",
+      "url": "https://arxiv.org/abs/2511.13639"
+    }
+  ],
+  "live_venue_audit_log": [
+    {
+      "venue": "arXiv",
+      "query_date": "2026-12-07",
+      "endpoint": "https://export.arxiv.org/api/query",
+      "http_status": 200,
+      "notes": "Verified exact metadata, versions, and HTML theorem blocks for arXiv:2609.11480v2 (Lin-Zhang), arXiv:2609.15806v1 (Liao-Zheng), arXiv:2105.07874v2 (Diaz-Grimmer), arXiv:2003.11457v5 and arXiv:2110.01084v3 (Liang-Monteiro), arXiv:1409.2636v2 (Drori-Teboulle), arXiv:1502.05666v6, arXiv:1512.07516v4, arXiv:1705.04398v4 (Taylor-Hendrickx-Glineur), arXiv:2504.20351v1 (Fersztand-Sun), arXiv:2511.13639v2, arXiv:2607.20875v1 (Grimmer-Wang), and arXiv:1807.07531v2 (Zhou-Gupta-Udell). Queries for proximal bundle + performance estimation and cutting plane + performance estimation returned 0 matches."
+    },
+    {
+      "venue": "OpenAlex",
+      "query_date": "2026-12-07",
+      "endpoint": "https://api.openalex.org/works",
+      "http_status": 429,
+      "notes": "All 10 unauthenticated OpenAlex search queries returned HTTP 429 (free daily IP budget exceeded)."
+    },
+    {
+      "venue": "Semantic Scholar",
+      "query_date": "2026-12-07",
+      "endpoint": "https://api.semanticscholar.org/graph/v1/paper/search",
+      "http_status": 429,
+      "notes": "All 4 unauthenticated Semantic Scholar Graph API queries returned HTTP 429 (Too Many Requests)."
+    },
+    {
+      "venue": "OpenCitations",
+      "query_date": "2026-12-07",
+      "endpoint": "https://opencitations.net/index/api/v2/citation-count/doi:10.1137/0108053",
+      "http_status": 200,
+      "notes": "OpenCitations v2 DOI citation-count queries returned HTTP 200 on corrected publisher DOIs (Kelley 1960: 891, Kiwiel 1990: 352, Lemarechal 1975 10.1007/BFb0120700: 183, Kiwiel 1983 10.1007/BF02591907: 131, THG 2017a: 118, THG 2017b: 88, de Oliveira-Sagastizabal-Lemarechal 2014 10.1007/s10107-014-0809-6: 88, Kiwiel 2006 10.1137/040603929: 76, Kiwiel 2000 10.1023/A:1004689609425: 38, Drori-Teboulle 2016 10.1007/s10107-016-0985-7: 26, Diaz-Grimmer 2023 10.1137/21M1428601: 20, Liang-Monteiro 2024 10.1287/moor.2023.1372: 8)."
+    },
+    {
+      "venue": "Zenodo",
+      "query_date": "2026-12-07",
+      "endpoint": "https://zenodo.org/api/records",
+      "http_status": 200,
+      "notes": "Zenodo records API returned HTTP 200 for exact phrase proximal bundle (2 records: MPBNGCInterface.jl and a 2026 column-generation reproducibility archive), Kelley cutting-plane, two-cut bundle, and proximal bundle performance estimation (retry succeeded with 136 broad-token hits, 0 exact PEP bundle proofs)."
+    }
+  ],
+  "per_theorem_novelty": {
+    "theorem_1_exact_null_step_serious_step_pep_and_beta_frontiers": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "Kiwiel (1983, 1990, 2000), Diaz and Grimmer (SIOPT 2023, Eq. (2.7), Claim 1, Section 5.3, Theorem 2.1, already containing the two-plane clipped multiplier, quadratic gain, and 1/(beta*(1-beta)^2) factor), Liang and Monteiro (2021, 2024), Lin and Zhang (arXiv:2609.11480v2, Lemma 4.1 midpoint square completion & Prop. 4.1), and Liao and Zheng (arXiv:2609.15806v1, Lemmas 2-4) establish two-plane null-step recursions and serious-step bounds.",
+      "novel_contribution": "Establishes the exact zero-gap 4-regime 1-update model-update PEP frontier Phi_null(tau; beta) over arbitrary valid lower models on C_{0, M}(H) with exact phase transition at beta_c = 1/2 (explicitly distinguishing conventionally initialized center-cut PBM where tau <= 1/2 stays in Regimes I-II from arbitrary valid initial lower models attaining Regimes III-IV and the exact 1-update collapse v_tilde_1 <= (5/2) M^2 / rho); derives the rational telescoping potential Psi(u) = 1/u - ln(u) with exact ceiling first-passage bound ceil(B) (4x sharper upper-bound leading constant); proves sharp piecewise predicted-decrease bounds v_k >= Delta_k^2/(rho R^2) for Delta_k <= rho*R^2/2 (and Delta_k - rho*R^2/4 for Delta_k >= rho*R^2/2) on C_{0,M} and serious-step contraction Delta_{k+1} <= (1 - 2*beta*mu/(2*mu + rho)) Delta_k on C_mu (zero-gap tight for beta in (0, (3*mu+2*rho)/(2*(2*mu+rho))], 2x sharper than Diaz-Grimmer and 8x sharper than Lin-Zhang Prop. 4.1 for rho >> mu); and certifies beta* = 1/3 as the unique global minimizer of the displayed upper-bound factor 1/(beta*(1-beta)^2) at 27/4."
+    },
+    "theorem_2_two_cut_vs_full_memory_and_one_cut_separations": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "Kiwiel (1983, 1985, 1990) introduced aggregate subgradient and two-cut bundle models; Liang and Monteiro (2021, 2024) analyze one-cut/two-cut complexity bounds in HCCO; Lin and Zhang (arXiv:2609.11480v2) prove asymptotic global linear convergence under (k, L)-piecewise smoothness and quadratic growth when periodic bundle memory B >= k.",
+      "novel_contribution": "Proves the exact 1-cut PBM = SM identity under center-cut models together with an exact phase transition at x_0 = ((1+beta)/2)*(M/rho) on f(x) = M|x| separating 1-cut PBM's permanent period-2 infinite null-step cycle from two-cut PBM's arrival at x* = 0; establishes exact equivalence regimes of two-cut and full-memory PBM (K <= 1 null steps and identical 1-update model-update PEP frontier over arbitrary valid lower models); proves that (K = 2, d = 1) is the exact minimal iteration-dimension pair where 3-cut full-memory PBM strictly beats two-cut aggregate PBM via an explicit all-beta in (0, 1) 1D 3-piece witness (3-cut reaches x* with suboptimality 0 at k = 2 while two-cut takes a null step with exact suboptimality 5*beta^2/(8*(2+beta)) > 0); and constructs an exact rational Pythagorean 3-facet cone in R^2 yielding a finite 3-trial separation (3-cut reaches (0, 0) while 2-cut takes a serious step with exact suboptimality 24531/438500 > 0)."
+    },
+    "theorem_3_kelley_instability_stabilization_and_bidirectional_separations": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "Kelley (1960) introduced the cutting-plane method; Nemirovski (1995) and Nesterov (2018) established exponential lower bounds for Kelley's method on high-dimensional balls; Drori and Teboulle (2016) and Grimmer and Wang (2025) construct optimal cutting-plane variants.",
+      "novel_contribution": "Proves the exact zero-gap universal proximal-stabilization threshold rho_stab = L/(2*(1-beta)) on F_{0,L}(H) (zero null steps ever for rho >= L/(2*(1-beta)), sharp 1D quadratic null-step converse for every rho < L/(2*(1-beta))) and exact 1D V-function oscillation/descent thresholds rho = M/(2*x_0) and rho = (1+beta)*M/(2*x_0); constructs a completely explicit pure-rational box-constrained hypercube witness f_d(x, t) on D_d = [-1,1]^d x [0,1] where KCP (under extreme-point LP selection) executes 2^d exact vertex steps with zero objective decrease (f_d = 2/d) while box-constrained PBM and SM reach f_d = 0 in 1 iteration at rho = 2/d (or ceil(d/2) at rho = 1); and proves the exact reverse polyhedral pre-crossing separation where KCP terminates at x* = 0 in <= d + 2 oracle calls on an asymmetric (d+1)-facet cone while fixed-rho PBM and SM share the pre-crossing lower bound Omega(M*R/eps) and diminishing SM requires Omega(M^2*R^2/eps^2) calls."
+    },
+    "theorem_4_inexact_oracle_robustness_and_breakdown_frontiers": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "Kiwiel (2006) and de Oliveira, Sagastizabal, and Lemarechal (2014) study bundle methods with approximate subgradient linearizations and noise-attenuation safeguards; Devolder, Glineur, and Nesterov (2014) study (delta, L)-oracles; Millan and Machado (2019, Lemma 2) specialize to Eq. (37) with exact coefficient 1 on delta.",
+      "novel_contribution": "Establishes exact breakdown and nonpositive-observed-gap ceilings separating PBM, KCP, and SM under additive value error |f_tilde - f| <= delta and subgradient error ||g_tilde - g|| <= delta_g: proves the PBM nonpositive-observed-gap ceiling sqrt(2*rho*R^2*delta) for delta <= rho*R^2/8 (and 2*delta + rho*R^2/4 above, sharp when witness slope s <= M) on C_{0,M} and exact (2 + rho/mu)*delta on C_mu via a parallelogram certificate with matching rational witnesses, plus the exact 1-step noisy descent-test rejection threshold delta_crit = ((1-beta)/(2-beta))*v_k^{true} (and ((1-beta)/2)*v_k^{true} for frozen exact RHS, yielding piecewise necessary rejection bound Delta_k < sqrt(rho*R^2*C) for C <= rho*R^2/4 and Delta_k < C + rho*R^2/4 above with C = ((2-beta)/(1-beta))*delta); proves constrained KCP suffers strict LP infeasibility or permanent suboptimality delta/alpha for any delta > 0, while box-constrained KCP under delta_g-gradient error overcuts x* by delta_g*R on a single cut and stalls permanently; and contrasts both with SM's zero value-noise sensitivity and exact 1*delta additive floor in the horizon-tuned or non-summable diminishing-stepsize limit (eta_k -> 0, sum eta_k = infinity)."
+    },
+    "theorem_5_smooth_adaptation_three_regime_pep_and_iterate_frontier": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "Taylor, Hendrickx, and Glineur (2018, Theorem 3.3) give the exact single-cut gradient-descent contraction; Diaz and Grimmer (2023) proved asymptotic smoothness adaptation of classical PBM; Liao and Zheng (arXiv:2609.15806v1, Lemma 4, Corollaries 1-2, Propositions 1 and 3) derive the smooth L/(L+rho) value-gap recurrence, model-error bound, failed-descent implication, and logarithmic inner-loop bound.",
+      "novel_contribution": "Establishes the exact zero-gap 3-regime C^1-smooth 1-update model-update PEP contraction frontier gamma_smooth(rho/L) over arbitrary valid lower models (delta_j > 0) on F_{0,L}(H) and F_{mu,L}(H): L/(L+rho) for rho <= L, (3*L - rho)/(4*L) for L <= rho <= 2*L, and (L/rho)^2 for rho >= 2*L, with exact phase transitions at rho = L and rho = 2*L and pure-rational 1D quadratic witnesses across all three regimes (strictly sharpening Liao-Zheng 2026 for all rho > L by up to Theta(rho/L)); proves the exact zero-gap candidate-iterate overshoot ceiling (L/rho - 1)^2 for 0 < rho <= L/2 and 1 for rho >= L/2 on F_{0,L}(H) alongside a valid multi-cut contraction upper bound for mu > 0, rho > L/2, contrasted with monotonicity of serious centers; and states the explicit global parameter-free smooth linear-convergence bound on F_{mu,L}."
+    }
+  },
+  "searched_sources": [
+    "Angle A: Direct arXiv API and arXiv HTML inspection on 2026-12-07 of Diaz-Grimmer (arXiv:2105.07874v2), Liang-Monteiro (arXiv:2003.11457v5, arXiv:2110.01084v3), Drori-Teboulle (arXiv:1409.2636v2), Taylor-Hendrickx-Glineur (arXiv:1502.05666v6, arXiv:1512.07516v4, arXiv:1705.04398v4), Lin-Zhang (arXiv:2609.11480v2, Sections 1-6, Remark 4.1, Prop. 4.1, Theorems 4.1, 5.1, 5.2), and Liao-Zheng (arXiv:2609.15806v1, Sections 1-5, Lemmas 1-6, Corollaries 1-2, Prop. 1).",
+    "Angle B: Citation pedigree verified via OpenCitations Index API v2 and Crossref Works API on 2026-12-07 on corrected publisher DOIs (Kelley 1960: 891, Kiwiel 1990: 352, Lemarechal 1975: 183, Kiwiel 1983: 131, THG 2017a: 118, THG 2017b Crossref 96 / OpenCitations 88, de Oliveira-Sagastizabal-Lemarechal 2014: 88, Kiwiel 2006: 76, Kiwiel 2000: 38, Drori-Teboulle 2016: 26, Diaz-Grimmer 2023: 20, Liang-Monteiro 2024: 8); OpenAlex and Semantic Scholar returned HTTP 429 on unauthenticated queries.",
+    "Angle C: Targeted arXiv API metadata queries on 2026-12-07 for proximal bundle + performance estimation (0 hits), cutting plane + performance estimation (0 hits), two-cut + bundle (2 hits), proximal bundle + inexact (5 hits), and Kelley + cutting-plane + exponential/lower bound.",
+    "Angle D: GitHub repository tree audits on 2026-12-07 of PerformanceEstimation/PEPit (master branch, 299 files; 4 subgradient/epsilon-subgradient files, 0 proximal bundle or Kelley cutting-plane files) and AutoLyap/AutoLyap (main branch, 381 files; 0 proximal bundle, Kelley, or subgradient files).",
+    "Angle E: Screening of 2024-2026 arXiv preprints and Zenodo records including Liao-Zheng (arXiv:2609.15806v1), Lin-Zhang (arXiv:2609.11480v2), Diaz-Grimmer-McPherson (arXiv:2604.27078v1), Grimmer-Wang (arXiv:2511.13639v2, arXiv:2607.20875v1), Fersztand-Sun (arXiv:2504.20351v1), Liang (arXiv:2501.04165v1), Guigues-Liang-Monteiro (arXiv:2407.10073v4), and Zenodo proximal bundle archives (10.5281/zenodo.15760333, 10.5281/zenodo.20127956)."
+  ],
+  "evidence": [
+    {
+      "venue": "A",
+      "id": "kelley_1960_jsiam",
+      "url": "https://doi.org/10.1137/0108053",
+      "summary": "Kelley (J. SIAM 8(4):703-712, 1960; OpenCitations 891 citations verified 2026-12-07) introduced the cutting-plane method for solving convex constrained programs via sequential linearizations.",
+      "notes": "Foundational anchor for Theorem 3 (exact hypercube exponential slowdown vs. polyhedral O(d) reverse separation) and Theorem 4 (constrained overcutting collapse under additive delta-error)."
+    },
+    {
+      "venue": "A",
+      "id": "lemarechal_kiwiel_bundle",
+      "url": "https://doi.org/10.1007/BF01585731",
+      "summary": "Lemarechal (Math. Program. Study 3:95-109, 1975, doi:10.1007/BFb0120700, OpenCitations 183) and Kiwiel (Math. Program. 27:320-341, 1983, OpenCitations 131; Math. Program. 46:105-122, 1990, OpenCitations 352; JOTA 2000, OpenCitations 38; SIOPT 2006, doi:10.1137/040603929, OpenCitations 76) founded proximal bundle methods, aggregate subgradient compression, and approximate-linearization analysis.",
+      "notes": "Anchor for Theorems 1, 2, and 4; none of these works derives our exact 4-regime 1-update model-update PEP frontier, minimal (K=2, d=1) 3-cut vs. 2-cut rational gap, or parallelogram nonpositive-observed-gap ceilings."
+    },
+    {
+      "venue": "A",
+      "id": "diaz_grimmer_2023_siopt",
+      "url": "https://arxiv.org/abs/2105.07874",
+      "summary": "Diaz and Grimmer (SIAM J. Optim. 33(2):424-454, 2023, doi:10.1137/21M1428601, arXiv:2105.07874v2; OpenCitations 20) establish optimal convergence rates of the classical proximal bundle method across nonsmooth, strongly convex, and smooth classes, with Eq. (2.7), Claim 1, Section 5.3, and Theorem 2.1 containing the two-plane dual update and 1/(beta*(1-beta)^2) null-step factor.",
+      "notes": "Theorem 1 sharpens the small-gap null-step constant by 4x and the strongly convex serious-step contraction by 2x for rho >> mu, and Theorem 5 sharpens smooth 1-update model contraction across rho > L."
+    },
+    {
+      "venue": "A",
+      "id": "liang_monteiro_2021_2024",
+      "url": "https://arxiv.org/abs/2110.01084",
+      "summary": "Liang and Monteiro (arXiv:2003.11457v5; Math. Oper. Res. 49(2):832-855, 2024, doi:10.1287/moor.2023.1372, arXiv:2110.01084v3, OpenCitations 8) develop a unified proximal bundle framework covering one-cut, two-cut, and full-memory models for hybrid convex composite optimization.",
+      "notes": "Establishes common asymptotic upper complexity bounds across model classes rather than exact zero-gap finite-step separations between 1-cut, 2-cut, and 3-cut models (Theorem 2)."
+    },
+    {
+      "venue": "B",
+      "id": "taylor_hendrickx_glineur_pep",
+      "url": "https://arxiv.org/abs/1512.07516",
+      "summary": "Taylor, Hendrickx, and Glineur (Math. Program. 2017 / arXiv:1502.05666v6, OpenCitations 118; SIOPT 2017 / arXiv:1512.07516v4, Crossref 96, OpenCitations 88; JOTA 2018 / arXiv:1705.04398v4) establish exact interpolation conditions and PEP for smooth, nonsmooth, and proximal-gradient first-order methods.",
+      "notes": "Provides the C_{0,M} and F_{mu,L} interpolation framework used in Theorems 1-5; does not treat multi-cut proximal bundle methods, null-step/serious-step descent tests, or Kelley's cutting-plane method."
+    },
+    {
+      "venue": "B",
+      "id": "drori_teboulle_2016_mp",
+      "url": "https://arxiv.org/abs/1409.2636",
+      "summary": "Drori and Teboulle (Math. Program. 160:321-351, 2016 / arXiv:1409.2636v2) construct an optimal variant of Kelley's cutting-plane method via PEP-style constructive design (later shown subgame perfect by Grimmer and Wang, arXiv:2511.13639v2).",
+      "notes": "Distinct from our exact bidirectional separations and stabilization thresholds comparing classical KCP, classical PBM, and SM (Theorem 3)."
+    },
+    {
+      "venue": "C",
+      "id": "arxiv_pep_bundle_zero_hits",
+      "url": "https://arxiv.org/abs/2607.20875",
+      "summary": "Targeted arXiv metadata queries on 2026-12-07 returned 0 papers combining proximal bundle or cutting plane with performance estimation; Grimmer and Wang (arXiv:2607.20875v1) study implicit primal-dual guarantees for fixed-step first-order methods rather than bundle descent-test dynamics.",
+      "notes": "Among the performed arXiv metadata queries and searched sources, no existing arXiv preprint was found matching our closed-form 1-update PEP frontiers for classical PBM or KCP."
+    },
+    {
+      "venue": "D",
+      "id": "pepit_autolyap_tree_audit",
+      "url": "https://github.com/PerformanceEstimation/PEPit",
+      "summary": "GitHub repository tree audits on 2026-12-07 of PerformanceEstimation/PEPit (299 files) and AutoLyap/AutoLyap (381 files) found 4 subgradient/epsilon-subgradient modules in PEPit and 0 proximal bundle or Kelley cutting-plane modules in either repository.",
+      "notes": "Filename-level repository inspection found no dedicated proximal bundle or Kelley cutting-plane modules in either toolbox."
+    },
+    {
+      "venue": "E",
+      "id": "lin_zhang_2026_rbcer",
+      "url": "https://arxiv.org/abs/2609.11480",
+      "summary": "Lin and Zhang (arXiv:2609.11480v2, published 2026-09-10, updated 2026-12-02) introduce the regularized bundle certificate (RBCer) to prove asymptotic global linear convergence of PBM under (k, L)-piecewise smoothness and quadratic growth when periodic bundle size B >= k, with serious-step contraction factor 1 - beta/max(2, 4*rho/mu*) (Prop. 4.1).",
+      "notes": "Theorem 1 sharpens Prop. 4.1's strongly convex serious-step contraction to the exact zero-gap 1 - 2*beta*mu/(2*mu + rho) (8x sharper for rho >> mu), and Theorem 2 complements their asymptotic B >= k analysis with exact finite-step minimal (K=2, d=1) and (K=2, d=2) zero-gap separations."
+    },
+    {
+      "venue": "E",
+      "id": "liao_zheng_2026_holder",
+      "url": "https://arxiv.org/abs/2609.15806",
+      "summary": "Liao and Zheng (arXiv:2609.15806v1, published 2026-09-14) decouple null-step cycles into an inner subroutine ProxBundle and establish Holder-smooth complexity bounds, proving delta_{j+1} <= (L/(L+rho)) delta_j for smooth functions (nu = 1, Corollaries 1-2).",
+      "notes": "Theorem 5 proves L/(L+rho) is exact for 0 < rho <= L and strictly sharpens it to the exact zero-gap 3-regime C^1 frontier (3*L - rho)/(4*L) on [L, 2*L] and (L/rho)^2 on [2*L, infinity), improving the factor by Theta(rho/L) for large rho."
+    },
+    {
+      "venue": "E",
+      "id": "zenodo_bundle_records_2026",
+      "url": "https://zenodo.org/records/20127956",
+      "summary": "Zenodo API search on 2026-12-07 returned 2 exact-phrase proximal bundle records (MPBNGCInterface.jl, 10.5281/zenodo.15760333; and a 2026 column-generation reproducibility archive, 10.5281/zenodo.20127956), and a broader search surfaced a 2026 exact DCA/proximal-gradient record (10.5281/zenodo.24525074, different performance measure), with no exact duplicate of Theorems 1-5 found in the performed Zenodo queries.",
+      "notes": "Among the performed Zenodo queries, no Zenodo preprint was found duplicating Theorems 1-5."
+    }
+  ],
+  "unresolved_gaps": [
+    "OpenAlex (10 search queries) and Semantic Scholar (4 queries) returned HTTP 429 on 2026-12-07 without API keys, and Crossref returned HTTP 429 on 11 of 13 secondary DOI lookups (with HTTP 200 on 10.1137/16M108104X); novelty verification therefore relies on accessible primary endpoints (arXiv API/HTML, OpenCitations v2, Zenodo API, Crossref, and GitHub PEPit/AutoLyap filename trees).",
+    "In Theorem 1 Part 3, for beta in ((3*mu + 2*rho)/(2*(2*mu + rho)), 1) on C_mu, strong-convexity coupling at x_{k+1} makes the exact single-serious-step PEP supremum strictly tighter than 1 - 2*beta*mu/(2*mu + rho); we establish the exact rank-1 dual certificate and sharp attainment for beta <= (3*mu+2*rho)/(2*(2*mu+rho)) and leave the high-beta rational parametrization open.",
+    "In Theorem 5 Part 2, for rho > L/2 and arbitrary multi-cut models l_{x_hat} <= f_hat <= f on F_{mu, L} with mu > 0, Eq. (41) is a valid multi-cut upper bound strictly separated from the true supremum for fixed positive (mu, L, rho) (while single-cut steps attain Taylor-Hendrickx-Glineur 2018 Theorem 3.3); pinning down the closed-form multi-cut supremum on rho > L/2 remains open."
+  ],
+  "recall_caveat": "PARTIAL_OVERLAP reflects verified sub-theorem overlap with bundle, cutting-plane, and inexact-subgradient baselines; absence of an exact duplicate across the limited accessible searches through 2026-12-07 does not mathematically guarantee novelty outside indexed or paywalled literature."
+}
