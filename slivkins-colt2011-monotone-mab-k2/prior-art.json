@@ -1,0 +1,91 @@
+{
+  "target_problem": {
+    "title": "Monotone multi-armed bandit allocations",
+    "authors": [
+      "Aleksandrs Slivkins"
+    ],
+    "venue": "Proceedings of the 24th Annual Conference on Learning Theory (COLT 2011)",
+    "year": 2011,
+    "pmlr_volume": 19,
+    "pages": "829-833 (PDF pagination; PMLR landing-page metadata exports 829-834)",
+    "pmlr_url": "https://proceedings.mlr.press/v19/slivkins11b.html",
+    "pdf_url": "https://proceedings.mlr.press/v19/slivkins11b/slivkins11b.pdf"
+  },
+  "no_exact_duplicate_found_in_searched_sources": true,
+  "scope_classification": "complete_resolution_for_k_eq_2_fixed_table_adversarial_canonical_mixed_gain_exp3_plus_all_state_update_threshold_witnesses_and_k_eq_3_antitonicity_obstruction",
+  "sweep_date": "2026-11-30",
+  "search_methodology": {
+    "sources_queried": [
+      "PMLR COLT Open Problem track index across vols 19, 23, 30, 35, 40, 49, 65, 75, 99, 125, 134, 178, 195, 247, 291 (COLT 2011-2025)",
+      "Official PMLR v19 PDF of Slivkins (COLT 2011, pp. 829-833) read verbatim",
+      "Full PDFs of Babaioff, Sharma & Slivkins (SICOMP 2014, arXiv:0812.2291), Babaioff, Kleinberg & Slivkins (JACM 2015, arXiv:1004.3630), Babaioff, Kleinberg & Slivkins (EC 2013, arXiv:1302.4138), and Slivkins (2019, arXiv:1904.07272) read verbatim for adversarial/EXP3 open-problem status",
+      "OpenAlex API forward-citation graph for Slivkins (COLT 2011, W2408496571) through late November 2026",
+      "arXiv API keyword and author queries through November 2026",
+      "Web search across Zenodo (site:zenodo.org), Evidence Press (site:evidencepress.org), arXiv, OpenReview, PMLR, ACM EC, STOC, FOCS, COLT, NeurIPS, ICML, and author homepage slivkins.com through late November 2026"
+    ],
+    "keyword_queries": [
+      "\"Monotone multi-armed bandit allocations\" Slivkins solved OR open OR zenodo OR evidencepress",
+      "\"EXP3\" \"ex-post monotone\" OR \"not monotone\" \"bandit\" \"allocation\" \"truthful\"",
+      "\"ex-post monotone\" \"adversarial\" \"bandit\" \"sqrt(T)\" OR \"T^{2/3}\"",
+      "site:slivkins.com \"monotone\" \"adversarial\" OR \"EXP3\" OR \"COLT 2011\" OR \"open problem\"",
+      "site:zenodo.org \"Slivkins\" \"monotone\"",
+      "site:evidencepress.org \"Slivkins\" OR \"monotone\" OR \"COLT\" \"Open Problem\"",
+      "arXiv API: all:\"monotone\" AND all:\"bandit\" AND all:\"EXP3\"; all:\"ex-post monotone\" AND all:\"bandit\"; au:Slivkins AND all:\"monotone\""
+    ]
+  },
+  "related_literature_checked": [
+    {
+      "citation": "Slivkins (COLT 2011, PMLR Vol. 19, pp. 829-833)",
+      "title": "Monotone multi-armed bandit allocations",
+      "status": "Target paper. Formulates Problem 1 (maximizing total reward subject to (ex-post) monotonicity), highlights adversarial rewards as the primary open target, notes Babaioff et al. (2009) achieve O_tilde(T^{2/3}) regret via exploration-separated allocations, conjectures that the EXP3-based MAB allocation rule (Auer et al., 2002b) is not ex-post monotone, and asks whether any ex-post monotone MAB allocation rule can achieve O_tilde(sqrt(T)) adversarial regret."
+    },
+    {
+      "citation": "Auer, Cesa-Bianchi, Freund & Schapire (SIAM J. Comput., 32(1):48-77, 2002; prelim. FOCS 1995)",
+      "title": "The nonstochastic multiarmed bandit problem",
+      "status": "Introduces the EXP3 algorithm with forced exploration gamma in (0, 1) and learning rate eta = gamma / k, achieving O(sqrt(k T ln k)) adversarial regret."
+    },
+    {
+      "citation": "Babaioff, Sharma & Slivkins (ACM EC 2009, pp. 79-88; SIAM J. Comput., 2014; arXiv:0812.2291)",
+      "title": "Characterizing Truthful Multi-Armed Bandit Mechanisms",
+      "status": "Characterizes deterministic ex-post truthful MAB mechanisms as exploration-separated (for k = 2, and with IIA for k >= 3), proving Omega(T^{2/3}) worst-case regret for deterministic truthful mechanisms and giving a weakly truthful exploration-separated adversarial mechanism (via Awerbuch & Kleinberg 2008) with O_tilde(k^{1/3} T^{2/3}) regret."
+    },
+    {
+      "citation": "Babaioff, Kleinberg & Slivkins (ACM EC 2010, pp. 43-52; J. ACM, 62(2), 2015; arXiv:1004.3630)",
+      "title": "Truthful Mechanisms with Implicit Payment Computation",
+      "status": "Gives the single-call black-box reduction from any (ex-post) monotone MAB allocation rule to a randomized (ex-post) truthful MAB mechanism, and resolves the stochastic MAB domain via an ex-post monotone rule with O_tilde(sqrt(T)) regret. Section 9 (Open Questions, p. 0:34 of the 2015 JACM version) explicitly reiterates that the adversarial MAB monotone allocation problem (O_tilde(k^{1/3} T^{2/3}) vs O(sqrt(kT))) remains open."
+    },
+    {
+      "citation": "Babaioff, Kleinberg & Slivkins (ACM EC 2013; arXiv:1302.4138)",
+      "title": "Multi-parameter Mechanisms with Implicit Payment Computation",
+      "status": "Gives a general cyclic-monotonicity implicit payment reduction with a multi-parameter bandit application; does not address adversarial EXP3 ex-post monotonicity or O_tilde(sqrt(T)) adversarial monotone allocations."
+    },
+    {
+      "citation": "Devanur & Kakade (ACM EC 2009, pp. 99-106)",
+      "title": "The Price of Truthfulness for Pay-Per-Click Auctions",
+      "status": "Independently introduces truthful pay-per-click MAB auctions and establishes an Omega(T^{2/3}) revenue-loss lower bound for deterministic truthful mechanisms."
+    },
+    {
+      "citation": "Awerbuch & Kleinberg (J. Comput. Syst. Sci., 74(1):97-114, 2008; prelim. STOC 2004)",
+      "title": "Online linear optimization and adaptive routing",
+      "status": "Provides the exploration-separated adversarial bandit primitive used in Babaioff, Sharma & Slivkins (2009, 2014) to obtain O_tilde(k^{1/3} T^{2/3}) ex-post monotone regret."
+    },
+    {
+      "citation": "Gatti, Lazaric & Trovo (2012, citing Slivkins 2011)",
+      "title": "A truthful learning mechanism for contextual multi-slot sponsored search auctions with externalities",
+      "status": "Studies stochastic multi-slot contextual sponsored search auctions; does not address adversarial EXP3 ex-post monotonicity."
+    },
+    {
+      "citation": "Myerson (Math. Oper. Res., 6(1):58-73, 1981) and Archer & Tardos (IEEE FOCS 2001, pp. 482-491)",
+      "title": "Optimal Auction Design / Truthful mechanisms for one-parameter agents",
+      "status": "Foundational equivalence between single-parameter truthfulness and monotonicity of the allocation rule."
+    },
+    {
+      "citation": "Slivkins (Foundations and Trends in Machine Learning, 2019; arXiv:1904.07272)",
+      "title": "Introduction to Multi-Armed Bandits",
+      "status": "Comprehensive textbook survey on multi-armed bandits; does not resolve the adversarial ex-post monotone MAB allocation problem from COLT 2011."
+    }
+  ],
+  "conclusions": {
+    "status_summary": "No prior publication in the queried sources and indexed databases resolves Slivkins (COLT 2011) for adversarial rewards (subject to database coverage limits). We resolve the fixed-table oblivious adversarial specialization of Problem 1 for k = 2 arms: canonical Auer et al. (2002b) mixed gain-form EXP3 is sample-path ex-post monotone whenever eta <= gamma(2-gamma)/(1-gamma), refuting Slivkins's conjecture specifically for canonical mixed gain-form 2-arm EXP3 and achieving O(sqrt(T)) adversarial regret (with anytime monotonicity for deterministic schedules obeying eta_t <= eta*(gamma_t), and truthful-in-expectation payment implementation via Babaioff-Kleinberg-Slivkins with resampling rate mu = 1/(2*sqrt(T))). We also prove that eta*(gamma) is exact for monotonicity of the all-state update maps, exhibit finite-game non-monotonicity witnesses for unmixed gain-form EXP3 (gamma = 0), super-threshold mixed gain-form EXP3 (gamma = 10^-5, eta = 5), and unmixed loss-form EXP3 (gamma = 0), prove one-step state-map non-monotonicity for arbitrarily small x = eta*b2 > 0 at gamma = 0 (at the unique steep root in (0, x/7)), and exhibit an exact k = 3 witness refuting the coordinatewise value-function antitonicity invariant under canonical Auer et al. EXP3 (eta = gamma/3)."
+  }
+}
