@@ -1,0 +1,189 @@
+{
+  "target_problem": {
+    "title": "Open Problem: What is the Complexity of Joint Differential Privacy in Linear Contextual Bandits?",
+    "authors": [
+      "Achraf Azize",
+      "Debabrota Basu"
+    ],
+    "affiliation": "Univ. Lille, Inria, CNRS, Centrale Lille, UMR 9189 - CRIStAL, F-59000 Lille, France",
+    "editors": [
+      "Shipra Agrawal",
+      "Aaron Roth"
+    ],
+    "venue": "Proceedings of Thirty Seventh Conference on Learning Theory (COLT 2024)",
+    "year": 2024,
+    "pmlr_volume": 247,
+    "pages_in_pdf": "1-6",
+    "pages_in_proceedings": "5306-5311",
+    "pmlr_url": "https://proceedings.mlr.press/v247/azize24a.html",
+    "verbatim_open_questions_from_pdf_p2": {
+      "Q1": "Is it possible to derive matching upper and lower bounds on regret, for linear contextual bandits, under JDP and adversarial contexts?",
+      "Q2": "Is JDP achievable for free in this setting?",
+      "Q3": "If not, what is the minimal set of assumptions on context generation to achieve JDP for free?"
+    },
+    "verbatim_vantage_point_question_from_pdf_p4": "Can AdaC-OFUL be adapted to private and adversarial contexts with a negligible cost in the regret? If not, then under which conditions on the context generation, i.e. stochastically generated, and with or without margin/diversity conditions, is it possible to achieve JDP for free?",
+    "verbatim_lower_bound_question_from_pdf_p4": "Thus, we wonder whether the JDP lower bound of He et al. (2022) can be improved by plugging sharper estimation lower bounds under JDP? Is it possible to provide a regret lower bound under JDP using the KL techniques of Azize and Basu (2022, 2024)?"
+  },
+  "sweep_date": "2026-12-07",
+  "novelty_and_overlap_classification": "partial_overlap_on_approximate_JDP_with_nov_dec_2026_preprints_plus_novel_pure_eps_JDP_centered_bucketed_algorithm_and_bounded_action_coupling_and_surrogate_lower_bounds",
+  "concurrent_work_disclosure": "Two late-2026 preprints address approximate (eps, delta)-JDP for free in adversarial linear contextual bandits: (1) Zhou (arXiv:2612.04644, Dec. 2, 2026, Theorem 3.3 and Appendix D; see also Zhou arXiv:2605.23131, May 2026) proves binary-tree-free private rare switching achieving additive O_tilde(d^{5/2} sqrt(log(2/delta))/eps) approximate JDP using AboveThreshold, continuous geometry-dependent weighting, fresh disjoint-block releases, and the same equal-probability survival and unchanged-suffix argument as Lemma 2.4; (2) Saha, Abernethy, Li, and Ziani (arXiv:2611.40126, Nov. 2026, Corollary 20) achieve O_tilde(d sqrt(T) + d^2 sqrt(log(1/delta))/eps) approximate JDP via a zCDP binary-tree online confidence oracle (separating non-adaptive-coalition JDP privacy from adaptive-adversary regret). Neither source establishes pure eps-JDP (delta = 0) for free or uses our centered dyadically bucketed whitened update. Our distinct contributions are: (1) centered bucketed binary-tree-free PMS-AdaC-OFUL achieving pure eps-JDP (delta = 0) for free alongside rho-zCDP and (eps, delta)-JDP with explicit non-asymptotic constants; (2) exact surrogate lower bounds on unit-scale anisotropic arms for deterministic ridge-LinUCB and fresh-noise rare-switching LinUCB (Theorem 2); (3) direct bounded-action JDP sequential-coupling lower bounds across all three privacy models including bounded K = 2 round-robin contexts (Theorem 3); and (4) the exact harmonic privacy prediction-error bound under a realized eigenvalue floor (Proposition 4).",
+  "search_methodology": {
+    "primary_source_verified_verbatim": [
+      "Official PMLR v247 PDF of Azize and Basu (COLT 2024, PMLR 247:5306-5311, 6 pages, read in full)."
+    ],
+    "unresolved_gaps": [
+      "Forward-citation indexing across late 2025-2026 preprints was partially rate-limited or unavailable on some indices (OpenAlex, Zenodo, aiXiv); coverage was supplemented via direct arXiv and PMLR inspection."
+    ],
+    "web_search_queries": [
+      "\"Joint Differential Privacy\" \"Linear Contextual Bandits\" \"Azize\" OR \"Shariff\" OR \"for free\" 2024 2025 2026",
+      "\"What is the Complexity of Joint Differential Privacy in Linear Contextual Bandits\"",
+      "\"Joint Differential Privacy\" \"linear contextual bandits\" \"adversarial contexts\" OR \"AdaC-OFUL\" OR \"tree-based\" 2023 2024 2025 2026",
+      "\"Adversarial Contextual Bandits via Private Online Confidence Oracles\" 2611.40126",
+      "\"2612.04644\" OR \"2605.23131\" OR \"2502.13115\" \"Joint Differential Privacy\" linear contextual bandits",
+      "\"FLIPHAT\" \"Sunrit Chakraborty\" \"Basu\" PMLR 258",
+      "\"He\" \"Zhang\" \"A reduction from linear contextual bandit lower bounds to estimation lower bounds\" Proposition 4.3"
+    ]
+  },
+  "verified_prior_art": [
+    {
+      "citation": "Shariff and Sheffet (NeurIPS 2018, vol. 31, pp. 4296-4306; arXiv:1810.00068)",
+      "title": "Differentially Private Contextual Linear Bandits",
+      "overlap_classification": "PARTIAL_OVERLAP",
+      "evidence_type": "primary_source_verified",
+      "setting": "(eps, delta)-JDP, adversarial contexts, linear contextual bandits.",
+      "key_result": "Introduced JDP for linear contextual bandits; proved standard DP forces Omega(T) linear regret (Claim 13); gave tree-based JDP-LinUCB (Algorithm 1; Corollaries 10 and 12 for Gaussian-shift and Wishart matrix mechanisms) with regret O_tilde(d sqrt(T) + d^{3/4} sqrt(T log(1/delta)) / sqrt(eps)).",
+      "relationship_to_this_work": "Theorem 1 eliminates the sqrt(T)/sqrt(eps) additive privacy term; Theorem 2(a) analyzes the deterministic un-whitened ridge-LinUCB surrogate to expose the structural anisotropic mechanism behind the sqrt(lambda T) regularization barrier (without claiming a lower bound on the randomized Gaussian/Wishart tree mechanisms themselves)."
+    },
+    {
+      "citation": "He, Zhang, and Zhang (ICML 2022, PMLR vol. 162, pp. 8660-8677)",
+      "title": "A Reduction from Linear Contextual Bandits Lower Bounds to Estimations Lower Bounds",
+      "overlap_classification": "PARTIAL_OVERLAP",
+      "evidence_type": "primary_source_verified",
+      "setting": "(eps, delta)-JDP and pure eps-JDP (at delta = 0), stochastic contexts.",
+      "key_result": "Proposition 4.3 establishes a regret lower bound of Omega(sqrt(d T log(K)) + d/(eps + delta)) via reduction to estimation error using a two-Gaussian-action construction (specializing to pure JDP at delta = 0).",
+      "relationship_to_this_work": "Theorem 3 provides a distinct bounded-action direct JDP sequential-coupling proof covering rho-zCDP-JDP, (eps, delta)-JDP, pure eps-JDP, and bounded K = 2 round-robin contexts without unbounded Gaussian actions (while noting the classical Omega(d sqrt(T)) statistical term matches sqrt(dT log K) at K = 2^d)."
+    },
+    {
+      "citation": "Azize and Basu (NeurIPS 2022, vol. 35, pp. 32199-32210; arXiv:2209.02570)",
+      "title": "When Privacy Meets Partial Information: A Refined Analysis of Differentially Private Bandits",
+      "overlap_classification": "PARTIAL_OVERLAP",
+      "evidence_type": "primary_source_verified",
+      "setting": "Pure eps-DP for finite-armed bandits and sequential-coupling lower bounds.",
+      "key_result": "Established refined pure eps-DP algorithms and sequential-coupling minimax lower bounds for finite-armed bandits (linear bandits were subsequently treated in IEEE SaTML 2024).",
+      "relationship_to_this_work": "PMS-AdaC-OFUL extends the adaptive non-overlapping phase + parallel composition blueprint to private adversarial contextual bandits; Theorem 3 adapts sequential coupling directly to JDP."
+    },
+    {
+      "citation": "Azize and Basu (IEEE SaTML 2024, pp. 78-109; arXiv:2309.00557)",
+      "title": "Concentrated Differential Privacy for Bandits",
+      "overlap_classification": "PARTIAL_OVERLAP",
+      "evidence_type": "primary_source_verified",
+      "setting": "rho-zCDP for finite-armed, non-contextual linear, and public stochastic contextual linear bandits.",
+      "key_result": "Closed non-contextual linear bandits under rho-zCDP, proposed AdaC-OFUL (Algorithm 3, using cumulative Gaussian score noise and a strict determinant trigger), and leveraged a realized eigenvalue floor for public stochastic contexts (Theorem 5 and Appendix G).",
+      "relationship_to_this_work": "Theorem 1 extends adaptive-epoch parallel composition to private adversarial contexts via centered bucketed preconditioning (including pure eps-JDP); Theorem 2(b) proves an unconditional lower bound for the fresh-noise per-epoch rare-switching surrogate (explicitly distinguished from Algorithm 3's cumulative score noise); Proposition 4 complements Theorem 5 / Appendix G with an explicit harmonic privacy prediction-error bound."
+    },
+    {
+      "citation": "Zhou (arXiv:2612.04644, Dec. 2, 2026; see also arXiv:2605.23131, May 2026)",
+      "title": "A Simple Weighted Regression for Private Linear Contextual Bandits (and earlier note: When Determinants Are Not Enough: Private Rare Switching)",
+      "overlap_classification": "PARTIAL_OVERLAP",
+      "evidence_type": "primary_source_verified",
+      "setting": "Approximate (eps, delta)-JDP, adversarial linear contextual bandits.",
+      "key_result": "Theorem 3.3 and Appendix D prove binary-tree-free private rare switching achieving an additive O_tilde(d^{5/2} sqrt(log(2/delta))/eps) approximate JDP term using AboveThreshold, continuous geometry-dependent weighting, fresh disjoint-block releases, and the same equal-probability survival and unchanged-suffix argument as Lemma 2.4.",
+      "relationship_to_this_work": "Overlaps on binary-tree-free rare switching and adaptive parallel composition for approximate JDP. Our PMS-AdaC-OFUL uses a distinct centered dyadically bucketed update and additionally establishes pure eps-JDP (delta = 0) for free."
+    },
+    {
+      "citation": "Saha, Abernethy, Li, and Ziani (arXiv:2611.40126, Nov. 2026)",
+      "title": "Adversarial Contextual Bandits via Private Online Confidence Oracles",
+      "overlap_classification": "PARTIAL_OVERLAP",
+      "evidence_type": "primary_source_verified",
+      "setting": "zCDP / approximate (eps, delta)-JDP (non-adaptive coalitions), adaptive adversarial contexts.",
+      "key_result": "Corollary 20 answers Q2 for approximate JDP at O_tilde(d sqrt(T) + d^2 sqrt(log(1/delta))/eps) using a binary-tree zCDP online confidence oracle (explicitly separating non-adaptive-coalition privacy from adaptive-adversary regret).",
+      "relationship_to_this_work": "Overlaps on approximate JDP for free via a binary-tree zCDP oracle. Does not establish pure eps-JDP (delta = 0) for free, binary-tree-free centered bucketed updates, surrogate un-whitened lower bounds (Theorem 2), or bounded-action JDP coupling lower bounds (Theorem 3)."
+    },
+    {
+      "citation": "Chen, Li, Rakhlin, and Simchi-Levi (arXiv:2502.13115, 2025)",
+      "title": "Beyond Covariance Matrix: The Statistical Complexity of Private Linear Regression",
+      "overlap_classification": "PARTIAL_OVERLAP",
+      "evidence_type": "primary_source_verified",
+      "setting": "Central and local private linear regression under unknown covariate distributions, with application to joint and local private linear contextual bandits.",
+      "key_result": "Introduces Information-Weighted Regression and applies it to private linear contextual bandits, reporting rate-optimal sqrt(T) + 1/alpha regret under joint alpha-privacy (near-free JDP) and sqrt(T)/alpha under local alpha-privacy in response to Azize and Basu (2024).",
+      "relationship_to_this_work": "Addresses near-free JDP in the stochastic covariate setting via Information-Weighted Regression; our Theorem 1 treats adversarial adaptive contexts without stochastic covariate assumptions, including pure eps-JDP (delta = 0)."
+    },
+    {
+      "citation": "Hanna, Girgis, Fragouli, and Diggavi (arXiv:2207.03445, 2022)",
+      "title": "Differentially Private Stochastic Linear Bandits: (Almost) for Free",
+      "overlap_classification": "RELATED_BACKGROUND",
+      "evidence_type": "secondary_reference_checked",
+      "setting": "Central, local, and shuffled DP for stochastic (non-contextual) linear bandits.",
+      "key_result": "Achieves O_tilde(sqrt(T) + 1/eps) rates for stochastic linear bandits without adversarial contextual decision sets.",
+      "relationship_to_this_work": "Does not handle private adversarial contextual decision sets A_t under JDP."
+    },
+    {
+      "citation": "Chowdhury and Zhou (ICML 2022, arXiv:2202.05567); Zhou and Chowdhury (arXiv:2302.13945, 2023)",
+      "title": "Shuffle Private Linear Contextual Bandits; On Differentially Private Federated Linear Contextual Bandits",
+      "overlap_classification": "RELATED_BACKGROUND",
+      "evidence_type": "secondary_reference_checked",
+      "setting": "Shuffle-DP and federated DP for linear contextual bandits.",
+      "key_result": "Studies shuffle-model and cross-silo federated privacy for linear contextual bandits.",
+      "relationship_to_this_work": "Distinct trust model (shuffle/federated vs central JDP) and does not eliminate sqrt(T)/sqrt(eps) for adversarial contexts."
+    },
+    {
+      "citation": "Garcelon, Perchet, Pike-Burke, and Pirotta (NeurIPS 2021, arXiv:2010.07778)",
+      "title": "Local Differential Privacy for Regret Minimization in Reinforcement Learning",
+      "overlap_classification": "RELATED_BACKGROUND",
+      "evidence_type": "secondary_reference_checked",
+      "setting": "Local Differential Privacy (LDP) in bandits/RL.",
+      "key_result": "Analyzes LDP regret where multiplicative 1/eps factor on sqrt(T) is unavoidable.",
+      "relationship_to_this_work": "LDP is strictly stronger than JDP and provably cannot achieve privacy for free."
+    },
+    {
+      "citation": "Dubey and Pentland (NeurIPS 2020)",
+      "title": "Differentially-Private Federated Linear Bandits",
+      "overlap_classification": "RELATED_BACKGROUND",
+      "evidence_type": "secondary_reference_checked",
+      "setting": "Federated JDP / cooperative contextual linear bandits (FedUCB).",
+      "key_result": "Uses tree-based / federated noisy sufficient statistics inheriting the Shariff-Sheffet sqrt(T)/sqrt(eps) penalty.",
+      "relationship_to_this_work": "Inherits the un-whitened regularization bottleneck analyzed in Theorem 2."
+    },
+    {
+      "citation": "Roy, Chakraborty, and Basu (AISTATS 2025, PMLR vol. 258)",
+      "title": "FLIPHAT: Joint Differential Privacy for High Dimensional Linear Bandits",
+      "overlap_classification": "RELATED_BACKGROUND",
+      "evidence_type": "primary_source_verified",
+      "setting": "JDP for high-dimensional sparse stochastic linear contextual bandits.",
+      "key_result": "Episodic forgetting and noisy hard thresholding under sparsity and stochastic context assumptions.",
+      "relationship_to_this_work": "Requires sparsity and stochasticity; does not address general dense adversarial contexts."
+    },
+    {
+      "citation": "Sarmasarkar (arXiv:2602.00417, Feb. 2026)",
+      "title": "Shuffle and Joint Differential Privacy for Generalized Linear Contextual Bandits",
+      "overlap_classification": "RELATED_BACKGROUND",
+      "evidence_type": "secondary_reference_checked",
+      "setting": "Shuffle-DP and JDP for generalized linear contextual bandits.",
+      "key_result": "Retains the sqrt(T/eps) privacy term under adversarial contexts for GLMs.",
+      "relationship_to_this_work": "Does not eliminate sqrt(T/eps) for adversarial contexts."
+    },
+    {
+      "citation": "Abbasi-Yadkori, Pal, and Szepesvari (NeurIPS 2011, vol. 24)",
+      "title": "Improved Algorithms for Linear Stochastic Bandits",
+      "overlap_classification": "RELATED_BACKGROUND",
+      "evidence_type": "primary_source_verified",
+      "setting": "Non-private linear contextual bandits with adversarial contexts.",
+      "key_result": "Self-normalized bound for vector-valued martingales (Theorem 1), OFUL, and Rarely Switching OFUL.",
+      "relationship_to_this_work": "Theorem 1 is used directly as the non-private martingale concentration building block inside PMS-AdaC-OFUL."
+    },
+    {
+      "citation": "Bun and Steinke (TCC 2016, arXiv:1605.02065); Lyu, Su, and Li (VLDB 2017, arXiv:1603.01699); Dwork and Roth (2014)",
+      "title": "Concentrated Differential Privacy: Simplifications, Extensions, and Lower Bounds; Understanding the Sparse Vector Technique for Differential Privacy; The Algorithmic Foundations of Differential Privacy",
+      "overlap_classification": "RELATED_BACKGROUND",
+      "evidence_type": "primary_source_verified",
+      "setting": "Foundations of zCDP, AboveThreshold (SVT), and Billboard Lemma.",
+      "key_result": "Exact zCDP-to-(eps,delta)-DP conversion, zCDP group privacy, and exact pure-DP AboveThreshold analysis.",
+      "relationship_to_this_work": "Used with self-contained proofs and exact rational/interval checks in proof.md and verify.py."
+    }
+  ],
+  "resolution_summary": {
+    "Q1_status": "bounded_action_direct_coupling_lower_bounds_matching_for_large_T_open_in_additive_d_and_polylog_T",
+    "Q2_status": "pure_eps_JDP_for_free_new_and_centered_bucketed_binary_tree_free_algorithm_alongside_concurrent_approx_JDP_preprints",
+    "Q3_status": "no_context_assumptions_needed_for_T_dependence_plus_harmonic_prediction_error_bound_under_realized_eigenvalue_floor"
+  }
+}
