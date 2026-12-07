@@ -1,0 +1,130 @@
+{
+  "problem_id": "fissler_ziegel_2016_oriented_identification_functions",
+  "problem": "Section 2.1, p. 6 Open Question (immediately following Definition 2.7, 'Orientation', referring to Lemma 2.9(ii), Remark 2.10, and Proposition 3.5) of Tobias Fissler and Johanna F. Ziegel, 'Higher order elicitability and Osband's principle' (arXiv:1503.08123v3; companion preprint to The Annals of Statistics 44(4):1680-1707, 2016; DOI: 10.1214/16-AOS1439; note that the published 2016 journal edition and Section 3.1 of Fissler's 2017 dissertation end Section 2.1 with Remark 2.3 and omit this question): Under which conditions does a k-dimensional identifiable functional T : F -> A subseteq R^k admit an oriented strict F-identification function V : A x O -> R^k (satisfying v^T V_bar(T(F) + s v, F) > 0 <=> s > 0 for all v in S^{k-1}, F in F, and s with T(F) + s v in A), and how does orientability govern the construction of strictly consistent scoring functions (elicitability)?",
+  "verdict": "PARTIAL_OVERLAP",
+  "exact_match": "partial",
+  "step0_sweep_date": "2026-12-07",
+  "angles_completed": ["A", "B", "C", "D", "E"],
+  "no_exact_duplicate_found_in_searched_sources": true,
+  "novelty_scope_breakdown": {
+    "newly_proved_in_this_package": [
+      "Complete zero-regularity k = 1 characterization (Theorem 1): on any convex class F, a surjective strictly 1-identifiable functional T admits an oriented strict identification function iff T is mixture-quasilinear (both strict sublevel and superlevel sets are convex), resolving the discontinuity defect in Steinwart et al. (COLT 2014, Lemma 6) noted by Fissler (2017) without assuming continuity of V, together with an explicit strictly 1-elicitable discontinuous counterexample on Delta_2.",
+      "Exact global and local rank-1 matrix-cone characterization for all k >= 1 (Theorem 2): fiber-spanning zero-smoothness multiplier representation, explicit role of interior-image richness for automatic invertibility of H (with the singular all-ones boundary counterexample H = 1 1^T at x = 0 on Delta_3 over {0, e_1, e_2}), exact uniform-angular-margin criterion (0 notin conv(cl(D_x))), Caratheodory <= (k^2 + 1)-term finite zero-sum obstruction, and simultaneous level-set positive-semidefinite Jacobian condition with explicit continuity hypothesis along varying distributions.",
+      "Sharp thresholds for a universal local-orientability guarantee across compact convex Jacobian polytopes in GL_k^+(R) (Theorem 3 & Proposition 3.1; above the thresholds counterexamples and feasible families coexist): universal local orientability for all 1D fibers (dim L_x <= 1, any k >= 1) via real Jordan form; universal local orientability for every 2D compact convex set/polytope (any number of vertices m >= 3) in GL_2^+(R) via three affinely spanning matrices, simultaneous symmetrization on the full 2D affine hull, and Minkowski R^{2,1} light-cone separation; explicit local-persistence proof from strict anchor-fiber PD to statistical local orientability (Proposition 3.1); and exact sharp local unorientability thresholds at (k = 2, dim L_x = 3) on Delta_6 (explicit integer quadruple J_1..J_4 with exact Diananda copositivity certificate and full-rank 5-term integer rank-1 zero-sum certificate) and at (k = 3, dim L_x = 2) on Delta_6 (explicit integer triple K_1..K_3 with all 10 cubic determinant monomial coefficients >= 8 and full-rank 10-term integer rank-1 zero-sum certificate), both ruling out even discontinuous locally oriented identification functions unconditionally.",
+      "Complete four-way separation of orientability and elicitability for every k >= 2 without regularity assumptions on candidate identification or scoring functions (Theorem 4), lifted to all k >= 3 via an explicit fixed-mass disjoint-outcome-block product lift: (1) vector mean (both); (2) strictly elicitable & locally orientable but NOT globally orientable via the single-shear bounded-vs-unbounded dichotomy and the area-preserving quartic polynomial automorphism psi_4(u, v) = (u - 4(v + u^2)^2, v + u^2) on both int(Delta_3) and P_1(R^2) with P_1-integrable loss ||psi_4^{-1}(x)||^2 - 2 psi_4^{-1}(x)^T y and direct zero-regularity non-orientability and non-order-sensitivity proofs from p_0 = (q_1 + 2 q_2)/3; (3) uniformly globally orientable yet unconditionally NOT elicitable via the rational twisted-helicoid functional on int(Delta_4) with an elementary 4-corner convex-subgradient boundary cancellation proof (zero score regularity); and (4) neither orientable nor elicitable via an endpoint-relabeled twisted helicoid swapping (1/8, 1/8) with the unused report (2, 1/8)."
+    ],
+    "prior_art_partial_overlaps_attributed": [
+      "Tobias Fissler and Johanna F. Ziegel (arXiv:1503.08123v3, Section 2.1, pp. 5-6; companion preprint to Ann. Stat. 44(4):1680-1707, 2016) introduced Definition 2.7 (Orientation, p. 5) and posed the open question (p. 6) citing Lemma 2.9(ii), Remark 2.10, and Proposition 3.5; the published 2016 Ann. Stat. edition (reproduced in Fissler 2017, Section 3.1) ends Section 2.1 with Remark 2.3 and omits that question.",
+      "Ingo Steinwart, Chloe Pasin, Robert C. Williamson, and Siyu Zhang (COLT 2014, PMLR 35:482-526, Lemma 6) gave the fixed-report 1D sign argument under mixture continuity.",
+      "Tobias Fissler (2017 PhD dissertation, 'On Higher Order Elicitability and Some Limit Theorems on the Poisson and Wiener Space', University of Bern) reproduced the published 2016 Ann. Stat. Section 2.1 in Section 3.1 (ending at Remark 2.3), explicitly recorded the sign-flip defect in Steinwart et al. (COLT 2014, Lemma 6), and proved the expected-value multiplier representation under an interior-richness condition (Proposition 3.2.1).",
+      "Timo Dimitriadis, Tobias Fissler, and Johanna F. Ziegel (arXiv:2208.07685, Theorem 4) established the expected-value multiplier representation under an interior-richness condition.",
+      "Rafael M. Frongillo and Ian A. Kash (COLT 2015, PMLR 40:710-727, Theorem 6 and Example 1) established the supporting-subgradient representation of eliciting losses without regularity (Theorem 6, used in Theorem 4(b)) and gave a non-elicitability precedent under a smooth-score restriction (Example 1, contrasted with our zero-regularity twisted-helicoid proof).",
+      "Tobias Fissler and Johanna F. Ziegel (Electronic Journal of Statistics 13(1):1166-1211, 2019; DOI: 10.1214/19-EJS1552; arXiv:1711.09628v1) established equivalence between strict order-sensitivity on line segments of smooth scoring functions and orientation of their gradients, constructed orientable multi-dimensional examples including linear functionals, (mean, variance), and (VaR_alpha, ES_alpha), and noted qualitatively that an oriented identification function need not integrate to a scoring function.",
+      "R. Derr, J. Finocchiaro, and R. C. Williamson (arXiv:2504.18395v1, Lemma 38) established a scalar bounded-measurable integration result.",
+      "Nicolas S. Lambert, David M. Pennock, and Yoav Shoham (ACM EC 2008, DOI: 10.1145/1386790.1386813) and Kent H. Osband (1985 PhD dissertation record, 'Providing Incentives for Better Cost Forecasting', UC Berkeley; cited as a dissertation record without claiming full-text theorem verification) established foundational property-elicitation theory and Osband's principle.",
+      "Tobias Fissler, Jana Hlavinova, and Birgit Rudloff (Finance and Stochastics 25(1):133-165, 2021; DOI: 10.1007/s00780-020-00446-z; arXiv:1907.01306v2) studied oriented selective identification functions for set-valued systemic risk measures (a distinct set-valued concept).",
+      "P. H. Diananda (Proc. Cambridge Philos. Soc. 58:17-25, 1962; DOI: 10.1017/S0305004100036185) proved that every 4x4 copositive matrix decomposes as PSD + entrywise nonnegative, motivating the exact rational copositivity certificate B = S + N in Theorem 3(c)."
+    ]
+  },
+  "pedigree_verification": {
+    "doi": "10.1214/16-AOS1439",
+    "arxiv_id": "1503.08123v3",
+    "open_question_source_edition": "arXiv:1503.08123v3, Section 2.1 (Definition 2.7 on p. 5, open question on p. 6; omitted in published 2016 Annals of Statistics edition, which ends Section 2.1 at Remark 2.3)",
+    "openalex_id": "https://openalex.org/W3101267821",
+    "openalex_cited_by_count": 679,
+    "openalex_2026_citations": 163,
+    "semantic_scholar_paper_id": "46369549f9128b93545efa2c6026b96a996d7711",
+    "semantic_scholar_citation_count": 453,
+    "crossref_cited_by_count": 432,
+    "opencitations_count": 360,
+    "verified_date": "2026-12-07",
+    "venue_tier": "Companion preprint arXiv:1503.08123v3 to The Annals of Statistics 44(4):1680-1707, 2016 (679 OpenAlex citations for W3101267821 as of December 2026, 453 Semantic Scholar citations, 432 Crossref citations, 360 OpenCitations)"
+  },
+  "primary_source": {
+    "authors": [
+      "Tobias Fissler",
+      "Johanna F. Ziegel"
+    ],
+    "title": "Higher order elicitability and Osband's principle",
+    "venue": "arXiv:1503.08123v3 (Section 2.1, pp. 5-6); companion preprint to The Annals of Statistics, 44(4), 1680-1707 (2016)",
+    "year": 2016,
+    "doi": "10.1214/16-AOS1439",
+    "arxiv_id": "1503.08123v3",
+    "arxiv_updated": "2015-09-30",
+    "edition_note": "Definition 2.7 appears on p. 5 and the open question (referencing Lemma 2.9(ii), Remark 2.10, and Proposition 3.5) appears on p. 6 of arXiv:1503.08123v3, Section 2.1. The published 2016 Annals of Statistics edition (reproduced in Fissler's 2017 dissertation, Section 3.1) ends Section 2.1 with Remark 2.3 and omits that question.",
+    "target_claim": "arXiv:1503.08123v3, Section 2.1, p. 6, immediately following Definition 2.7 (Orientation): 'Under some smoothness assumptions, we can give a necessary condition for the orientation of a strict F-identification function V: Assume that the function A -> R^k, x |-> V_bar(x, F) is partially differentiable. If V is oriented then the matrix (partial_l V_bar_r(t, F))_{r,l=1,...,k} is positive semi-definite for all F in F and t = T(F). It appears to be an open question under which conditions there exists an oriented identification function for an identifiable functional. In the light of Lemma 2.9(ii), Remark 2.10 and Proposition 3.5 this would give insight whether the construction of a strictly proper scoring function is possible.'"
+  },
+  "searched_sources": [
+    "Angle A: Primary TeX source of arXiv:1503.08123v3 (Fissler & Ziegel, companion preprint to Ann. Stat. 2016, read verbatim across Sections 1-6; verified against published 2016 Ann. Stat. edition and Section 3.1 of Tobias Fissler's 2017 University of Bern PhD dissertation 'On Higher Order Elicitability and Some Limit Theorems on the Poisson and Wiener Space'), author follow-up Fissler & Ziegel (EJS 2019, arXiv:1711.09628v1, read verbatim around Section 4 and order-sensitivity on line segments), Dimitriadis, Fissler & Ziegel (arXiv:2208.07685, Theorem 4), Fissler, Hlavinova & Rudloff (Finance and Stochastics 2021, arXiv:1907.01306v2), and Derr, Finocchiaro & Williamson (arXiv:2504.18395v1, Lemma 38).",
+    "Angle B: Live citation counts verified via OpenAlex (W3101267821: 679 citations as of December 2026), Semantic Scholar (453 citations), Crossref (432 citations), and OpenCitations (360 citations). Forward arXiv API and web searches covering 2016-2026 literature on oriented identification functions, higher-order elicitability, Osband's principle, and simultaneous positive-definite matrix multipliers.",
+    "Angle C: Exact phrase and formula searches across arXiv API and web for 'oriented identification function', 'oriented strict' + 'identification', 'v^T' + 'T(F) + sv', 'Fissler' + 'Ziegel' + 'oriented' + 'positive semi-definite', '10.1214/16-AOS1439', and '1503.08123'.",
+    "Angle D: Domain sweeps across Annals of Statistics, Electronic Journal of Statistics, Biometrika, Finance and Stochastics, COLT (Steinwart et al. 2014 PMLR 35:482-526; Frongillo & Kash 2015 PMLR 40:710-727), ACM EC (Lambert, Pennock & Shoham 2008), and control/matrix literature on common quadratic Lyapunov functions (Shorten & Narendra, where P is symmetric PD vs. our general non-symmetric multiplier H in GL_k(R)). Full scans of evidencepress.org/sitemap.xml and lefttosolve.com/sitemap.xml (0 relevant hits).",
+    "Angle E: Zenodo REST API (6 explicit queries; 0 relevant hits), GitHub REST API repository search (4 queries; 3 raw hits inspected and confirmed unrelated: SINDy-PI greenhouse control, OOP shipping containers, and empirical BTC-USD calibration), and 2023-2026 arXiv preprints (2504.18395v1 Lemma 38 attributed above; 2603.00968v3 Nash-Sutcliffe loss and 2611.18141v1 canonical divergences inspected verbatim with 0 relevant overlap)."
+  ],
+  "zenodo_search_log": [
+    {"query": "\"oriented identification\"", "total_hits": 5, "relevant_hits": 0},
+    {"query": "\"oriented strict\" AND \"identification\"", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"Fissler\" AND \"oriented\"", "total_hits": 1, "relevant_hits": 0},
+    {"query": "\"16-AOS1439\"", "total_hits": 5, "relevant_hits": 0},
+    {"query": "\"1503.08123\"", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"Osband\" AND \"oriented\"", "total_hits": 1, "relevant_hits": 0}
+  ],
+  "github_and_alt_venue_log": {
+    "github_repo_queries": [
+      {"query": "\"oriented identification\"", "total_count": 2, "relevant_hits": 0},
+      {"query": "\"Fissler\" \"identification function\"", "total_count": 1, "relevant_hits": 0},
+      {"query": "\"1503.08123\"", "total_count": 0, "relevant_hits": 0},
+      {"query": "\"16-AOS1439\"", "total_count": 0, "relevant_hits": 0}
+    ],
+    "evidencepress_sitemap_relevant_hits": 0,
+    "lefttosolve_sitemap_relevant_hits": 0
+  },
+  "closest_prior_art": [
+    {
+      "citation": "Tobias Fissler and Johanna F. Ziegel, 'Higher order elicitability and Osband's principle', arXiv:1503.08123v3 (Section 2.1, p. 6); companion preprint to The Annals of Statistics 44(4):1680-1707, 2016 (DOI: 10.1214/16-AOS1439).",
+      "relationship": "Primary source. Introduces multivariate orientation for k >= 1 (Definition 2.7), states the pointwise-in-F Jacobian PSD necessary condition, links orientation to strict consistency via Lemma 2.9(ii), Remark 2.10, and Proposition 3.5, and explicitly poses the open question addressed here (note: the published 2016 Ann. Stat. edition ends Section 2.1 at Remark 2.3 and omits the question)."
+    },
+    {
+      "citation": "Tobias Fissler, 'On Higher Order Elicitability and Some Limit Theorems on the Poisson and Wiener Space', PhD dissertation, University of Bern, 2017.",
+      "relationship": "PARTIAL OVERLAP (attributed in proof.md): Section 3.1 reproduces the published 2016 Ann. Stat. Section 2.1 (ending at Remark 2.3), explicitly records the sign-flip defect in Steinwart et al. (COLT 2014, Lemma 6), and Proposition 3.2.1 establishes the expected-value multiplier representation under an interior-richness condition."
+    },
+    {
+      "citation": "Timo Dimitriadis, Tobias Fissler, and Johanna F. Ziegel, arXiv:2208.07685 (Theorem 4).",
+      "relationship": "PARTIAL OVERLAP (attributed in proof.md): Theorem 4 establishes the expected-value multiplier representation under an interior-richness condition, closely related to Lemma 2.2."
+    },
+    {
+      "citation": "Tobias Fissler and Johanna F. Ziegel, 'Order-sensitivity and equivariance of scoring functions', Electronic Journal of Statistics 13(1):1166-1211, 2019 (DOI: 10.1214/19-EJS1552; arXiv:1711.09628v1).",
+      "relationship": "PARTIAL OVERLAP (attributed in proof.md): studies strict order-sensitivity on line segments and gradient orientation for smooth scores, constructs explicit orientable multi-dimensional examples (linear functionals, (mean, variance), and (VaR_alpha, ES_alpha)), and notes qualitatively that oriented identification functions need not integrate to scores; does not characterize orientability, establish local GL_k^+ fiber-dimension thresholds, or prove four-way independence without regularity."
+    },
+    {
+      "citation": "Ingo Steinwart, Chloe Pasin, Robert C. Williamson, and Siyu Zhang, 'Elicitation and identification of properties', COLT 2014 (PMLR Vol. 35, pp. 482-526, Lemma 6).",
+      "relationship": "PARTIAL OVERLAP (attributed in proof.md): Lemma 6 gives the fixed-report 1D sign argument under mixture continuity (whose sign-flip defect was noted by Fissler 2017); Theorem 1 gives an exact zero-regularity characterization on arbitrary convex distribution classes."
+    },
+    {
+      "citation": "Rafael M. Frongillo and Ian A. Kash, 'Vector-valued property elicitation', COLT 2015 (PMLR Vol. 40, pp. 710-727, Theorem 6 and Example 1); 'Elicitation complexity of statistical properties', Biometrika 108(4):857-879, 2021 (DOI: 10.1093/biomet/asaa093).",
+      "relationship": "PARTIAL OVERLAP (attributed in proof.md): COLT 2015 Theorem 6 supplies the zero-regularity supporting-subgradient representation used in Theorem 4(b), while Example 1 gives a non-elicitability precedent under a smooth-score restriction (contrasted with our unconditional zero-regularity twisted-helicoid proof)."
+    },
+    {
+      "citation": "R. Derr, J. Finocchiaro, and R. C. Williamson, arXiv:2504.18395v1 (Lemma 38).",
+      "relationship": "PARTIAL OVERLAP (attributed in proof.md): Lemma 38 establishes a scalar bounded-measurable integration result connecting 1D identification and scoring functions."
+    },
+    {
+      "citation": "Tobias Fissler, Jana Hlavinova, and Birgit Rudloff, 'Elicitability and identifiability of set-valued measures of systemic risk', Finance and Stochastics 25(1):133-165, 2021 (DOI: 10.1007/s00780-020-00446-z; arXiv:1907.01306v2).",
+      "relationship": "Constructs oriented selective identification functions for set-valued systemic risk measures using 1D scalar orientation of an underlying scalar risk measure; does not resolve Fissler & Ziegel (arXiv:1503.08123v3)'s vector-valued orientation open question."
+    },
+    {
+      "citation": "Nicolas S. Lambert, David M. Pennock, and Yoav Shoham, 'Eliciting properties of probability distributions', ACM EC 2008 (DOI: 10.1145/1386790.1386813); Kent H. Osband, 'Providing Incentives for Better Cost Forecasting', PhD dissertation record, University of California, Berkeley, 1985; Tilmann Gneiting, 'Making and Evaluating Point Forecasts', JASA 106(494):746-762, 2011 (DOI: 10.1198/jasa.2011.r10138).",
+      "relationship": "Foundational references on point-forecast elicitability, convex level sets, Osband's principle (Osband 1985 cited as a dissertation record without claiming full-text theorem verification), and 1D identification functions."
+    },
+    {
+      "citation": "P. H. Diananda, 'On non-negative forms in real variables some or all of which are non-negative', Proc. Cambridge Philos. Soc. 58:17-25, 1962 (DOI: 10.1017/S0305004100036185).",
+      "relationship": "Classical copositive decomposition COP_4 = PSD_4 + N_4 motivating our exact rational certificate B = S + N for global nonsingularity of the 4-matrix Jacobian polytope in Theorem 3(c)."
+    }
+  ],
+  "novelty_assessment": "PARTIAL_OVERLAP reflects the explicitly attributed prior contributions of Steinwart et al. (COLT 2014, Lemma 6), Fissler (2017, Proposition 3.2.1 and Steinwart sign-flip defect), Dimitriadis, Fissler & Ziegel (arXiv:2208.07685, Theorem 4), Frongillo & Kash (COLT 2015, Theorem 6 and Example 1), Fissler & Ziegel (EJS 2019), Derr, Finocchiaro & Williamson (arXiv:2504.18395v1, Lemma 38), Lambert, Pennock & Shoham (ACM EC 2008), Osband (1985 dissertation record), and Diananda (1962). Across all five Step 0 prior-art angles through 2026-12-07, no prior work was located establishing the zero-regularity k = 1 mixture-quasilinearity equivalence (Theorem 1), the global/local rank-1 matrix-cone characterization with explicit interior-image richness boundary witness and simultaneous local PSD condition (Theorem 2), the sharp universal local-orientability phase transitions for compact convex polytopes in GL_k^+(R) — specifically universal k = 2 2D-polytope orientability via Minkowski R^{2,1} light-cone separation on aff(C) and local persistence (Proposition 3.1) vs. sharp local failure at (k = 2, dim L_x = 3) and (k = 3, dim L_x = 2) (Theorem 3) — or the complete four-way zero-regularity independence of orientability and elicitability across all k >= 2 via the quartic automorphism psi_4, the rational twisted helicoid, the endpoint-relabeled twisted helicoid, and the fixed-mass disjoint-outcome-block product lift (Theorem 4).",
+  "unresolved_gaps": [
+    "Kent H. Osband's 1985 UC Berkeley PhD dissertation ('Providing Incentives for Better Cost Forecasting') is cited as a bibliographic dissertation record without claiming full-text theorem verification.",
+    "OpenAlex batch forward-citation listing returned HTTP 429 after the single-work lookup (W3101267821: 679 citations as of December 2026) succeeded, and GitHub code search requires authentication; 2016-2026 forward coverage was completed via arXiv API, Semantic Scholar, Crossref, OpenCitations, Zenodo API, GitHub repository search, and web search."
+  ],
+  "recall_caveat": "NOT_FOUND for exact duplicates means no prior proof was located in these venues through 2026-12-07; it does not mathematically guarantee absolute novelty in unindexed theses or private manuscripts."
+}
