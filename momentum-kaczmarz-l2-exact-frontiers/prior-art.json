@@ -1,0 +1,119 @@
+{
+  "problem_id": "loizou_richtarik_2020_momentum_kaczmarz_l2_exact",
+  "title": "Exact L2 Stability Frontier, Zero-Slack Spectral & Isotropic Obstruction, Batch-Size-1 Square-Root Acceleration, and Universal Anisotropy Law for Momentum Randomized Kaczmarz and Sketch-and-Project",
+  "anchor_paper": {
+    "authors": [
+      "Nicolas Loizou",
+      "Peter Richtárik"
+    ],
+    "title": "Momentum and stochastic momentum for stochastic gradient, Newton, proximal point and subspace descent methods",
+    "venue": "Computational Optimization and Applications",
+    "volume": "77",
+    "issue": "3",
+    "pages": "653-710",
+    "year": 2020,
+    "doi": "10.1007/s10589-020-00220-z",
+    "arxiv_id": "1712.09677v2",
+    "openalex_id": "W2780752111",
+    "live_citations": {
+      "date_checked": "2026-12-04",
+      "openalex": 244,
+      "crossref": 94,
+      "opencitations": 89
+    },
+    "open_problem_quote": "Also, for any beta the rate is always inferior to that of SGD (beta=0). It is an open problem whether one can prove a strictly better rate for mSGD than for SGD.",
+    "open_problem_location": "arXiv:1712.09677v2 Section 4.1 (immediately after Theorem 1 / Eq. (25)); alongside Theorem 1 (L2 linear convergence restricted to beta < O(lambda_min^+)) and Theorem 3 (sublinear O(1/k) Cesaro convergence on omega + 2*beta < 2)"
+  },
+  "verdict": "NOT_FOUND",
+  "exact_match": "no",
+  "angles_completed": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "evidence": [
+    {
+      "entry_type": "literature",
+      "venue": "A",
+      "url": "https://arxiv.org/abs/1712.09677",
+      "quote": "Also, for any beta the rate is always inferior to that of SGD (beta=0). It is an open problem whether one can prove a strictly better rate for mSGD than for SGD.",
+      "notes": "Loizou & Richtárik (Comput. Optim. Appl. 77(3):653-710, 2020; doi:10.1007/s10589-020-00220-z; arXiv:1712.09677v2). Primary TeX source SHB.tex verified directly. Theorem 1 proves L2 linear convergence only for a_1 + a_2 < 1 (forcing beta < omega*(2-omega)*lambda_min^+/4), Theorem 3 proves only sublinear O(1/k) Cesaro convergence on 0 < omega < 2(1-beta), and Theorem 4 proves O(sqrt(1/lambda_min^+)) acceleration only in L1 (||E[x_k - x_*]||_B^2), not L2 (E[||x_k - x_*||_B^2])."
+    },
+    {
+      "entry_type": "literature",
+      "venue": "B",
+      "url": "https://arxiv.org/abs/1803.05591",
+      "quote": "Proposition 3. For any choice of stepsize delta and momentum alpha in [0,1], there exists T large enough such that for all t >= T, E[f(w_t^HB)] - f(w_*) >= C(kappa, delta, alpha) * exp(-500*t/kappa) (f(w_0) - f(w_*)).",
+      "notes": "Kidambi, Netrapalli, Jain, & Kakade (ICLR 2018, arXiv:1803.05591v2, Lemma 6, proof of Lemma 4, & Proposition 3). Credited explicitly for the 1D orthogonal Bernoulli 4x4-lift quartic characteristic polynomial D(z) = (z - beta)*p_Bern(z) (Lemma 6) and instability sign condition D(1) <= 0 (proof of Lemma 4; with strict negativity D(1) < 0 beyond the threshold, under the dictionary c = 1/lambda, delta*sigma^2 = omega*lambda, alpha = beta). Proposition 3 gives an asymptotic exp(-500*t/kappa) lower bound with a factor-of-500 slack. They do not prove our exact zero-slack strict inequality rho(M_3(omega,beta,lambda)) > max{|beta|, 1-lambda} for all lambda in (0,1), all omega != 0, and all beta in (-1,1)\\{0}, nor the exact isotropic-frame collapse, nor the exact universal stability region D_diamond U E_+, nor batch-size-1 L2 acceleration."
+    },
+    {
+      "entry_type": "literature",
+      "venue": "B",
+      "url": "https://arxiv.org/abs/2206.07553",
+      "quote": "We aim to close the gap between theory and practice by showing that stochastic heavy ball momentum retains the fast linear rate of (deterministic) heavy ball momentum on quadratic optimization problems, at least when minibatching with a sufficiently large batch size.",
+      "notes": "Bollapragada, Chen, & Ward (IMA J. Numer. Anal. 2025, arXiv:2206.07553, Theorem 1.3 & Corollary 3.4) control the expected norm E[||e_k||] (not the mean-square L2 error E[||e_k||^2]), and their minibatch threshold is a sufficient condition for sqrt(kappa) acceleration (not an impossibility claim for smaller batches). They do not prove batch-size-1 L2 acceleration, our exact S_d-symmetry 6x6 reduction, or the universal Kato anisotropy law."
+    },
+    {
+      "entry_type": "literature",
+      "venue": "B",
+      "url": "https://doi.org/10.1016/j.laa.2025.01.024",
+      "quote": "Heavy ball acceleration of the Kaczmarz method with constant parameters has turned out to be difficult to analyze, in particular no accelerated convergence for the L2-error of the iterates has been proven to the best of our knowledge.",
+      "notes": "Lorenz & Winkler (Linear Algebra Appl. 2025, doi:10.1016/j.laa.2025.01.024, arXiv:2307.15435) explicitly confirm that fixed-parameter heavy-ball L2 acceleration for randomized Kaczmarz remained open and therefore switch to adaptive state-dependent momentum parameters. Similarly, Zeng, Han, Su, & Xie (SIAM J. Matrix Anal. Appl. 2024, arXiv:2305.05482, Theorem 4.2) use adaptive parameters rather than fixed (omega, beta)."
+    },
+    {
+      "entry_type": "literature",
+      "venue": "B",
+      "url": "https://arxiv.org/abs/2007.07989",
+      "quote": "Liu, Gao, & Yin (NeurIPS 2020, arXiv:2007.07989) prove SGDM matches SGD convergence guarantees in smooth/nonconvex/strongly convex optimization.",
+      "notes": "Exact-MSE and momentum follow-up literature also reviewed: Richtárik & Takáč (Math. Program. 2020, Thm. 4.8) for the sharp relaxed spectral-class L2 upper bound 1 - omega*(2-omega)*lambda_min^+, extending the unrelaxed bounds of Strohmer & Vershynin (J. Fourier Anal. Appl. 2009, Thms. 2-3) and Gower & Richtárik (SIAM J. Matrix Anal. Appl. 2015, Thm. 4.6) and sharpening Needell, Srebro, & Ward (Math. Program. 2016, §5); Agaskar, Wang, & Lu (IEEE GlobalSIP 2014) for the exact plain-RK lifted second-moment operator S_0 and asymptotic MSE rate; Liu & Wright (SIAM J. Optim. 2016, Thm. 5.1) for Nesterov-style two-sequence accelerated RK; Gitman, Lang, Zhang, & Xiao (NeurIPS 2019, Thms. 3-4) for asymptotic/stationary SGD-with-momentum analysis; and recent momentum/inertial Kaczmarz preprints Kassing & Gess (arXiv:2302.03550), coherent inertial RK (arXiv:2306.08185), Dang et al. (arXiv:2401.06738), Alderman et al. (arXiv:2401.09415), and Zhang, Shi, & Gu (arXiv:2609.36668). None duplicates Theorems 1-4."
+    },
+    {
+      "entry_type": "literature",
+      "venue": "C",
+      "url": "https://arxiv.org/abs/2605.18609",
+      "quote": "Our main technical result (Theorem 1) shows that properly tuned SGD using mini-batch size m and either HBM or NAG momentum attains O((kappa_f/m + sqrt(kappa_f)) log(kappa_f/epsilon)) iteration complexity in the interpolation regime. Note that for m = 1 (no mini-batching) this result essentially recovers the previously mentioned linear convergence for SGD.",
+      "notes": "May 2026 minibatch preprint (arXiv:2605.18609v1, Theorem 1) establishes the sufficient upper bound O((kappa_f/m + sqrt(kappa_f)) log(kappa_f/epsilon)) under interpolation; at m = 1 this upper bound reduces to O(kappa_f log(kappa_f/epsilon)) without claiming impossibility for structured systems at m = 1. Distinct from our Theorem 3 (non-asymptotic batch-size-1 spectral-gap lower bound on all-dimension equiangular coherent systems) and Theorem 4 (universal first-order Kato L2 acceleration at omega = 1, beta = 0+ for irreducible anisotropic systems)."
+    },
+    {
+      "entry_type": "search_log",
+      "venue": "B",
+      "url": "https://api.openalex.org/works?filter=cites:W2780752111&sort=publication_date:desc",
+      "quote": "[SEARCH LOG] OpenAlex forward-citation audit of W2780752111 (244 citing works through December 2026).",
+      "notes": "Search log record (not a paper quotation). Screened forward citations of Loizou & Richtárik (2020) in OpenAlex, Crossref (94), and OpenCitations (89) as of 2026-12-04; recent citing works study adaptive, sparse, tensor, block, or Langevin variants and do not duplicate Theorems 1-4."
+    },
+    {
+      "entry_type": "search_log",
+      "venue": "D",
+      "url": "https://github.com/MaxiWk/Minimal-error-momentum-Bregman-Kaczmarz",
+      "quote": "[SEARCH LOG] GitHub search for 'momentum Kaczmarz' and 'stochastic heavy ball Kaczmarz' returned only the companion repo for Lorenz & Winkler (2025).",
+      "notes": "Search log record (not a paper quotation). Checked optimization trackers, PEPit/AutoLyap context, and GitHub repositories; no exact Lyapunov/Bernstein certificate for Theorems 1-4 located."
+    },
+    {
+      "entry_type": "search_log",
+      "venue": "E",
+      "url": "https://zenodo.org",
+      "quote": "[SEARCH LOG] Web search over site:zenodo.org for Kaczmarz momentum / stochastic heavy ball returned zero matching records (direct Zenodo REST API returned HTTP 403).",
+      "notes": "Search log record (not a paper quotation). Checked arXiv 2024-2026, GitHub, and Zenodo via web search through December 4, 2026; no conflicting preprint or certificate found."
+    }
+  ],
+  "prior_art_credits": [
+    "Richtárik & Takáč (Math. Program. 2020, Thm. 4.8) for the sharp relaxed spectral-class L2 upper bound 1 - omega*(2-omega)*lambda_min^+, extending the unrelaxed bounds of Strohmer & Vershynin (J. Fourier Anal. Appl. 2009, Thms. 2-3) and Gower & Richtárik (SIAM J. Matrix Anal. Appl. 2015, Thm. 4.6) and sharpening Needell, Srebro, & Ward (Math. Program. 2016, §5).",
+    "Agaskar, Wang, & Lu (IEEE GlobalSIP 2014) for the exact plain-RK (beta = 0) lifted second-moment operator S_0 and exact asymptotic MSE convergence rate rho(S_0).",
+    "Liu & Wright (SIAM J. Optim. 2016, Thm. 5.1) for Nesterov-style two-sequence accelerated randomized Kaczmarz.",
+    "Loizou & Richtárik (Comput. Optim. Appl. 77(3):653-710, 2020; doi:10.1007/s10589-020-00220-z; arXiv:1712.09677v2) for the unified mSGD/mRK/mSN/mSPP framework, subspace invariance (Theorem 2), L1 acceleration (Theorem 4), Cesaro O(1/k) bound on omega + 2*beta < 2 (Theorem 3), and the explicit L2 open problem in Section 4.1 after Theorem 1 / Eq. (25).",
+    "Kidambi, Netrapalli, Jain, & Kakade (ICLR 2018, arXiv:1803.05591v2, Lemma 6, proof of Lemma 4, & Proposition 3) for the 1D orthogonal Bernoulli 4x4-lift quartic characteristic polynomial D(z) = (z - beta)*p_Bern(z) (Lemma 6), instability sign condition D(1) <= 0 (proof of Lemma 4; strict negativity beyond the threshold, under c = 1/lambda, delta*sigma^2 = omega*lambda, alpha = beta), and asymptotic exp(-500*t/kappa) lower bound (Proposition 3).",
+    "Gitman, Lang, Zhang, & Xiao (NeurIPS 2019, Thms. 3-4) and Liu, Gao, & Yin (NeurIPS 2020, arXiv:2007.07989) for asymptotic/smooth SGD-with-momentum analyses.",
+    "Bollapragada, Chen, & Ward (IMA J. Numer. Anal. 2025, arXiv:2206.07553, Thm. 1.3 & Cor. 3.4, controlling E[||e_k||] under a sufficient batch threshold) and arXiv:2605.18609v1 (May 2026, Thm. 1, O((kappa_f/m + sqrt(kappa_f)) log(kappa_f/epsilon)) under interpolation) for minibatch heavy-ball acceleration.",
+    "Lorenz & Winkler (Linear Algebra Appl. 2025, doi:10.1016/j.laa.2025.01.024, arXiv:2307.15435) and Zeng, Han, Su, & Xie (SIAM J. Matrix Anal. Appl. 2024, arXiv:2305.05482, Thm. 4.2) for adaptive state-dependent momentum Kaczmarz methods.",
+    "Kassing & Gess (arXiv:2302.03550), coherent inertial RK (arXiv:2306.08185), Dang et al. (arXiv:2401.06738), Alderman et al. (arXiv:2401.09415), and Zhang, Shi, & Gu (arXiv:2609.36668) for related momentum and inertial Kaczmarz follow-up studies."
+  ],
+  "unresolved_gaps": [
+    "Full-text coverage caveat: 2026 IEEE proceeding (doi:10.1109/ISADES69945.2026.11608228) is paywalled and could not be inspected in full text.",
+    "Direct Zenodo REST API returned HTTP 403 (mitigated via web search over site:zenodo.org).",
+    "Semantic Scholar API returned HTTP 429 during citation lookup (mitigated via live OpenAlex, Crossref, and OpenCitations APIs).",
+    "Other paywalled conference/journal articles without public preprints or OpenAlex/arXiv indexing could not be inspected in full text."
+  ],
+  "recall_caveat": "NOT_FOUND means no prior proof was located in these venues; it does not mathematically guarantee novelty."
+}
