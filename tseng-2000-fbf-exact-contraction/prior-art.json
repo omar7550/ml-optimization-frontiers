@@ -1,0 +1,175 @@
+{
+  "problem_id": "tseng_2000_fbf_exact_contraction",
+  "problem": "Exact worst-case 1-step contraction factor, optimal step size, exact Regime-I over-relaxation threshold and symmetry breaking, exact 3-cyclic monotonicity trichotomy against Korpelevich's extragradient method, and strict 2-step submultiplicativity for Tseng's Forward-Backward-Forward (FBF) splitting method (Paul Tseng, SIAM J. Control Optim., Vol. 38, No. 2, pp. 431-446, 2000; DOI 10.1137/S0363012998338806) on monotone inclusions 0 in A(x) + B(x) with A maximally monotone (mu_A-strongly monotone) and B L-Lipschitz (mu_B-strongly monotone).",
+  "verdict": "NOT_FOUND",
+  "exact_match": "no",
+  "step0_sweep_date": "2026-12-03",
+  "angles_completed": ["A", "B", "C", "D", "E"],
+  "no_exact_duplicate_found_in_searched_sources": true,
+  "pedigree_verification": {
+    "doi": "10.1137/S0363012998338806",
+    "crossref_cited_by_count": 1074,
+    "opencitations_coci_count": 983,
+    "semantic_scholar_citation_count": 551,
+    "semantic_scholar_influential_count": 90,
+    "openalex_status": "HTTP 429 Too Many Requests from current IP on 2026-12-03",
+    "verified_date": "2026-12-03",
+    "venue_tier": "SIAM Journal on Control and Optimization (SICON), Vol. 38, No. 2, pp. 431-446, 2000 (1,074 live Crossref citations; 983 live OpenCitations citations; 551 live Semantic Scholar citations)"
+  },
+  "primary_source": {
+    "authors": ["Paul Tseng"],
+    "title": "A Modified Forward-Backward Splitting Method for Maximal Monotone Mappings",
+    "venue": "SIAM Journal on Control and Optimization, Vol. 38, No. 2, pp. 431-446",
+    "year": 2000,
+    "doi": "10.1137/S0363012998338806",
+    "target_claim": "Exact worst-case contraction factor, optimal step size, over-relaxation threshold, comparison against Korpelevich's extragradient method across subdifferential vs. general maximally monotone operators, and multi-step submultiplicativity for Tseng's Forward-Backward-Forward (FBF) splitting method y_k = J_{gamma A}(x_k - gamma B x_k), x_{k+1} = y_k + gamma(B x_k - B y_k)."
+  },
+  "searched_sources": [
+    "Angle A: Bibliographic and metadata verification of Tseng (SICON 2000, DOI 10.1137/S0363012998338806) via Crossref, OpenCitations, and Semantic Scholar (SIAM publisher PDF paywalled), plus full verbatim TeX inspection of primary citing operator-splitting and Lyapunov/PEP works: Malitsky-Tam (SIOPT 2020, arXiv:1808.04162v4), Bot-Csetnek-Vuong (EJOR 2020, arXiv:1808.08084v4), Upadhyaya-Banert-Taylor-Giselsson (arXiv:2302.06713v3 and arXiv:2506.24076v2), and Upadhyaya-Latafat-Giselsson (arXiv:2502.00119v2, specifically background.tex and counterexamples.tex including Example B.2).",
+    "Angle B: Live citation counts reproduced for Tseng (2000) via Crossref (1,074), OpenCitations (983), and Semantic Scholar (551 / 90 influential); OpenAlex returned HTTP 429 on 2026-12-03. Forward arXiv sweep of 2021-2026 papers citing Tseng FBF and extragradient methods (including arXiv:2302.06713v3, 2306.16592v1, 2502.00119v2, 2506.24076v2, 2510.22421v1, 2606.15426v2, 2609.32981v1, 2610.16886v1).",
+    "Angle C: Exact phrase and formula web and arXiv API searches for 'forward-backward-forward' AND ('contraction' OR 'tight' OR 'performance estimation'), '1 - gamma L + gamma', '1/(L + sqrt(mu L))', 'Tseng' AND 'strongly monotone' AND 'Lipschitz' AND ('tight' OR 'exact' OR 'sharp'), and 'extragradient' AND 'strongly monotone' AND 'Lipschitz' AND ('tight' OR 'exact' OR 'contraction factor').",
+    "Angle D: Full GitHub tree audit of PerformanceEstimation/PEPit (branch master: 111 example files, 0 Tseng FBF examples; monotone inclusion examples cover DRS, TOS, PPM, APPM, OG, PEG only), full tree audit of pepflow-lib/PEPFlow (branch main: 333 files, 0 Tseng/FBF/EG files), evidencepress.org/sitemap.xml (10,904 URLs, 0 relevant hits), lefttosolve.com/sitemap.xml (50,000 URLs, 0 relevant hits), rstation.ai/problems/math/papers (28,663 bytes, 0 relevant hits).",
+    "Angle E: Zenodo REST API queried with 8 explicit AND queries (0 total hits across all 8 queries), GitHub repository search for 'forward-backward-forward contraction' (0 repos) and 'Tseng performance estimation' (0 repos), aixiv.science homepage (1,027 bytes, 0 hits) and sitemap.xml (138,993 bytes, 0 hits)."
+  ],
+  "zenodo_search_log": [
+    {"query": "\"forward-backward-forward\" AND \"contraction\"", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"Tseng\" AND \"performance estimation\"", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"extragradient\" AND \"exact contraction\"", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"extragradient\" AND \"tight contraction\"", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"Tseng\" AND \"forward-backward-forward\" AND (\"contraction\" OR \"tight\" OR \"optimal\")", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"Korpelevich\" AND (\"contraction factor\" OR \"3-cyclic\" OR \"cyclic monotonicity\")", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"proximal extragradient\" AND (\"contraction\" OR \"strongly convex\")", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"forward-backward-forward\" AND \"over-relaxation\"", "total_hits": 0, "relevant_hits": 0}
+  ],
+  "github_and_alt_venue_log": {
+    "github_repo_queries": [
+      {"query": "forward-backward-forward contraction", "total_count": 0, "relevant_hits": 0},
+      {"query": "Tseng performance estimation", "total_count": 0, "relevant_hits": 0},
+      {"query": "PEPFlow", "total_count": 11, "relevant_hits": 0, "notes": "Audited pepflow-lib/PEPFlow main branch (333 files): 0 Tseng/FBF/EG files."}
+    ],
+    "pepit_audit": {
+      "repo": "PerformanceEstimation/PEPit (branch master)",
+      "total_examples": 111,
+      "matching_files": [],
+      "relevant_hits": 0,
+      "notes": "Monotone inclusion examples in PEPit include accelerated_proximal_point.py, douglas_rachford_splitting.py, douglas_rachford_splitting_2.py, optimal_strongly_monotone_proximal_point.py, optimistic_gradient.py, optimistic_gradient_refined.py, optimistic_gradient_refined_cocoercive.py, past_extragradient.py, proximal_point.py, and three_operator_splitting.py; none cover Tseng's FBF or exact strongly monotone Korpelevich EG contraction."
+    },
+    "pepflow_audit": {
+      "repo": "pepflow-lib/PEPFlow (branch main)",
+      "files_scanned": 333,
+      "matching_files": [],
+      "relevant_hits": 0
+    },
+    "evidencepress_sitemap": {"urls_scanned": 10904, "relevant_hits": 0},
+    "lefttosolve_sitemap": {"urls_scanned": 50000, "relevant_hits": 0},
+    "rstation_ai": {"url": "https://rstation.ai/problems/math/papers", "bytes_scanned": 28663, "relevant_hits": 0},
+    "aixiv_sitemap": {"bytes_scanned": 138993, "relevant_hits": 0}
+  },
+  "evidence": [
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/2502.00119",
+      "quote": "In particular, consider H = R^2, z^0 = (10, 10), gamma = 1/10, and F(z) = [0, 9; -9, 0] z and T(z) = [0, -4; 4, 0] z ... where C has full rank and spectral radius approx 1.132596, which is greater than one. Therefore, we can conclude that {z^k} diverges.",
+      "notes": "Example B.2 (ex:counterexample:full_eg) of Upadhyaya, Latafat, and Giselsson (Math. Program. 2026, doi:10.1007/s10107-025-02322-0, arXiv:2502.00119v2) exhibits one numerical 2D skew-symmetric divergence example for resolvent Korpelevich EG at gamma*L = 9/10. Credited transparently in proof.md; our Theorem 3(c) strengthens this to a closed-form all-gamma > 0 exponential divergence family (arbitrarily small step size), adds a strongly monotone mu_B > 0 divergence family, and establishes the exact cubic threshold u^3 - 2u^2 + 4u - 2 = 0 for 1-step expansion on a 1/L-cocoercive convex quadratic gradient."
+    }
+  ],
+  "closely_related_prior_work": [
+    {
+      "authors": ["Ernest K. Ryu", "Adrien B. Taylor", "Carolina Bergeling", "Pontus Giselsson"],
+      "title": "Operator Splitting Performance Estimation: Tight contraction factors and optimal parameter selection",
+      "venue": "SIAM Journal on Optimization, Vol. 30, No. 3, pp. 2234-2271",
+      "year": 2020,
+      "arxiv_id": "1812.00146v3",
+      "relationship": "Pioneers SDP-based exact contraction factor analysis for Douglas-Rachford and forward-backward splitting; does not analyze Tseng's FBF, relaxed FBF, or Korpelevich's extragradient method."
+    },
+    {
+      "authors": ["Manu Upadhyaya", "Sebastian Banert", "Adrien B. Taylor", "Pontus Giselsson"],
+      "title": "Automated tight Lyapunov analysis for first-order methods",
+      "venue": "Mathematical Programming, Vol. 209, pp. 133-170",
+      "year": 2025,
+      "doi": "10.1007/s10107-024-02061-8",
+      "arxiv_id": "2302.06713v3",
+      "relationship": "Mentions Tseng (2000) only in conclusions.tex as future work; companion AutoLyap suite (arXiv:2506.24076v2) lists Tseng's FBF for numerical SDP verification but does not derive closed-form exact contraction factors, optimal step sizes, Regime-I over-relaxation thresholds, or the 3-cyclic EG trichotomy."
+    },
+    {
+      "authors": ["Manu Upadhyaya", "Puya Latafat", "Pontus Giselsson"],
+      "title": "A Lyapunov analysis of Korpelevich's extragradient method with fast and flexible extensions",
+      "venue": "Mathematical Programming (published online Jan. 28, 2026)",
+      "year": 2026,
+      "doi": "10.1007/s10107-025-02322-0",
+      "arxiv_id": "2502.00119v2",
+      "relationship": "Studies O(1/k) Lyapunov functions for proximal Korpelevich EG (A = partial g, mu = 0) using 3-cyclic monotonicity (Remark 2.6), gives Example B.1 showing that Lyapunov function does not decrease for Tseng's FBF, and gives Example B.2 showing one numerical 2D skew-symmetric divergence instance of resolvent EG at gamma*L = 9/10. Does not treat strongly monotone contraction rates."
+    },
+    {
+      "authors": ["Quoc Tran-Dinh", "Nghia Nguyen-Trung"],
+      "title": "Revisiting Extragradient-Type Methods: Part 1—Generalizations and Sublinear Convergence Rates",
+      "venue": "Computational Optimization and Applications, Vol. 94, pp. 141-210",
+      "year": 2026,
+      "doi": "10.1007/s10589-025-00727-3",
+      "arxiv_id": "2409.16859",
+      "relationship": "Develops explicit 3-cyclic monotonicity analysis of resolvent extragradient methods for sublinear convergence rates; does not establish the strongly monotone exact contraction trichotomy or Tseng FBF exact contraction."
+    },
+    {
+      "authors": ["Radu I. Bot", "Michael Sedlmayer", "Phan Tu Vuong"],
+      "title": "A Relaxed Inertial Forward-Backward-Forward Algorithm for Solving Monotone Inclusions with Application to GANs",
+      "venue": "Journal of Machine Learning Research, Vol. 24, No. 8, pp. 1-37",
+      "year": 2023,
+      "relationship": "Studies relaxed and inertial variants of Tseng's FBF without deriving exact 1-step worst-case contraction factors, the 2-square certificate boundary lambda_crit, or the exact universal contractive ceiling Lambda."
+    },
+    {
+      "authors": ["Sucheol Lee", "Donghwan Kim"],
+      "title": "Accelerated Algorithms for Stochastic Monotone Inclusions with Fixed Queries",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "arxiv_id": "2609.35631",
+      "relationship": "Lemma D.1 specializes noiselessly to a non-tight linear squared-distance contraction factor 1 - (4/3)*gamma*mu under narrower hypotheses; does not derive exact 1-step contraction factors for Tseng FBF or Proximal EG."
+    },
+    {
+      "authors": ["Eduard Gorbunov", "Nicolas Loizou", "Gauthier Gidel"],
+      "title": "Extragradient Method: O(1/K) Last-Iterate Convergence for Monotone Variational Inequalities and Connections With Cocoercivity",
+      "venue": "AISTATS 2022, PMLR 151:366-402",
+      "year": 2022,
+      "relationship": "PEP-assisted O(1/K) last-iterate convergence for monotone VIs; does not address strongly monotone Tseng FBF or the 3-cyclic EG trichotomy."
+    },
+    {
+      "authors": ["Yang Cai", "Argyris Oikonomou", "Weiqiang Zheng"],
+      "title": "Tight Last-Iterate Convergence of the Extragradient and the Optimistic Gradient Descent-Ascent Algorithm for Constrained Monotone Variational Inequalities",
+      "venue": "ICML 2022",
+      "year": 2022,
+      "arxiv_id": "2204.09228",
+      "relationship": "Tight O(1/K) last-iterate rates for constrained monotone VIs; does not treat strongly monotone Tseng FBF or strongly convex Proximal EG."
+    },
+    {
+      "authors": ["Eduard Gorbunov", "Adrien Taylor", "Gauthier Gidel"],
+      "title": "Last-Iterate Convergence of Optimistic Gradient Method for Monotone Variational Inequalities",
+      "venue": "NeurIPS 2022",
+      "year": 2022,
+      "arxiv_id": "2205.08446",
+      "relationship": "PEP-assisted O(1/K) last-iterate analysis for optimistic gradient; does not treat Tseng FBF."
+    },
+    {
+      "authors": ["Yura Malitsky", "Matthew K. Tam"],
+      "title": "A Forward-Backward Splitting Method for Monotone Inclusions Without Cocoercivity",
+      "venue": "SIAM Journal on Optimization, Vol. 30, No. 2, pp. 1451-1472",
+      "year": 2020,
+      "doi": "10.1137/18M1207260",
+      "arxiv_id": "1808.04162v4",
+      "relationship": "Introduces the single-call Forward-Reflected-Backward (FRB) method as an alternative to Tseng's FBF; proves non-tight R-linear convergence under strong monotonicity."
+    },
+    {
+      "authors": ["Radu Ioan Bot", "Erno Robert Csetnek", "Phan Tu Vuong"],
+      "title": "The forward-backward-forward method from continuous and discrete perspective for pseudo-monotone variational inequalities in Hilbert spaces",
+      "venue": "European Journal of Operational Research, Vol. 287, No. 1, pp. 49-60",
+      "year": 2020,
+      "arxiv_id": "1808.08084v4",
+      "relationship": "Studies Tseng's FBF for pseudo-monotone VIs and establishes linear convergence under strong pseudo-monotonicity using classical non-tight energy inequalities."
+    }
+  ],
+  "novelty_assessment": "No exact duplicate was located across the five searched venues and audited PEP repositories (PEPit, PEPFlow, AutoLyap) for Theorems 1, 2, 3(a), 3(b), and 4 on the 1,074-citation landmark Tseng (2000) algorithm: the universal exact 1-step contraction factor rho_FBF = (1 - gamma L + gamma^2 mu L)/(1 - gamma L + gamma mu) with zero interpolation gap across four nested operator classes, exact optimal step size 1/(L + sqrt(mu L)), exact single-monomial gap over the classical energy bound and unconstrained normal linear operators, exact Regime-I over-relaxation certificate boundary lambda_crit = 2(1 - gamma L + gamma mu)/(1 - gamma^2 L^2 + 2 gamma mu) with optimal pair strictly beating unrelaxed FBF and exact universal contractive ceiling Lambda = 2(1 - gamma mu_B)/(1 - 2 gamma mu_B + gamma^2 L^2), exact 3-cyclic monotonicity equivalence (mu_A = 0) and strict beyond-1/L separation (mu_A > 0) for Proximal Korpelevich EG, and strict 2-step submultiplicativity in arbitrary nonzero Hilbert spaces. Theorem 3(c) explicitly credits and strictly strengthens Example B.2 of Upadhyaya, Latafat, and Giselsson (Math. Program. 2026, doi:10.1007/s10107-025-02322-0, arXiv:2502.00119v2) from one numerical point at gamma L = 9/10 to an all-gamma > 0 analytic divergence theorem, a strongly monotone divergence family, and the exact cubic expansion threshold u^3 - 2u^2 + 4u - 2 = 0 for a 1/L-cocoercive quadratic gradient.",
+  "unresolved_gaps": [
+    "OpenAlex API returned HTTP 429 Too Many Requests from the execution host on 2026-12-03; live citation pedigree was instead reproduced independently via Crossref (1,074), OpenCitations (983), and Semantic Scholar (551 / 90 influential).",
+    "SIAM publisher full-text PDF of Tseng (2000, DOI 10.1137/S0363012998338806) is paywalled; primary verification used Crossref/Semantic Scholar/OpenCitations metadata plus verbatim TeX sources of citing works (Malitsky-Tam 2020, Bot-Csetnek-Vuong 2020, Upadhyaya et al. 2023/2026).",
+    "Exact closed-form contraction for RFBF across (lambda_crit, Lambda), exact tight contraction factor for strongly convex Proximal EG in Theorem 3(b) (where (14) is strictly looser than both the one-cycle pairwise-plus-3-cyclic PEP SDP and the strictly tighter full subdifferential PEP SDP at a = 1, u = 9/10), and exact closed-form K-step contraction for K >= 2 are left as open questions in proof.md Section 6."
+  ],
+  "recall_caveat": "NOT_FOUND means no prior proof of these exact closed-form contraction theorems was located across the five searched venues; it does not mathematically guarantee absence from unindexed or paywalled literature."
+}
