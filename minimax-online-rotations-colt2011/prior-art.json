@@ -1,0 +1,127 @@
+{
+  "problem_id": "kotlowski_warmuth_2011_minimax_rotations",
+  "audit_date": "2026-12-04",
+  "domain": "online_learning_lie_groups_minimax_regret_matrix_analysis",
+  "verdict": "PARTIAL_OVERLAP",
+  "exact_match": false,
+  "angles_completed": ["A", "B", "C", "D", "E"],
+  "no_exact_duplicate_found_in_searched_sources": true,
+  "novelty_scope_breakdown": {
+    "newly_proved_in_this_package": [
+      "Theorem 1 (Universal Tight sqrt(n T) Moreau-Envelope Upper Bound and Anytime sqrt(2 n T)): improves the 2*sqrt(n T) COLT 2010 constant quoted in Kotlowski & Warmuth (2011, p. 821) and matches Hazan-Kale-Warmuth (Machine Learning 104(1):129-148, 2016, whose Section 3.1 describes the 2010 corrigendum's singular-value-clipping projection onto conv(O(n))) via a zero-forgetting sufficient-statistic predictor M_{t-1} = sum_{q<t} y_q x_q^T with closed-form signed-singular-value water-filling onto the parity polytope P_n (unique projected vector, directly addressing Kotlowski-Warmuth Question 2) for all n >= 2, T >= 1, and both G in {SO(n), O(n)} (both input-first and commit-first protocols), plus an explicit anytime schedule achieving sqrt(2 n T).",
+      "Theorem 2 (Spin(n) Von Neumann Entropy, O(n^3)-Arithmetic Closed-Form Spectral Collapse, Breaking sqrt(3 T) at n = 3, and Ball-Carlen-Lieb Schatten-q Phase Transition): directly addresses Questions 1-3 of Kotlowski & Warmuth (COLT 2011) (positioned against Tsuda-Ratsch-Warmuth JMLR 2005 and Arora NeurIPS 2009) using Saunderson-Parrilo-Willsky's size-2^{n-1} Clifford/spinor PSD lift conv(SO(n)) = K_n^*(D_{2^{n-1}}) (arXiv:1403.4914, Thm. 1.3 & Props. 4.1-4.5): proves the universal involution identity K_n(y x^T)^2 = I_{2^{n-1}}, tr(K_n(y x^T)) = 0 for all n >= 2; the exact Frobenius isometry M -> (I_4 + K_3(M))/2 between 3 x 3 unit-norm rank-one matrices {y x^T : x, y in S^2} and rank-2 orthogonal projectors Gr(2, 4) (since K_3 doubles Frobenius distances); the exact closed-form spectral collapse W_t in relint(conv(SO(n))) with s_j = (t_j + prod_{i!=j} t_i)/(1 + prod t_i) (t_i = tanh(eta * sigma_i)) and O(n^3) exact rotation sampling in the exact real-RAM / arithmetic-operation model (assuming exact SVD, scalar tanh, and uniform draws); the Spin-MEW bound V_tilde_T^{SO(n)} <= sqrt(2(n-1)(ln 2) T) strictly breaking sqrt(3 T) at n = 3; and the exact Ball-Carlen-Lieb Schatten-q phase transition between n = 2 (Euclidean q = 2 uniquely optimal on [1, 2], recovering sqrt(T)) and all n >= 3 (infimum 2(n-1)ln 2 as q -> 1+ on (1, 2], attained as unique global minimum on [1, 2] only after adjoining the q = 1 von Neumann entropy endpoint).",
+      "Theorem 3 (Universal Tight-Frame Orthogonal-Complement Lower Bound sqrt((n-1) T), Exact Small Horizons, and O(n) Separation): extending beyond the realizable small-horizon antecedent in Hazan-Kale-Warmuth (Machine Learning 104(1):129-148, 2016, Section 5), gives an elementary 4-line real harmonic tight-frame construction in R^{n-1} paired with an adaptive orthogonal-complement adversary proving V_T^{SO(n)} >= sqrt((n-1) T) for all n >= 2 and all T >= n - 1 (pinning V_T^{SO(n)} within ratio sqrt(n/(n-1)) = 1 + O(1/n) -> 1), exact small-horizon values V_T^{SO(n)} = V_tilde_T^{SO(n)} = T (1 <= T <= n - 1) and V_T^{O(n)} = V_tilde_T^{O(n)} = T (1 <= T <= n), and the O(n) lower bound liminf V_T^{O(n)}/sqrt(T) >= sqrt(n - 1 + 2/pi) (non-asymptotic sqrt((n - 1/2) T)), strictly separating O(2) from SO(2).",
+      "Theorem 4 (General-n Exact 1-Step Formula on All Rank-Deficient States & Exact Critical Horizon V_n^{SO(n)} = V_tilde_n^{SO(n)} = sqrt(n(n-1)) for All n >= 2): extending the n = 3, T <= 3 results (covering both input-first and commit-first special cases, including full-rank 1-step states, commit-first means W_1 = 0, W_2 = (2/sqrt(6)) y_1 x_1^T, scaled proper rotation W_3, and planar tight-frame lower witness yielding V_3^{SO(3)} = V_tilde_3^{SO(3)} = sqrt(6)) in Athanor Lab & Kudriashov (Nov. 2026, rstation.ai/problems/machine_learning/papers/4, Theorems 1-2), proves via the exact perfect-square identity b^2(c - s)^2 >= 0 that V_1^{SO(n)}(M) = V_tilde_1^{SO(n)}(M) = sum_{i=1}^{n-2} sigma_i + sqrt(sigma_{n-1}^2 + 1) on every rank-<= (n-1) matrix M in R^{n x n} (attained in Protocol B by W* = (sigma_{n-1}/sqrt(sigma_{n-1}^2+1)) U V^T in conv(SO(n))), and combines this with the nuclear-norm Moreau envelope at r = sqrt(n/(n-1)) to establish the exact closed form V_n^{SO(n)} = V_tilde_n^{SO(n)} = sqrt(n(n-1)) < n = V_n^{O(n)} = V_tilde_n^{O(n)} for every dimension n >= 4 (and all n >= 2).",
+      "Theorem 5 (Refutation of V_T^{SO(n)} = sqrt((n-1) T) for Every T >= 4 at n = 3 and for All Sufficiently Large T at Every n >= 4): constructs an explicit 3-phase zero-mean martingale adversary using spinor-plane conjugation K_3(R_x(phi) M R_x(-phi)^T) = blockdiag(R_2(phi), I_2) K_3(M) blockdiag(R_2(phi), I_2)^T, proving V_T^{SO(3)} > sqrt(2 T) for every integer T >= 4 (exact T = 4 value >= 1 + (sqrt(2) + 2*sqrt(3) + sqrt(6))/4 > 2*sqrt(2), and a single degree-9 integer polynomial with all 10 shifted coefficients strictly positive at t = 12/5 + v), establishing the non-CLT constant c_3^{Sz}(8/9, 1/18, 1/18) > 1.41509 > sqrt(2), c_3* = c_3^{Sz}(169/200, 49/800, 3/32) > 1.41535 > sqrt(2), and exact Wallis evaluation c_3^W(169/200, 49/800, 3/32) in (1.4160052, 1.4160053), and proving via unconditional block embedding that liminf_{T -> infty} V_T^{SO(n)} / sqrt(T) >= sqrt(n - 3 + (c_3^W)^2) > sqrt(n - 3 + (c_3*)^2) > sqrt(n - 1) for every n >= 3 (hence V_T^{SO(n)} > sqrt((n-1) T) for all sufficiently large T at every n >= 4, partially resolving the higher-dimensional COLT 2011 open problem while exact V_T^{SO(n)} for general n >= 3, T > n remains open)."
+    ],
+    "prior_art_partial_overlaps_attributed": [
+      "W. Kotlowski and M. K. Warmuth (COLT 2011, PMLR 19:821-823 in printed PDF; listed as 821-824 in PMLR bibliographic record) posed the open problem, derived the exact minimax algorithm and regret sqrt(T) for fixed input x_t = e_1 and for n = 2 (SO(2)), and explicitly left open the minimax regret for n > 2 and the question of a proper entropy / Lie-group regularization over SO(n).",
+      "E. Hazan, S. Kale, and M. K. Warmuth (COLT 2010 + 2010 Corrigendum; Machine Learning 104(1):129-148, 2016, DOI 10.1007/s10994-016-5548-x) proved deterministic Omega(T) lower bounds, randomized O(sqrt(n T)) upper bounds (2*sqrt(n T) in COLT 2010 as quoted in Kotlowski & Warmuth 2011 p. 821, tightened to sqrt(n T) in the 2016 journal version, with Section 3.1 describing the 2010 corrigendum's singular-value-clipping projection onto conv(O(n))), and matching Omega(sqrt(n T)) order-optimal lower bounds (with Section 5 providing a realizable small-horizon antecedent).",
+      "Athanor Lab and A. Kudriashov (12 Nov. 2026, https://rstation.ai/problems/machine_learning/papers/4, 'Three rounds of online rotation learning: exact minimax regret in SO(3)', Theorems 1-2) established the n = 3, T <= 3 case including commit-first special cases: their one-step SO(3) proof uses m = r Q x uniformly in x with r Q in conv(SO(3)) and the same perfect-square argument (covering full-rank states as well), their three-round strategy uses commit-first feasible means W_1 = 0, W_2 = (2/sqrt(6)) y_1 x_1^T, and a scaled proper rotation for W_3, and their lower witness uses a planar tight frame with orthogonal signed outcomes, establishing V_1 = V_tilde_1 = 1, V_2 = V_tilde_2 = 2, and V_3 = V_tilde_3 = sqrt(6) for SO(3), while explicitly stating that general horizons T >= 4 in SO(3), the asymptotic constant, and all dimensions n >= 4 remain open. Our Theorem 4 extends the rank-deficient one-step formula and exact critical horizon V_n^{SO(n)} = V_tilde_n^{SO(n)} = sqrt(n(n-1)) < n = V_n^{O(n)} = V_tilde_n^{O(n)} to all dimensions n >= 4, while Theorems 2, 3, and 5 address Spin-MEW breaking sqrt(3 T) at n = 3, universal tight-frame lower bounds for all n >= 2, T >= n - 1, every T >= 4 in SO(3), and strict asymptotic separation liminf V_T^{SO(n)}/sqrt(T) > sqrt(n - 1) for all n >= 3.",
+      "J. Saunderson, P. A. Parrilo, and A. S. Willsky (SIAM J. Optim. 25(3):1314-1343, 2015, DOI 10.1137/14096339X, arXiv:1403.4914; 73 OpenAlex citations) established the parity polytope facet description (arXiv:1403.4914 Section 3) and the size-2^{n-1} Clifford/spinor PSD lift conv(SO(n)) = K_n^*(D_{2^{n-1}}) (Theorem 1.3 and Propositions 4.1-4.5; a spectrahedral shadow / PSD lift distinct from a direct spectrahedral description of conv(SO(n)), while the polar SO(n)^circ is directly a size-2^{n-1} spectrahedron), which we use as the structural foundation for Theorem 2 (Spin-MEW).",
+      "K. Tsuda, G. Ratsch, and M. K. Warmuth (JMLR 6:995-1018, 2005) established the matrix exponentiated-gradient update via von Neumann divergence on PSD density matrices, and R. Arora (NeurIPS 2009, pp. 55-63) studied a rotation-specific von Neumann divergence on SO(n); Theorem 2 applies matrix exponentiated weights on the Saunderson-Parrilo-Willsky Spin(n) PSD lift where K_n(y x^T)^2 = I_{2^{n-1}} gives the closed-form spectral collapse and breaks sqrt(3 T) at n = 3.",
+      "K. Ball, E. A. Carlen, and E. H. Lieb (Invent. Math. 115:463-482, 1994, DOI 10.1007/BF01231769; 388 OpenAlex citations) proved the sharp strong-convexity modulus (q - 1) of (1/2)||rho||_{S_q}^2 for q in (1, 2], which underpins the Schatten-q phase transition in Theorem 2(4).",
+      "Classical foundations explicitly attributed: P. B. Davenport (NASA TN D-4696, 1968) for the 4 x 4 quaternion Wahba matrix K_3(M); C. J. Thompson (J. Math. Phys. 6:1812-1813, 1965, DOI 10.1063/1.1704727; 272 OpenAlex citations) for Golden-Thompson; J. J. Benedetto and M. Fickus (Adv. Comput. Math. 18:357-385, 2003, DOI 10.1023/A:1021323312367; 508 OpenAlex citations) for finite normalized tight frames (we give an elementary 4-line self-contained proof in Lemma 3.1); S. J. Szarek (Studia Math. 58:197-208, 1976, DOI 10.4064/sm-58-2-197-208; 284 OpenAlex citations) and U. Haagerup (Studia Math. 70:231-283, 1981, DOI 10.4064/sm-70-3-231-283; 456 OpenAlex citations) for the optimal 1/sqrt(2) Khintchine constant (we give a self-contained 4-line proof for unweighted Rademacher sums in Lemma 3.2)."
+    ]
+  },
+  "primary_source": {
+    "authors": [
+      "Wojciech Kotlowski",
+      "Manfred K. Warmuth"
+    ],
+    "year": 2011,
+    "title": "Minimax Algorithm for Learning Rotations",
+    "venue": "Proceedings of the 24th Annual Conference on Learning Theory (COLT 2011), PMLR",
+    "volume": "19",
+    "pages": "821-823 (printed PDF); 821-824 (PMLR bibliographic record)",
+    "url": "https://proceedings.mlr.press/v19/kotlowski11b.html",
+    "pdf_url": "http://proceedings.mlr.press/v19/kotlowski11b/kotlowski11b.pdf",
+    "exact_targets": [
+      "COLT 2011 Open Problem (PMLR 19:821-823, p. 823): 'For n = 2, the minimax regret for the fixed instance problem coincides with the minimax of the original rotation problem and the open problem is to determine the minimax regret for dimension n > 2.'",
+      "COLT 2011 Open Problem (PMLR 19:821-822, Questions 1-3): '1. We don't know the proper way to regularize rotations. Is there some kind of entropy defined over SO(n)? ... 2. The parameter space SO(n) is not convex and we don't know the correct way to maintain uncertainty over this space. The algorithm of (Hazan et al., 2010) projects using inequality constraints which means that it forgets information about the past examples. 3. A good on-line algorithm should intuitively exploit the elegant Lie group and Lie algebra connection (via the exponential map)...'"
+    ],
+    "pedigree_gate": {
+      "verified_date": "2026-12-04",
+      "official_colt_open_problem": true,
+      "peer_reviewed_venue": "COLT 2011 Open Problems Session (PMLR Vol. 19, pp. 821-823 in PDF / 821-824 in PMLR record)",
+      "companion_landmark_doi": "10.1137/14096339X",
+      "companion_landmark_openalex_id": "https://openalex.org/W1488782662",
+      "companion_landmark_openalex_cited_by_count": 73,
+      "secondary_landmark_dois_verified": {
+        "10.1007/BF01231769": 388,
+        "10.1023/A:1021323312367": 508,
+        "10.4064/sm-70-3-231-283": 456,
+        "10.4064/sm-58-2-197-208": 284,
+        "10.1063/1.1704727": 272,
+        "10.1007/s10994-016-5548-x": 10
+      },
+      "meets_pedigree_gate": true,
+      "pedigree_basis": "Official COLT 2011 Open Problem (PMLR 19:821-823 in PDF / 821-824 in PMLR record), additionally anchored to Saunderson-Parrilo-Willsky (SIOPT 2015, 73 live OpenAlex citations) and Ball-Carlen-Lieb (Invent. Math. 1994, 388 live OpenAlex citations)."
+    }
+  },
+  "step0_five_angle_audit": {
+    "angle_a_primary_and_author_followups": {
+      "status": "checked_verbatim",
+      "sources_read": [
+        "W. Kotlowski and M. K. Warmuth (2011), Minimax Algorithm for Learning Rotations, COLT 2011, PMLR 19:821-823 in printed PDF / 821-824 in PMLR record (full 3-page PDF extracted and read verbatim).",
+        "J. Saunderson, P. A. Parrilo, and A. S. Willsky (2015), Semidefinite Descriptions of the Convex Hull of Rotation Matrices, SIOPT 25(3):1314-1343, arXiv:1403.4914 (primary TeX source inspected for Theorem 1.3, Section 3, and Propositions 4.1-4.5).",
+        "E. Hazan, S. Kale, and M. K. Warmuth (2010/2016), Learning rotations with little regret, COLT 2010 & Machine Learning 104(1):129-148, DOI 10.1007/s10994-016-5548-x.",
+        "Subsequent matrix-learning papers by Kotlowski & Warmuth (e.g., Nie-Kotlowski-Warmuth, Online PCA with Optimal Regret, JMLR 2016; Kempka-Kotlowski-Warmuth 2019): focus on PSD/subspace PCA and scale-invariant linear models, not minimax regret over SO(n) for n > 2."
+      ],
+      "findings": "Kotlowski & Warmuth (COLT 2011) explicitly leave minimax regret for n > 2 and entropy regularization over SO(n) open; neither author published a resolution for n >= 3."
+    },
+    "angle_b_live_citation_graph_and_citing_papers": {
+      "status": "checked",
+      "database_counts": {
+        "openalex_SPW_2015_W1488782662": 73,
+        "opencitations_SPW_2015": 38,
+        "openalex_HKW_2016_W28319768": 10,
+        "opencitations_HKW_2016": 0
+      },
+      "api_notes": "Live OpenAlex DOI lookups and OpenCitations v2 queries succeeded on 2026-12-04. Bulk OpenAlex title-search filter and Semantic Scholar search endpoints returned HTTP 429 rate-limits; compensated by OpenCitations v2 full citation list for SPW 2015 (38 entries) plus targeted Crossref, arXiv API, and web searches for all citing works of Kotlowski-Warmuth (2011), Hazan-Kale-Warmuth (2010/2016), and Saunderson-Parrilo-Willsky (2015).",
+      "key_citing_papers_audited": [
+        {
+          "authors": "Recent 2020-2026 SPW-2015 citing papers (OpenCitations / arXiv / Crossref)",
+          "year": 2026,
+          "title": "Convex Approach to Optimal Spacecraft Attitude Reorientation (doi:10.2514/1.g008212); Spectral Polyhedra (doi:10.1017/fms.2024.62); Extreme Points of Spectrahedra (arXiv:2410.14889v2); Dimension-Free Descriptions of Convex Sets (arXiv:2307.04230v3); Expanding the reach of quantum optimization with fermionic embeddings (arXiv:2301.01778v3); On extremal points for some vectorial TV seminorms (doi:10.1051/cocv/2025078)",
+          "overlap": "All screened via primary titles/metadata; none study online learning of rotations, Spin-MEW regret, or Kotlowski-Warmuth (2011)."
+        }
+      ]
+    },
+    "angle_c_exact_phrase_and_formula_searches": {
+      "status": "checked",
+      "queries": [
+        "Web search: \"Minimax Algorithm for Learning Rotations\" \"Kotlowski\" OR \"Kotlowski\" \"Warmuth\" citing OR SO(n) OR SO(3)",
+        "Web search: \"online learning of rotations\" OR \"learning rotations\" minimax regret \"SO(n)\" OR \"SO(3)\" 2012..2026",
+        "Web search: (\"online learning\" OR \"minimax regret\") (\"SO(3)\" OR \"SO(n)\" OR \"rotation matrices\") (\"quaternion\" OR \"Davenport\" OR \"Spin\" OR \"Moreau\" OR \"tight frame\")",
+        "arXiv API: all:\"learning rotations\" (8 results, all 2026 LLM quantization/vision, 0 online learning theory)",
+        "arXiv API: all:\"minimax\" AND all:\"SO(n)\" (0 results)",
+        "arXiv API: all:\"online learning\" AND all:\"SO(3)\" (0 results)"
+      ],
+      "findings": "No paper in arXiv or indexed web venues proves V_n^{SO(n)} = sqrt(n(n-1)), the Moreau-envelope sqrt(n T) bound, the O(n^3) Spin-MEW collapse breaking sqrt(3 T), or the strict V_T^{SO(n)} > sqrt((n-1) T) refutation for n >= 3."
+    },
+    "angle_d_domain_databases_and_forums": {
+      "status": "checked",
+      "venues_checked": [
+        "PMLR COLT 2011-2024 Open Problems archive (proceedings.mlr.press/v19/kotlowski11b.html)",
+        "OpenReview, MathOverflow, and web trackers for COLT Open Problems resolution status"
+      ],
+      "findings": "COLT 2011 Open Problem by Kotlowski & Warmuth remains listed without a published resolution for n > 2."
+    },
+    "angle_e_recent_preprints_zenodo_and_repos": {
+      "status": "checked",
+      "venues_checked": [
+        "rStation preprint archive: located Athanor Lab & A. Kudriashov (12 Nov. 2026, https://rstation.ai/problems/machine_learning/papers/4, 'Three rounds of online rotation learning: exact minimax regret in SO(3)'), proving V_3^{SO(3)} = sqrt(6) and the SO(3) 1-step continuation formula while explicitly leaving general-horizon SO(3) (T >= 4), the asymptotic constant, and all dimensions n >= 4 open — credited explicitly in proof.md and novelty_scope_breakdown.",
+        "Zenodo API queries: '\"Minimax Algorithm for Learning Rotations\"' (0 hits), '\"Learning Rotations\" \"SO(3)\"' (5 unrelated physics/materials hits), '\"online learning\" \"SO(n)\"' (5 unrelated hits)",
+        "GitHub / OpenReview / MathOverflow web search for Kotlowski Warmuth Minimax Algorithm for Learning Rotations (0 other matching repos or resolution claims)",
+        "arXiv 2024-2026 recent submissions via arXiv API (sorted descending by submittedDate)"
+      ],
+      "findings": "Partial overlap located on rStation (Athanor Lab & Kudriashov, Nov. 2026, Theorems 1-2) for the n = 3, T <= 3 case (covering both input-first and commit-first special cases, full-rank 1-step continuation, and V_3^{SO(3)} = V_tilde_3^{SO(3)} = sqrt(6)), now explicitly attributed; no prior proof located for all-n >= 4 exact V_n^{SO(n)} = V_tilde_n^{SO(n)} = sqrt(n(n-1)), O(n^3)-arithmetic Spin-MEW breaking sqrt(3 T) at n = 3, the Ball-Carlen-Lieb phase transition, the tight-frame lower bound for all n >= 2, T >= n - 1, or the refutation V_T^{SO(3)} > sqrt(2 T) for all T >= 4 and asymptotic liminf V_T^{SO(n)}/sqrt(T) > sqrt(n - 1) for all n >= 3."
+    }
+  },
+  "unresolved_gaps": [
+    "Semantic Scholar Graph API and bulk OpenAlex filter endpoints returned HTTP 429 during automated querying; individual OpenAlex DOI lookups, Crossref, OpenCitations v2, Zenodo API, arXiv API, and web searches were used to cover all five angles.",
+    "Non-indexed private notes or paywalled book chapters outside Crossref/arXiv/OpenCitations/web search cannot be ruled out."
+  ],
+  "recall_caveat": "NOT_FOUND / no_exact_duplicate_found_in_searched_sources means no prior proof of Theorems 1-5 was located across Angles A-E through 2026-12-04; it does not mathematically guarantee global novelty outside indexed sources."
+}
