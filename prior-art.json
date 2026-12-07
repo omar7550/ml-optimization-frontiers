@@ -1,0 +1,273 @@
+{
+  "schema_version": "step0-prior-art-v2",
+  "sweep_date": "2026-12-07",
+  "problem_slug": "dual_averaging_vs_mirror_descent_exact_frontiers",
+  "problem_title": "Exact Performance Estimation (PEP), Constrained-Face and Lazy-vs-Greedy Divergence Frontiers, Non-Monotonicity Ceilings, Relative-Smoothness Contraction Laws, and Two-Sided Instance-Wise Separations for Nesterov's Dual Averaging (DA/RDA) vs. Mirror Descent (MD/EG)",
+  "exact_match": false,
+  "verdict": "PARTIAL_OVERLAP",
+  "angles_completed": ["A", "B", "C", "D", "E"],
+  "primary_anchors": [
+    {
+      "id": "nemirovski_yudin_1983",
+      "authors": "Arkadi Nemirovski and David Yudin",
+      "year": 1983,
+      "title": "Problem Complexity and Method Efficiency in Optimization",
+      "venue": "John Wiley & Sons (SIAM Review book record DOI)",
+      "url": "https://doi.org/10.1137/1027074"
+    },
+    {
+      "id": "beck_teboulle_2003",
+      "authors": "Amir Beck and Marc Teboulle",
+      "year": 2003,
+      "title": "Mirror descent and nonlinear projected subgradient methods for convex optimization",
+      "venue": "Operations Research Letters, Vol. 31, No. 3, pp. 167-175",
+      "doi": "10.1016/S0167-6377(02)00231-6",
+      "openalex_id": "W2016384870",
+      "openalex_citations_verified_2026_12_07": 1661,
+      "url": "https://doi.org/10.1016/S0167-6377(02)00231-6"
+    },
+    {
+      "id": "nesterov_2009",
+      "authors": "Yurii Nesterov",
+      "year": 2009,
+      "title": "Primal-dual subgradient methods for convex problems",
+      "venue": "Mathematical Programming, Vol. 120, pp. 221-259",
+      "doi": "10.1007/s10107-007-0149-x",
+      "openalex_id": "W2169713291",
+      "openalex_citations_verified_2026_12_07": 1068,
+      "url": "https://doi.org/10.1007/s10107-007-0149-x"
+    },
+    {
+      "id": "xiao_2010",
+      "authors": "Lin Xiao",
+      "year": 2010,
+      "title": "Dual Averaging Methods for Regularized Stochastic Learning and Online Optimization",
+      "venue": "Journal of Machine Learning Research (JMLR), Vol. 11, pp. 2543-2596",
+      "url": "https://jmlr.org/papers/v11/xiao10a.html"
+    }
+  ],
+  "per_theorem_novelty": {
+    "theorem_1_constrained_equivalence_and_two_sided_da_vs_md_separations": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "Subclaim-level attribution: Theorem 1A (interior coincidence, boundary normal-cone accumulation, and its conservative effect on DA) synthesizes McMahan (2011, 2017), Orabona (2019/2023), and Juditsky-Kwon-Moulines (2023, arXiv:1910.13742); Theorem 1B(1)-1B(2) (Euclidean projected GD contraction and the T=1, eta*L=1 smooth convex L/6 PEP rate with Huber extremizer) re-certify via explicit rational LDL^T factorizations results established by Drori-Teboulle (2014, arXiv:1206.3209), Taylor-Hendrickx-Glineur (2017), and Rotaru-Glineur-Patrinos (2024, arXiv:2406.17506).",
+      "novel_contribution": "Theorem 1B(3)-1B(4) and Theorem 1C are new: an explicit closed-form 2D strongly convex L-smooth quadratic on the half-space [0, inf) x R proves an exponential-vs-polynomial Omega((1 - mu/L)^(-2T)/T^2) separation at canonical eta = 1/L where both last-iterate and ergodic constant-step DA remain strictly boundary-pinned at Omega(1/T^2); a 1D smooth convex half-space witness proves exact (h-1)^(-2(T-1)) separation on eta in (1/L, 2/L); and a converse static nonsmooth convex witness f(u,v) = alpha*u + |v - beta*u| proves instance-wise at any prescribed eta > 0 that DA permanently locks onto the optimal boundary face in exact 2*ceil((beta/alpha - 1)/2) steps while MD permanently bounces in a period-2 cycle with non-vanishing ergodic suboptimality (eta/2)*(beta^2 - alpha^2)."
+    },
+    "theorem_2_bregman_relative_smoothness_symmetry_frontiers_and_bwda": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "Relative smoothness, the symmetry coefficient alpha(h), and the 1 + alpha(h) upper descent bound originate in Bauschke-Bolte-Teboulle (MOR 2017); (L, mu)-relative strong convexity, the (1 - mu/L)^k Bregman GD rate, and the exact geometric Bregman-weighted dual-averaging algorithm and rate of Proposition 2C originate in Lu-Freund-Nesterov (SIOPT 2018, arXiv:1610.05708, Algorithm 2 and Theorem 3.2 Eq. (36)); unconstrained NoLips PEP certification for mu = 0 at eta = 1/L was established by Dragomir-Taylor-d'Aspremont-Bolte (Math. Program. 2022).",
+      "novel_contribution": "Theorem 2A establishes the sharp dichotomy between norm smoothness (universal objective monotonicity and, under co-coercivity, Bregman Fejer monotonicity across 0 < eta*L <= 2 for any 1-SC non-quadratic h on X) and L-relative smoothness where single-step monotonicity shrinks strictly to eta*L <= 1 + alpha(h), matched with zero gap at every rational alpha = 1/m in (0, 1) by C^{1,1} asymmetric kernels h_{m^2} exhibiting exact rebound ratio ((eta*L - 1)/alpha)^2 > 1 and at alpha = 0 by 1-step subproblem unboundedness below on (0, inf) for Burg entropy at every 0 < x_0 <= (eta*L - 1)/(eta*b); Theorem 2B proves the symmetry-sharpened contraction (1 - eta*mu)/(1 + alpha(h)*eta*mu) (strict for alpha(h) > 0, 0 < eta*mu < 1) with zero-gap Burg tightness at alpha = 0; and Proposition 2C explicitly applies Lu-Freund-Nesterov Algorithm 2 to cure Theorem 1B(3)'s constrained boundary-pinning bottleneck."
+    },
+    "theorem_3_last_iterate_harmonic_laws_and_concave_da_energy_restoration": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "The piecewise-linear harmonic lower-bound construction in Theorem 3B (a_j = 1/(2*(T+1-j)), active subgradient order, and iterates) is due to Harvey-Liaw-Plan-Randhawa (COLT 2019, arXiv:1812.05217); non-Euclidean stochastic mirror descent last-iterate analysis is covered by Liu-Zhou (2024, arXiv:2312.08531); and exact Euclidean projected-subgradient last-iterate rates are established by Zamani-Glineur (SIOPT 2025, doi:10.1137/24M1717762).",
+      "novel_contribution": "Theorem 3A unifies the exact finite-T harmonic last-iterate upper bound D_h(x*, x_0)/(eta*T) + (eta*G^2/2)*(1 + H_{T-1}) across both constrained non-Euclidean Bregman MD and DA via shifted FTRL suffix potentials; Theorem 3B provides exact closed-form zero-float rational evaluation f_T(x_T) = (eta/4)*(H_T + sum_{m=1}^T m^{-2}) and f_T(xbar_T^{(1)}) = eta*(3/8 + H_T/(8T)) together with simultaneous transfer of Harvey et al.'s witness to DA; and Theorem 3C establishes the smooth DA monotonicity dichotomy (constant-beta constrained DA is universally monotone via normal-cone dissipation <nu_k, x_{k+1}-x_k> <= 0, whereas growing-beta DA has infinite objective rebound) and proves universal monotonicity of the increment-weighted composite energy E_k = f(x_k) + (beta_{k+1} - beta_k)*D_h(x_k, x_0) for every concave regularization schedule."
+    },
+    "theorem_4_rda_vs_proxmd_two_sided_support_phase_transitions": {
+      "classification": "NOVEL",
+      "overlap_summary": "Regularized Dual Averaging (RDA) and empirical sparsity advantages over proximal gradient methods were introduced by Xiao (JMLR 2010), and asymptotic/high-probability manifold identification of RDA was analyzed by Lee-Wright (JMLR 2012) and Chao-Cheng (2019).",
+      "novel_contribution": "Constructs exact deterministic two-sided finite-step phase transitions for the l1-penalized coordinate u separating RDA and ProxMD: (i) an exact threshold at beta/lambda = 1 on F(u,v) = |v - beta*u| + lambda*|u| where ProxMD enters a permanent period-2 false-nonzero penalized-coordinate cycle for every beta > lambda while RDA locks permanently onto u_k = 0 in exact K_zero = 2*ceil((beta/lambda - 1)/2) steps (beating ProxMD on odd steps by 1 + 2*(beta^2 - lambda^2)); and (ii) converse re-activation lockout witnesses on 1D Quadratic Lasso (eta in (1/L, 2/L), exact K_lock = 1 + floor(2*lambda/delta) = Theta(1 + lambda/delta)) and scale-invariant 2D Quadratic Lasso at canonical eta = 1/L (fixed kappa = 2) with exact closed-form net increment m_j and lockout bound K_lb = 1 + floor((2 - c^2)*lambda / (delta_0 + c^2*lambda)), achieving unbounded Theta(q^2) lockout via rational Pythagorean frames c_q = 2q/(q^2+1) while ProxMD re-activates at step 2 with u_2 = delta_0/L > 0."
+    },
+    "theorem_5_entropic_eg_simplex_four_regime_phase_diagram": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "Subclaim-level attribution: Exponentiated Gradient (EG) was introduced by Kivinen-Warmuth (1997) and analyzed on simplex objectives by Li-Cevher (2017); the identical 1D logistic-replicator map p -> p / (p + (1-p)*exp(a*(p-b))) was studied by Chotibut-Falniowski-Misiurewicz-Piliouras (arXiv:1906.02486, Theorem 3.6, establishing the symmetric tau = 2 threshold, unique attracting period-2 cycle, and global basin outside countable preimages of 0; arXiv:1807.06831, Conjecture 3.10, posing the exact asymmetric global convergence threshold 2/(b*(1-b)); and the 2021 Dynamical Systems journal version doi:10.1080/14689367.2020.1795624 cited by Metaxas-Sapsis arXiv:2606.29967 for global convergence at the asymmetric threshold, whose paywalled full text was not inspected). Theorem 5A is a rational-parameterized re-derivation and comparison against Euclidean Projected GD.",
+      "novel_contribution": "Theorem 5B(1) supplies a self-contained 3-line proof via strict convexity of h''(p) = 1/p + 1/(1-p) plus compact logit confinement establishing universal strict 1-step objective decrease f(p_1) < f(p_0) together with global convergence across 0 < eta*A <= 2/(p*(1-p*)) (crediting Chotibut et al. arXiv:1807.06831 Conjecture 3.10 and leaving priority for global convergence relative to their paywalled 2021 journal version open); Theorem 5B(2) proves via exact zero-float rational Taylor-bracketed witnesses that KL Fejer monotonicity strictly fails at step sizes inside (8, 2/(p*(1-p*))) well below the global objective-monotonicity threshold."
+    }
+  },
+  "evidence": [
+    {
+      "venue": "A",
+      "id": "nemirovski_yudin_1983_wiley",
+      "url": "https://doi.org/10.1137/1027074",
+      "summary": "Arkadi Nemirovski and David Yudin (1983), Problem Complexity and Method Efficiency in Optimization, John Wiley & Sons (SIAM Review book record by C. Blair, 1985, Crossref DOI 10.1137/1027074 verified 2026-12-07).",
+      "notes": "Foundational mirror descent framework; does not derive constrained DA vs. MD exponential separations, symmetry-coefficient zero-gap relative-smoothness breakdowns, or KL-vs-objective simplex separations."
+    },
+    {
+      "venue": "A",
+      "id": "beck_teboulle_2003_orl",
+      "url": "https://doi.org/10.1016/S0167-6377(02)00231-6",
+      "summary": "Amir Beck and Marc Teboulle (2003), Mirror descent and nonlinear projected subgradient methods for convex optimization, Operations Research Letters 31(3):167-175 (OpenAlex W2016384870, 1661 citations verified 2026-12-07).",
+      "notes": "Interprets mirror descent as a proximal Bregman projection method and establishes ergodic O(1/sqrt(T)) rates; does not analyze constrained DA vs. MD separations or relative-smoothness breakdowns."
+    },
+    {
+      "venue": "A",
+      "id": "nesterov_2009_mp",
+      "url": "https://doi.org/10.1007/s10107-007-0149-x",
+      "summary": "Yurii Nesterov (2009), Primal-dual subgradient methods for convex problems, Mathematical Programming 120:221-259 (OpenAlex W2169713291, 1068 citations verified 2026-12-07).",
+      "notes": "Introduces Dual Averaging (DA) with dual accumulation and regularizing sequences beta_k; does not establish our constrained strongly convex Omega(1/T^2) boundary-pinning obstruction or increment-weighted composite energy monotonicity E_k."
+    },
+    {
+      "venue": "A",
+      "id": "xiao_2010_jmlr",
+      "url": "https://jmlr.org/papers/v11/xiao10a.html",
+      "summary": "Lin Xiao (2010), Dual Averaging Methods for Regularized Stochastic Learning and Online Optimization, JMLR 11:2543-2596 (JMLR primary page verified HTTP 200).",
+      "notes": "Introduces Regularized Dual Averaging (RDA) and demonstrates empirical sparsity advantages over FOBOS/ProxMD; does not derive our exact two-sided finite-step support-identification and re-activation lockout thresholds."
+    },
+    {
+      "venue": "A",
+      "id": "kivinen_warmuth_1997_ic",
+      "url": "https://doi.org/10.1006/inco.1996.2612",
+      "summary": "Jyrki Kivinen and Manfred K. Warmuth (1997), Exponentiated Gradient versus Gradient Descent for Linear Predictors, Information and Computation 132(1):1-63.",
+      "notes": "Introduces Exponentiated Gradient (EG) and online regret comparisons vs. GD; does not establish our extended global 1-step objective decrease up to 2/(p*(1-p*)) or KL-vs-objective separation."
+    },
+    {
+      "venue": "B",
+      "id": "bauschke_bolte_teboulle_2017_mor",
+      "url": "https://doi.org/10.1287/moor.2016.0817",
+      "summary": "Heinz H. Bauschke, Jerome Bolte, and Marc Teboulle (2017), A Descent Lemma Beyond Lipschitz Gradient Continuity: First-Order Methods Revisited and Applications, MOR 42(2):330-348 (OpenAlex W2551153860, 584 citations verified 2026-12-07).",
+      "notes": "Introduces L-relative smoothness, NoLips, and the symmetry coefficient alpha(h); our Theorem 2A matches their 1 + alpha(h) upper descent bound with zero-gap rational necessity witnesses across all alpha = 1/m and Burg alpha = 0."
+    },
+    {
+      "venue": "B",
+      "id": "lu_freund_nesterov_2018_siopt",
+      "url": "https://doi.org/10.1137/16M1099546",
+      "summary": "Haihao Lu, Robert M. Freund, and Yurii Nesterov (2018), Relatively Smooth Convex Optimization by First-Order Methods, and Applications, SIOPT 28(1):333-354 (arXiv:1610.05708, OpenAlex W2535496140, 528 citations verified 2026-12-07).",
+      "notes": "Introduces (L, mu)-relative strong convexity, proves (1 - mu/L)^k contraction for Bregman GD, and introduces Algorithm 2 and Theorem 3.2 Eq. (36) (directly giving our Proposition 2C weighted dual-averaging scheme and rate); Theorem 2B sharpens their contraction to (1 - eta*mu)/(1 + alpha(h)*eta*mu)."
+    },
+    {
+      "venue": "B",
+      "id": "dragomir_taylor_daspremont_bolte_2022_mp",
+      "url": "https://doi.org/10.1007/s10107-021-01618-1",
+      "summary": "Radu-Alexandru Dragomir, Adrien Taylor, Alexandre d'Aspremont, and Jerome Bolte (2022), Optimal Complexity and Certification of Bregman First-Order Methods, Mathematical Programming 194:947-983 (arXiv:1911.08510v3, OpenAlex W2989762492, 119 citations verified 2026-12-07).",
+      "notes": "Proves O(1/k) optimality and PEP certification for unconstrained NoLips (mu = 0, eta = 1/L); explicitly distinct from our constrained DA vs. MD separations, symmetry-coefficient breakdown witnesses, and EG KL-vs-objective separations."
+    },
+    {
+      "venue": "B",
+      "id": "drori_teboulle_2014_mp",
+      "url": "https://arxiv.org/abs/1206.3209",
+      "summary": "Yoel Drori and Marc Teboulle (2014), Performance of first-order methods for smooth convex minimization: a novel approach, Mathematical Programming 145:451-482 (arXiv:1206.3209v1).",
+      "notes": "Establishes the PEP framework and the smooth convex T=1 optimal rate L/6 with Huber extremizer re-certified in Theorem 1B(2)."
+    },
+    {
+      "venue": "B",
+      "id": "juditsky_kwon_moulines_2023_mp",
+      "url": "https://arxiv.org/abs/1910.13742",
+      "summary": "Anatoli Juditsky, Joon Kwon, and Eric Moulines (2023), Unifying mirror descent and dual averaging (arXiv:1910.13742v4).",
+      "notes": "Explicitly describes interior coincidence, boundary normal-cone accumulation, and its conservative effect on DA (synthesized in Theorem 1A); does not derive our constrained strongly convex Omega(1/T^2) boundary-pinning witness or exact finite-step support-identification phase transitions."
+    },
+    {
+      "venue": "B",
+      "id": "mcmahan_2011_2017_jmlr",
+      "url": "https://jmlr.org/papers/v18/14-428.html",
+      "summary": "H. Brendan McMahan (2011, arXiv:1009.3240v2; 2017, JMLR 18:1-50, arXiv:1403.3465v3), A Survey of Algorithms and Analysis for Adaptive Online Learning (JMLR primary page verified HTTP 200).",
+      "notes": "Surveys equivalence and composite regret relationships between RDA/FTRL and OMD; does not establish our exact static convex minimization two-sided separations or exact finite-step lockout delays."
+    },
+    {
+      "venue": "B",
+      "id": "lee_wright_2012_jmlr",
+      "url": "https://jmlr.org/papers/v13/lee12a.html",
+      "summary": "Sangkyun Lee and Stephen J. Wright (2012), Manifold Identification in Dual Averaging for Regularized Stochastic Online Learning, JMLR 13:2455-2487 (JMLR primary page verified HTTP 200).",
+      "notes": "Establishes asymptotic/high-probability manifold identification for stochastic RDA; distinct from our exact deterministic two-sided finite-step threshold at beta/lambda = 1 and converse 1-step vs. unbounded re-activation lockout."
+    },
+    {
+      "venue": "B",
+      "id": "orabona_2019_2023_book",
+      "url": "https://arxiv.org/abs/1912.13213",
+      "summary": "Francesco Orabona (2019/2023), Online Learning: A Modern Introduction Using Convex Optimization (arXiv:1912.13213v10).",
+      "notes": "Covers FTRL, OMD, and last-iterate suffix-averaging techniques for online learning; does not contain our constrained DA boundary-pinning Omega(1/T^2) obstruction or concave-schedule composite energy E_k."
+    },
+    {
+      "venue": "C",
+      "id": "harvey_liaw_plan_randhawa_2019_colt",
+      "url": "https://arxiv.org/abs/1812.05217",
+      "summary": "Nicholas J. A. Harvey, Christopher Liaw, Yaniv Plan, and Sikander Randhawa (2019), Tight Analyses for Non-Smooth Stochastic Gradient Descent, COLT 2019 (arXiv:1812.05217v1).",
+      "notes": "Supplies the exact triangular max-of-linear witness (a_j = 1/(2*(T+1-j)), active subgradient order, and iterates) used in Theorem 3B; Theorem 3A-3B extends harmonic last-iterate analysis to constrained non-Euclidean Bregman MD and DA with exact rational evaluations for both ergodic averaging conventions."
+    },
+    {
+      "venue": "C",
+      "id": "zamani_glineur_2025_siopt",
+      "url": "https://doi.org/10.1137/24M1717762",
+      "summary": "Moslem Zamani and Francois Glineur (2025), Exact Convergence Rate of the Last Iterate in Subgradient Methods, SIAM Journal on Optimization (arXiv:2307.11134v1; Crossref DOI 10.1137/24M1717762 verified 2026-12-07).",
+      "notes": "Establishes exact Euclidean projected-subgradient last-iterate rates via PEP; does not treat non-Euclidean Bregman DA vs. MD, constrained boundary-pinning separations, or smooth growing-beta DA composite energy restoration."
+    },
+    {
+      "venue": "C",
+      "id": "liu_zhou_2024_last_iterate",
+      "url": "https://arxiv.org/abs/2312.08531",
+      "summary": "Zijian Liu and Zhengyuan Zhou (2024), Revisiting the Last-Iterate Convergence of Stochastic Gradient Methods (arXiv:2312.08531v4).",
+      "notes": "Covers non-Euclidean stochastic mirror descent in its unified last-iterate analysis; complementary to our shifted-FTRL suffix proof for DA, exact rational evaluation of Harvey et al.'s witness, and smooth concave-schedule DA composite energy E_k."
+    },
+    {
+      "venue": "C",
+      "id": "li_cevher_2017_eg",
+      "url": "https://arxiv.org/abs/1705.09628",
+      "summary": "Yen-Huan Li and Volkan Cevher (2017), A General Convergence Result for the Exponentiated Gradient Method (arXiv:1705.09628v1; follow-up Armijo analysis arXiv:1712.08480v1).",
+      "notes": "Establishes general convergence of EG under smoothness and Armijo line search; does not establish our extended global 1-step objective decrease up to 2/(p*(1-p*)) via convexity of h'' or KL-vs-objective separation."
+    },
+    {
+      "venue": "C",
+      "id": "chotibut_etal_2018_maps",
+      "url": "https://arxiv.org/abs/1807.06831",
+      "summary": "Thiparat Chotibut, Fryderyk Falniowski, Michal Misiurewicz, and Georgios Piliouras (2018), Family of chaotic maps from game theory (arXiv:1807.06831v1).",
+      "notes": "Studies the exact 1D replicator/EG map p -> p/(p + (1-p)*exp(a*(p-b))) and poses the asymmetric global convergence threshold 2/(b*(1-b)) as Conjecture 3.10 (journal version: Dynamical Systems 2021, doi:10.1080/14689367.2020.1795624, cited by Metaxas-Sapsis); Theorem 5B(1) gives a self-contained 3-line h''-convexity proof of strict 1-step objective decrease and global convergence without treating priority over the paywalled 2021 journal version as settled."
+    },
+    {
+      "venue": "C",
+      "id": "chotibut_etal_2019_routing",
+      "url": "https://arxiv.org/abs/1906.02486",
+      "summary": "Thiparat Chotibut, Fryderyk Falniowski, Michal Misiurewicz, and Georgios Piliouras (2019), The route to chaos in routing games: When is Price of Anarchy too optimistic? (arXiv:1906.02486v2).",
+      "notes": "Theorem 3.6 establishes the symmetric threshold tau = 2, the unique attracting period-2 cycle, and its global basin outside countable preimages of 0 (re-derived in rational-parameterized form in Theorem 5A)."
+    },
+    {
+      "venue": "C",
+      "id": "chao_cheng_2019_rda",
+      "url": "https://arxiv.org/abs/1909.10072",
+      "summary": "Shih-Kang Chao and Guang Cheng (2019), A generalization of regularized dual averaging and its dynamics (arXiv:1909.10072v1).",
+      "notes": "Studies generalized RDA dynamics and sparse support recovery in stochastic settings; distinct from our exact deterministic finite-step two-sided phase transitions against ProxMD."
+    },
+    {
+      "venue": "D",
+      "id": "goujaud_etal_2022_pepit",
+      "url": "https://github.com/PerformanceEstimation/PEPit",
+      "summary": "Baptiste Goujaud, Celine Moucer, Francois Glineur, Julien Hendrickx, Adrien Taylor, and Aymeric Dieuleveut (2022/2024), PEPit: computer-assisted worst-case analyses of first-order optimization methods in Python (arXiv:2201.04040v2; live GitHub repo inspected 2026-12-07).",
+      "notes": "Live inspection of PEPit/examples/composite_convex_minimization and online_learning confirms NoLips (mu = 0) and Euclidean FTRL regret examples only; no constrained DA vs. MD separation PEP, no symmetry-coefficient relative-smoothness breakdown, no RDA vs. ProxMD support transitions, and no EG KL-vs-objective separation."
+    },
+    {
+      "venue": "D",
+      "id": "upadhyaya_etal_2025_autolyap",
+      "url": "https://github.com/AutoLyap/AutoLyap",
+      "summary": "Manu Upadhyaya, Shuvomoy Das Gupta, Adrien B. Taylor, Sebastian Banert, and Pontus Giselsson (2025), The AutoLyap software suite for computer-assisted Lyapunov analyses of first-order methods (arXiv:2506.24076v2; live GitHub repo inspected 2026-12-07).",
+      "notes": "Live inspection of AutoLyap/autolyap/algorithms confirms Euclidean gradient, proximal, splitting, and extragradient modules only; no Bregman mirror descent, dual averaging, or simplex EG modules exist."
+    },
+    {
+      "venue": "E",
+      "id": "rotaru_glineur_patrinos_2024_gd",
+      "url": "https://arxiv.org/abs/2406.17506",
+      "summary": "Teodor Rotaru, Francois Glineur, and Panagiotis Patrinos (2024), Exact worst-case convergence rates of gradient descent: a complete analysis for all constant stepsizes over nonconvex and convex functions (arXiv:2406.17506v2).",
+      "notes": "Gives exact constant-stepsize gradient-descent rates including the T=1, eta*L=1 L/6 smooth convex baseline re-certified in Theorem 1B(2); does not treat constrained DA vs. MD separations or Bregman symmetry breakdowns."
+    },
+    {
+      "venue": "E",
+      "id": "hendrikx_2024_md_relsmooth",
+      "url": "https://arxiv.org/abs/2404.12213",
+      "summary": "Hadrien Hendrikx (2024), Investigating Variance Definitions for Mirror Descent with Relative Smoothness (arXiv:2404.12213v1).",
+      "notes": "Studies stochastic variance assumptions for relatively smooth MD; does not address deterministic symmetry-coefficient monotonicity breakdown at 1 + alpha(h) or DA vs. MD separations."
+    },
+    {
+      "venue": "E",
+      "id": "aubin_frankowski_korba_leger_2022_md",
+      "url": "https://arxiv.org/abs/2206.08873",
+      "summary": "Pierre-Cyril Aubin-Frankowski, Anna Korba, and Flavien Leger (2022), Mirror Descent with Relative Smoothness in Measure Spaces, with application to Sinkhorn and EM (arXiv:2206.08873v2).",
+      "notes": "Applies relative-smoothness MD to measure spaces, Sinkhorn, and EM; does not derive constrained DA boundary-pinning obstructions or EG KL-vs-objective separations."
+    },
+    {
+      "venue": "E",
+      "id": "hayashi_2026_vector_md",
+      "url": "https://arxiv.org/abs/2602.00634",
+      "summary": "Masahito Hayashi (2026), Trajectory-Wise Certification for Vector-Field Mirror Descent with Deterministic Finite Differences (arXiv:2602.00634v2).",
+      "notes": "Recent 2026 preprint on finite-difference vector-field MD trajectory certification; unrelated to constrained DA vs. MD convex minimization separations, RDA support transitions, or EG KL-vs-objective separations."
+    },
+    {
+      "venue": "E",
+      "id": "metaxas_sapsis_2026_games",
+      "url": "https://arxiv.org/abs/2606.29967",
+      "summary": "Konstantinos Metaxas and Themistoklis P. Sapsis (2026), Risk-Sensitive Learning in Population Games under Extreme Events: Bifurcations and Chaotic Dynamics (arXiv:2606.29967v2).",
+      "notes": "2026 preprint citing Chotibut et al. for the asymmetric replicator threshold 2/(b*(1-b)); priority for Conjecture 3.10 of arXiv:1807.06831 is accordingly documented transparently in Theorem 5B while distinguishing our 3-line h''-convexity proof of strict 1-step objective decrease and KL-vs-objective separation."
+    }
+  ],
+  "unresolved_gaps": [
+    "Crossref REST API returned HTTP 429 rate-limiting on bulk search queries during the 2026-12-07 sweep; individual DOIs (including 10.1137/1027074 and 10.1137/24M1717762) and author lists were verified directly via Crossref single-record lookups, arXiv API, OpenAlex API, JMLR primary pages, and GitHub API.",
+    "Unauthenticated programmatic Zenodo REST API queries returned HTTP 403 during audit verification, so Zenodo coverage could not be independently confirmed via public API without authentication.",
+    "Non-indexed private technical reports, unpublished lecture notes, and paywalled full-text bodies behind publisher walls could not be exhaustively text-mined; in particular, priority between Chotibut et al. (arXiv:1807.06831, Conjecture 3.10) and subsequent non-indexed citations for the asymmetric replicator global-convergence threshold remains open."
+  ],
+  "recall_caveat": "NOT_FOUND or PARTIAL_OVERLAP reflects live verification across arXiv, Crossref single-record lookups, OpenAlex, JMLR, and GitHub (PEPit and AutoLyap) on 2026-12-07; it does not mathematically guarantee absence of an unindexed, Zenodo-only, or paywalled proof."
+}
