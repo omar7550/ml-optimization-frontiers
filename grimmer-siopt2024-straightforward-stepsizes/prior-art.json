@@ -1,0 +1,150 @@
+{
+  "problem": {
+    "slug": "grimmer_2024_straightforward_length23",
+    "title": "Exact Characterization and Full Real-Domain Optimality of Length-2 and Length-3 Straightforward Stepsize Patterns for Smooth Convex Gradient Descent (Grimmer, SIOPT 2024, Section 3.3 Conjecture)",
+    "source_paper": {
+      "authors": ["Benjamin Grimmer"],
+      "title": "Provably Faster Gradient Descent via Long Steps",
+      "journal": "SIAM Journal on Optimization",
+      "volume": 34,
+      "issue": 3,
+      "pages": "2588-2608",
+      "year": 2024,
+      "doi": "10.1137/23M1588408",
+      "arxiv_id": "2307.06324v5",
+      "arxiv_date": "2024-02-05",
+      "url": "https://epubs.siam.org/doi/10.1137/23M1588408",
+      "arxiv_url": "https://arxiv.org/abs/2307.06324",
+      "openalex_id": "W4400786902",
+      "citation_count_openalex": 88,
+      "citation_count_verified_date": "2026-12-03"
+    },
+    "conjecture_location": "Section 3.3 ('Certificates of Straightforwardness Proving Guarantees in Table 1'), page 14 of arXiv:2307.06324v5 (immediately following Theorem 3.3)",
+    "conjecture_verbatim": "Based on numerical exploration, we conjecture that patterns of the form (3 - \\eta, 1.5) are the longest straightforward patterns of length two and (1.5, 5 - \\eta, 1.5) are the longest of length three.",
+    "related_open_question_status": "Distinct from Grimmer's Conjecture 1.1 (asymptotic growth of avg(h) as t -> infinity, resolved/improved by Grimmer-Shu-Wang 2023/2025 to Omega(t^{0.0564}) and by Altschuler-Parrilo 2024/2025 via silver stepsizes in a fixed-horizon non-straightforward analysis)."
+  },
+  "step0_audit": {
+    "cutoff_date": "2026-12-03",
+    "verdict": "NOT_FOUND",
+    "verdict_explanation": "No published paper, preprint, thesis, or repository through December 3, 2026 proves the unrestricted (asymmetric and signed real-domain) halves of Grimmer's Section 3.3 optimality conjecture (sup_{S_2}(h_0 + h_1) = 9/2 with unique closure maximizers (3, 3/2) and (3/2, 3), and sup_{S_3}(h_0 + h_1 + h_2) = 8 with unique closure maximizer (3/2, 5, 3/2) over all of S_3 in R^3), characterizes the positive length-2 straightforwardness region S_2^+ = R_2, or gives an exact analytical straightforwardness certificate for the middle-step-only family (3/2, 5 - eta, 3/2) for all eta in (0, 5). Partial prior art in Grimmer-Shu-Wang (arXiv:2309.09961v2) is credited explicitly below.",
+    "venues_searched": [
+      {
+        "venue": "OpenAlex forward citation graph of W4400786902",
+        "coverage": "All 85 unique citing works indexed on OpenAlex through December 3, 2026 (88 total citations)",
+        "queries": [
+          "https://api.openalex.org/works?filter=cites:W4400786902&per-page=200"
+        ],
+        "findings": "Screened all 85 citing titles and abstracts; inspected full PDFs of all papers touching straightforward stepsize patterns, long-step GD optimality, or low-t PEP optimality."
+      },
+      {
+        "venue": "arXiv (math.OC, cs.LG, cs.NA)",
+        "coverage": "All preprints through December 3, 2026",
+        "queries": [
+          "all:\"straightforward\" AND all:\"stepsize\" AND all:\"Grimmer\"",
+          "all:\"straightforward stepsize\" OR all:\"straightforward patterns\"",
+          "all:\"3 - \\eta\" AND all:\"1.5\" AND all:\"gradient descent\"",
+          "all:\"1.5\" AND all:\"5 - \\eta\" AND all:\"gradient descent\""
+        ],
+        "findings": "No resolution of the full unrestricted Grimmer Section 3.3 Conjecture found."
+      },
+      {
+        "venue": "Zenodo",
+        "coverage": "All records through December 3, 2026",
+        "queries": [
+          "\"straightforward stepsize\" OR \"straightforward patterns\" Grimmer",
+          "\"2307.06324\" gradient descent"
+        ],
+        "findings": "No resolution or partial proof of Section 3.3 Conjecture found."
+      },
+      {
+        "venue": "SIAM / INFORMS / Mathematical Programming / Web Search",
+        "coverage": "Published literature and web through December 3, 2026",
+        "queries": [
+          "\"Provably Faster Gradient Descent via Long Steps\" \"straightforward\" \"conjecture\"",
+          "\"longest straightforward patterns\" Grimmer",
+          "\"Grimmer\" \"straightforward\" \"length two\" OR \"length three\""
+        ],
+        "findings": "Confirmed SIOPT 2024 publication (DOI 10.1137/23M1588408) and Grimmer-Shu-Wang INFORMS J. Optim. 2025 publication (DOI 10.1287/ijoo.2024.0057); no full unrestricted resolution of Section 3.3 Conjecture."
+      },
+      {
+        "venue": "Primary PDF / arXiv metadata inspection",
+        "coverage": "Direct inspection of Grimmer (2307.06324v5), Grimmer-Shu-Wang (2309.09961v2, 2403.14045v4, 2410.16249v2), Zhang-Jiang (2410.12395v2), Ye-Liu (2609.09152v3), Liu et al. (2609.11788v2), Altschuler-Parrilo (2309.07879v1, 2309.16530v1)",
+        "findings": "Verified exact authors, titles, DOIs, and theorem scopes across all related works."
+      }
+    ],
+    "partial_prior_art": [
+      {
+        "authors": ["Benjamin Grimmer"],
+        "title": "Provably Faster Gradient Descent via Long Steps",
+        "venue": "SIAM Journal on Optimization 34(3):2588-2608 (2024), DOI 10.1137/23M1588408; arXiv:2307.06324v5",
+        "url": "https://arxiv.org/abs/2307.06324",
+        "what_it_established": "Theorem 3.2 (pp. 13-14) proved that (3 - eta, 3/2) is straightforward for all eta in (0, 3) via an explicit analytical certificate in S_{h,0,Delta}. Theorem 3.3 (p. 14) provided an exact certificate (explicit exact multiplier tables, with negative entries in gamma) for the single length-3 instance (1.5, 4.9, 1.5) at Delta = 10^{-4}. Section 3.3 (p. 14) posed the optimality of (3 - eta, 1.5) and (1.5, 5 - eta, 1.5) as an open conjecture."
+      },
+      {
+        "authors": ["Benjamin Grimmer", "Kevin Shu", "Alex L. Wang"],
+        "title": "Accelerated Gradient Descent via Long Steps (arXiv:2309.09961v2) / Accelerated Objective Gap and Gradient Norm Convergence for Gradient Descent via Long Steps (INFORMS Journal on Optimization, 2025, DOI 10.1287/ijoo.2024.0057; arXiv:2403.14045v4)",
+        "venue": "arXiv:2309.09961v2 (2023) and INFORMS Journal on Optimization (2025), DOI 10.1287/ijoo.2024.0057; arXiv:2403.14045v4",
+        "url": "https://arxiv.org/abs/2309.09961",
+        "what_it_established": "Resolved Grimmer's asymptotic Conjecture 1.1 with recursive symmetric schedules achieving Omega(t^{0.0564}) average stepsize (and accelerated objective/gradient rates in 2403.14045v4 / INFORMS J. Optim. 2025). Specifically for length 3 in arXiv:2309.09961v2: Lemma 3.1 proved straightforwardness of the uniformly scaled family (1 - eta)(3/2, 5, 3/2) (which approaches the same endpoint (3/2, 5, 3/2)); Theorem 3.4 proved the sharp upper bound h_0 + h_1 + h_2 < 8 restricted to symmetric length-3 patterns (h_0 = h_2); and Propositions 3.4 and 3.6 established the quadratic product obstruction and antecedents of the 1D half-Huber bounds P_4-P_6 (with P_6 corresponding to the cyclic pair (2, 0)). Did NOT characterize S_2^+, did NOT prove the length-2 optimality bound over S_2 subset R^2, did NOT certify the middle-step-only family (3/2, 5 - eta, 3/2) for all eta in (0, 5), and did NOT prove the unrestricted (asymmetric and signed) length-3 upper bound < 8 or uniqueness of (3/2, 5, 3/2) over all of S_3 subset R^3."
+      },
+      {
+        "authors": ["Jason M. Altschuler", "Pablo A. Parrilo"],
+        "title": "Acceleration by Stepsize Hedging I: Multi-Step Descent and the Silver Stepsize Schedule (J. ACM 72(2), Art. 12, pp. 1-38, 2025, DOI 10.1145/3708502; arXiv:2309.07879v1) and Acceleration by Stepsize Hedging II: Silver Stepsize Schedule for Smooth Convex Optimization (Math. Prog. 2024, DOI 10.1007/s10107-024-02164-2; arXiv:2309.16530v1)",
+        "venue": "Journal of the ACM (2025) and Mathematical Programming (2024)",
+        "url": "https://arxiv.org/abs/2309.16530",
+        "what_it_established": "Established O(1/T^{log_2(1+sqrt(2))}) convergence for smooth convex GD (and strongly convex acceleration in Part I) via the Silver Stepsize Schedule using fixed-horizon PEP proofs rather than Grimmer's small-delta cyclic straightforwardness criterion p_{L,D}(delta) <= delta - (sum h_i)/(LD^2) delta^2."
+      },
+      {
+        "authors": ["Antoine Daccache"],
+        "title": "Performance Estimation of the Gradient Method with Fixed Arbitrary Step Sizes",
+        "venue": "Master's thesis, UCLouvain (2019)",
+        "url": "https://dial.uclouvain.be/memoire/ucl/object/thesis:19518",
+        "what_it_established": "Analyzed worst-case fixed-horizon performance f(x_t) - f(x_*) / ||x_0 - x_*||^2 for t = 2 and t = 3 steps of GD on smooth convex functions (and later Eloi 2022, UCLouvain thesis). Studies global fixed-horizon PEP ratios rather than Grimmer's small-delta straightforwardness condition."
+      },
+      {
+        "authors": ["Jason M. Altschuler"],
+        "title": "Greed, Hedging, and Acceleration in Convex Optimization",
+        "venue": "Master's thesis, MIT (2018), Chapter 8",
+        "url": "https://dspace.mit.edu/handle/1721.1/119697",
+        "what_it_established": "Formulated exact small-t minimax optimal fixed-horizon stepsizes for smooth convex GD (solving t = 2, 3 fixed-horizon minimax problems). Distinct from Grimmer's cyclic straightforwardness criterion."
+      },
+      {
+        "authors": ["Zehao Zhang", "Rujun Jiang"],
+        "title": "Accelerated Gradient Descent by Concatenation of Stepsize Schedules",
+        "venue": "arXiv:2410.12395v2 (February 14, 2026; v1 October 2024)",
+        "url": "https://arxiv.org/abs/2410.12395",
+        "what_it_established": "Analyzes acceleration via concatenation of stepsize schedules under fixed-horizon/potential frameworks; does not address Grimmer's Section 3.3 length-2 or length-3 straightforwardness optimality conjectures."
+      },
+      {
+        "authors": ["Benjamin Grimmer", "Kevin Shu", "Alex L. Wang"],
+        "title": "Composing Optimized Stepsize Schedules for Gradient Descent",
+        "venue": "arXiv:2410.16249v2 (2024)",
+        "url": "https://arxiv.org/abs/2410.16249",
+        "what_it_established": "Develops composition machinery for long-step schedules; does not characterize S_2^+ or prove unrestricted length-2/3 straightforwardness optimality."
+      },
+      {
+        "authors": ["Yuhan Ye", "Kaizhao Liu"],
+        "title": "Silver Rate Is (Almost) Optimal for Gradient Descent",
+        "venue": "arXiv:2609.09152v3 (November 19, 2026; v1 September 2026)",
+        "url": "https://arxiv.org/abs/2609.09152",
+        "what_it_established": "Asymptotic lower bounds for predetermined-stepsize gradient descent; does not address Grimmer's Section 3.3 length-2/3 straightforwardness conjecture."
+      },
+      {
+        "authors": ["Yu Liu", "Kang Chen", "Rujun Jiang", "Tianyu Wang"],
+        "title": "Optimal Recursive Composition and Dyadic Phase Laws for Gradient Descent with Predetermined Stepsizes",
+        "venue": "arXiv:2609.11788v2 (September 2026)",
+        "url": "https://arxiv.org/abs/2609.11788",
+        "what_it_established": "Studies recursive composition and dyadic phase laws for predetermined stepsizes; does not address Grimmer's Section 3.3 length-2/3 straightforwardness conjecture."
+      }
+    ]
+  },
+  "resolution_summary": {
+    "status": "COMPLETE_RESOLUTION_WITH_SHARPENING",
+    "main_results": [
+      "Master Reduction Theorem (general t >= 1, real domain h in R^t with S(h) > 0): Any nonnegative flow lambda on {0,...,t}^2 with M_h(lambda) > 0 and c = 2 M_h(lambda) 1 >= 0 lifts directly to an entrywise-nonnegative certificate (lambda, gamma) in S_{h,0,Delta} with an explicit positive real threshold Delta in (0, 1/2] (rational whenever h, lambda are rational).",
+      "Theorem 1 (Complete Positive-Orthant Characterization & Full Real-Domain Optimality for t = 2): Exact iff characterization S_2^+ = R_2 = {(h_0, h_1) > 0 : (h_0 - 1)^2 < 2 h_1 + 1, (h_1 - 1)^2 < 2 h_0 + 1, |(1 - h_0)(1 - h_1)| < 1} (valid in every fixed dimension n >= 1; with signed example (-1/4, 1) in S_2 \\ S_2^+ certified explicitly), and over Grimmer's full real domain S_2 subset R^2, sup_{S_2}(h_0 + h_1) = 9/2 with exact unique boundary maximizers (3, 3/2) and (3/2, 3) on cl(S_2) (sharpening Grimmer's conjecture by identifying both (3 - eta, 3/2) and its time-reversal (3/2, 3 - eta)).",
+      "Theorem 2 (Exact Analytical Certificate for the Middle-Step Family (3/2, 5 - eta, 3/2)): Explicit linear-in-eta nonnegative certificate (lambda(eta), gamma(eta)) in S_{h,0,Delta(eta)} with Delta(eta) = eta / 2^{18} for h = (3/2, 5 - eta, 3/2) for ALL eta in (0, 5) directly as conjectured in Grimmer Section 3.3, certified by exact Mobius-Bernstein positivity of all five leading principal minors over Q(eta).",
+      "Theorem 3 (Unrestricted Full Real-Domain Length-3 Upper Bound & Unique Closure Maximizer): Over Grimmer's full real domain S_3 subset R^3 (for every fixed dimension n >= 2 and in the dimension-free PEP setting), every straightforward h = (h_0, h_1, h_2) in S_3 satisfies h_0 + h_1 + h_2 < 8, and (3/2, 5, 3/2) is the unique maximizer of h_0 + h_1 + h_2 on cl(S_3). Removes both the symmetry restriction of Grimmer-Shu-Wang (2309.09961v2, Thm. 3.4) and any positivity assumption on coordinates by combining 7 explicit 1D witnesses (P_1-P_7), 2 explicit 5-point 2D witnesses (P_8, P_9 via Taylor-Hendrickx-Glineur 2017 Thm. 4), and an exact asymmetric Huber witness phi_{1,b} excluding all signed/zero-coordinate patterns with sum >= 8."
+    ]
+  }
+}
