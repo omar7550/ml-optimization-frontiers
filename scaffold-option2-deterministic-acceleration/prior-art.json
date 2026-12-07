@@ -1,0 +1,124 @@
+{
+  "problem_id": "karimireddy_2020_scaffold_option2_deterministic_acceleration",
+  "problem": "Exact Option I vs. Option II structural separation outside the O(1/(L*K*eta_g)) regime (unconditional eta_g*K*eta_l*L < 6 and Omega(kappa) communication lower bound for Option I), universal K-independent nonlinear Lyapunov convergence of deterministic Periodic-K ProxSkip / SCAFFOLD Option II across eta_l in (0, 1/L] and super-1/L extension (1, u_+(K)), all-period gradient-vs-cocoercive exponential divergence obstruction, and deterministic O(sqrt(kappa) log(1/epsilon)) communication/proximal acceleration with exact 2D parity-block critical-damping and individually strongly convex spectral-radius lower bounds.",
+  "verdict": "PARTIAL_OVERLAP",
+  "exact_match": "partial",
+  "step0_sweep_date": "2026-12-06",
+  "angles_completed": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "no_exact_duplicate_found_in_searched_sources": true,
+  "novelty_scope_breakdown": {
+    "newly_proved_in_this_package": [
+      "Theorem 1(a)-(b): Exact 2-client 1D Schur-Cohn instability law for deterministic SCAFFOLD Option I (Karimireddy et al., ICML 2020) separating Option I from Option II outside the O(1/(L*K*eta_g)) step-size regime: on (L, 0), asymptotic stability forces eta_g*(K*eta_l*L - 1 + (1 - eta_l*L)^K) < 4 (forcing u < u_max(K) <= 5/K for all K >= 4 at eta_g = 1, with asymptotic ceiling c_* solving c + exp(-c) = 5, exponential divergence on (u_max(K), 2), unit-circle oscillation at (K = 5, u = 1), non-convergent fixed point x^t = 1 at K = 4 and (u - 1)^4 = 4*u + 1, and homogeneous (L, L) exponential divergence for u > 2). Combining asymptotic stability / convergence to x_* on (L, L) and (L, 0) / (L, mu) yields the parameter-free universal law eta_g*K*eta_l*L < 6 (mu = 0) and exact strong-convexity lower bound 1 - (6*kappa - 2)/(kappa*(kappa - 1)) > 0 (for all kappa >= 7) over ALL convergent (eta_g, eta_l, K) in (0, infinity)^2 x Z_{>=1}, proving an unconditional Omega(kappa log(1/epsilon)) communication lower bound on F_{mu, L}(R^3)^2 (sharp under mere boundedness at kappa = 7, K = 2, u = 98/67, eta_g = 4489/1764).",
+      "Theorem 2(a)-(c): Exact zero-slack shifted-gradient algebraic identity for Relaxed Periodic-K ProxSkip (equivalent in exact real/rational arithmetic—forward and converse—to deterministic SCAFFOLD Option II for psi = iota_C on H^n), proving global weak Hilbert-space iterate convergence x^t -> x_* (weakly), strong control-variate convergence h^t -> h_*, and ergodic O(1/T) federated objective gap for ALL nonlinear f in F_{0, L}(H), ALL arbitrary proximal operators psi in Gamma_0(H) with nonempty solution set, ALL K >= 1, ALL eta in (0, 1/L], and ALL eta_g in (0, 1] without randomization, momentum, or Hessian similarity.",
+      "Theorem 2(d): Complete all-period gradient-vs-cocoercive separation in dim H >= 2 proving why no cocoercivity-only proof (like randomized ProxSkip's) can yield K-independent convergence for deterministic Periodic-K ProxSkip: for B_a = (L*a/(1 + a^2))*(a*I + J) in C_{1/L}(R^2) and psi = iota_{0}, single-round Lyapunov monotonicity ||u_K - Delta w||^2 <= ||u_0||^2 + ||Delta w||^2 fails for EVERY integer K >= 6 at eta = 1/L (exact Q[i] witnesses for K = 6, 7, 8, 9 plus K >= 10), and the iteration diverges exponentially (|1 - s_K(q)| > 1) for EVERY integer K >= 10 at eta = 1/L (90 exact Q[i] certificates for 10 <= K <= 99 with a = 4/K combined with a self-contained analytic uniform tail bound |s_K(q) - int_0^1 exp(-4*i*t) dt| <= 14/(K*u) giving |1 - s_K(q)| > 53/50 > 1 for ALL u in (0, 1] with K*u >= 100). Moreover, 2-client federated SCAFFOLD Option II on (B_a, 0) diverges exponentially at eta = 1/L, eta_g = 1, K = 30, a = 3/20 (exact Schur-Cohn certificate J < 0).",
+      "Theorem 3(a)-(c): Deterministic O(sqrt(kappa) log(1/epsilon)) communication and proximal acceleration (in squared Lyapunov error Psi^t) for ALL nonlinear f in F_{mu, L}(H) (requiring individual mu-strong convexity of each client f_i in the federated specialization) and ALL psi in Gamma_0(H), giving squared-Lyapunov contraction <= max{1 - (K - 1)/K^2, 1 - 1/(kappa/(K - 1) + H_{K-1} + 2)} <= 1 - 1/(2*sqrt(kappa) + 3) (asymptotically 1 - 1/sqrt(kappa) + O((ln kappa)/kappa) on Psi^t) at eta = 1/L, eta_g = 1, K = ceil(sqrt(kappa)) (kappa >= 4); sharpened 3-line convex-endpoint quadratic contraction bound max{(1 - 1/K)^2, R^{2K} + (1 - 1/K)^2*(1 - R^K)^2} for arbitrary non-commuting quadratics (giving square-root norm contraction 1 - 1/sqrt(kappa) + O(1/kappa) on sqrt(Psi^t)); exact 2-client 2D parity-block lower bound (common-smoothness parameter kappa = L/mu = m^2 + 1, average Hessian condition number m^2; critical-damping phase transition at K_crit = (sqrt(kappa) + 1)/2 with continuous minimum spectral radius 1 - 1/sqrt(kappa) and strictly nonreal complex-conjugate slowdown sqrt((1 - 1/kappa)*(1 - 1/K)) for K > K_crit); and a rigorous asymptotic spectral-radius lower bound rho(M_odd^(mu)) > 1 - 2/sqrt(kappa) - 1/kappa for all K >= 1, kappa >= 2 on the individually mu-strongly convex 2D counterpart.",
+      "Theorem 4(a)-(c): Explicit all-K super-1/L nonlinear convergence extension of Periodic-K ProxSkip / SCAFFOLD Option II for eta*L in (1, u_+(K)) where P_K(u) = (K - 3)*u^2 - (3*K - 5)*u + 2*K > 0 (e.g. u_+(2) = (sqrt(17) - 1)/2, u_+(3) = 3/2, and the closed-form rational step size u = (K + 4)/(K + 2) > 1 satisfying (K + 2)^2*P_K(u) = 6*K - 8 > 0 for every K >= 2), with exact reserve fraction epsilon = P_K(u)/(2*(1 + u - u^2)) in (0, 1); exact K = 2 quartic single-round Lyapunov ceiling 4*(u - 1)^4 + u^2 = 4 and u >= 2 homogeneous obstruction; and exact general-eta_g stability frontier at u = 1 showing det(M_odd) = c^2*(1 - 1/K) and det(M_even) = s^2*(1 - 1/K) are independent of eta_g, with both parity blocks strictly Schur-stable for all finite m >= 1 iff 0 < eta_g <= 2 and the combined family (including homogeneous (L, L)) Schur-stable iff 0 < eta_g < 2 (plus the odd-K over-relaxation ceiling u < 1 + ((2 - eta_g)/eta_g)^{1/K})."
+    ],
+    "prior_art_partial_overlaps_attributed": [
+      "S. A. Alghunaim (arXiv:2302.00620, Sections 3.2-3.3, Eqs. (16a)-(16c), 'Local Exact-Diffusion for Decentralized Optimization: Tight Analysis and Relation to Scaffold') explicitly identified the same federated round map as uncompressed FedGATE (F. Haddadpour, M. M. Kamani, A. Mokhtari, and M. Mahdavi, AISTATS 2021) under the parameter identification (alpha, tau, alpha*gamma, delta_i) = (eta, K, eta_g, h_i), and at eta_g = 1 as VRL-SGD (X. Liang, S. Shen, J. Liu, Z. Pan, E. Chen, and Y. Cheng, arXiv:1912.12844) and centralized Local Exact-Diffusion with beta = 1/K. Our work explicitly credits this prior federated round-map identification and contributes: (i) sharper step-size and rate guarantees including the deterministic nonlinear O(sqrt(kappa) log(1/epsilon)) acceleration theorem at K = ceil(sqrt(kappa)), eta = 1/L; (ii) the arbitrary-proximal Hilbert-space extension (psi in Gamma_0(H)) with universal nonlinear weak convergence and O(1/T) ergodic gap; (iii) the super-1/L step-size frontier P_K(u) > 0, K = 2 quartic boundary, and general-eta_g parity frontier; and (iv) the explicit Option I Omega(kappa log(1/epsilon)) lower bound, all-period gradient-vs-cocoercive obstruction, and 2D critical-damping / individually strongly convex lower bounds.",
+      "S. P. Karimireddy, S. Kale, M. Mohri, S. J. Reddi, S. U. Stich, and A. T. Suresh (ICML 2020, PMLR 119:5132-5143; arXiv:1910.06378; 4,440 OpenAlex citations) introduced SCAFFOLD (Option I and Option II), restricted local step sizes to eta_l <= 1/(81*L*K*eta_g) with O_tilde(kappa) communication complexity, and wrote that within their stated step-size regime the proofs for Option I and Option II are nearly identical. Our Theorems 1-4 show that outside their O(1/(L*K*eta_g)) regime Option I and Option II separate sharply: Option I faces an unconditional Omega(kappa log(1/epsilon)) communication barrier over all convergent (eta_g, eta_l, K), whereas Option II admits K-independent eta_l = 1/L and achieves deterministic O(sqrt(kappa) log(1/epsilon)) communication acceleration.",
+      "K. Mishchenko, G. Malinovsky, S. U. Stich, and P. Richtarik (ICML 2022, PMLR 162:15750-15769; arXiv:2202.09357; 197 OpenAlex citations) introduced randomized ProxSkip / Scaffnew (Bernoulli probability p of prox/communication), proving O(sqrt(kappa) log(1/epsilon)) expected communication acceleration at gamma = 1/L, p = 1/sqrt(kappa) using a cocoercivity-based Lyapunov analysis while tabulating deterministic SCAFFOLD in Table 1 with cumulative local-global step size eta_l*eta_g = O(1/(K*L)) and no communication acceleration. Our Theorems 2-3 establish deterministic Periodic-K ProxSkip / SCAFFOLD Option II acceleration (zero randomness) and explain via Theorem 2(d) why randomized ProxSkip's cocoercivity-only proof cannot extend deterministically.",
+      "L. Condat and P. Richtarik (arXiv:2207.12891, 'RandProx: Primal-Dual Optimization Algorithms with Randomized Proximal Updates') studied randomized skipped proximal updates; M. Grudzien, G. Malinovsky, and P. Richtarik (AISTATS 2023, 'Can 5th Generation Local Training Methods Support Client Sampling? Yes!', 5GCS) used local solves of different proximal subproblems; A. Sadiev, D. Kovalev, and P. Richtarik (NeurIPS 2022; arXiv:2207.03957) achieved deterministic communication acceleration via a distinct Chambolle-Pock primal-dual algorithm (APDA with inexact prox); and Z. Hu and H. Huang (ICML 2023, PMLR 202:13469-13496, 'Tighter Analysis for ProxSkip') introduced a cross-term Lyapunov function improving randomized ProxSkip's continuous-limit (p -> 0) rate strictly in the randomized Bernoulli skipping model.",
+      "P. Mangold and E. Moulines (IEEE FLTA 2025, DOI 10.1109/FLTA67013.2025.11336626, 'A Sharper Analysis of Scaffold on Quadratics') analyzed SCAFFOLD on quadratic objectives via Hessian spectral decomposition for arbitrary numbers of local steps. Coverage caveat: the abstract confirms arbitrary-K quadratic analysis, while the full text is paywalled and unavailable for inspection, so overlap with quadratic-only observations cannot be ruled out; our nonlinear F_{mu, L}(H) acceleration, arbitrary-proximal Gamma_0(H) Hilbert-space theory, super-1/L nonlinear range, and gradient-vs-cocoercive obstructions remain distinct.",
+      "Z. Tovmasyan, S. Hanzely, E. Shulgin, P. Richtarik, and S. U. Stich (arXiv:2610.35663v1, October 2026, 'SCAFFOLD under Hessian Similarity: Sharp Convergence Rates') analyzed SCAFFOLD with minibatch/snapshot control variates (Option I) under Hessian similarity delta, obtaining O((L/K + delta) D_0^2 / R) rates and matching lower bounds that revert to O(1/(K*L)) stepsizes when delta = L. Our Theorem 1 complements this with an exact closed-form non-asymptotic Omega(kappa) lower bound for Option I over all convergent (eta_g, eta_l, K) without Hessian similarity, while Theorems 2-3 show Option II breaks this barrier.",
+      "P. Mangold, A. Durmus, A. Dieuleveut, and E. Moulines (ICML 2025, 'Scaffold with Stochastic Gradients: New Analysis with Linear Speed-Up'), R. Luo, S. U. Stich, S. Horvath, and M. Takac (arXiv:2501.04443, January 2025), and S. Dai and M. Yan (arXiv:2611.39302v1, November 2026) analyzed stochastic, similarity-based, or partial-participation SCAFFOLD without establishing deterministic K-independent nonlinear O(sqrt(kappa) log(1/epsilon)) acceleration for Option II or Periodic-K ProxSkip."
+    ]
+  },
+  "pedigree_verification": {
+    "primary_anchor": {
+      "citation": "S. P. Karimireddy, S. Kale, M. Mohri, S. J. Reddi, S. U. Stich, and A. T. Suresh (2020), 'SCAFFOLD: Stochastic Controlled Averaging for Federated Learning', Proceedings of the 37th International Conference on Machine Learning (ICML 2020), PMLR 119:5132-5143",
+      "doi": "10.48550/arXiv.1910.06378",
+      "arxiv_id": "1910.06378",
+      "pmlr_url": "https://proceedings.mlr.press/v119/karimireddy20a.html",
+      "openalex_id": "https://openalex.org/W3006555759",
+      "openalex_cited_by_count": 4440,
+      "verified_date": "2026-12-06"
+    },
+    "co_anchor_proxskip": {
+      "citation": "K. Mishchenko, G. Malinovsky, S. U. Stich, and P. Richtarik (2022), 'ProxSkip: Yes! Local Gradient Steps Provably Lead to Communication Acceleration! Finally!', Proceedings of the 39th International Conference on Machine Learning (ICML 2022), PMLR 162:15750-15769",
+      "doi": "10.48550/arXiv.2202.09357",
+      "arxiv_id": "2202.09357",
+      "pmlr_url": "https://proceedings.mlr.press/v162/mishchenko22b.html",
+      "openalex_id": "https://openalex.org/W6977726145",
+      "openalex_cited_by_count": 197,
+      "verified_date": "2026-12-06"
+    },
+    "venue_tier": "ICML 2020 (4,440 OpenAlex citations) + ICML 2022 (197 OpenAlex citations)"
+  },
+  "primary_source": {
+    "authors": [
+      "Sai Praneeth Karimireddy",
+      "Satyen Kale",
+      "Mehryar Mohri",
+      "Sashank J. Reddi",
+      "Sebastian U. Stich",
+      "Ananda Theertha Suresh"
+    ],
+    "title": "SCAFFOLD: Stochastic Controlled Averaging for Federated Learning",
+    "venue": "Proceedings of the 37th International Conference on Machine Learning (ICML 2020), PMLR 119:5132-5143",
+    "year": 2020,
+    "doi": "10.48550/arXiv.1910.06378",
+    "arxiv_url": "https://arxiv.org/abs/1910.06378"
+  },
+  "evidence": [
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/1910.06378",
+      "quote": "Throughout the proof, we will focus on the harder option II. The proofs for SCAFFOLD with option I are nearly identical and so we skip them. ... Strongly convex: f_i satisfies (A2) for mu > 0, eta_l <= min(1/(81*beta*K*eta_g), S/(15*mu*N*K*eta_g)) ... General convex: eta_l <= 1/(81*beta*K*eta_g) ... Generalizing these results to other functions is a challenging open problem.",
+      "notes": "Verbatim inspection of arXiv:1910.06378 LaTeX source (appendix.tex). Confirms Karimireddy et al. (2020) imposed eta_l = O(1/(L*K*eta_g)), obtained O_tilde(kappa) communication complexity in the deterministic strongly convex case, and remarked that within their stated step-size regime the Option I and Option II proofs are nearly identical."
+    },
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/2202.09357",
+      "quote": "Unlike other local gradient-type methods, such as FedAvg, SCAFFOLD, S-Local-GD and FedLin, whose theoretical communication complexity is worse than, or at best matching, that of vanilla GD in the heterogeneous data regime, we obtain a provable and large improvement without any assumption on the similarity of the functions f_i. ... This drift correction shares similarities with option II in Scaffold [karimireddy2020scaffold] and QG-DSGD, yet differs from option I in Scaffold and FedLin.",
+      "notes": "Verbatim inspection of arXiv:2202.09357 LaTeX source. Confirms Mishchenko et al. (2022) used randomized Bernoulli skipping (probability p) to achieve O(sqrt(kappa) log(1/epsilon)) at gamma = 1/L and tabulated SCAFFOLD in Table 1 with cumulative local-global step size eta_l*eta_g = O(1/(K*L)) and no communication acceleration."
+    },
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/2302.00620",
+      "quote": "Local Exact-Diffusion for Decentralized Optimization: Tight Analysis and Relation to Scaffold (Sections 3.2-3.3, Eqs. (16a)-(16c)): identifies the federated round map with uncompressed FedGATE (Haddadpour et al., AISTATS 2021) under (alpha, tau, alpha*gamma, delta_i) = (eta, K, eta_g, h_i), and at eta_g = 1 with VRL-SGD (Liang et al., arXiv:1912.12844) and centralized Local Exact-Diffusion (beta = 1/K).",
+      "notes": "Explicit partial-overlap attribution: Alghunaim (2023) established this federated round-map equivalence; our work contributes the sharper nonlinear deterministic O(sqrt(kappa) log(1/epsilon)) acceleration at K = ceil(sqrt(kappa)), eta = 1/L, the arbitrary-proximal Hilbert-space extension, the super-1/L nonlinear and general-eta_g frontiers, and the Option I / cocoercive / 2D critical-damping lower bounds."
+    },
+    {
+      "venue": "B",
+      "url": "https://api.openalex.org/works/W6977726145",
+      "quote": "Live OpenAlex citation counts verified on 2026-12-06: 4,440 for Karimireddy et al. (ICML 2020, W3006555759) and 197 for Mishchenko et al. (ICML 2022, W6977726145). Targeted screening of verified retrieved records from OpenAlex, arXiv, PMLR, and IEEE metadata includes Alghunaim (2302.00620), Haddadpour et al. (AISTATS 2021), Liang et al. (1912.12844), Sadiev-Kovalev-Richtarik (2207.03957), Condat-Richtarik (2207.12891, RandProx), Grudzien-Malinovsky-Richtarik (AISTATS 2023, 5GCS), Hu-Huang (ICML 2023, PMLR 202:13469-13496), Mangold-Moulines (IEEE FLTA 2025, DOI 10.1109/FLTA67013.2025.11336626), Mangold et al. (ICML 2025), and Luo et al. (2501.04443).",
+      "notes": "Coverage is reported strictly from verified retrieved records (Semantic Scholar returned HTTP 429 rate-limiting and is not relied upon for citing-paper counts). None of the retrieved papers proves our nonlinear F_{mu, L}(H) + Gamma_0(H) Periodic-K ProxSkip / SCAFFOLD Option II deterministic O(sqrt(kappa) log(1/epsilon)) acceleration at K = ceil(sqrt(kappa)), eta = 1/L, the all-period gradient-vs-cocoercive exponential divergence obstruction, the super-1/L nonlinear range, or the exact Option I Omega(kappa) lower bound."
+    },
+    {
+      "venue": "C",
+      "url": "https://arxiv.org/abs/2610.35663",
+      "quote": "We analyze SCAFFOLD with minibatch-based control variates and establish linear dependence on Hessian similarity beyond quadratics, for both convex and nonconvex objectives. In particular, for convex objectives with exact gradients, R SCAFFOLD rounds with K local steps lead to an objective gap of order (L/K + delta) D_0^2 / R ... we extend these guarantees to stochastic gradients and prove matching lower bounds for the analyzed methods with constant local stepsizes.",
+      "notes": "Verbatim abstract of Tovmasyan, Hanzely, Shulgin, Richtarik, and Stich (arXiv:2610.35663v1, October 26, 2026). Covers minibatch/snapshot control variates (Option I) under Hessian similarity delta; does not resolve Option II under arbitrary heterogeneity (delta = L) or Periodic-K ProxSkip."
+    },
+    {
+      "venue": "C",
+      "url": "https://arxiv.org/abs/2611.39302",
+      "quote": "For SCAFFOLD, we strengthen the original convergence analysis by establishing a last-iterate error bound that holds from the first communication round, and we derive the corresponding communication complexity.",
+      "notes": "Verbatim abstract of Dai and Yan (arXiv:2611.39302v1, November 29, 2026). Studies averaged strong convexity under partial participation without K-independent stepsize 1/L or O(sqrt(kappa)) deterministic acceleration."
+    },
+    {
+      "venue": "D",
+      "url": "https://github.com/PerformanceEstimation/PEPit",
+      "quote": "GitHub tree scan: PerformanceEstimation/PEPit (299 files, branch master) and AutoLyap/AutoLyap (381 files, branch main) contain zero algorithms or certificates for SCAFFOLD, ProxSkip, or Scaffnew.",
+      "notes": "Direct GitHub API repository tree inspection confirming neither PEPit nor AutoLyap includes a SCAFFOLD Option II or Periodic-K ProxSkip Lyapunov certificate."
+    },
+    {
+      "venue": "E",
+      "url": "https://zenodo.org/api/records?q=%22ProxSkip%22+AND+%22deterministic%22&sort=mostrecent&size=5",
+      "quote": "Zenodo API returned 0 matching proofs for ('ProxSkip' AND 'deterministic'), ('Scaffnew' AND 'periodic'), ('ProxSkip' AND 'periodic' -> 1 unrelated survey), ('SCAFFOLD' AND 'Option II' -> 1 medical imaging paper). Direct HTTP checks of evidencepress.org and lefttosolve.com returned 0 hits for scaffold/proxskip/scaffnew.",
+      "notes": "Completed Angle E checks on open-problem registries and Zenodo."
+    }
+  ],
+  "unresolved_gaps": [
+    "Full text of the IEEE FLTA 2025 conference paper by P. Mangold and E. Moulines ('A Sharper Analysis of Scaffold on Quadratics', DOI 10.1109/FLTA67013.2025.11336626) is paywalled and unavailable for inspection; the abstract confirms an arbitrary-K quadratic analysis via Hessian spectral decomposition, so overlap with quadratic-only observations cannot be ruled out (while our nonlinear acceleration, arbitrary-proximal Hilbert-space theory, super-1/L nonlinear range, and cocoercive obstructions remain distinct).",
+    "Semantic Scholar API returned HTTP 429 rate-limiting; citation counts (4,440 for Karimireddy et al. 2020; 197 for Mishchenko et al. 2022) and related-work screening are therefore reported strictly from verified retrieved OpenAlex, arXiv, PMLR, IEEE, GitHub, and Zenodo records."
+  ],
+  "recall_caveat": "PARTIAL_OVERLAP reflects honest attribution of Alghunaim (2023) / FedGATE (Haddadpour et al., 2021) / VRL-SGD (Liang et al., 2019) for the federated round-map equivalence, Karimireddy et al. (2020) for introducing SCAFFOLD, Mishchenko et al. (2022) / Condat & Richtarik (2022) / Grudzien et al. (2023) / Hu & Huang (2023) for randomized ProxSkip/RandProx/5GCS acceleration, Mangold & Moulines (2025) for arbitrary-K quadratic analysis of SCAFFOLD (full text paywalled), and Tovmasyan et al. (2026) for Option I Hessian-similarity rates/lower bounds. Absence of prior proofs of our nonlinear deterministic O(sqrt(kappa) log(1/epsilon)) acceleration at K = ceil(sqrt(kappa)), eta = 1/L, arbitrary-proximal Hilbert-space convergence, super-1/L nonlinear range, all-period gradient-vs-cocoercive obstruction, and exact Option I/II separation in the searched venues does not mathematically guarantee global novelty outside indexed sources."
+}
