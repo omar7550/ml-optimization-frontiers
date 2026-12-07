@@ -1,0 +1,101 @@
+{
+  "problem_id": "nikiforov_2016_laa_conjectures_4_42_and_4_48",
+  "primary_paper": {
+    "authors": [
+      "Vladimir Nikiforov"
+    ],
+    "title": "Beyond graph energy: Norms of graphs and matrices",
+    "venue": "Linear Algebra and its Applications",
+    "volume": "506",
+    "pages": "82-138",
+    "year": 2016,
+    "doi": "10.1016/j.laa.2016.05.011",
+    "arxiv_id": "1510.02850v2",
+    "openalex_id": "W2280064884",
+    "live_citations": {
+      "date_checked": "2026-12-04",
+      "openalex": 104,
+      "semantic_scholar": 104,
+      "opencitations": 61
+    },
+    "verbatim_conjectures": {
+      "conjecture_4_42": "Conjecture 4.42 Let p > 2, n >= r >= 2, and let A = [a_{i,j}] be an n x n complex matrix with ||A||_max <= 1. If A is r-partite, then ||A||_p <= ||T_r(n)||_p. Equality holds if and only if the matrix |A| = [|a_{i,j}|] is the adjacency matrix of T_r(n).",
+      "conjecture_4_48": "Conjecture 4.48 If p > 2, n >= r, and G is an r-partite graph of order n, then ||G||_p < ||T_r(n)||_p, unless G = T_r(n)."
+    }
+  },
+  "verdict": "PARTIAL_OVERLAP",
+  "exact_match": "no",
+  "angles_completed": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "evidence": [
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/1510.02850v2",
+      "quote": "We have no results about the Schatten p-norms of r-partite matrices for p > 2. The reader may be interested in the following conjecture: Conjecture 4.42 ... However, it is not so easy to generalize this statement for p > 2. The following conjecture seems plausible: Conjecture 4.48 ...",
+      "notes": "Verified latest arXiv version 1510.02850v2 (updated 2016-05-11) matching published LAA 506 (2016) 82-138; both Conjecture 4.42 (§4.5.1) and Conjecture 4.48 (§4.5.2) are stated explicitly as open."
+    },
+    {
+      "venue": "B",
+      "url": "https://api.openalex.org/works?filter=cites:W2280064884&sort=publication_year:desc",
+      "quote": "In this note we solve the conjecture of V. Nikiforov posed in the paper 'Beyond graph energy: Norms of graphs and matrices' (Linear Algebra and its Applications, 506 (2016), 82-138). This conjecture states: if p > 2 and G is an undirected graph of order n with Schatten p-norm ||G||_p, and K_n is the complete graph of order n, then ||G||_p^p <= ||K_n||_p^p.",
+      "notes": "Checked OpenAlex and Semantic Scholar citing works through Dec 2026. V. Bozin & I. Lazarevic ('A note on maximal Schatten p-norms of a graph', Appl. Anal. Discrete Math. 19(2):405-410, 2025; DOI 10.2298/aadm241111013b) solved Conjecture 4.28 (complete graph K_n among general undirected graphs for all p > 2), which overlaps Conjecture 4.48 on the r = n boundary slice where T_n(n) = K_n, while leaving general r < n (Conjecture 4.48) and complex r-partite matrices (Conjecture 4.42) unresolved."
+    },
+    {
+      "venue": "B",
+      "url": "https://dergipark.org.tr/en/download/article-file/1702183",
+      "quote": "Extended Schatten norms of random graphs and Nikiforov conjecture (Hacettepe Journal of Mathematics and Statistics 51(3):737-742, 2022; DOI 10.15672/hujms.914884), Theorem 3.1.",
+      "notes": "PARTIAL OVERLAP: I. Lazarevic (2022, Theorem 3.1) uses the even-power closed-walk argument to prove Nikiforov's conjecture at even integer exponents p = 2m on the r = n (T_n(n) = K_n) graph slice. Our Theorem 4(1)-(2) extends the even-power method to all complex r-partite matrices and all 2 <= r <= n via the C_{2m}-path Schur-concavity proof plus the complete equality classification."
+    },
+    {
+      "venue": "B",
+      "url": "https://arxiv.org/abs/2012.14114",
+      "quote": "The graph energy game (Discrete Applied Mathematics 330:128-140, 2023; DOI 10.1016/j.dam.2023.01.030; arXiv:2012.14114), Proposition 4.7: ||G||_p^p <= 2 e(G)^{p/2} for bipartite graphs G and p > 2.",
+      "notes": "PARTIAL OVERLAP: G. Arizmendi & O. Arizmendi (Proposition 4.7) prove ||G||_p^p <= 2 e(G)^{p/2} for bipartite graphs and p > 2, which together with e(G) <= t_2(n) immediately implies the r = 2 bipartite graph case of Conjecture 4.48. Our Theorem 1(1) extends this bound and exact rank-1 equality characterization to all complex 2-partite matrices, refuting Conjecture 4.42's equality clause for every n >= 4."
+    },
+    {
+      "venue": "B",
+      "url": "https://arxiv.org/abs/2605.22730",
+      "quote": "Path-Minimality of p-Energy for Connected Graphs (Y. Liu & Q. Tang, arXiv:2605.22730, May 2026), Lemma 3.1.",
+      "notes": "PARTIAL OVERLAP (shared integral kernel): Y. Liu & Q. Tang resolve Nikiforov's Question 4.51(a) (path-minimality of connected graphs for p >= 2) and use the same u - log(1 + u) Mellin integral kernel (after a change of variables) as our Coulson-Stieltjes representation in Theorem 4(3). Distinctly, Q. Tang, Y. Liu, & W. Wang ('On a conjecture of Nikiforov concerning the minimal p-energy of connected graphs', Linear Algebra Appl. 751:258-269, 2026; DOI 10.1016/j.laa.2026.08.026; arXiv:2410.16604) resolve Question 4.51(b) (star-minimality for 1 < p < 2). Neither addresses Conjectures 4.42 or 4.48."
+    },
+    {
+      "venue": "B",
+      "url": "https://arxiv.org/abs/2611.26648",
+      "quote": "We study a two-parameter extension of Nikiforov's extremal problems for graph norms, focusing on the quantity S_{p,k}(G) = (sum_{i=1}^k sigma_i(G)^p)^{1/p} ... For each fixed k >= 4, we determine an explicit exponent theta_k in [1, 2) such that the balanced complete k-partite graph is the unique maximizer for all sufficiently large n.",
+      "notes": "Z. Lin (Nov 2026, arXiv:2611.26648v1) studies Ky Fan p-k norms for p in [1, 2) (and general graphs, not complex r-partite matrices or Schatten p-norms for p > 2); does not address Conjecture 4.42 or Conjecture 4.48."
+    },
+    {
+      "venue": "B",
+      "url": "https://doi.org/10.1016/j.laa.2025.06.009",
+      "quote": "In this note, first we show that if A = [A_{ij}]_{i,j=1}^k, where A_{ii} are square matrices, then E_p^+(A) >= sum E_p^+(A_{ii}), E_p^-(A) >= sum E_p^-(A_{ii}), for any real number p >= 1.",
+      "notes": "Akbari, Kumar, Mohar & Pragada (LAA 2025) and Elphick, Jayarajan & Kannan (arXiv:2611.41700, Nov 2026) study positive/negative p-energy lower bounds for chromatic and vector chromatic numbers; unrelated to Conjectures 4.42 and 4.48. Question 4.51(b) (star-minimality for 1 < p < 2) is resolved by Q. Tang, Y. Liu, & W. Wang (LAA 751:258-269, 2026, DOI 10.1016/j.laa.2026.08.026, arXiv:2410.16604), while Question 4.51(a) (path-minimality for p >= 2) is resolved separately by Y. Liu & Q. Tang (arXiv:2605.22730, May 2026)."
+    },
+    {
+      "venue": "C",
+      "url": "https://api.openalex.org/works?search=Schatten+norm+r-partite",
+      "quote": "No work refuting Conjecture 4.42 or resolving Conjecture 4.48 found via exact conjecture labels ('Conjecture 4.42', 'Conjecture 4.48'), formula queries ('||A||_p <= ||T_r(n)||_p', 'r-partite Schatten p-norm'), or web search.",
+      "notes": "Nikiforov's prior note 'The trace norm of r-partite graphs and matrices' (C. R. Math. 2015, DOI 10.1016/j.crma.2015.03.013) covers only p = 1 (trace norm); aside from the credited r = 2 (Arizmendi & Arizmendi 2023) and r = n (Lazarevic 2022; Bozin & Lazarevic 2025) boundary slices, no subsequent paper resolves Conjecture 4.48 for 3 <= r < n and p > 2 or refutes Conjecture 4.42."
+    },
+    {
+      "venue": "D",
+      "url": "https://doi.org/10.1007/s10474-023-01319-5",
+      "quote": "On The p-Schatten Energy Of Bipartite Graphs (Acta Math. Hungar. 2023) studies Coulson-type integral formulas for 0 < p < 2 on bipartite graphs and trees.",
+      "notes": "Checked spectral graph theory literature and graph-energy surveys (2016-2026); aside from the credited partial overlaps (Arizmendi & Arizmendi 2023/arXiv:2012.14114 Prop. 4.7 for bipartite graphs r = 2; Lazarevic 2022 Thm. 3.1 and Bozin & Lazarevic 2025 for the r = n complete-graph slice K_n; Liu & Tang arXiv:2605.22730 Lemma 3.1 sharing the u - log(1+u) Mellin kernel), no prior work refutes Conjecture 4.42, resolves Conjecture 4.48 for general 3 <= r < n at even p, or proves complete-multipartite Schur-concavity on (2, 4]."
+    },
+    {
+      "venue": "E",
+      "url": "https://zenodo.org/api/records?q=%22Conjecture+4.42%22+%22Nikiforov%22&sort=mostrecent",
+      "quote": "Zero matching records on Zenodo API, arXiv API (2024-2026), GitHub, or public preprint archives for Conjecture 4.42, Conjecture 4.48, rank-2 Eisenstein skew-symmetric r-partite counterexamples, or C_{2m}-path Schur-concavity.",
+      "notes": "Checked arXiv API for 'Nikiforov AND Schatten' and 'r-partite AND Schatten', Zenodo API, and targeted site queries across GitHub, Zenodo, and public preprint archives."
+    }
+  ],
+  "unresolved_gaps": [
+    "Direct PDF download of Bozin & Lazarevic (2025, Appl. Anal. Discrete Math. 19(2):405-410, DOI 10.2298/aadm241111013b) encountered an SSL certificate hostname mismatch on pefmath.etf.rs and timeout on doi.org; its scope (Conjecture 4.28 for complete graphs K_n and top-k singular value sums for p >= 2) was verified via its full OpenAlex abstract and multiple secondary web/Scilit summaries."
+  ],
+  "recall_caveat": "PARTIAL_OVERLAP reflects four credited overlapping prior results located across Venues A-E through 2026-12-07: G. Arizmendi & O. Arizmendi (DAM 2023, arXiv:2012.14114, Prop. 4.7, implying the r = 2 bipartite graph case of Conjecture 4.48), I. Lazarevic (HJMS 2022, Thm. 3.1, even-p closed-walk bound at r = n), V. Bozin & I. Lazarevic (AADM 2025, full r = n slice for all p > 2), and Y. Liu & Q. Tang (arXiv:2605.22730, Lemma 3.1, sharing the u - log(1 + u) Mellin kernel). No prior refutation of Conjecture 4.42, corrected even-p equality classification, general-r C_{2m}-path Schur-concavity proof for 2 <= r <= n, or complete-multipartite Schur-concavity proof on (2, 4] was found; this does not mathematically guarantee absence of an unindexed or paywalled manuscript."
+}
