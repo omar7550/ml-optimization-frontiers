@@ -2,7 +2,7 @@
 
 Consolidated repository of standalone exact-arithmetic (`Fraction`, quotient-field, and symbolic `LDL^T`) Lyapunov proofs, Performance Estimation Problem (PEP) convergence frontiers, counterexamples, and COLT open-problem certificates. Each subdirectory preserves its full original Git history and standalone `./verify.sh`.
 
-**Total imported modules:** `97` · **License:** MIT · **Verification:** enter any directory and run `./verify.sh` (and `sha256sum -c --strict CHECKSUMS.sha256` where included).
+**Total imported modules:** `98` · **License:** MIT · **Verification:** enter any directory and run `./verify.sh` (and `sha256sum -c --strict CHECKSUMS.sha256` where included).
 
 | Folder | Files | `verify.sh` | Source Commit | Summary |
 | :--- | ---: | :---: | :--- | :--- |
@@ -29,6 +29,7 @@ Consolidated repository of standalone exact-arithmetic (`Fraction`, quotient-fie
 | [`canonne-colt2024-identity-testing-q2/`](./canonne-colt2024-identity-testing-q2) | 7 | yes | `e92260a035` | Direct elementary proof relating the Valiant-Valiant and Blais-Canonne-Gur identity testing functionals (Canonne, COLT 2024 Open Question 2) with sharp constants and zero-float verifier |
 | [`chambolle-pock-small-theta-exact-frontier/`](./chambolle-pock-small-theta-exact-frontier) | 6 | yes | `fc3c9aafba` | Exact small-theta convergence frontiers, 3-cycle Lyapunov proofs, 2D period-3 convex obstructions, and the maximally monotone phase transition for Chambolle-Pock |
 | [`char0-dyadic-fmm-records/`](./char0-dyadic-fmm-records) | 11 | yes | `ea560b2d0e` | Six mutually undominated pure-dyadic Z[1/2] Characteristic-0 fast matrix multiplication schemes (<11,12,15>:1222, <11,13,16>:1434, <9,11,15>:941, <9,11,16>:981, <11,11,16>:1222, <12,12,14>:1231) with exact zero-float verifier |
+| [`clipgd-ngd-signgd-exact-pep-frontiers/`](./clipgd-ngd-signgd-exact-pep-frontiers) | 6 | yes | `a3f8108e09` | Exact PEP frontiers, clipping bifurcations, (L_0, L_1) monotonicity transitions, universal SignGD distance non-descent threshold, and minimax stochastic bias for ClipGD, NGD, and SignGD (1,897 zero-float checks) |
 | [`condat-vu-2013-exact-stepsize-frontier/`](./condat-vu-2013-exact-stepsize-frontier) | 6 | yes | `e14260ba23` | Exact tight step-size convergence frontier for generalized-extrapolation Condat-Vu primal-dual splitting |
 | [`cubic-reg-newton-exact-pep-frontiers/`](./cubic-reg-newton-exact-pep-frontiers) | 6 | yes | `10068712ad` | Exact PEP frontiers, refutation of the multivariate factor-5 conjecture (arXiv:2506.22764v1 Remark 16), universal Hilbert-space CRN descent lemma, under-regularization phase transitions, bidirectional CRN-vs-GRN separations, and inexact-subproblem thresholds |
 | [`dasgupta-vanparys-ryu-mp2024-nonconvex-momentum/`](./dasgupta-vanparys-ryu-mp2024-nonconvex-momentum) | 6 | yes | `780d887693` | Exact all-N closed-form rate of anytime stationary momentum and unconditional refutation of the Das Gupta-Van Parys-Ryu (Math. Prog. 2024) nonconvex leading-constant assertion |
