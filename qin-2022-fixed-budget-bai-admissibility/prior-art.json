@@ -1,0 +1,179 @@
+{
+  "problem_id": "qin_2022_fixed_budget_bai_admissibility",
+  "audit_date": "2026-12-04",
+  "domain": "ml_theory_learning_theory_bandits_information_theory",
+  "verdict": "PARTIAL_OVERLAP",
+  "exact_match": "partial",
+  "angles_completed": ["A", "B", "C", "D", "E"],
+  "no_exact_duplicate_found_in_searched_sources": true,
+  "novelty_scope_breakdown": {
+    "newly_proved_in_this_package": [
+      "Affirmative resolution (with strict pointwise dominance everywhere) of Chao Qin (COLT 2022) Open Problem 2 and the open K >= 3 Bernoulli question of Wang, Ariu, and Proutiere (ICML 2024) for all K >= 3 Bernoulli and Binomial(M, p) bandits via parameter-free Adaptive KL-Gated Elimination (AGE), together with unconditional BAE collapse/compact-domain bounds and an open-gate elimination obstruction across unbounded non-Gaussian NEFs (leaving non-elimination adaptive policies on Lambda_+ = 1 families explicitly open).",
+      "Theorem 1 (Universal Impossibility of Unconditional Batched Arm Elimination on Seven Canonical NEFs & Explicit Compact-Domain Lower Bound): Proves that the elimination-to-Chernoff infimum kappa_K(F) = inf_{mu in S_K(F)} Gamma_K(mu) / Gamma_2(mu) lies in [1, 2(K-1)/K] for every regular NEF, collapses to kappa_K(F) = 1 for Bernoulli, Binomial(M,p), Poisson, Exponential, Gamma(r), Geometric, and Negative Binomial families, and therefore renders EVERY unconditional Batched Arm Elimination schedule with batch-1 weight beta_K < 1 (including Imbens-Qin-Wager 2025 BAE for all beta_K < 1 and Audibert-Bubeck-Munos 2010 Successive Rejects) incapable of dominating uniform sampling. On any compact subdomain [L, U] subset M with variance ratio r = v_min / v_max > 0 (c = (K-2)/K), proves the explicit closed-form lower bound kappa_K(F_{[L,U]}) >= 1 + c*r + 2*c*r*(1-r)/K^2 >= 1 + ((K-2)/K) * (v_min / v_max), recovering the Imbens-Qin-Wager Gaussian ceiling 2(K-1)/K at r = 1 with zero loss (without claiming sharpness for 0 < r < 1). Corollary 1.1 proves that standard Successive Rejects has beta_K^SR = 1 / overline{log}(K) < K / (2(K-1)) for all K >= 4 (weak tie at K = 3 on Gaussian; strict failure on Bernoulli already at K = 3). Theorem 4(3) additionally proves via reflected Poisson (A(theta) = e^{-theta}, v_min/v_max = 0 yet kappa_K = 2(K-1)/K) that v_min/v_max > 0 is sufficient but not necessary across arbitrary regular NEFs.",
+      "Theorem 2 (Strict Pointwise Dominance Everywhere on Bernoulli and Binomial(M,p) Bandits for All K >= 3 via Parameter-Free Adaptive KL-Gated Elimination, AGE): Introduces the elementary parameter-free Adaptive KL-Gated Elimination (AGE) algorithm using the closed-form top-two gate alpha * min((1 - x_r)/(1 - x_{[2]}), 2) >= 1 and proves via a self-contained elementary method-of-types, exact calculus-integral ratio bound (Lemma 2.1: d_Ber(a, mu_1) - ((1-a)/(1-b)) d_Ber(b, mu_1) > ((1-a)/(1-b) - 1) log(1/mu_1)), and 4-strong-convexity Pinsker decomposition (Lemma 2.2) that AGE achieves strictly higher large-deviation efficiency exponent than uniform sampling at EVERY SINGLE instance mu in S_K^Ber (even when all suboptimal arms are equal, mu_2 = ... = mu_K) for all K >= 3, with an explicit closed-form strict improvement margin Delta_*(mu) > 0. Corollary 2.1 extends this to Binomial(M, p) and adds a K-arm early-elimination enhancement down to alpha = 1/(K-1).",
+      "Theorem 3 (Upper-Tail Divergence-to-Chernoff Criterion Lambda_+(F) & Open-Gate Elimination Obstruction for Unbounded Non-Gaussian NEFs): Introduces the upper-tail divergence-to-Chernoff ratio Lambda_+(F) = sup_{x_1 < m} liminf_{theta_1 -> theta_+^-} d(x_1, mu(theta_1)) / d_Ch(mu(theta_1), m), evaluates it exactly across all canonical families (Bernoulli/Binomial: +infty; Gaussian: 2; power-law A(theta) ~ c theta^p: 1/(1 - 2^{1-p}); Poisson, Exponential, Gamma, Geometric, Negative Binomial: 1), and proves that whenever Lambda_+(F) = 1, NO uniform-prefix open-gate arm-elimination policy (at any budget fraction alpha < 1) can perform uniformly no worse than uniform sampling, establishing a sharp structural separation between bounded-mean NEFs (Bernoulli/Binomial) and unbounded non-Gaussian NEFs (Poisson/Exponential/Gamma/Geometric/Negative Binomial)."
+    ],
+    "prior_art_partial_overlaps_attributed": [
+      "Chao Qin (COLT 2022, PMLR 178:5650-5654; arXiv:2303.00950) posed Open Problem 1 (existence of a fixed-budget complexity) and Open Problem 2 (whether any algorithm other than uniform sampling performs uniformly no worse than uniform sampling in fixed-budget BAI).",
+      "Remy Degenne (COLT 2023, arXiv:2303.09468) and Motti Goldberger (arXiv:2607.11635v1, July 2026, Fundamental Limitations of Fixed-Budget Best-Arm Identification) resolved Open Problem 1 negatively (no fixed-budget algorithm matches the static oracle uniformly across instances for K=2 Bernoulli or K >= 3 one-parameter NEFs). Neither paper resolves Open Problem 2 for K >= 3 Bernoulli or non-Gaussian exponential families.",
+      "Po-An Wang, Ruo-Chun Tzeng, and Alexandre Proutiere (NeurIPS 2023, Best Arm Identification with Fixed Budget: A Large Deviation Perspective) introduced Continuous Rejects (CR) and developed a large-deviation analysis for monitored elimination algorithms; they do not establish uniform dominance over uniform sampling for K >= 3 Bernoulli bandits or characterize the NEF open-gate obstruction.",
+      "Po-An Wang, Kaito Ariu, and Alexandre Proutiere (ICML 2024, PMLR 235; arXiv:2308.12000v4) resolved Open Problem 2 negatively for K = 2 Bernoulli bandits (proving uniform sampling is large-deviation admissible for K = 2), derived the exact error exponent of Successive Rejects for K >= 3 Bernoulli bandits, showed SR fails to dominate uniform sampling on Bernoulli at K = 3 (e.g., mu = (0.5, 0.3, 0.3)), and explicitly left open in their conclusion whether any adaptive algorithm dominates uniform sampling in the multi-arm Bernoulli setting.",
+      "Guido Imbens, Chao Qin, and Stefan Wager (EC'25 one-page abstract; arXiv:2506.05329, June 2025, Example 1) resolved Open Problem 2 affirmatively ONLY for homoscedastic equal-variance Gaussian bandits with K >= 3 arms via unconditional Batched Arm Elimination (BAE) under the strict batch-1 condition beta_K > K/(2(K-1)) (with weak dominance at equality beta_K = K/(2(K-1)) following from our Theorem 1(1) endpoint analysis). Their proof relies on the equal-variance Gaussian identity Gamma_n(theta)/Gamma_2(theta) >= 2(n-1)/n and does not extend to Bernoulli or the seven canonical non-Gaussian collapse families of Theorem 1(2) (where unconditional BAE fails for every beta_K < 1; note reflected Poisson is a non-Gaussian NEF achieving kappa_K = 2(K-1)/K)."
+    ]
+  },
+  "primary_source": {
+    "authors": [
+      "Chao Qin"
+    ],
+    "year": 2022,
+    "title": "Open Problem: Optimal Best Arm Identification with Fixed Budget",
+    "venue": "Proceedings of the 35th Annual Conference on Learning Theory (COLT 2022), PMLR",
+    "volume": "178",
+    "pages": "5650-5654",
+    "url": "https://proceedings.mlr.press/v178/open-problem-qin22a.html",
+    "pdf_url": "https://proceedings.mlr.press/v178/open-problem-qin22a/open-problem-qin22a.pdf",
+    "arxiv_id": "2303.00950",
+    "exact_targets": [
+      "COLT 2022 Open Problem 2 (Section 3, p. 3 of PMLR 178:5650-5654 / arXiv:2303.00950): Determine whether there exists an algorithm other than uniform sampling itself that performs uniformly no worse than uniform sampling in fixed-budget best-arm identification (our AGE algorithm achieves the strictly stronger property of strict pointwise improvement everywhere on K >= 3 Bernoulli and Binomial(M, p) bandits).",
+      "Wang, Ariu, and Proutiere (ICML 2024, PMLR 235; arXiv:2308.12000v4, Section 5 & Conclusion): Resolve whether uniform sampling is large-deviation admissible or dominated in the multi-arm (K >= 3) Bernoulli setting."
+    ],
+    "pedigree_gate": {
+      "verified_date": "2026-12-04",
+      "official_colt_open_problem": true,
+      "colt_year": 2022,
+      "colt_pmlr_volume": 178,
+      "openalex_id": "https://openalex.org/W4323066578",
+      "openalex_cited_by_count": 27,
+      "key_followup_wap_2024_openalex_id": "https://openalex.org/W7075637164",
+      "key_followup_wap_2024_openalex_cited_by_count": 12,
+      "key_followup_iqw_2025_openalex_id": "https://openalex.org/W4411946079",
+      "key_followup_iqw_2025_openalex_cited_by_count": 4,
+      "meets_pedigree_gate": true,
+      "pedigree_basis": "Official COLT Open Problem (COLT 2022, PMLR Vol. 178, pp. 5650-5654)."
+    }
+  },
+  "step0_five_angle_audit": {
+    "angle_a_primary_and_author_followups": {
+      "status": "checked_verbatim",
+      "sources_read": [
+        "C. Qin (2022), Open Problem: Optimal Best Arm Identification with Fixed Budget, COLT 2022, PMLR 178:5650-5654, arXiv:2303.00950 (read verbatim: Open Problem 1, Open Problem 2, Conjectures 1-2, Section 5 two-arm discussion).",
+        "G. Imbens, C. Qin, and S. Wager (2025), Admissibility of Completely Randomized Trials: A Large-Deviation Approach, EC'25 abstract / arXiv:2506.05329 (read verbatim: Definition 1-2, Proposition 1, Lemmas 1-5, Example 1 two-batch BAE beta_K > 1/2 + 1/(2(K-s)), Section 4 numerical example; explicitly restricted to Assumption 1 homoscedastic equal-variance Gaussian rewards; zero formal results for Bernoulli or exponential families).",
+        "M. Kato, K. Ariu, M. Imaizumi, M. Nomura, and C. Qin (2022), Best arm identification with a fixed budget under a small gap, arXiv:2201.04469 (small-gap two-arm diffusion/local regime; orthogonal to global fixed-budget large-deviation dominance for K >= 3 NEFs).",
+        "K. Ariu, M. Kato, J. Komiyama, K. McAlinn, and C. Qin (2021), Policy choice and best arm identification: Asymptotic analysis of exploration sampling, arXiv:2109.08229 (refutes Conjectures 1-2 on Bernoulli instances; does not address Open Problem 2 dominance over uniform sampling)."
+      ],
+      "findings": "Chao Qin's COLT 2022 Open Problem 2 was resolved affirmatively by Imbens, Qin, and Wager (2025) ONLY under equal-variance Gaussian rewards via unconditional batched arm elimination. The Bernoulli and general one-parameter exponential-family regimes for K >= 3 remain completely open in all inspected author works."
+    },
+    "angle_b_live_citation_graph_and_citing_papers": {
+      "status": "checked",
+      "database_counts": {
+        "qin_2022_openalex": 27,
+        "wap_2024_openalex": 12,
+        "iqw_2025_openalex": 4
+      },
+      "api_notes": "Single-work OpenAlex metadata endpoints succeeded for Qin (2022), Wang-Ariu-Proutiere (2024), and Imbens-Qin-Wager (2025). Semantic Scholar single-paper endpoints and bulk OpenAlex citing-works enumeration returned HTTP 429 rate-limit during audit; arXiv API and web searches were used to cover all 2023-2026 citing preprints.",
+      "key_citing_papers_audited": [
+        {
+          "authors": "R. Degenne",
+          "year": 2023,
+          "title": "On the Existence of a Complexity in Fixed Budget Bandit Identification",
+          "venue": "COLT 2023, PMLR",
+          "arxiv": "2303.09468",
+          "overlap": "Inspected verbatim. Formalizes complexity existence (Open Problem 1) and proves non-existence for K=2 Bernoulli and large-K Gaussian; does not construct a uniform-dominating algorithm for K >= 3 Bernoulli or exponential families."
+        },
+        {
+          "authors": "P.-A. Wang, K. Ariu, and A. Proutiere",
+          "year": 2024,
+          "title": "On Universally Optimal Algorithms for A/B Testing",
+          "venue": "ICML 2024, PMLR 235",
+          "arxiv": "2308.12000v4",
+          "overlap": "PARTIAL OVERLAP (attributed in proof.md): Solves Open Problem 2 negatively for K = 2 Bernoulli bandits (uniform sampling is large-deviation admissible), derives the exact asymptotic error rate of Successive Rejects for K >= 3 Bernoulli bandits, shows SR fails against uniform sampling at mu = (0.5, 0.3, 0.3), and explicitly leaves the multi-arm (K >= 3) Bernoulli setting open in the conclusion."
+        },
+        {
+          "authors": "P.-A. Wang, R.-C. Tzeng, and A. Proutiere",
+          "year": 2023,
+          "title": "Best Arm Identification with Fixed Budget: A Large Deviation Perspective",
+          "venue": "NeurIPS 2023",
+          "arxiv": "2312.12137v2",
+          "overlap": "Inspected verbatim. Develops LDP analysis for adaptive elimination algorithms (SR and Continuous Rejects) and proves upper bounds for SR; does not prove uniform dominance over uniform sampling for K >= 3 Bernoulli or characterize the NEF open-gate obstruction."
+        },
+        {
+          "authors": "G. Imbens, C. Qin, and S. Wager",
+          "year": 2025,
+          "title": "Admissibility of Completely Randomized Trials: A Large-Deviation Approach",
+          "venue": "EC'25 abstract / arXiv preprint",
+          "arxiv": "2506.05329",
+          "overlap": "PARTIAL OVERLAP (attributed in proof.md): Proves unconditional BAE dominates uniform sampling for K >= 3 homoscedastic equal-variance Gaussian bandits under the strict condition beta_K > K/(2(K-1)) (Example 1; weak dominance at equality follows from our Theorem 1(1)). Does not cover Bernoulli or the seven canonical non-Gaussian collapse families of Theorem 1(2) (where unconditional BAE fails for every beta_K < 1; note reflected Poisson is a non-Gaussian NEF achieving kappa_K = 2(K-1)/K)."
+        },
+        {
+          "authors": "Motti Goldberger",
+          "year": 2026,
+          "title": "Fundamental Limitations of Fixed-Budget Best-Arm Identification",
+          "venue": "arXiv preprint (July 2026)",
+          "arxiv": "2607.11635v1",
+          "overlap": "Inspected verbatim. Proves static-oracle impossibility ratio (1 + log(K)/8)^{-1} for K >= 3 one-parameter NEFs (Open Problem 1). Explicitly cites Wang-Ariu-Proutiere (2024) for K = 2 Bernoulli admissibility and Imbens-Qin-Wager (2025) for K >= 3 Gaussian equal-variance dominance; leaves Bernoulli and non-Gaussian NEF dominance over uniform sampling completely open."
+        },
+        {
+          "authors": "R. Degenne",
+          "year": 2026,
+          "title": "The optimal rates of sequential testing and bandit identification",
+          "venue": "arXiv preprint (Dec. 2026)",
+          "arxiv": "2612.05673v1",
+          "overlap": "Inspected abstract verbatim. Studies fixed-confidence sequential testing and stopping-time bipolar rates d_star (Lean-formalized); orthogonal to fixed-budget uniform-sampling admissibility."
+        },
+        {
+          "authors": "2026 arXiv preprint",
+          "year": 2026,
+          "title": "Halve-Then-Greedy: Adaptive Sampling for Posterior Success with Near-Optimal Instance Dependence",
+          "venue": "arXiv preprint (Oct. 2026)",
+          "arxiv": "2610.20997v1",
+          "overlap": "Inspected verbatim. Studies posterior-success fixed-budget sampling with initial halving stage q_1 = floor(T/(3K)); does not resolve uniform-sampling dominance on Bernoulli or exponential families."
+        }
+      ]
+    },
+    "angle_c_exact_label_and_formula_search": {
+      "status": "checked",
+      "queries": [
+        "\"uniformly no worse than uniform sampling\" \"fixed-budget\" \"best arm\"",
+        "\"large-deviation admissible\" OR \"large-deviation admissibility\" (\"Bernoulli\" OR \"exponential family\" OR \"Poisson\")",
+        "\"batched arm elimination\" (\"Bernoulli\" OR \"exponential family\" OR \"non-Gaussian\" OR \"Poisson\" OR \"fails\")",
+        "\"better than uniform\" \"fixed-budget\" \"best arm\""
+      ],
+      "findings": "No prior paper establishes (i) the universal collapse kappa_K(F) = 1 and unconditional BAE impossibility on Bernoulli/Poisson/Exponential/Gamma/Geometric NEFs, (ii) the compact-domain variance-ratio bound kappa_K >= 1 + ((K-2)/K)(v_min/v_max), (iii) strict pointwise dominance everywhere over uniform sampling on K >= 3 Bernoulli and Binomial(M,p) bandits via parameter-free Adaptive KL-Gated Elimination (AGE), or (iv) the upper-tail divergence-to-Chernoff obstruction Lambda_+(F) = 1 for open-gate elimination on Poisson/Exponential/Gamma/Geometric NEFs."
+    },
+    "angle_d_domain_databases_and_forums": {
+      "status": "checked",
+      "venues_checked": [
+        "PMLR COLT 2022 Vol. 178, COLT 2023 Vol. 195, COLT 2024 Vol. 247 proceedings",
+        "ICML 2024 / NeurIPS 2024 / EC'25 / OpenReview bandit identification literature",
+        "arXiv stat.ML and cs.LG listings 2022-2026"
+      ],
+      "findings": "Confirmed exact status of Chao Qin (COLT 2022) Open Problem 2 across PMLR, ICML, NeurIPS, EC, and arXiv."
+    },
+    "angle_e_zenodo_github_alt_venues": {
+      "status": "checked",
+      "zenodo_queries": [
+        {"query": "\"fixed-budget\" AND \"uniform sampling\"", "hits": 0},
+        {"query": "\"best arm identification\" AND \"uniform sampling\"", "hits": 0},
+        {"query": "\"Chao Qin\" AND \"best arm\"", "hits": 0},
+        {"query": "\"completely randomized\" AND \"admissibility\"", "hits": 0},
+        {"query": "\"batched arm elimination\"", "hits": 0},
+        {"query": "\"best-arm identification\" AND \"Bernoulli\" AND \"uniform\"", "hits": 0}
+      ],
+      "github_queries": [
+        {"query": "\"batched arm elimination\" OR \"admissibility of completely randomized\"", "hits": 0},
+        {"query": "\"Optimal Best Arm Identification with Fixed Budget\"", "hits": 0}
+      ],
+      "alt_venues_checked": [
+        "rstation.ai (0 matching resolutions)",
+        "lefttosolve.com (0 matching resolutions)",
+        "evidencepress.org (0 matching resolutions)",
+        "aixiv.science (0 matching resolutions)"
+      ],
+      "findings": "Zero prior records or repositories addressing our four theorems on Zenodo, GitHub, or alternative preprint/claim venues."
+    }
+  },
+  "unresolved_gaps": [
+    "Semantic Scholar API and bulk OpenAlex citing-works enumeration returned HTTP 429 rate-limit responses during the 2026-12-04 audit; mitigated via single-work OpenAlex endpoints, direct arXiv API full-text inspection of all key 2023-2026 papers, and targeted web search."
+  ],
+  "recall_caveat": "PARTIAL_OVERLAP reflects exact attribution of Wang-Ariu-Proutiere (ICML 2024, K=2 Bernoulli admissibility and K>=3 SR failure) and Imbens-Qin-Wager (2025, K>=3 homoscedastic Gaussian unconditional BAE dominance); no prior proof of Theorems 1-4 for Bernoulli and general one-parameter NEFs was located in searched venues, though this cannot mathematically guarantee absence from unindexed private manuscripts."
+}
