@@ -1,0 +1,220 @@
+{
+  "target_problem": {
+    "title": "Bounds on Individual Risk for Log-loss Predictors",
+    "authors": [
+      "Peter D. Grünwald",
+      "Wojciech Kotłowski"
+    ],
+    "venue": "Proceedings of the 24th Annual Conference on Learning Theory (COLT 2011)",
+    "year": 2011,
+    "pmlr_volume": 19,
+    "pages": "813-816",
+    "pmlr_url": "https://proceedings.mlr.press/v19/grunwald11b.html",
+    "pdf_url": "https://proceedings.mlr.press/v19/grunwald11b/grunwald11b.pdf"
+  },
+  "no_exact_duplicate_found_in_searched_sources": true,
+  "scope_classification": "decisive_refutation_of_question_2_for_arbitrary_admissible_priors_and_section_4_monotonicity",
+  "sweep_date": "2026-12-02",
+  "resolved_components": [
+    "Question 2 for arbitrary admissible priors (universal power-law individual risk bound (-log W(P*))/n^gamma for gamma > 0): decisively refuted on [0,1] for every gamma > 0 and every decay rate eps_n -> 0 via explicit constructed models and priors (Theorems 1-3), and on discrete countable X = N for every gamma > 1/2 including gamma >= 1 (Theorem 4).",
+    "Section 4 ('Decreasing risk!?' / whether substantial upward jumps in individual risk occur at large n): decisively refuted via explicit finite-field linear-regression/parity models with arbitrarily large exponential upward jumps at arbitrarily large n and 100% budget concentration at n = d as q -> infinity (Theorem 1)."
+  ],
+  "remaining_open_components": [
+    "Question 1 (k-parameter exponential families: non-asymptotic k/(2n) + O(1/n^2) for Bayesian predictive distributions) is outside the scope of this work (note Komaki 1996 for classical second-order predictive asymptotics in regular finite-dimensional models).",
+    "Prior quantifier caveat: if the countable family M of pairwise distinct laws is fixed first and the prior W may depend on M's pairwise Hellinger affinities, a model-tailored prior can achieve R_n(P_i) = o(1/n) for each fixed P_i in M; our refutation rules out universal guarantees for arbitrary admissible priors.",
+    "Refined Question 2a: whether a uniform global density-ratio bound sup_{x, P, Q in M} (dP/dQ)(x) <= B < infinity (analogous to Zhang 2006 for 2-part MDL) suffices for O(-log W(P*)/n) individual risk of the Bayesian predictive distribution under arbitrary priors.",
+    "Refined Question 2b: whether a single fixed countably infinite model on a purely discrete countable alphabet X = N can refute 0 < gamma <= 1/2."
+  ],
+  "search_limitations": [
+    "The 1997 Catoni preprint was not directly inspected (only the 2004 Saint-Flour Springer monograph was reviewed).",
+    "Comprehensive coverage of rStation preprints remains unverified."
+  ],
+  "search_methodology": {
+    "sources_queried": [
+      "PMLR COLT Open Problem track volumes across 2011-2025 (vols 19, 23, 30, 35, 40, 49, 65, 75, 99, 125, 134, 178, 195, 247, 291)",
+      "OpenAlex API forward-citation graph for W2407624838 (Grünwald & Kotłowski, COLT 2011) through late 2026",
+      "Web search across PMLR, arXiv, COLT, NeurIPS, ICML, AISTATS, OpenReview (2011-2026)"
+    ],
+    "keyword_queries": [
+      "\"Bounds on Individual Risk for Log-loss Predictors\" Grunwald Kotlowski solved OR open OR counterexample",
+      "\"Grünwald\" \"Kotłowski\" \"Bounds on Individual Risk\" counterexample OR \"arbitrarily slow\" OR \"parity\" OR \"Question 2\"",
+      "\"Bayesian predictive\" \"individual risk\" \"arbitrarily slow\" OR \"log-loss\" \"countable\" counterexample",
+      "\"individual risk\" \"Bayesian predictive\" \"countably infinite\" OR \"countable\" \"log W\" Grunwald Kotlowski",
+      "\"Leave-One-Out Learning with Log-Loss\" arxiv OR COLT OR NeurIPS 2025",
+      "\"Risk-Monotonicity in Statistical Learning\" Mhammedi \"Bayesian\" OR \"log-loss\" OR \"Grunwald\"",
+      "\"A Survey of Learning Curves with Bad Behavior\" \"Bayesian\" \"Grunwald\" OR \"Kotlowski\" OR \"peaking\""
+    ]
+  },
+  "eliminated_candidates_in_this_sweep": [
+    {
+      "paper": "Rudin, Schapire & Daubechies (COLT 2012, PMLR 23)",
+      "title": "Open Problem: Does AdaBoost Always Cycle?",
+      "reason": "OpenAlex forward-citation sweep surfaced 2026 paper 'Resolving AdaBoost Cycling with LLMs: A Computer-Assisted Counterexample'; eliminated."
+    },
+    {
+      "paper": "Li & Chapelle (COLT 2012, PMLR 23)",
+      "title": "Open Problem: Regret Bounds for Thompson Sampling",
+      "reason": "Resolved by Agrawal & Goyal (COLT 2012 / AISTATS 2013) and Kaufmann, Korda & Munos (ALT 2012)."
+    },
+    {
+      "paper": "McMahan & Streeter (COLT 2012, PMLR 23)",
+      "title": "Open Problem: Better Bounds for Online Logistic Regression",
+      "reason": "Resolved by Hazan, Koren & Levy (COLT 2014) and Foster et al. (COLT 2018)."
+    },
+    {
+      "paper": "Shamir (COLT 2012, PMLR 23)",
+      "title": "Open Problem: Is Averaging Needed for Strongly Convex Stochastic Gradient Descent?",
+      "reason": "Resolved by Shamir & Zhang (ICML 2013), Harvey, Liaw, Plan & Randhawa (COLT 2019), and Jain, Nagaraj & Netrapalli (COLT 2019)."
+    },
+    {
+      "paper": "Kotłowski & Warmuth (COLT 2011, PMLR 19)",
+      "title": "Minimax Algorithm for Learning Rotations",
+      "reason": "Substantially addressed by Hazan, Kale & Warmuth (2016) 'Learning rotations with little regret'."
+    },
+    {
+      "paper": "Jiang & Agarwal (COLT 2018, PMLR 75)",
+      "title": "Open Problem: The Dependence of Sample Complexity Lower Bounds on Planning Horizon",
+      "reason": "Resolved by Wang, Salakhutdinov & Yang (NeurIPS 2020) and Zhang, Ji & Du (COLT 2021)."
+    }
+  ],
+  "verified_prior_art_and_citing_works": [
+    {
+      "authors": [
+        "Fumiyasu Komaki"
+      ],
+      "title": "On asymptotic properties of predictive distributions",
+      "venue": "Biometrika 83(2):299-313",
+      "year": 1996,
+      "relevance": "Establishes classical second-order asymptotic expansions for Bayesian predictive distributions in regular finite-dimensional models (context for Question 1, which is outside our scope)."
+    },
+    {
+      "authors": [
+        "Andrew R. Barron"
+      ],
+      "title": "Information-theoretic characterization of Bayes performance and the choice of priors in parametric and nonparametric problems",
+      "venue": "Bayesian Statistics 6, Oxford University Press",
+      "year": 1998,
+      "relevance": "Establishes Cesaro-averaged Bayesian risk bound and small-n non-monotonicity example for Bernoulli(1/2) under uniform prior; does not resolve pointwise individual risk for the unmodified Bayesian predictive distribution."
+    },
+    {
+      "authors": [
+        "Yuhong Yang",
+        "Andrew R. Barron"
+      ],
+      "title": "Information-theoretic determination of minimax rates of convergence",
+      "venue": "The Annals of Statistics 27(5):1564-1599",
+      "year": 1999,
+      "relevance": "Establishes entropy-based minimax aggregation and progressive-mixture risk bounds; uses Cesaro/progressive averaging rather than the unmodified Bayesian posterior predictive."
+    },
+    {
+      "authors": [
+        "Yuhong Yang"
+      ],
+      "title": "Mixing strategies for density estimation",
+      "venue": "The Annals of Statistics 28(1):75-87",
+      "year": 2000,
+      "relevance": "Analyzes Cesaro-averaged mixing strategies for density estimation; bounds apply to the averaged predictor rather than the native Bayesian predictive distribution."
+    },
+    {
+      "authors": [
+        "Olivier Catoni"
+      ],
+      "title": "Statistical Learning Theory and Stochastic Optimization",
+      "venue": "Lecture Notes in Mathematics 1851, Springer (Saint-Flour 2001)",
+      "year": 2004,
+      "relevance": "Studies Gibbs/Bayesian aggregation and localized PAC-Bayesian risk bounds; earlier 1997 preprint not directly inspected."
+    },
+    {
+      "authors": [
+        "Tong Zhang"
+      ],
+      "title": "From epsilon-entropy to KL-entropy: Analysis of minimum information complexity density estimation",
+      "venue": "The Annals of Statistics 34(5):2180-2210",
+      "year": 2006,
+      "relevance": "Proves O(-log W(P*)/n) individual KL risk for two-part MDL under uniformly bounded density ratios; explicitly contrasted by Grünwald & Kotłowski (2011) with the open Bayesian predictive case."
+    },
+    {
+      "authors": [
+        "Steven de Rooij",
+        "Tim van Erven",
+        "Peter D. Grünwald",
+        "Wouter M. Koolen"
+      ],
+      "title": "Follow the Leader If You Can, Hedge If You Must",
+      "venue": "Journal of Machine Learning Research 15(37):1281-1316",
+      "year": 2014,
+      "relevance": "Forward citation / related online prediction with expert advice (AdaHedge); does not resolve individual i.i.d. risk for the ordinary Bayesian posterior predictive on countable models."
+    },
+    {
+      "authors": [
+        "Peter D. Grünwald",
+        "Nishant A. Mehta"
+      ],
+      "title": "Fast Rates for General Unbounded Loss Functions: From ERM to Generalized Bayes",
+      "venue": "Journal of Machine Learning Research 21(56):1-80 (arXiv:1605.00252)",
+      "year": 2020,
+      "relevance": "Studies generalized (tempered) Bayes under witness/Bernstein assumptions rather than standard eta=1 Bayesian posterior predictive on arbitrary countable models."
+    },
+    {
+      "authors": [
+        "Jaouad Mourtada",
+        "Stéphane Gaïffas"
+      ],
+      "title": "An improper estimator with optimal excess risk in misspecified density estimation and logistic regression (and J. Mourtada PhD Thesis, École Polytechnique, 2020)",
+      "venue": "Journal of Machine Learning Research 23(31):1-49 (arXiv:1912.10784)",
+      "year": 2022,
+      "relevance": "OpenAlex forward citations of Grünwald & Kotłowski (2011); constructs a separate improper Sample Minmax Predictor (SMP) rather than resolving individual risk for the Bayesian predictive distribution on countable models."
+    },
+    {
+      "authors": [
+        "Zakaria Mhammedi"
+      ],
+      "title": "Risk-Monotonicity in Statistical Learning",
+      "venue": "Advances in Neural Information Processing Systems (NeurIPS 2021)",
+      "year": 2021,
+      "relevance": "OpenAlex forward citation of Grünwald & Kotłowski (2011); designs modified risk-monotonic meta-algorithms under bounded losses and notes log-loss Bayesian individual risk remains open."
+    },
+    {
+      "authors": [
+        "Blair Bilodeau",
+        "Dylan J. Foster",
+        "Daniel M. Roy"
+      ],
+      "title": "Minimax Rates for Conditional Density Estimation via Empirical Entropy",
+      "venue": "The Annals of Statistics 51(2):762-790 (arXiv:2109.10461)",
+      "year": 2023,
+      "relevance": "Studies minimax rates via progressive/suffix-averaged mixtures and empirical entropy rather than pointwise individual risk of the unmodified Bayesian predictive distribution."
+    },
+    {
+      "authors": [
+        "Tom J. Viering",
+        "Marco Loog"
+      ],
+      "title": "The Shape of Learning Curves: A Review (and earlier learning-curve papers with A. Mey / M. Loog)",
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence 45(6):7799-7819 (arXiv:2103.10948)",
+      "year": 2023,
+      "relevance": "OpenAlex forward citations of Grünwald & Kotłowski (2011) surveying non-monotonic learning curves and peaking phenomena; does not resolve Question 2 for Bayesian log-loss predictors."
+    },
+    {
+      "authors": [
+        "Dirk van der Hoeven",
+        "Nikita Zhivotovskiy",
+        "Nicolò Cesa-Bianchi"
+      ],
+      "title": "High-Probability Risk Bounds via Sequential Predictors",
+      "venue": "arXiv:2308.07588",
+      "year": 2023,
+      "relevance": "OpenAlex forward citation of Grünwald & Kotłowski (2011); studies high-probability online-to-batch conversions via modified sequential aggregation rather than unmodified Bayesian predictive individual risk on countable models."
+    },
+    {
+      "authors": [
+        "Yaniv Fogel",
+        "Meir Feder"
+      ],
+      "title": "Leave-One-Out Learning with Log-Loss",
+      "venue": "arXiv:2511.12718",
+      "year": 2025,
+      "relevance": "OpenAlex forward citation of Grünwald & Kotłowski (2011); studies minimax leave-one-out regret for deterministic individual sequences (multinomial simplex and finite-VC classes), not Bayesian individual risk on countably infinite i.i.d. models."
+    }
+  ]
+}
