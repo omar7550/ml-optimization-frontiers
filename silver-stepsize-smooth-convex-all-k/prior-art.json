@@ -1,0 +1,140 @@
+{
+  "problem_id": "Altschuler-Parrilo original convex silver schedule, exact intermediate objective-gap constants",
+  "verdict": "PARTIAL",
+  "exact_match": "partial",
+  "checked_on": "2026-12-03",
+  "target_verdicts": {
+    "A": "SOLVED in prior work for every k >= 1. The exact plain objective gap at n = 2^k-1 is 1/(4*rho^k-2) (Wang-Ma-Yang-Zhou Thm. 5.2; Grimmer-Shu-Wang Prop. 1, Lemma 6, §3.2.1), and the s-composable prefix potential is from Grimmer-Shu-Wang Eq. (5), Lemma 15, and Prop. 6.",
+    "B": "NOT_FOUND for the matching all-k upper PEP certificate at n = 2^k. The sharp lower bound follows from Jeong-Hong arXiv:2611.30100v1 Proposition 1.5 Eq. (1.13) (empty J, m_I = rho^k - 1), and qualitative nonconvergence / numerical spike pattern are in Kornowski-Shamir (COLT 2024) and Vernimmen (Fig. 3.4).",
+    "C": "REFUTED for unrestricted even popcount and for all two-bit pairs including n=6. NOT_FOUND for the matching upper PEP certificates at n = 2^k+2^j (k >= 3, 1 <= j < k) and n = 2^k+2^j-1 (k >= j+2, j >= 1); the exact lower bound and asymmetric-Huber witness at n = 2^k+2^j-1 are already given by Jeong-Hong arXiv:2611.30100v1 Proposition 1.5 Eq. (1.13) (m_J = rho^j - 1).",
+    "envelope_and_binary_criterion": "NOT_FOUND for the sharp uniform upper envelope sup_{n>=2} tau(n) = limsup_n tau(n) = 1/(2*rho^2) and §6's sufficient binary criterion on the original smooth-convex Silver prefixes (the lower side follows from the power-of-two witness and liminf = 0 from the completed-block rate; Zhang-Lee-Du-Chen arXiv:2411.17668v2 Lemma 10 proves a related post-join excursion bound for a different anytime schedule).",
+    "scope": "Novelty judgments refer to exact-statement searches through December 3, 2026 across arXiv, OpenAlex (82 forward citations), COLT, PEPit, Zenodo, and rStation. Coverage of unindexed work and later December publications remains open; no publication guarantee."
+  },
+  "evidence": [
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/2309.07879",
+      "quote": "We conjecture and provide partial evidence that these rates are optimal among all possible stepsize schedules.",
+      "notes": "Part I treats the strongly convex silver schedule. Distinguish the exponent/minimax question from identifying the exact intermediate errors of one particular infinite sequence."
+    },
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/2309.16530",
+      "quote": "We provide a concise, self-contained proof that the Silver Stepsize Schedule proposed in Part I directly applies to smooth (non-strongly) convex optimization.",
+      "notes": "Part II Theorem 1.1 gives r_k = 1/(1+sqrt(4*rho^(2k)-3)) on completed blocks of length 2^k-1."
+    },
+    {
+      "venue": "C",
+      "url": "https://arxiv.org/abs/2402.12493",
+      "quote": "This leads us to make the following conjecture.",
+      "notes": "Luner and Grimmer Conjecture 3.2 explicitly restricts N to 2^m-1. It concerns both plain objective gap and final gradient norm."
+    },
+    {
+      "venue": "B",
+      "url": "https://arxiv.org/abs/2410.08890",
+      "quote": "Furthermore, these bounds are tight.",
+      "notes": "Wang, Ma, Yang and Zhou Theorem 5.2 proves Conjecture 3.2 for smooth gradient descent, for every m>=1. Their Theorem 5.3 on the proximal point is a separate result."
+    },
+    {
+      "venue": "B",
+      "url": "https://arxiv.org/html/2410.16249v2#S3.SS2.SSS1",
+      "quote": "Note these improved convergence rates are tight as they are attained by the Huber instance above.",
+      "notes": "Grimmer-Shu-Wang Proposition 1 and Lemma 6 imply the identical exact objective-gap rate for every k. Their joint potential and explicit prefix certificate are used in proof.md. Their schedules optimized at every length generally differ from prefixes of the original sequence."
+    },
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/2312.14040",
+      "quote": "Balancing Specialization and Adaptation in a Transforming Scientific Landscape",
+      "notes": "The supplied identifier is Lucas Gautheron's scientometrics paper. GSW's original long-step paper is arXiv:2309.09961 and their accelerated objective-gap/gradient-norm follow-up is arXiv:2403.14045."
+    },
+    {
+      "venue": "D",
+      "url": "https://proceedings.mlr.press/v247/kornowski24a/kornowski24a.pdf",
+      "quote": "No anytime bound of the silver stepsize schedule goes to zero (at any rate whatsoever).",
+      "notes": "Kornowski-Shamir Theorem 2 and Corollary 4 give qualitative nonconvergence and lower bounds after long steps. Zhang-Lee-Du-Chen, COLT 2025, obtain an anytime accelerated rate via a different schedule."
+    },
+    {
+      "venue": "C",
+      "url": "https://thesis.dial.uclouvain.be/server/api/core/bitstreams/9c36d7be-3432-44bc-b8ff-a8ff0c121187/content",
+      "quote": "The worst iteration counts occur just after a very large step",
+      "notes": "Pierre Vernimmen, 2023-24, Figure 3.4 and its discussion plot intermediate iterate PEP values through about 30 and identify the power-of-two pattern. Conjecture 3.1 addresses 2^k-1. No symbolic all-k spike upper bound found."
+    },
+    {
+      "venue": "D",
+      "url": "https://pepit.readthedocs.io/en/latest/_modules/PEPit/examples/unconstrained_convex_minimization/gradient_descent_silver_stepsize_convex.html",
+      "quote": "Theoretical guarantee",
+      "notes": "PEPit's reference numerical example states the Altschuler-Parrilo bound at n=2^k-1."
+    },
+    {
+      "venue": "E",
+      "url": "https://arxiv.org/html/2609.13765v2",
+      "quote": "For every positive s-composable schedule, we determine the exact worst-case final proximal objective gap",
+      "notes": "Chikhi Theorems 1 and 4 give sup lambda*(F(prox(x_N))-F*)/D^2 = eta/4, or 1/(4*rho^k) for a complete silver block. The smooth envelope value at x_N includes an additional squared-gradient term. Target A had already been proved independently."
+    },
+    {
+      "venue": "D",
+      "url": "https://arxiv.org/abs/2411.17668v2",
+      "quote": "anytime accelerated rate",
+      "notes": "Zhang, Lee, Du & Chen (COLT 2025, arXiv:2411.17668v2): Theorem 1 constructs a different infinite anytime schedule; Lemma 10 bounds post-join Silver excursions by 432 alpha^2 ||g_0||^2, a related intermediate estimate distinct from our sharp uniform envelope 1/(2*rho^2) on the original unmodified Silver prefixes."
+    },
+    {
+      "venue": "E",
+      "url": "https://arxiv.org/html/2611.30100v1#S1.SS4",
+      "quote": "is the resulting lower bound for",
+      "notes": "Jeong-Hong (arXiv:2611.30100v1) use R=2*tau (Eq. 1.2). Proposition 1.5, Eq. (1.13), yields ((t-d_I)/(1+m_I))^2/(2+4m_J) in our normalization when t>d_I, supplying BOTH matching lower bounds: at n=2^k (empty J, m_I=rho^k-1, bridge excess rho^{k-1}, giving a^2/2) and at n=2^k+2^j-1 (m_J=rho^j-1, giving a^2/(4*rho^j-2) via the same clipped asymmetric-Huber witness). For n=2^k+2^j their largest-bridge split gives a strictly weaker lower bound (e.g. 0.01095832 vs a^4/2 = 0.01471863 at n=10). In their Nov. 29, 2026 revision (arXiv:2611.30100v2), Proposition 1.5 is replaced by the convex minimax exponent lower bound in Theorem 1.1 and a strongly convex distance lower bound in Theorem 1.2."
+    },
+    {
+      "venue": "E",
+      "url": "https://arxiv.org/abs/2608.10418",
+      "quote": "a new lower bound",
+      "notes": "Ma-Chen prove Omega(T^-1.9319) for predetermined nonnegative schedules on smooth convex functions. This is an exponent lower bound."
+    },
+    {
+      "venue": "E",
+      "url": "https://arxiv.org/abs/2609.09152",
+      "quote": "showing that $p_{\\mathrm{sil}}$ is the optimal convergence exponent.",
+      "notes": "Ye-Liu give a nonnegative-schedule lower bound with subpolynomial loss and the anytime exponent. Their arXiv:2609.26873 companion is strongly convex and concerns condition-number exponents for squared distance and function error."
+    },
+    {
+      "venue": "B",
+      "url": "https://arxiv.org/abs/2406.17506",
+      "quote": "We consider gradient descent with constant stepsizes",
+      "notes": "Rotaru-Glineur-Patrinos give exact minimum-gradient-norm results across curvatures and constant stepsizes. Their growing stepsize variant does not establish the fixed-silver-prefix assertions above."
+    },
+    {
+      "venue": "B",
+      "url": "https://arxiv.org/abs/2410.12395",
+      "quote": "This technique constructs new stepsize schedules by concatenating two stepsize schedules with fewer steps.",
+      "notes": "Zhang-Jiang construct other schedules optimized for each budget. Theorem 4.3 of arXiv:2611.05242 concerns their curvature-dependent schedules; their power-of-two results recovering strongly convex silver concern an appended terminal step and distance performance. Theorem 1 here uses the actual next large step of the original infinite smooth-convex schedule."
+    },
+    {
+      "venue": "E",
+      "url": "https://arxiv.org/abs/2609.11788",
+      "quote": "a nonconstant log-periodic modulation across prescribed horizons.",
+      "notes": "Liu et al. study optimized ConPP/OBS-S and ConPD/OBS-F schedules at prescribed horizons. Balanced optimized splitting at other lengths gives new schedules, rather than the original unmodified prefixes."
+    }
+  ],
+  "additional_primary_sources": [
+    "https://arxiv.org/abs/2609.26873",
+    "https://arxiv.org/abs/2309.09961",
+    "https://arxiv.org/abs/2403.14045",
+    "https://arxiv.org/abs/2611.05242",
+    "https://arxiv.org/abs/2605.31386",
+    "https://proceedings.mlr.press/v291/zhang25a.html",
+    "https://arxiv.org/abs/2506.09730",
+    "https://github.com/PerformanceEstimation/PEPit",
+    "https://api.openalex.org/works?filter=cites:W4404668568&per_page=100",
+    "https://github.com/VincentPit/Silver-Stepsize-Sechdule/blob/main/Silver.ipynb"
+  ],
+  "angles_completed": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "unresolved_gaps": [
+    "Forward-citation and exact-statement screening through December 3, 2026 used OpenAlex (82 forward citations), arXiv, COLT, PEPit, Zenodo, rStation, and the named primary sources. Coverage of unindexed or unpublished work and later December 2026 publications remains open."
+  ],
+  "recall_caveat": "NOT_FOUND means no prior proof was located in these venues; it does not mathematically guarantee novelty."
+}
