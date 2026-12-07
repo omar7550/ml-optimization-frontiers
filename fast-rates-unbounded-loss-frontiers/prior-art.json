@@ -1,0 +1,165 @@
+{
+  "problem_id": "van_erven_grunwald_mehta_reid_williamson_2015_fast_rates",
+  "verdict": "PARTIAL_OVERLAP",
+  "exact_match": "partial",
+  "sweep_date": "2026-12-07",
+  "search_cutoff_date": "December 7, 2026",
+  "domain": "statistical_and_online_learning_theory",
+  "angles_completed": ["A", "B", "C", "D", "E"],
+  "primary_source": {
+    "authors": [
+      "Tim van Erven",
+      "Peter D. Grunwald",
+      "Nishant A. Mehta",
+      "Mark D. Reid",
+      "Robert C. Williamson"
+    ],
+    "year": 2015,
+    "title": "Fast Rates in Statistical and Online Learning",
+    "venue": "Journal of Machine Learning Research (JMLR)",
+    "volume": "16(54)",
+    "pages": "1793-1861",
+    "url": "https://www.jmlr.org/papers/v16/vanerven15a.html",
+    "pdf_url": "https://jmlr.org/papers/volume16/vanerven15a/vanerven15a.pdf",
+    "arxiv_id": "1507.02592v2",
+    "arxiv_url": "https://arxiv.org/abs/1507.02592",
+    "doi": "10.48550/arXiv.1507.02592",
+    "openalex_id": "https://openalex.org/W7101010426",
+    "co_anchor_sources": [
+      {
+        "authors": ["Peter D. Grunwald", "Nishant A. Mehta"],
+        "year": 2020,
+        "title": "Fast Rates for General Unbounded Loss Functions: From ERM to Generalized Bayes",
+        "venue": "Journal of Machine Learning Research (JMLR)",
+        "volume": "21(56)",
+        "pages": "1-80",
+        "url": "https://jmlr.org/papers/v21/16-308.html",
+        "arxiv_id": "1605.00252",
+        "openalex_id": "https://openalex.org/W7047373572"
+      },
+      {
+        "authors": ["Peter D. Grunwald", "Muriel F. Perez-Ortiz", "Zakaria Mhammedi"],
+        "year": 2023,
+        "title": "Exponential Stochastic Inequality",
+        "venue": "arXiv preprint",
+        "arxiv_id": "2304.14217",
+        "arxiv_url": "https://arxiv.org/abs/2304.14217",
+        "doi": "10.48550/arXiv.2304.14217"
+      },
+      {
+        "authors": ["Nishant A. Mehta"],
+        "year": 2017,
+        "title": "Fast rates with high probability in exp-concave statistical learning",
+        "venue": "Proceedings of AISTATS 2017 (PMLR 54)",
+        "arxiv_id": "1605.01288",
+        "openalex_id": "https://openalex.org/W2547508527"
+      }
+    ]
+  },
+  "target_open_problems": [
+    {
+      "id": "OP1_unbounded_u_bernstein_vs_v_ppc_mixability",
+      "location": "Section 2.3 (p. 1805) and Section 5.2 (p. 1831)",
+      "verbatim_quote": "For unbounded losses, the v-stochastic mixability and the v-central condition become quite different, and it may be that the u-Bernstein condition does imply v-mixability; whether this is so is an open problem. [...] However, we should note that the v-PPC condition and the v-stochastic mixability conditions (introduced in the next subsection) also do not require exponential tails; hence it may still be that whenever the u-Bernstein condition holds, v-stochastic mixability also holds with u(x) * v(x) ~ x; we do not know whether this is the case."
+    },
+    {
+      "id": "OP2_theorem_3_10_up_to_epsilon_conjecture",
+      "location": "Section 8 (p. 1843)",
+      "verbatim_quote": "Since the first three implications in (55) were proven in an 'up to epsilon' form for all epsilon > 0, it immediately follows that for arbitrary functions v, the implications continue to hold under the same assumptions if the eta-conditions are replaced by the corresponding v-conditions. This does not work for the fourth implication, since Theorem 3.10 is not given in an 'up to epsilon' form (indeed, we conjecture that it does not hold in this form)."
+    },
+    {
+      "id": "OP3_theorem_4_17_assumption_D_convexity_tightness",
+      "location": "Section 8 (pp. 1843-1844)",
+      "verbatim_quote": "Although even this result was applicable to some non-compact decision sets F with unbounded losses (Example 4.21), it requires tightness and convexity of the set P, although Example 4.18 shows that sometimes the implication holds even though P is neither tight nor convex. An important open question is whether Theorem 4.17 still holds under weaker versions of Assumption C or Assumption D. [...] Another issue here is that, if in a decision problem (l, P, F) that satisfies a v-condition, we replace P by its convex closure, then the v-condition may very well be broken, so, once again, a weakening of Assumption D to nonconvex P seems required."
+    },
+    {
+      "id": "OP4_unbounded_proposition_5_11_uniqueness",
+      "location": "Section 8 (p. 1844)",
+      "verbatim_quote": "Finally, it would be of considerable interest if one could show an analogue for unbounded losses of Proposition 5.11, which connects - for bounded losses - the central condition to the existence of a unique risk minimizer."
+    }
+  ],
+  "novelty_summary": {
+    "partial_overlaps_acknowledged": [
+      "van Erven, Grunwald, Mehta, Reid, and Williamson (JMLR 2015, Appendix A.1, p. 1846): already derived an explicit bounded-loss O(sqrt(eps)) transfer from eta-PPC to eta-central (with coefficient eta + (1/2)(e^{eta*2B} - 1)^2 for losses in [-B, B]) in the course of proving Theorem 3.10(1). Our Theorem 2 adds the matching lower bound refuting linear transfer (Part a), sharpens the bounded-loss leading constant to exact asymptotic constant 1 with linear rather than quadratic dependence on (e^{eta a} - 1), and extends the quantitative transfer to unbounded losses under uniform L^2 and L^q exponential-moment bounds (Part b).",
+      "Kneser (1952), Fan (1953), Sion (1958, Theorem 4.2'), and Syga (JOTA 2018, DOI 10.1007/s10957-017-1210-4): classical minimax theorems cover real-valued convex-concave functions with compact decision set, and Syga (2018) provides extended-real minimax theorems in abstract convexity. Our Theorem 3(b) applies a self-contained finite-dimensional Hahn-Banach separation and interior-perturbation proof tailored to +infinity-valued exponential integrals for real-valued unbounded losses in Theorem 4.17's setting, paired with the necessity obstructions in Parts (a) and (c).",
+      "Grunwald and Mehta (JMLR 2020, Proposition 26, pp. 34-35): proves that for nonnegative losses under condition (50) (which a witness condition suffices to imply) and E[l_{f*}^2] < infinity, v-PPC holds with v(eps) = (C * eps) wedge (1 / E[l_{f*}]). Our Theorem 1(a) additionally assumes the u-Bernstein condition (while dropping the witness condition and the L^2 assumption), so it is not a strict rate upgrade under Proposition 26's original hypotheses alone; the two results use incomparable structural assumptions.",
+      "Grunwald, Perez-Ortiz, and Mhammedi (2023, Exponential Stochastic Inequality, arXiv:2304.14217, Theorem 24): establishes an equivalence between Bernstein-type conditions and central/ESI conditions for unbounded losses under regularity, squared-witness, and exponential-left-tail assumptions. Our Theorem 1(a)-(b) operates without witness or exponential-tail hypotheses and characterizes the weaker v-PPC / v-stochastic mixability conditions under nonnegative u-Bernstein alone."
+    ],
+    "newly_proved_in_this_package": [
+      "Theorem 1(a) (Universal Shifted-Clamp v-PPC from u-Bernstein): Proves via a Chebyshev-Freedman integral lemma (G(a,b) <= F(a,b) <= kappa(a) <= e - 2 for a in (0, 1], b >= 0) and shifted clamping Y_f - (l_{f*} - M)_+ <= min(Y_f, M) that any nonnegative u-Bernstein problem with uniformly vanishing integrated optimal-loss tail T_P(M) -> 0 satisfies v-PPC (and v-stochastic mixability on singleton P or shared minimizer) with v(eps) = min(b, 1/M_P(eps/2), eps/(2(e-2) u(eps/2))). One-sided boundedness l_{f*} <= a restores the forward u-Bernstein -> v-central/v-PPC implication (strictly one-way, not an equivalence); finite L^s, sub-exponential, and sub-Gaussian moments of l_{f*} yield sufficient lower guarantees Omega(eps^{1/(s-1)}), Omega(1/ln(1/eps)), and Omega(1/sqrt(ln(1/eps))) under (1, B)-Bernstein.",
+      "Theorem 1(b) (Explicit Discrete Worst-Case Family Refuting u(x)v(x) ~ x): For any unbounded discrete optimal-loss schedule (M_k, w_k), constructs a disjoint-block (1, B)-Bernstein problem (satisfying E[X_f^2] <= (109/112) B E[X_f], strict for f != f*) refuting constant eta-PPC for every eta > 0 and forcing v((5/14) w_k M_k) < (2 ln m_k)/M_k, matching Theorem 1(a) up to logarithmic/polylogarithmic factors on regular (non-lacunary) schedules; refutes every prescribed positive v_0(eps) > 0 under E[l_{f*}] = 1; and gives a signed product-space (1, B)-Bernstein problem with l_{f*} = 0 failing v-PPC for every v simultaneously.",
+      "Theorem 2 (Exact Square-Root Transfer Law for Theorem 3.10 'up to epsilon'): Confirms van Erven et al.'s Section 8 conjecture on a 2-action {0,1}-loss problem at eta = 1 where eps_PPC(delta) = D_KL(q || 1/(e+1)) = Theta(delta^2) while eps_cent(delta) = ln(1 + delta(e - e^{-1})) = Theta(delta), refuting linear transfer eps_cent <= C eps_PPC and showing exponential range separation Omega(e^{a/2}) on [0, a]. Sharpening Appendix A.1 (p. 1846), proves the matching upper bound E[e^{eta Y}] - 1 <= eta*eps + sqrt(2*eta*eps*V) (uniformly over P, f whenever V_sup < infinity) with asymptotic constant 1 and an L^q (1 < q <= 2) extension of order O(eps^{1 - 1/q}).",
+      "Theorem 3 (Convexity and Compactness in Assumption D of Theorem 4.17): (a) Proves P <-> conv(P) invariance of eta-predictor and eta-stochastic mixability (yielding eta-PPC on conv(P) up to eps + delta for all delta > 0 under weak Assumption B, and exact slack eps under attainment), and gives the minimal 2-point nonconvex-P counterexample (l^abs gap (1/eta) ln cosh(eta/2); squared-loss threshold eta_sq* = -4 ln u* approx 2.4375114537). (b) For real-valued (possibly unbounded) losses, proves that convex P + compact metrizable convex F_d + convex l.s.c. e^{eta l_f(z)} yield exact eta-predictor up to eps without tightness of P, Polish Z, D.1, D.4, or D.5. (c) Exhibits a bounded-affine ([0,1]) counterexample on Z = N with convex non-tight P = Delta_fin(N) and convex F_d non-compact in the topology of pointwise convergence of losses (and every stronger topology) with exact gap (1/eta) ln cosh(eta/4).",
+      "Theorem 4 (Unbounded L^1 Analogue and L^2-Moment Threshold for Proposition 5.11): Proves via ln cosh(t) >= t^2/(2(1+|t|)) that sublinear v-PPC (hence sublinear v-central) implies strong sequential L^1(P)-uniqueness with an explicit quantitative L^1 modulus for arbitrary unbounded losses, while strong eta-central for all eta > 0 fails to prevent Var(l_{f_j} - l_{f*}) -> +infinity. Under nonnegative u-Bernstein with u(0+) = 0, E[l_{f*}^2] < infinity suffices for sublinear v-PPC (and v-stochastic mixability), whereas for every s in (1, 2), finite E[l_{f*}^s] < infinity does not guarantee sublinear v-PPC even under (1, 1)-Bernstein."
+    ],
+    "prior_art_credited": [
+      "T. van Erven, P. D. Grunwald, N. A. Mehta, M. D. Reid, and R. C. Williamson (JMLR 16(54):1793-1861, 2015, arXiv:1507.02592v2): introduced the unified central, PPC, predictor, and stochastic mixability framework, proved bounded-loss Theorem 5.4 (Bernstein, central, and PPC equivalence), Theorem 3.10 (including the bounded-loss O(sqrt(eps)) argument in Appendix A.1, p. 1846), Proposition 4.12, Theorem 4.17, Proposition 5.11, and Examples 5.7-5.10, and posed all four open questions.",
+      "P. D. Grunwald and N. A. Mehta (JMLR 21(56):1-80, 2020, arXiv:1605.00252): introduced the witness condition and GRIP excess-risk bounds for unbounded losses; Proposition 26 (pp. 34-35) proved v-PPC with v(eps) = (C * eps) wedge (1 / E[l_{f*}]) under nonnegative losses, condition (50) (implied by a witness condition), and E[l_{f*}^2] < infinity.",
+      "P. D. Grunwald, M. F. Perez-Ortiz, and Z. Mhammedi (2023, Exponential Stochastic Inequality, arXiv:2304.14217): developed the ESI framework and proved Theorem 24 establishing Bernstein-central/ESI equivalence for unbounded losses under regularity, squared-witness, and exponential-left-tail conditions.",
+      "N. A. Mehta (AISTATS 2017, PMLR 54, arXiv:1605.01288) and N. A. Mehta & R. C. Williamson (NeurIPS 2014, arXiv:1406.3781): high-probability fast rates under exp-concavity and stochastic mixability.",
+      "T. van Erven, P. Grunwald, M. D. Reid, and R. C. Williamson (NeurIPS 2012): introduced stochastic mixability.",
+      "A. Juditsky, P. Rigollet, and A. B. Tsybakov (Ann. Stat. 36(5):2183-2206, 2008), S. Mendelson (2008, 2014), V. Koltchinskii (Ann. Stat. 34(6):2593-2656, 2006), P. L. Bartlett and S. Mendelson (PTRF 135(3):311-334, 2006), J. Q. Li (1999 PhD thesis), A. R. Barron (2001): foundational Bernstein, aggregation, and information-projection theory cited in van Erven et al. (2015).",
+      "P. Kamalaruban, R. C. Williamson, and X. Zhang (COLT 2015, PMLR 40:1035-1065, 'Exp-Concavity of Proper Composite Losses', https://proceedings.mlr.press/v40/Kamalaruban15.html): addressed a separate open question on reparameterizing binary proper mixable losses into exp-concave composite losses.",
+      "D. A. Freedman (Ann. Probab. 3(1):100-118, 1975), H. Kneser (1952), K. Fan (PNAS 39(1):42-47, 1953), M. Sion (Pacific J. Math. 8(1):171-176, 1958, Theorem 4.2'), and M. Syga (J. Optim. Theory Appl. 176(2):306-318, 2018, DOI 10.1007/s10957-017-1210-4): Freedman's inequality and classical/extended-real minimax theorems."
+    ]
+  },
+  "evidence": [
+    {
+      "venue": "A",
+      "url": "https://jmlr.org/papers/volume16/vanerven15a/vanerven15a.pdf",
+      "verbatim_quote": "For unbounded losses, the v-stochastic mixability and the v-central condition become quite different, and it may be that the u-Bernstein condition does imply v-mixability; whether this is so is an open problem.",
+      "notes": "Verified directly in the published JMLR 16(54):1793-1861 (2015) PDF (Section 2.3 p. 1805, Section 5.2 p. 1831, Section 8 pp. 1843-1844, Appendix A.1 p. 1846) and arXiv:1507.02592v2."
+    },
+    {
+      "venue": "A",
+      "url": "https://jmlr.org/papers/v21/16-308.html",
+      "paraphrased_summary": "Grunwald & Mehta (JMLR 21(56):1-80, 2020, Proposition 26, pp. 34-35) show that under nonnegative losses, condition (50) (implied by a witness condition), and E[l_{f*}^2] < infinity, v-PPC holds with v(eps) = (C * eps) wedge (1 / E[l_{f*}]).",
+      "notes": "Partial overlap on unbounded v-PPC under incomparable assumptions (witness condition + L^2 vs. u-Bernstein + integrated tail decay)."
+    },
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/2304.14217",
+      "paraphrased_summary": "Grunwald, Perez-Ortiz, & Mhammedi (2023, Exponential Stochastic Inequality, arXiv:2304.14217, Theorem 24) establish Bernstein-central/ESI equivalence for unbounded losses under regularity, squared-witness, and exponential-left-tail hypotheses.",
+      "notes": "Partial overlap on unbounded Bernstein-central relations; our Theorem 1 drops witness and exponential-tail hypotheses and characterizes v-PPC / v-stochastic mixability."
+    },
+    {
+      "venue": "B",
+      "url": "https://doi.org/10.1007/s10957-017-1210-4",
+      "paraphrased_summary": "Syga (JOTA 176(2):306-318, 2018) establishes minimax theorems for extended-real-valued abstract convex-concave functions, complementing Kneser (1952), Fan (1953), and Sion (1958, Theorem 4.2') for real-valued minimax problems.",
+      "notes": "Partial overlap on the minimax ingredient in Theorem 3(b)."
+    },
+    {
+      "venue": "C",
+      "url": "https://proceedings.mlr.press/v40/Kamalaruban15.html",
+      "paraphrased_summary": "Kamalaruban, Williamson, & Zhang (COLT 2015, PMLR 40:1035-1065, 'Exp-Concavity of Proper Composite Losses') resolve binary mixability-to-exp-concavity reparameterization; separate from Theorems 1-4.",
+      "notes": "Verified bibliographic record on PMLR v40."
+    },
+    {
+      "venue": "D",
+      "url": "https://openalex.org/W7101010426",
+      "paraphrased_summary": "OpenAlex bibliographic records verified for van Erven et al. (2015, W7101010426), Grunwald & Mehta (2020, W7047373572), and Mehta (2017, W2547508527).",
+      "notes": "Citing literature screened across JMLR, PMLR, NeurIPS, OpenReview, and arXiv; partial overlaps documented above, with no prior proof or refutation located for the full Theorem 1(b), Theorem 2(a), Theorem 3(c), or Theorem 4(a)-(b) obstructions."
+    },
+    {
+      "venue": "E",
+      "url": "https://zenodo.org/",
+      "paraphrased_summary": "No Zenodo records or public GitHub proof repositories resolving the four target questions were located in web screening.",
+      "notes": "Direct Zenodo REST API returned HTTP 403 from this environment; compensated via web search."
+    }
+  ],
+  "live_queries": [
+    "https://jmlr.org/papers/volume16/vanerven15a/vanerven15a.pdf",
+    "https://jmlr.org/papers/v21/16-308.html",
+    "https://arxiv.org/abs/2304.14217",
+    "https://proceedings.mlr.press/v40/Kamalaruban15.html",
+    "https://doi.org/10.1007/s10957-017-1210-4",
+    "https://openalex.org/W7101010426",
+    "https://openalex.org/W7047373572",
+    "https://openalex.org/W2547508527"
+  ],
+  "unresolved_gaps": [
+    "Direct Zenodo REST API returned HTTP 403 and arXiv query API returned rate-limit responses in this environment; compensated via direct primary-source PDF verification of van Erven et al. (JMLR 2015) and web search verification of arXiv:2304.14217, PMLR v40 Kamalaruban et al. (2015), and Syga (JOTA 2018).",
+    "Closed-access journals or unpublished theses not indexed by arXiv, OpenAlex, or public web search could not be exhaustively screened."
+  ],
+  "recall_caveat": "PARTIAL_OVERLAP reflects documented prior results on bounded-loss O(sqrt(eps)) PPC-to-central transfer (van Erven et al. 2015, Appendix A.1), classical/extended-real minimax theorems (Kneser, Fan, Sion, Syga), witness-based unbounded v-PPC (Grunwald & Mehta 2020, Prop. 26), and witness/exponential-tail Bernstein-ESI equivalence (Grunwald, Perez-Ortiz, & Mhammedi 2023, Thm. 24), while no prior proof or refutation was located for the unconditional shifted-clamp Theorem 1(a)-(b), the linear-transfer refutation Theorem 2(a) and constant-1 unbounded Theorem 2(b), the Theorem 3(a),(c) obstructions, or the Theorem 4 L^1/L^2 phase transition."
+}
