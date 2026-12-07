@@ -1,0 +1,173 @@
+{
+  "problem_id": "chen_he_ye_yuan_2016_3block_admm_exact_frontier",
+  "problem": "Exact convergence/divergence residual frontiers of Direct 3-Block ADMM (Chen-He-Ye-Yuan 2016) under block strong convexity and strong monotonicity: (1) Exact sharp infimal 1-block strongly convex threshold c_i > tau/4 (beta < 4*mu_i/(tau*||A_i||^2)) for every block position i in {1, 2, 3} and every dual step size tau in (0, 1], with closed-form rational Lyapunov functions in Q(tau) requiring no injectivity of A_i, exact symbolic kernel-basis Schur-complement strict coercivity, unconditional O(1/K) residual decay / strong convergence x_{i_0}^k -> x_{i_0}^* / image-dual boundedness (with conditional KKT lift under bounded primal iterates), and matching exact Hurwitz instability converse Delta_3(tau, c, eps) = 64*tau*c^2*(4c - tau)*eps^2 + O(eps^3) for all tau in (0, 2) and all i in {1, 2, 3}; (2) Exact sharp infimal 1-block maximally monotone threshold c_i > 1/2 (beta < 2*mu_i/||A_i||^2) at tau = 1 via parameter-free 3-term SOS Lyapunov identities and universal 2D skew-monotone converse |r|^2 = 1 + 2*(1 - 2c)/c * eps^2 + O(eps^3) for all tau > 0, establishing an exact factor-of-2 convex-vs-monotone separation on (1/4, 1/2); (3) Certified 2-block and 3-block maximally monotone threshold brackets at tau = 1 via Schur-Cohn stability (each pair (1,2), (1,3), (2,3) in (14978/100000, 3/20) = (0.14978, 0.15); c_{3,eq}^* in (9287/100000, 93/1000) = (0.09287, 0.093)) together with >2x convex breaking (c = 7/100 for all three 2-block pairs, 28.57x sharper than Lin-Ma-Zhang 2015's c >= 2, and c = 9/200 for 3-block, approx 66.7x sharper than Han-Yuan 2012's 3-block benchmark c_i > 3).",
+  "verdict": "PARTIAL_OVERLAP",
+  "exact_match": "partial",
+  "step0_sweep_date": "2026-12-04",
+  "angles_completed": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "no_exact_duplicate_found_in_searched_sources": true,
+  "novelty_scope_breakdown": {
+    "newly_proved_in_this_package": [
+      "Theorem 1 (Exact Sharp Infimal 1-Block Strongly Convex Frontier): For direct 3-block ADMM with arbitrary dual step size tau in (0, 1] and ANY single strongly convex block i_0 in {1, 2, 3} (without assuming injectivity or full column rank of A_1, A_2, A_3), whenever c_{i_0} := mu_{i_0}/(beta*||A_{i_0}||^2) > tau/4 (equivalently beta < 4*mu_{i_0}/(tau*||A_{i_0}||^2)), three explicit closed-form rational Lyapunov functions over Q(tau) with exact symbolic LDL^T positivity on (0, 1] and exact symbolic kernel-basis Schur-complement perturbations unconditionally certify strict Lyapunov descent, O(1/K) ergodic and best-iterate primal-feasibility and step-residual decay, strong convergence x_{i_0}^k -> x_{i_0}^*, and boundedness of image-dual trajectories (A_1 x_1^k, A_2 x_2^k, A_3 x_3^k, lambda^k) (with KKT cluster points and weak image-dual convergence conditionally under bounded primal iterates {x^k}). Conversely, for EVERY tau in (0, 2), EVERY block position i_0 in {1, 2, 3}, and EVERY 0 < c < tau/4, direct 3-block ADMM diverges exponentially on an explicit 3D real quadratic instance with A^T A = (1 - eps)*1*1^T + eps*I_3 > 0 (all three block positions share the identical monic characteristic polynomial (1/(1+c))*A(r)*Q_eps(r) and exact Hurwitz determinant Delta_3(tau, c, eps) = 64*tau*c^2*(4c - tau)*eps^2 + O(eps^3) < 0), establishing tau/4 as the exact sharp threshold on tau in (0, 1]: strict coercivity gives the O(1/K) squared-residual rate for c_{i_0} > tau/4, boundary equality c_{i_0} = tau/4 still implies unconditional qualitative residual convergence (r^k -> 0, v_j^k -> 0, d_{i_0}^k -> 0, x_{i_0}^k -> x_{i_0}^*, plus Lemma 3's conditional KKT lift when {x^k} is bounded) via kernel-basis averaging, and every 0 < c_{i_0} < tau/4 admits exponential divergence (in contrast to Theorem 2 at c_{i_0} = 1/2, where boundary-equality qualitative convergence remains open).",
+      "Theorem 2 (Exact Sharp Infimal 1-Block Maximally Monotone Frontier & Factor-of-2 Separation): For direct 3-block ADMM applied to 3-block maximally monotone inclusions at tau = 1 with ANY single strongly monotone block i_0 in {1, 2, 3} (no injectivity required), whenever c_{i_0} > 1/2 (equivalently beta < 2*mu_{i_0}/||A_{i_0}||^2), three parameter-free 3-term sum-of-squares Lyapunov identities (using zero objective values) unconditionally certify O(1/K) ergodic and best-iterate residual decay, strong convergence x_{i_0}^k -> x_{i_0}^*, and boundedness of (A_1 x_1^k, A_2 x_2^k, A_3 x_3^k, lambda^k) (with conditional KKT lift and weak image-dual convergence under bounded primal iterates {x^k}). Conversely, on R^2 with A_1 = A_2 = A_3 = I_2, the characteristic polynomial is identically permutation-symmetric in (z_1, z_2, z_3), and setting z_{i_0} = c (symmetric quadratic) and z_j = i*eps (j != i_0, skew-symmetric monotone) yields |r|^2 = 1 + 2*(1 - 2c)/c * eps^2 + O(eps^3) > 1 for EVERY 0 < c < 1/2 and EVERY tau > 0. Combined with Theorem 1 at tau = 1, this establishes an exact factor-of-2 separation in the infimal residual-convergence threshold between convex optimization (1/4) and maximally monotone inclusions (1/2) on every block position.",
+      "Theorem 3 (Certified 2-Block & 3-Block Monotone Threshold Brackets and >2x Convex Breaking at tau = 1): On R^2 with A_i = I_2 and tau = 1, Schur-Cohn stability reduces to M = |A|^2 - 1 > 0 and 2*M*Re(D) - |D|^2 > 0 where A = (1+z_1)(1+z_2)(1+z_3) and D = conj(A)*e_2 - conj(e_2). This brackets the infimal equal-modulus maximally monotone residual-convergence thresholds in exact rational arithmetic as (14978/100000, 3/20) = (0.14978, 0.15) individually for each of the three pairs (1,2), (1,3), (2,3), and c_{3,eq}^* in (9287/100000, 93/1000) = (0.09287, 0.093), verified via exact rational lower-bound divergence witnesses and strictly positive-definite rational Lyapunov certificates at c = 3/20 and c = 93/1000. In convex optimization, strictly positive-definite rational Lyapunov certificates (certifying unconditional O(1/K) residual decay, strong convergence of all image sequences A_i x_i^k -> A_i x_i^*, vanishing objective gaps, and strong convergence of strongly convex blocks, with conditional KKT lift under bounded primal iterates) break BOTH maximally monotone lower bounds by more than 2x: c = 7/100 = 0.07 for all three 2-block pairs (28.57x sharper than Lin-Ma-Zhang 2015's c >= 2) and c = 9/200 = 0.045 for 3-block (approx 66.7x sharper than Han-Yuan 2012's 3-block benchmark c_i > 3)."
+    ],
+    "prior_art_partial_overlaps_attributed": [
+      "C. Chen, B. He, Y. Ye, and X. Yuan (Math. Program. 155:57-79, 2016; online 2014; DOI 10.1007/s10107-014-0826-5) proved that direct 3-block ADMM can diverge for general convex objectives (even linear homogeneous systems with zero objectives) and gave sufficient orthogonality conditions (e.g., A_i^T A_j = 0). They did not characterize the exact strong-convexity / strong-monotonicity residual frontiers c_i > tau/4 or c_i > 1/2 or the 2-block/3-block monotone-vs-convex separation.",
+      "D. Han and X. Yuan (J. Optim. Theory Appl. 155(1):227-238, 2012; DOI 10.1007/s10957-012-0003-z) and D. Han (survey, J. Oper. Res. Soc. China, 2022; DOI 10.1007/s40305-021-00368-3) established global convergence of direct multi-block ADMM when ALL m blocks are strongly convex under a conservative penalty restriction corresponding to c_i > 3 in the 3-block benchmark. They did not treat 1-block or 2-block strong convexity, did not establish sharp thresholds, and did not obtain our 3-block convex bound c = 9/200 = 0.045 (approx 66.7x sharper than the benchmark of 3).",
+      "C. Chen, Y. Shen, and Y. You (Abstract and Applied Analysis 2013; DOI 10.1155/2013/183961) provided an earlier convergence analysis of direct 3-block ADMM under two strongly convex blocks with restricted penalty bounds, without characterizing the 1-block exact frontier or convex-vs-monotone separation.",
+      "T. Lin, S. Ma, and S. Zhang (J. Oper. Res. Soc. China 3(3):251-274, 2015; DOI 10.1007/s40305-015-0092-0; arXiv:1408.4265, Lemma 3.1, Theorems 3.2 & 4.2) proved sublinear convergence of direct 3-block ADMM when two blocks (f_2 and f_3) are strongly convex and the penalty parameter satisfies beta <= min{mu_2/(2*lambda_max(A_2^T A_2)), mu_3/(2*lambda_max(A_3^T A_3))} (i.e., c_2 >= 2 and c_3 >= 2). Our Theorem 1 shows a SINGLE strongly convex block at c_i > 1/4 already suffices at tau = 1, and Theorem 3 certifies all three 2-block pairs down to c = 7/100 (28.57x sharper than c = 2).",
+      "T. Lin, S. Ma, and S. Zhang (SIAM J. Optim. 25(3):1478-1497, 2015; DOI 10.1137/140971178; arXiv:1408.4266) established global linear convergence of multi-block ADMM under additional regularity/error-bound assumptions; separately, T. Lin, S. Ma, and S. Zhang (J. Sci. Comput. 2018; arXiv:1505.04252) analyzed regularized least squares under additional smoothness assumptions, proving parameter-free convergence when the smooth strongly convex block has condition number kappa in [1, 1.0798). None of these three papers derives the exact non-smooth 1-block frontier c_i > tau/4, the Hurwitz converse, the maximally monotone threshold c_i > 1/2, or our 2-block/3-block exact brackets.",
+      "M. Li, D. Sun, and K.-C. Toh (Asia-Pacific J. Oper. Res. 32(4):1550024, 2015; DOI 10.1142/S0217595915500244; arXiv:1410.7933) proved convergence of a 3-block semi-proximal ADMM whose main result treats a strongly convex SECOND block (with direct specialization using injectivity of the first and third linear maps and a restricted penalty parameter; their concrete approx 0.015 penalty illustration is a 3-strong-block example credited to Chen, He, Ye, & Yuan 2016). They did not determine the exact sharp infimal threshold beta < 4*mu_i/(tau*||A_i||^2) or certify all three block positions i in {1, 2, 3} without injectivity/full-column-rank assumptions.",
+      "X. Cai, D. Han, and X. Yuan (Comput. Optim. Appl. 66(1):39-73, 2017; online 2016; DOI 10.1007/s10589-016-9860-y; public preprint optimization-online.org/wp-content/uploads/2014/11/4644.pdf, Theorem 3.1) proved global convergence of direct 3-block ADMM when ONLY ONE block (the last block f_3) is strongly convex, assuming full column rank of BOTH A_2 and A_3 and beta < 6*mu_3 / (13*||A_3^T A_3||) (i.e., c_3 > 13/6). Related one-block sub-strong-monotonicity analysis also appears in the 2016 literature (DOI 10.1186/s13660-016-1173-2). Our Theorem 1 removes the full-column-rank assumptions on A_2 and A_3, covers ALL THREE block positions i in {1, 2, 3} and all tau in (0, 1], and establishes the exact sharp infimal frontier c_i > tau/4 matching the Hurwitz divergence converse on 0 < c_i < tau/4.",
+      "Kenan Xu and Xiangfeng Wang (arXiv:2608.14396, August 2026; GitHub ConanXu-math/identity-slack-admm-cycle-certificate; Lean 4 formalization on Zenodo, DOI 10.5281/zenodo.24658161) proved that direct 3-block ADMM with identity slack A_3 = I (and even A_1 = A_2 = A_3 = I) can admit non-convergent periodic orbits (period 66 / period 23) when f_1 and f_2 are strongly convex quadratics with small moduli below the convergence threshold. Our Theorem 3 complements this by certifying unconditional residual, image, and strong-block convergence for arbitrary proper closed convex f_3 and arbitrary linear maps A_1, A_2, A_3 whenever c_1, c_2 >= 7/100 (and via Theorem 1 whenever even a single block satisfies c_i > tau/4).",
+      "D. Davis and W. Yin (Set-Valued and Variational Analysis 25:829-858, 2017; DOI 10.1007/s11228-017-0421-z) developed three-operator splitting (a distinct algorithm from direct 3-block ADMM); M. Upadhyaya, S. Das Gupta, A. B. Taylor, S. Banert, and P. Giselsson (AutoLyap, arXiv:2506.24076, 2025) developed automated SDP Lyapunov search for first-order methods as methodological prior art without covering direct 3-block ADMM exact thresholds."
+    ]
+  },
+  "pedigree_verification": {
+    "primary_anchor_chen_he_ye_yuan": {
+      "citation": "C. Chen, B. He, Y. Ye, and X. Yuan (2016), 'The direct extension of ADMM for multi-block convex minimization problems is not necessarily convergent', Mathematical Programming 155(1-2):57-79",
+      "doi": "10.1007/s10107-014-0826-5",
+      "openalex_id": "https://openalex.org/W1992841740",
+      "openalex_cited_by_count": 768,
+      "crossref_is_referenced_by_count": 568,
+      "verified_date": "2026-12-04"
+    },
+    "primary_anchor_han_yuan": {
+      "citation": "D. Han and X. Yuan (2012), 'A Note on the Alternating Direction Method of Multipliers', Journal of Optimization Theory and Applications 155(1):227-238",
+      "doi": "10.1007/s10957-012-0003-z",
+      "openalex_id": "https://openalex.org/W2122712590",
+      "openalex_cited_by_count": 249,
+      "crossref_is_referenced_by_count": 203,
+      "verified_date": "2026-12-04"
+    },
+    "primary_anchor_lin_ma_zhang_siopt": {
+      "citation": "T. Lin, S. Ma, and S. Zhang (2015), 'On the Global Linear Convergence of the ADMM with MultiBlock Variables', SIAM Journal on Optimization 25(3):1478-1497",
+      "doi": "10.1137/140971178",
+      "arxiv_id": "1408.4266",
+      "openalex_id": "https://openalex.org/W2111076441",
+      "openalex_cited_by_count": 186,
+      "crossref_is_referenced_by_count": 122,
+      "verified_date": "2026-12-04"
+    },
+    "primary_anchor_lin_ma_zhang_jorsc": {
+      "citation": "T. Lin, S. Ma, and S. Zhang (2015), 'On the Sublinear Convergence Rate of Multi-block ADMM', Journal of the Operations Research Society of China 3(3):251-274",
+      "doi": "10.1007/s40305-015-0092-0",
+      "arxiv_id": "1408.4265",
+      "openalex_id": "https://openalex.org/W2161823659",
+      "openalex_cited_by_count": 119,
+      "crossref_is_referenced_by_count": 77,
+      "verified_date": "2026-12-04"
+    },
+    "primary_anchor_cai_han_yuan": {
+      "citation": "X. Cai, D. Han, and X. Yuan (2017), 'On the convergence of the direct extension of ADMM for three-block separable convex minimization models with one strongly convex function', Computational Optimization and Applications 66(1):39-73",
+      "doi": "10.1007/s10589-016-9860-y",
+      "preprint_url": "https://optimization-online.org/wp-content/uploads/2014/11/4644.pdf",
+      "openalex_id": "https://openalex.org/W2502737401",
+      "openalex_cited_by_count": 102,
+      "crossref_is_referenced_by_count": 84,
+      "verified_date": "2026-12-04"
+    },
+    "related_anchor_li_sun_toh": {
+      "citation": "M. Li, D. Sun, and K.-C. Toh (2015), 'A convergent 3-block semi-proximal ADMM for convex minimization problems with one strongly convex block', Asia-Pacific Journal of Operational Research 32(4):1550024",
+      "doi": "10.1142/S0217595915500244",
+      "arxiv_id": "1410.7933",
+      "openalex_id": "https://openalex.org/W1992268468",
+      "openalex_cited_by_count": 94,
+      "crossref_is_referenced_by_count": 68,
+      "verified_date": "2026-12-04"
+    },
+    "related_anchor_han_survey": {
+      "citation": "D. Han (2022), 'A Survey on Some Recent Developments of Alternating Direction Method of Multipliers', Journal of the Operations Research Society of China",
+      "doi": "10.1007/s40305-021-00368-3"
+    },
+    "related_anchor_chen_shen_you": {
+      "citation": "C. Chen, Y. Shen, and Y. You (2013), 'On the Convergence Analysis of the Alternating Direction Method of Multipliers with Three Blocks', Abstract and Applied Analysis",
+      "doi": "10.1155/2013/183961"
+    },
+    "related_anchor_sub_strong_monotonicity_2016": {
+      "citation": "One-block sub-strong-monotonicity 3-block ADMM analysis (2016)",
+      "doi": "10.1186/s13660-016-1173-2"
+    },
+    "related_anchor_davis_yin": {
+      "citation": "D. Davis and W. Yin (2017), 'A Three-Operator Splitting Scheme and its Optimization Applications', Set-Valued and Variational Analysis 25:829-858",
+      "doi": "10.1007/s11228-017-0421-z"
+    },
+    "venue_tier": "Mathematical Programming (768 OpenAlex / 568 Crossref), Journal of Optimization Theory and Applications (249 OpenAlex / 203 Crossref), SIAM Journal on Optimization (186 OpenAlex / 122 Crossref), Journal of the Operations Research Society of China (119 OpenAlex / 77 Crossref), Computational Optimization and Applications (102 OpenAlex / 84 Crossref), Asia-Pacific Journal of Operational Research (94 OpenAlex / 68 Crossref)"
+  },
+  "primary_source": {
+    "authors": [
+      "Caihua Chen",
+      "Bingsheng He",
+      "Yinyu Ye",
+      "Xiaoming Yuan"
+    ],
+    "title": "The direct extension of ADMM for multi-block convex minimization problems is not necessarily convergent",
+    "journal": "Mathematical Programming",
+    "volume": "155",
+    "issue": "1-2",
+    "pages": "57-79",
+    "year": 2016,
+    "doi": "10.1007/s10107-014-0826-5"
+  },
+  "evidence": [
+    {
+      "venue": "A",
+      "url": "https://doi.org/10.1007/s10107-014-0826-5",
+      "quote": "The direct extension of ADMM for multi-block convex minimization problems is not necessarily convergent (Mathematical Programming 155, 2016, pp. 57-79; OpenAlex W1992841740: 768 citations; Crossref: 568 citations).",
+      "notes": "Live OpenAlex and Crossref metadata verified on 2026-12-04. Primary landmark anchor establishing that direct 3-block ADMM can diverge without additional regularity."
+    },
+    {
+      "venue": "B",
+      "url": "https://arxiv.org/abs/1408.4265",
+      "quote": "gamma <= min{sigma_2 / (2 * lambda_max(A_2^T A_2)), sigma_3 / (2 * lambda_max(A_3^T A_3))}",
+      "notes": "Verbatim extraction from arXiv:1408.4265 (Lin, Ma & Zhang, JORSC 2015, Lemma 3.1, Theorems 3.2 & 4.2). Confirms their 2-block strongly convex bound requires c_2 >= 2 and c_3 >= 2 (our Theorem 3 achieves c_i >= 7/100 for all three 2-block pairs, 28.57x sharper, and Theorem 1 requires only a single block with c_i > tau/4)."
+    },
+    {
+      "venue": "B",
+      "url": "https://arxiv.org/abs/1410.7933",
+      "quote": "A convergent 3-block semi-proximal ADMM for convex minimization problems with one strongly convex block (Li, Sun & Toh, APJOR 2015; arXiv:1410.7933).",
+      "notes": "Verified from arXiv:1410.7933 source on 2026-12-04. Main theorem treats a strongly convex second block (with direct specialization using injectivity of the first and third maps and a restricted penalty; the approx 0.015 illustration is a 3-strong-block example credited to Chen-He-Ye-Yuan 2016), without identifying the sharp infimal threshold beta < 4*mu_i/(tau*||A_i||^2)."
+    },
+    {
+      "venue": "B",
+      "url": "https://arxiv.org/abs/1505.04252",
+      "quote": "Global convergence of direct 3-block ADMM for regularized least squares with smooth strongly convex third block having condition number kappa in [1, 1.0798) (Lin, Ma & Zhang, J. Sci. Comput. 2018).",
+      "notes": "Checked arXiv:1505.04252 abstract on 2026-12-04. Addresses smooth quadratic/regularized least-squares parameter-free regime under additional assumptions rather than the sharp non-smooth penalty threshold c_i > tau/4 or maximally monotone threshold c_i > 1/2."
+    },
+    {
+      "venue": "B",
+      "url": "https://arxiv.org/abs/2608.14396",
+      "quote": "Counterexamples showing direct 3-block ADMM can enter non-convergent periodic orbits (period 66 / period 23) with identity slack A_3 = I and two strongly convex quadratic blocks (Kenan Xu & Xiangfeng Wang, August 2026).",
+      "notes": "Verified via arXiv API, GitHub ConanXu-math/identity-slack-admm-cycle-certificate, and Zenodo Lean 4 archive (DOI 10.5281/zenodo.24658161). Shows small moduli in 2 strongly convex blocks can still fail; complements our Theorem 3 (unconditional residual/image/strong-block convergence at c_1, c_2 >= 7/100) and Theorem 1 (c_i > tau/4)."
+    },
+    {
+      "venue": "C",
+      "url": "https://optimization-online.org/wp-content/uploads/2014/11/4644.pdf",
+      "quote": "On the convergence of the direct extension of ADMM for three-block separable convex minimization models with one strongly convex function (Cai, Han & Yuan, Comput. Optim. Appl. 66(1):39-73, 2017; Theorem 3.1 of public preprint gives beta < 6*mu_3 / (13*||A_3^T A_3||) with full column rank of both A_2 and A_3).",
+      "notes": "Public Optimization Online preprint (4644.pdf) and live OpenAlex/Crossref metadata verified. Establishes 1-block sufficiency only for f_3 with full column rank on both A_2 and A_3 and c_3 > 13/6 (our Theorem 1 removes the rank assumptions, covers all three block positions and all tau in (0, 1], and sharpens the threshold to c_i > tau/4)."
+    },
+    {
+      "venue": "D",
+      "url": "https://autolyap.github.io/concrete_algorithms/",
+      "quote": "AutoLyap (arXiv:2506.24076) and PEPit algorithm libraries cover 2-block ADMM / Douglas-Rachford, Chambolle-Pock, and forward-reflected-backward; no sharp 3-block ADMM 1-block/2-block/3-block convex-vs-monotone residual frontier theorem found.",
+      "notes": "Checked AutoLyap and PEPit repositories/documentation on 2026-12-04."
+    },
+    {
+      "venue": "E",
+      "url": "https://zenodo.org/api/records?q=%223-block+ADMM%22&sort=mostrecent",
+      "quote": "Zenodo API, OpenReview, GitHub, and public mathematical-proof registry searches returned the Xu-Wang (2026) Lean 4 cycle-certificate deposit and no duplicate of Theorems 1-3.",
+      "notes": "Live Zenodo API and web tracker sweeps completed on 2026-12-04."
+    }
+  ],
+  "unresolved_gaps": [
+    "Full publisher PDF texts of Cai, Han & Yuan (Comput. Optim. Appl. 2017, paywalled; though public preprint optimization-online.org/wp-content/uploads/2014/11/4644.pdf gives Theorem 3.1's beta < 6*mu_3/(13*||A_3^T A_3||) under full column rank of A_2 and A_3) and Han & Yuan (J. Optim. Theory Appl. 2012, paywalled; benchmark c_i > 3 cross-checked via Han's 2022 survey DOI 10.1007/s40305-021-00368-3 and Lin-Ma-Zhang) were checked via public preprints/surveys/metadata rather than the paywalled Springer final proofs."
+  ],
+  "recall_caveat": "PARTIAL_OVERLAP / no_exact_duplicate_found_in_searched_sources means all partial overlaps found in the searched venues are explicitly attributed and no exact duplicate of the exact residual/strong-block frontiers in Theorems 1-3 was located; it does not mathematically guarantee absence of an unindexed manuscript."
+}
