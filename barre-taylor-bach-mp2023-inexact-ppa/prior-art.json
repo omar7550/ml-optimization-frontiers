@@ -1,0 +1,155 @@
+{
+  "problem_id": "barre_taylor_bach_2023_inexact_ppa",
+  "problem": "Exact worst-case convergence rate and proof of the open conjecture in Section 3.5.1 (SDP (3.11) / eq:sdp-ppa and Figure 1 / fig:relative_PPA) of Barre, Taylor, and Bach (Mathematical Programming 201(1-2):185-230, 2023; arXiv:2006.06041v3) for the relatively inexact proximal point algorithm w_k = w_{k-1} - lambda(v_k + e_k), v_k in partial h(w_k), ||e_k||^2 <= (sigma/lambda)^2 ||w_k - w_{k-1}||^2 on closed proper convex functions h in F_{0,inf}(H) with ||w_0 - w_*|| <= R: prove h(w_N) - h(w_*) <= R^2 (1 + sigma) / (4 lambda N^{sqrt(1 - sigma^2)}) for all N >= 1 and sigma in [0, 1], characterize the exact closed-form PEP worst-case value tau_N*(sigma) with matching separable primal witnesses, determine the exact asymptotic constant, and establish the sharp dimension separation at sigma = 1/(2N - 1).",
+  "verdict": "NOT_FOUND",
+  "exact_match": "no",
+  "step0_sweep_date": "2026-12-03",
+  "angles_completed": ["A", "B", "C", "D", "E"],
+  "no_exact_duplicate_found_in_searched_sources": true,
+  "pedigree_verification": {
+    "doi": "10.1007/s10107-022-01903-7",
+    "openalex_id": "https://openalex.org/W3034271472",
+    "openalex_cited_by_count": 53,
+    "semantic_scholar_citation_count": 48,
+    "crossref_is_referenced_by_count": 16,
+    "opencitations_count": 14,
+    "opencitations_unique_citing_dois": 10,
+    "verified_date": "2026-12-03",
+    "venue_tier": "Mathematical Programming (top optimization journal, 53 live OpenAlex citations >= 50 bar)"
+  },
+  "primary_source": {
+    "authors": [
+      "Mathieu Barre",
+      "Adrien B. Taylor",
+      "Francis Bach"
+    ],
+    "title": "Principled analyses and design of first-order methods with inexact proximal operators",
+    "venue": "Mathematical Programming, 201(1-2), 185-230",
+    "year": 2023,
+    "published_online": "2022-12-17",
+    "published_print": "2023-09",
+    "doi": "10.1007/s10107-022-01903-7",
+    "arxiv_id": "2006.06041v3",
+    "arxiv_published": "2020-06-10",
+    "arxiv_updated": "2021-06-29",
+    "code_repository": "https://github.com/mathbarre/InexactProximalOperators/tree/version-2",
+    "target_claim": "Section 3.5.1 (Numerical examples: A simple relatively inexact proximal point method, SDP eq:sdp-ppa, Figure 1 fig:relative_PPA): 'Based on numerical experiments, we conjecture the expression R^2(1+sigma)/(4 lambda N^{sqrt(1-sigma^2)}) to be a valid C(N, R). For this example, we do not have a proof for this bound, as the algebra involved in obtaining an analytical form of a dual feasible point (as described in Section 3.4) turned out to be quite complicated in our trials on this simple method.'"
+  },
+  "searched_sources": [
+    "Angle A: arXiv:2006.06041v3 full TeX source and numerical tables (figMB/PPA_crit_grad_relat_dist_gamma_1.txt, gamma_10.txt), Crossref metadata for 10.1007/s10107-022-01903-7, authors' official GitHub repo mathbarre/InexactProximalOperators (version-2 PEP/ and Proofs/ directories), and follow-up paper Barre-Taylor-Bach (OJMO 2022, arXiv:2106.15536).",
+    "Angle B: OpenAlex single-work record W3034271472 (53 citations), Semantic Scholar Graph API full list of all 48 citing papers through Nov 2026, OpenCitations COCI API all 10 unique citing DOIs resolved via Crossref.",
+    "Angle C: Exact phrase and formula searches across arXiv, web search, and primary TeX sources for 'relatively inexact proximal point', '2006.06041', '10.1007/s10107-022-01903-7', 'sqrt(1-sigma^2)', and '4 lambda N'.",
+    "Angle D: PEPit repository (PerformanceEstimation/PEPit examples/low_dimensional_worst_cases_scenarios/inexact_proximal_point.py and examples/unconstrained_convex_minimization/relatively_inexact_proximal_point.py plus PEPit/primitive_steps/inexact_proximal_step.py inspected), lefttosolve.com full landing scan (235,866 bytes, 0 hits), rstation.ai math papers index check (https://rstation.ai/problems/math/papers, 0 hits).",
+    "Angle E: Zenodo REST API (https://zenodo.org/api/records) queried with explicit AND queries ('2006.06041', '10.1007/s10107-022-01903-7', '\"Principled analyses and design of first-order methods with inexact\"', '\"inexact proximal point\" AND \"relative\"', '\"relatively inexact\" AND \"proximal\"', '\"inexact proximal\" AND \"conjecture\"', '\"inexact proximal\" AND \"PEP\"', '\"inexact proximal\" AND \"performance estimation\"', '\"Taylor\" AND \"inexact proximal\"', '\"proximal point\" AND \"sqrt(1\"', '\"Barre\" AND \"Taylor\" AND \"Bach\"'), GitHub search API (multiple queries, 0 relevant repos beyond author repo), evidencepress.org sitemap.xml full scan (10,904 URLs, 0 hits), aixiv.science check (0 hits)."
+  ],
+  "zenodo_search_log": [
+    {"query": "\"2006.06041\"", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"10.1007/s10107-022-01903-7\"", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"Principled analyses and design of first-order methods with inexact\"", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"inexact proximal point\" AND \"relative\"", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"relatively inexact\" AND \"proximal\"", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"inexact proximal\" AND \"conjecture\"", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"inexact proximal\" AND \"PEP\"", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"inexact proximal\" AND \"performance estimation\"", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"Taylor\" AND \"inexact proximal\"", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"proximal point\" AND \"sqrt(1\"", "total_hits": 0, "relevant_hits": 0},
+    {"query": "\"Barre\" AND \"Taylor\" AND \"Bach\"", "total_hits": 13, "relevant_hits": 0, "notes": "All 13 hits are unrelated ESPnet2 speech-recognition models."}
+  ],
+  "github_and_alt_venue_log": {
+    "github_repo_queries": [
+      {"query": "\"2006.06041\"", "total_count": 0},
+      {"query": "\"10.1007/s10107-022-01903-7\"", "total_count": 0},
+      {"query": "\"relatively inexact proximal\"", "total_count": 0},
+      {"query": "\"inexact proximal\" \"performance estimation\"", "total_count": 0},
+      {"query": "\"Barre\" \"Taylor\" \"Bach\" proximal", "total_count": 0}
+    ],
+    "author_repo_audit": {
+      "repo": "mathbarre/InexactProximalOperators (branch version-2)",
+      "pep_files": [
+        "A_RelativelyInexactProximalPointAlgorithm.m",
+        "B_DesignORIPPA.m",
+        "C_ORIPPA.m",
+        "D_RelativelyInexactProximalPointAlgorithmStronglyConvex.m",
+        "inexact_proximal_step.m"
+      ],
+      "proof_files": [
+        "BasicRelativelyInexactProximalPointMethodStronglyConvex.nb",
+        "LowerBoundORI-PPA.nb",
+        "ORI-PPA.nb"
+      ],
+      "verdict": "Contains MATLAB PEP code for Section 3.5.1 (A_RelativelyInexactProximalPointAlgorithm.m) and Mathematica proofs for ORI-PPA and the strongly convex initial-function-gap case (Theorem 5.1), confirming no proof was provided for the Section 3.5.1 initial-distance convex case."
+    },
+    "evidencepress_sitemap": {"urls_scanned": 10904, "relevant_hits": 0},
+    "lefttosolve": {"bytes_scanned": 235866, "relevant_hits": 0},
+    "rstation_ai": {"url": "https://rstation.ai/problems/math/papers", "relevant_hits": 0},
+    "aixiv": {"bytes_scanned": 1027, "relevant_hits": 0},
+    "pepit_examples": {"directory": "PerformanceEstimation/PEPit", "relevant_hits": 1, "notes": "PEPit includes examples/unconstrained_convex_minimization/relatively_inexact_proximal_point.py (using the PD_gapII / relatively-inexact primitive in PEPit/primitive_steps/inexact_proximal_step.py), which reproduces the numerical PEP SDP from Barre-Taylor-Bach (2023) Section 3.5.1 and compares against the empirical conjectured rate, but contains no analytical proof or closed-form characterization."}
+  },
+  "evidence": [],
+  "closely_related_prior_work": [
+    {
+      "authors": ["Mathieu Barre", "Adrien B. Taylor", "Francis Bach"],
+      "title": "A note on approximate accelerated forward-backward methods with absolute and relative errors, and possibly strongly convex objectives",
+      "venue": "Open Journal of Mathematical Optimization, 3, Article 1",
+      "year": 2022,
+      "doi": "10.5802/ojmo.12",
+      "arxiv_id": "2106.15536",
+      "relationship": "Directly inspected TeX source. Contains A-HPE and strongly convex approximate forward-backward material moved out of 2006.06041v3; does not prove the Section 3.5.1 non-strongly-convex relative inexact PPA conjecture."
+    },
+    {
+      "authors": ["Adrien B. Taylor", "Julien M. Hendrickx", "Francois Glineur"],
+      "title": "Exact Worst-Case Performance of First-Order Methods for Composite Convex Optimization",
+      "venue": "SIAM Journal on Optimization, 27(3), 1283-1313",
+      "year": 2017,
+      "doi": "10.1137/16M108104X",
+      "arxiv_id": "1512.07516v4",
+      "relationship": "Theorem 4.1 proves the exact sigma = 0 proximal point bound R^2/(4 lambda N), recovered as the special case sigma = 0 of Theorem 1 here."
+    },
+    {
+      "authors": ["Manu Upadhyaya", "Sebastian Banert", "Adrien B. Taylor", "Pontus Giselsson"],
+      "title": "Automated tight Lyapunov analysis for first-order methods",
+      "venue": "Mathematical Programming, 209, 133-170",
+      "year": 2025,
+      "doi": "10.1007/s10107-024-02061-8",
+      "arxiv_id": "2302.06713",
+      "relationship": "Directly inspected TeX source. Cites Barre-Taylor-Bach once in the introduction as background on approximate proximal point oracles; does not analyze or prove the Section 3.5.1 conjecture."
+    },
+    {
+      "authors": ["Yunier Bello-Cruz", "Max L. N. Goncalves", "Jefferson G. Melo", "Cassandra Mohr"],
+      "title": "A Relative Inexact Proximal Gradient Method with an Explicit Linesearch",
+      "venue": "Journal of Optimization Theory and Applications, 206, 9",
+      "year": 2025,
+      "relationship": "Studies a composite relative inexact proximal gradient method with explicit linesearch; does not study the fixed-step relatively inexact PPA PEP eq:sdp-ppa or the N^{-sqrt(1-sigma^2)} bound."
+    },
+    {
+      "authors": ["Shenghan Mei"],
+      "title": "Tight Stationarity Transfer and Repeatability for Inexact Proximal-Gradient Methods",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "arxiv_id": "2610.38310v1",
+      "relationship": "Directly inspected TeX source. Cites Barre-Taylor-Bach (2023) as background on inexact proximal operators; does not analyze or prove the Section 3.5.1 relative inexact PPA conjecture."
+    },
+    {
+      "authors": ["Daniel Berg Thomsen", "Manu Upadhyaya", "Baptiste Goujaud", "Aymeric Dieuleveut", "Adrien Taylor"],
+      "title": "Finding Simple Proofs for First-Order Optimization",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "arxiv_id": "2607.08753v1",
+      "relationship": "Directly inspected TeX source. Cites Barre-Taylor-Bach (2023) as background in PEP literature; does not address or prove the Section 3.5.1 relative inexact PPA conjecture."
+    },
+    {
+      "authors": ["Guillaume Lauga", "Samuel Vaiter"],
+      "title": "Characterizations of inexact proximal operators",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "arxiv_id": "2602.02022v1",
+      "relationship": "Directly inspected TeX source. Cites Barre-Taylor-Bach (2023) as background on inexact proximal operator characterizations; does not prove the Section 3.5.1 relative inexact PPA conjecture."
+    }
+  ],
+  "unresolved_gaps": [
+    "OpenAlex citing-works list endpoint returned HTTP 429 during bulk pagination, mitigated by inspecting all 48 citing works via the Semantic Scholar Graph API and all 10 citing DOIs via OpenCitations + Crossref.",
+    "Paywalled publisher PDFs without arXiv versions (for minor citing papers in non-PEP venues) were screened via titles, abstracts, and metadata rather than full text.",
+    "Dynamic client-rendered portions of aixiv.science beyond the initial 1,027-byte HTML shell could not be enumerated directly without a headless browser."
+  ],
+  "recall_caveat": "NOT_FOUND means no prior proof was located in these venues through 2026-12-03; it does not mathematically guarantee novelty."
+}
