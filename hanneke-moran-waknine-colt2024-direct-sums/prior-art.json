@@ -1,0 +1,123 @@
+{
+  "target_problem": {
+    "title": "Open problem: Direct Sums in Learning Theory",
+    "authors": [
+      "Steve Hanneke",
+      "Shay Moran",
+      "Tom Waknine"
+    ],
+    "pmlr_indexed_authors": "Steve Hanneke, Shay Moran, Waknine Tom",
+    "venue": "Proceedings of Thirty Seventh Conference on Learning Theory (COLT 2024)",
+    "year": 2024,
+    "pmlr_volume": 247,
+    "pages": "5325-5329 (PMLR proceedings pagination; PDF internal pages 1-5)",
+    "pmlr_url": "https://proceedings.mlr.press/v247/hanneke24c.html",
+    "pdf_url": "https://proceedings.mlr.press/v247/hanneke24c/hanneke24c.pdf",
+    "companion_paper": {
+      "title": "List Sample Compression and Uniform Convergence",
+      "venue": "COLT 2024, PMLR 247:2308-2359; arXiv:2403.10889v3 (revised 2026-03-21)",
+      "url": "https://proceedings.mlr.press/v247/hanneke24a.html",
+      "arxiv_url": "https://arxiv.org/abs/2403.10889"
+    }
+  },
+  "no_exact_duplicate_found_in_searched_sources": true,
+  "scope_classification": "complete_exact_resolution_of_open_question_4_plus_tight_resolution_of_open_question_2_and_open_question_6_for_graph_natarajan_and_ds_dimensions_and_refutation_repair_of_proposition_3_item_2",
+  "sweep_date": "2026-12-01",
+  "search_methodology": {
+    "sources_queried": [
+      "PMLR COLT Open Problem track index across vols 19, 23, 30, 35, 40, 49, 65, 75, 99, 125, 134, 178, 195, 247, 291 (COLT 2011-2025)",
+      "Official PMLR v247 PDF of Hanneke, Moran & Waknine (COLT 2024, pp. 5325-5329) read verbatim",
+      "Full PDF of companion paper Hanneke, Moran & Waknine (arXiv:2403.10889v3, revised 2026-03-21) read verbatim around Section 2 and Section 6 (Propositions 38-40, Open Questions 5-7)",
+      "Full PDF of Charikar & Pabbaraju (STOC 2023, arXiv:2211.04956) read verbatim for exact k-DS dimension definition and characterization",
+      "Full PDF of More, Das & Gupta (arXiv:2608.06951v1, 2026-08-07) read verbatim",
+      "Full PDF of Csikos, Kupavskii & Mustafa (JMLR 2019, arXiv:1807.07924) read verbatim",
+      "OpenAlex API forward-citation graph for Hanneke, Moran & Waknine COLT 2024 Open Problem (W7238700548) and companion full paper (W4393023388), plus keyword queries through 2026-12-01",
+      "Evidence Press full sitemap (evidencepress.org/sitemap.xml) checked through 2026-12-01",
+      "Web search across arXiv, Zenodo (via OpenAlex DOI records and web search), GitHub, OpenReview, PMLR, STOC, FOCS, COLT, JMLR, and IPL through 2026-12-01"
+    ],
+    "keyword_queries": [
+      "\"Direct Sums in Learning Theory\" Hanneke Moran Waknine COLT 2024",
+      "\"K(F\" \"K(G)\" \"list learnable\" \"direct sum\" OR \"Hanneke\" \"Moran\" \"Waknine\"",
+      "\"DS\" \"pseudo-cube\" \"direct sum\" \"Hanneke\" \"Moran\" \"Waknine\" OR \"Charikar\" \"Pabbaraju\"",
+      "\"Graph dimension\" \"direct sum\" \"Hanneke\" \"Moran\" \"Waknine\" OR \"uniform convergence\" \"direct sum\" \"VC\"",
+      "\"Collisions Govern Direct-Sum Learning\" OR \"Rate Separation for Agnostic Direct Sums\" \"list\" OR \"graph dimension\" OR \"Open Question 4\"",
+      "\"list PAC learnable\" \"direct sum\" OR \"minimal list size\" \"Cartesian product\" OR \"k_1\" \"k_2\" \"Daniely-Shwartz\"",
+      "site:github.com \"Hanneke\" \"Moran\" \"Waknine\" \"Direct Sums\" OR \"K(C_1\" OR \"list learnable\"",
+      "\"Holzman\" \"Moran\" \"Shlimovich\" \"product spaces\" OR \"direct sum\" 2025 OR 2026",
+      "OpenAlex works search: \"Direct Sums in Learning Theory Hanneke\", \"Daniely-Shwartz dimension direct sum\", \"Natarajan dimension direct sum\", \"Graph dimension direct sum\", \"list learnability direct sum\""
+    ],
+    "unresolved_gaps": [
+      "Semantic Scholar unauthenticated REST API returned HTTP 429 rate-limit; Zenodo direct REST API returned HTTP 403 to scripted client, mitigated by querying OpenAlex DOI records (which index 2026 Zenodo deposits 10.5281/zenodo.21881508 and 10.5281/zenodo.22823904) and web search."
+    ]
+  },
+  "related_literature_checked": [
+    {
+      "citation": "Hanneke, Moran & Waknine (COLT 2024, PMLR 247:5325-5329)",
+      "title": "Open problem: Direct Sums in Learning Theory",
+      "status": "Target paper. Poses Open Questions 1-6 (plus unnumbered realizable PAC learning-curve question). States Proposition 1 (Natarajan dimension bounds), Proposition 2 (Littlestone additivity), and Proposition 3 (DS_{k*k'} >= min(DS_k, DS_{k'}) and DS_{min(k,k')} >= DS_k + DS_{k'} - 1), leaving (K(F)-1)(K(G)-1) <= K(F otimes G) <= K(F)*K(G) as Open Question 4, uniform convergence scaling as Open Question 2, and Graph/Natarajan/Littlestone/DS dimension scaling as Open Question 6."
+    },
+    {
+      "citation": "Hanneke, Moran & Waknine (COLT 2024, PMLR 247:2308-2359; arXiv:2403.10889v3, 2026-03-21)",
+      "title": "List Sample Compression and Uniform Convergence",
+      "status": "Companion full paper containing proofs of Propositions 38-40 (= Propositions 1-3 of COLT 2024 Open Problem). Even in v3 (March 2026), Proposition 40(1) still obtains only rank k*k' (missing the k + k' single-coordinate neighbors), Open Question 5 (= Open Question 4) remains open with the gap (K(F)-1)(K(G)-1) <= K(F otimes G) <= K(F)*K(G), Proposition 40(2) contains the corner-point flaw at (u_1, v_1), and no Graph-dimension direct-sum theorem is proved."
+    },
+    {
+      "citation": "Charikar & Pabbaraju (STOC 2023, pp. 1713-1726; arXiv:2211.04956)",
+      "title": "A Characterization of List Learnability",
+      "status": "Introduces the k-DS dimension (rank-k pseudo-cube shattering, where every vertex has at least k distinct i-neighbors in every direction i) and proves that a concept class C is k-list PAC learnable if and only if DS_k(C) < infinity."
+    },
+    {
+      "citation": "Brukhim, Carmon, Dinur, Moran & Yehudayoff (FOCS 2022, pp. 943-955)",
+      "title": "A Characterization of Multiclass Learnability",
+      "status": "Establishes that finite 1-DS dimension characterizes multiclass PAC learnability for arbitrary (possibly infinite) label spaces."
+    },
+    {
+      "citation": "Daniely, Sabato, Ben-David & Shalev-Shwartz (COLT 2011, PMLR 19:207-232; JMLR 16:2377-2404, 2015)",
+      "title": "Multiclass Learnability and the ERM Principle",
+      "status": "Proves that finite Graph dimension characterizes distribution-free uniform convergence with rate Theta(min(1, sqrt(d_G(C)/n)))."
+    },
+    {
+      "citation": "More, Das & Gupta (arXiv:2608.06951v1, 2026-08-07)",
+      "title": "A Rate Separation for Agnostic Direct Sums",
+      "status": "Cites Hanneke, Moran & Waknine (COLT 2024) and addresses Open Question 3 (agnostic learning curves) by exhibiting two 2-element binary classes with identical n^{-1/2} single-instance agnostic curves whose r-fold direct sums separate. Does not address Open Question 4 (minimal list size K), Open Question 2 (infinite-class uniform convergence / sqrt(r log r) blowup), or Open Question 6 (Graph/DS dimensions)."
+    },
+    {
+      "citation": "Zenodo deposit 10.5281/zenodo.21881508 (2026-08-11)",
+      "title": "Collisions Govern Direct-Sum Learning",
+      "status": "Studies fixed finite concept classes under direct sums, proving a collision dichotomy (collision-free vs colliding finite classes yield Theta(1) vs Theta(sqrt(r/n)) agnostic and uniform convergence rates) and noting that constant binary functions disprove Proposition 2 (Littlestone additivity). Because every fixed finite class C satisfies |C^r| = |C|^r and hence d_G(C^r) = O(r), it does not uncover the Theta(r d log r) Graph-dimension blowup or Theta(sqrt(r log r)) uniform convergence scaling for infinite VC classes, nor does it address Open Question 4 (list learnability K) or Proposition 3(1)-(2)."
+    },
+    {
+      "citation": "Zenodo deposit 10.5281/zenodo.22823904 (2026-09-18)",
+      "title": "The product-model 1-D threshold direct sum is exactly linear: joint = separate PAC sample complexity",
+      "status": "Establishes linear sample complexity specifically for k independent 1-D threshold tasks in the product model. Does not address Open Questions 2, 4, or 6."
+    },
+    {
+      "citation": "Holzman, Moran & Shlimovich (COLT 2026; arXiv:2603.24493)",
+      "title": "Uniform Laws of Large Numbers in Product Spaces",
+      "status": "Characterizes uniform laws of large numbers in product spaces under distributions absolutely continuous with respect to product marginals (via linear VC dimension). Different setting from distribution-free direct sums C^r in Open Questions 2, 4, and 6."
+    },
+    {
+      "citation": "Blumer, Ehrenfeucht, Haussler & Warmuth (J. ACM 36(4):929-965, 1989); Eisenstat & Angluin (IPL 101(5):181-184, 2007); Eisenstat (IPL 109(23-24):1232-1234, 2009); Csikos, Kupavskii & Mustafa (JMLR 20(81):1-8, 2019, arXiv:1807.07924)",
+      "title": "VC dimension of k-fold unions and intersections of concept classes and halfspaces",
+      "status": "Establishes the O(d r log r) Sauer-Shelah upper bound and matching Omega(d r log r) lower bounds for r-fold unions/intersections of VC-d classes (d >= 2 abstractly via Eisenstat 2009; d_0 >= 4 halfspaces via Csikos-Kupavskii-Mustafa 2019). We connect this literature directly to direct-sum Graph dimension d_G(C^r) via our All-Ones Witness Lemma and diagonal embedding."
+    },
+    {
+      "citation": "Haussler, Littlestone & Warmuth (Inf. Comput. 115(2):248-292, 1994); Haussler (JCTA 69(2):217-232, 1995); Hakimi (J. Franklin Inst. 279(4):290-308, 1965)",
+      "title": "One-inclusion graph edge density and bounded out-degree orientations",
+      "status": "Classical binary 1-inclusion graph edge density |E(H)| <= VC(H)*|H| and graph orientation theorem, which we give in self-contained form to prove the linear upper bound DS_k(otimes C_j) <= (1 + 1/k) sum VC(C_j) for binary classes."
+    },
+    {
+      "citation": "C. Pabbaraju (arXiv:2604.24749v5, 2026) and arXiv:2604.12952 (2026-04-14)",
+      "title": "The Optimal Sample Complexity of Multiclass and List Learning / An Optimal Sauer Lemma Over k-ary Alphabets",
+      "status": "Recent 2026 works on single-class DS sample complexity and k-ary Sauer bounds citing HMW24. Pabbaraju v5 (Theorem 1 & Lemma A.1) establishes unconditional one-inclusion orientations of maximum outdegree <= DS_1 for finite total multiclass classes; combined with our Theorem 4 fiber count, this immediately gives the unconditional multiclass corollary DS_k(otimes C_j) <= (1 + 1/k) sum DS_1(C_j). Neither paper addresses direct-sum list-size multiplicativity K(F otimes G), Proposition 3(2), or direct-sum Graph dimension."
+    },
+    {
+      "citation": "Evidence Press (evidencepress.org/sitemap.xml, checked 2026-12-01)",
+      "title": "Best directions for derivative-free search: perpendicular simplices (direct-sum-positive-bases)",
+      "status": "Only sitemap slug containing 'direct-sum'; concerns positive spanning bases for derivative-free optimization, unrelated to Hanneke, Moran & Waknine (COLT 2024)."
+    }
+  ],
+  "conclusions": {
+    "status_summary": "In the sources searched through 2026-12-01, no prior publication was located that resolves Open Question 4 of Hanneke, Moran & Waknine (COLT 2024, PMLR 247:5325-5329), upgrades Proposition 3(1) to the sharp rank (k+1)(k'+1)-1, refutes and repairs Proposition 3(2), or establishes the direct-sum Graph-dimension scaling Theta(r d log r) and resulting tight Theta(sqrt(r log r)) worst-case uniform convergence scaling for Open Question 2. We completely resolve Open Question 4 by proving exact multiplicativity K(C_1 otimes C_2) = K(C_1)*K(C_2) for all non-empty concept classes over non-empty domains (via the sharp product pseudo-cube inequality DS_{(k+1)(k'+1)-1}(F otimes G) >= min(DS_k(F), DS_{k'}(G)) and exact rank optimality), refute Proposition 3(2) on [k+1]^{[n]} otimes [k'+1]^{[m]} for all n, m >= 2 with an exact repaired r-fold lower bound, prove a self-contained linear upper bound DS_k(otimes C_j) <= (1 + 1/k) sum VC(C_j) for binary VC classes (and state the unconditional multiclass corollary <= (1 + 1/k) sum DS_1(C_j) via Pabbaraju arXiv:2604.24749v5 Thm 1 & Lemma A.1), prove that Graph dimension is strictly super-additive already at r = 2, d_G = 1 (exact max 3, achieved by a 4-function binary class) and scales as Theta(r d log r) for r-fold direct sums (yielding an unbounded Theta(log r) separation from d_N and DS_1 and the exact Theta(sqrt(r log r)) worst-case blowup and three-way rate separation for Open Question 2), and explicitly credit prior works (Natarajan 1989, Daniely-Shalev-Shwartz 2014, More-Das-Gupta arXiv:2608.06951 on Open Question 3, and Zenodo 10.5281/zenodo.21881508 on finite-class dichotomies and Proposition 2)."
+  }
+}
