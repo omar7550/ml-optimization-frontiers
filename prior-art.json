@@ -1,0 +1,227 @@
+{
+  "schema_version": "step0-prior-art-v2",
+  "sweep_date": "2026-12-07",
+  "problem_slug": "mirror_prox_bregman_exact_frontiers",
+  "problem_title": "Exact Bregman-vs-Euclidean Step-Size Frontiers, Non-Quadratic Last-Iterate Obstructions, Relative-Strong-Monotonicity Contraction Laws, and Entropic Matrix-Game Phase Diagrams for Mirror-Prox and Optimistic Mirror Descent",
+  "exact_match": false,
+  "verdict": "PARTIAL_OVERLAP",
+  "angles_completed": ["A", "B", "C", "D", "E"],
+  "primary_anchors": [
+    {
+      "id": "nemirovski_2004",
+      "authors": "Arkadi Nemirovski",
+      "year": 2004,
+      "title": "Prox-Method with Rate of Convergence O(1/t) for Variational Inequalities with Lipschitz Continuous Monotone Operators and Smooth Convex-Concave Saddle Point Problems",
+      "venue": "SIAM Journal on Optimization, Vol. 15, No. 1, pp. 229-251",
+      "doi": "10.1137/S1052623403425629",
+      "openalex_id": "W2089559088",
+      "openalex_citations_verified_2026_12_07": 1254
+    },
+    {
+      "id": "rakhlin_sridharan_2013",
+      "authors": "Alexander Rakhlin and Karthik Sridharan",
+      "year": 2013,
+      "title": "Optimization, Learning, and Games with Predictable Sequences",
+      "venue": "Advances in Neural Information Processing Systems (NeurIPS) 26",
+      "arxiv_id": "1311.1869v1",
+      "url": "https://arxiv.org/abs/1311.1869"
+    }
+  ],
+  "per_theorem_novelty": {
+    "theorem_1_asymmetric_bregman_vs_euclidean_step_size_frontiers": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "Symmetric-step ergodic O(1/N) rates for Mirror-Prox and OMD originate in Nemirovski (SIOPT 2004, basic step alpha/(sqrt(2)*L)), Rakhlin-Sridharan (NeurIPS 2013), Cohen-Sidford-Tian (COLT 2021, normalized 1/L), and Mokhtari-Ozdaglar-Pattathil (AISTATS 2020); linear bilinear skew Schur stability boundaries for Euclidean EG and OGDA were established by Zhang-Yu (ICLR 2020, Theorems 3.2-3.3) and Euclidean EG step-size analysis by Gorbunov-Loizou-Gidel (AISTATS 2022, Theorem D.3).",
+      "novel_contribution": "Exact asymmetric constrained Bregman OMD lifted Lyapunov with optimal dual multiplier lambda* = alpha* = tau/(2 - tau) yielding the uniform certificate region gamma_1*L <= 1/2 across all tau = gamma_2/gamma_1 in (0, 1]; exact separation of the closed Euclidean 1-step Fejer lens from its open last-iterate interior (with explicit boundary non-convergence witnesses); and a universal non-Euclidean Bregman shrinkage obstruction proving 1-step Bregman Fejer monotonicity strictly fails at EVERY overshooting pair gamma_2 > gamma_1 > 0."
+    },
+    "theorem_2_universal_nonquadratic_last_iterate_nonmonotonicity_dichotomy": {
+      "classification": "NOVEL",
+      "overlap_summary": "Euclidean last-iterate monotonicity of ||F(z_k)||_2^2 and tangent residuals was proved by Gorbunov-Loizou-Gidel (AISTATS 2022), Cai-Oikonomou-Zheng (NeurIPS 2022), and Gorbunov-Taylor-Gidel (NeurIPS 2022); local asymptotic rates near boundary solutions by Legendre exponent were analyzed by Azizian-Iutzeler-Malick-Mertikopoulos (SIOPT 2024).",
+      "novel_contribution": "Proves that in dimension d >= 2, single-step monotonicity of all three natural residuals (||F(z_k)||_*^2, local Hessian-dual residual R_loc(z_k), and Bregman step-length D_h(zt_k, z_k)) fails for non-quadratic potentials via the exact tensor drift law d/dt R_loc = -2 <nabla F v, v> + D^3 h[v, v, v] and the step-length expansion D_h(zt_1, z_1) - D_h(zt_0, z_0) = (gamma^3/2) d/dt R_loc(z_0) + O(gamma^4) for C^4 h and locally C^{1,1} F near z_0 (o(gamma^3) under mere differentiability of F at z_0), backed by a fixed C^infty polynomial witness for all sufficiently small gamma > 0, concrete exact-rational witnesses, and an exact entropic simplex drift witness, paired with unconstrained quadratic restoration (D^3 h == 0 via 3x3 LDL^T) and continuous-time self-concordant restoration inside the Dikin-residual ball 0 < R_loc < mu^2/M^2."
+    },
+    "theorem_3_relative_strong_monotonicity_contraction_frontiers": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "Relative smoothness and relative strong convexity for minimization were introduced by Bauschke-Bolte-Teboulle (2017) and Lu-Freund-Nesterov (SIOPT 2018), Bregman PEP for minimization by Dragomir-Taylor-d'Aspremont-Bolte (2022), relative Lipschitzness for ergodic Mirror-Prox by Cohen-Sidford-Tian (COLT 2021), relative-strong-monotonicity Mirror-Prox by Titov (2021) and Titov-Ablaev-Alkousa-Stonyakin-Gasnikov (2022), Euclidean EG/FBF linear contraction analyses by Tseng (1995/2000), Bot-Csetnek-Vuong (2018), Mokhtari-Ozdaglar-Pattathil (2020), and Greenberg-Loizou (arXiv:2610.16886v1), and related structured/accelerated extragradient variants by Lee-Kim (2021).",
+      "novel_contribution": "Closed-form interior-prox Legendre Bregman 1-step contraction upper bound rho_MP^Breg = (1 - g^2*L^2 + g^3*L^2*mu)/(1 + g*mu - g^2*L^2) across the full interval 0 < g*L < 1 (with quartic step-size optimality equation 2*x^3 = kappa*(1 - x^2)^2) and lifted 2-step Bregman OMD contraction bound across 0 < g*L < 1/2, juxtaposed against a self-contained exact 2-multiplier rank-2 LDL^T Mahalanobis-EG baseline matched with zero gap by a 1D piecewise-linear gradient operator and an exact blowup witness past g*L = 1."
+    },
+    "theorem_4_entropic_mirror_prox_and_omwu_matrix_game_phase_diagram": {
+      "classification": "NOVEL",
+      "overlap_summary": "Last-iterate convergence of unregularized OMWU for sufficiently small step sizes was established by Daskalakis-Panageas (ITCS 2019), Wei-Lee-Zhang-Luo (ICLR 2021), and Orabona (arXiv:2606.11773v1, June 2026), while Cen-Wei-Chi (NeurIPS 2021) proved linear convergence for entropy-regularized extragradient; linear bilinear Schur stability curves were derived by Zhang-Yu (ICLR 2020); quantum matrix OMMP lower bounds for small step sizes were studied by Su, Vlatakis-Gkaragkounis, and Xiong (arXiv:2609.38835v1, Sep 2026).",
+      "novel_contribution": "Exact closed-form critical Schur phase diagram gamma_crit^EMP(A) = 1/omega_A and gamma_crit^OMWU(A) = 1/(sqrt(3)*omega_A) for general completely mixed 2x2 games and 3x3 Rock-Paper-Scissors (where gamma_crit^OMWU(RPS) = 1 is an exact integer); exact Jury determinant factorization c_0 - c_2 = u*(1 - 3*u)*(1 + u)^2 and 1:6 resonance factorization at u = 1/3; exact center-manifold normal form proving Matching Pennies OMWU is nonlinearly locally asymptotically stable at the critical threshold gamma = 1/sqrt(3) with radial cubic coefficient -3/8 < 0; and for Matching Pennies EMP, global full-support interior convergence for all 0 < gamma <= 1 plus an explicit analytic period-4 limit cycle (R, 0) -> (0, R) -> (-R, 0) -> (0, -R) with R = gamma*tanh(R) proved strictly locally asymptotically stable for EVERY gamma > 1."
+    }
+  },
+  "evidence": [
+    {
+      "venue": "A",
+      "id": "nemirovski_2004_siopt",
+      "url": "https://doi.org/10.1137/S1052623403425629",
+      "summary": "Arkadi Nemirovski (2004), Prox-Method with Rate of Convergence O(1/t) for Variational Inequalities with Lipschitz Continuous Monotone Operators and Smooth Convex-Concave Saddle Point Problems, SIOPT 15(1):229-251 (OpenAlex W2089559088, 1254 citations verified 2026-12-07).",
+      "notes": "Establishes symmetric-step ergodic O(1/N) rate for Mirror-Prox (basic step gamma = alpha/(sqrt(2)*L)); does not derive asymmetric Bregman-vs-Euclidean shrinkage, non-quadratic residual non-monotonicity, or exact contraction/phase-transition boundaries."
+    },
+    {
+      "venue": "A",
+      "id": "rakhlin_sridharan_2013_neurips",
+      "url": "https://arxiv.org/abs/1311.1869",
+      "summary": "Alexander Rakhlin and Karthik Sridharan (2013), Optimization, Learning, and Games with Predictable Sequences, NeurIPS 26 (arXiv:1311.1869v1).",
+      "notes": "Introduces Optimistic Mirror Descent (OMD) with regret and ergodic bounds; does not derive exact asymmetric constrained OMD multipliers, non-quadratic residual obstructions, or exact OMWU Jury bifurcation and center-manifold stability."
+    },
+    {
+      "venue": "A",
+      "id": "tseng_1995_2000",
+      "url": "https://doi.org/10.1137/S0363012998338806",
+      "summary": "Paul Tseng (1995, J. Comput. Appl. Math. 60:237-252; 2000, SIAM J. Control Optim. 38(2):431-446), linear convergence of extragradient-type and forward-backward-forward methods for strongly monotone variational inequalities.",
+      "notes": "Foundational Euclidean linear convergence analyses for extragradient and FBF methods; Theorem 3C(1) provides a self-contained exact 2-multiplier rank-2 LDL^T Mahalanobis-EG baseline for quantitative comparison with Bregman Theorems 3A-3B."
+    },
+    {
+      "venue": "B",
+      "id": "bauschke_bolte_teboulle_2017_mor",
+      "url": "https://doi.org/10.1287/moor.2016.0817",
+      "summary": "Heinz H. Bauschke, Jerome Bolte, and Marc Teboulle (2017), A Descent Lemma Beyond Lipschitz Gradient Continuity: First-Order Methods Revisited and Applications, MOR (OpenAlex W2551153860, 584 citations).",
+      "notes": "Establishes relative smoothness for convex minimization (NoLips), not variational inequalities or Mirror-Prox."
+    },
+    {
+      "venue": "B",
+      "id": "lu_freund_nesterov_2018_siopt",
+      "url": "https://doi.org/10.1137/16M1099546",
+      "summary": "Haihao Lu, Robert M. Freund, and Yurii Nesterov (2018), Relatively Smooth Convex Optimization by First-Order Methods, and Applications, SIOPT 28(1):333-354 (OpenAlex W2535496140, 528 citations).",
+      "notes": "Introduces relative strong convexity and linear rates for Bregman gradient descent on minimization problems, not monotone VIs or Mirror-Prox/OMD."
+    },
+    {
+      "venue": "B",
+      "id": "bot_csetnek_vuong_2018",
+      "url": "https://arxiv.org/abs/1808.08084",
+      "summary": "Radu Ioan Bot, Erno Robert Csetnek, and Phan Tu Vuong (2018), The Forward-Backward-Forward Method from continuous and discrete perspective for pseudo-monotone variational inequalities in Hilbert spaces (arXiv:1808.08084v4).",
+      "notes": "Analyzes FBF/extragradient convergence and linear rates in Hilbert spaces; part of the Euclidean baseline for Theorem 3C(1)."
+    },
+    {
+      "venue": "B",
+      "id": "mokhtari_ozdaglar_pattathil_2020_aistats",
+      "url": "https://arxiv.org/abs/1901.08511",
+      "summary": "Aryan Mokhtari, Asuman Ozdaglar, and Sarath Pattathil (2020), A Unified Analysis of Extra-gradient and Optimistic Gradient Methods for Saddle Point Problems: Proximal Point Approach, AISTATS (arXiv:1901.08511v4).",
+      "notes": "Establishes linear convergence of Euclidean EG and OGDA on strongly monotone/bilinear saddle-point problems; does not prove Bregman asymmetric shrinkage, third-order curvature obstructions, or exact entropic limit cycles."
+    },
+    {
+      "venue": "B",
+      "id": "zhang_yu_2020_iclr",
+      "url": "https://arxiv.org/abs/1908.05699",
+      "summary": "Guojun Zhang and Yaoliang Yu (2020), Convergence of Gradient Methods on Bilinear Zero-Sum Games, ICLR 2020 (arXiv:1908.05699v4, Theorems 3.2-3.3).",
+      "notes": "Derives the exact linear bilinear skew-symmetric Schur stability boundaries for Euclidean EG and OGDA; Theorems 1B(2) and 4B explicitly credit this baseline and transfer it to linearized simplex-tangent EMP/OMWU modes alongside exact Jury factorizations and critical center-manifold stability."
+    },
+    {
+      "venue": "B",
+      "id": "cohen_sidford_tian_2021_colt",
+      "url": "https://arxiv.org/abs/2011.06572",
+      "summary": "Michael B. Cohen, Aaron Sidford, and Kevin Tian (2021), Relative Lipschitzness in Extragradient Methods and a Direct Recipe for Acceleration, COLT 2021 (arXiv:2011.06572).",
+      "notes": "Develops relative Lipschitzness for ergodic Mirror-Prox (with normalized 1/L threshold) and acceleration; does not derive our closed-form relative-strongly-monotone contraction factors across (0, 1/L) or (0, 1/(2L))."
+    },
+    {
+      "venue": "B",
+      "id": "titov_2021",
+      "url": "https://arxiv.org/abs/2106.01442",
+      "summary": "Alexander A. Titov (2021), Algorithm for solving variational inequalities with relatively strongly monotone operators (arXiv:2106.01442v2).",
+      "notes": "Studies Mirror-Prox-type algorithms under relative strong monotonicity; complementary to our explicit closed-form interior-prox Bregman MP and lifted OMD contraction formulas of Theorems 3A-3B."
+    },
+    {
+      "venue": "B",
+      "id": "lee_kim_2021",
+      "url": "https://arxiv.org/abs/2106.02326",
+      "summary": "Sucheol Lee and Donghwan Kim (2021), Fast Extra Gradient Methods for Smooth Structured Nonconvex-Nonconcave Minimax Problems (arXiv:2106.02326v3).",
+      "notes": "Analyzes Euclidean extragradient and accelerated variants via PEP; part of the Euclidean PEP context for Theorems 2B and 3C(1)."
+    },
+    {
+      "venue": "B",
+      "id": "gorbunov_loizou_gidel_2022_aistats",
+      "url": "https://arxiv.org/abs/2110.04261",
+      "summary": "Eduard Gorbunov, Nicolas Loizou, and Gauthier Gidel (2022), Extragradient Method: O(1/K) Last-Iterate Convergence for Monotone Variational Inequalities and Connections With Cocoercivity, AISTATS 2022 (arXiv:2110.04261, including Theorem D.3).",
+      "notes": "Proves monotonic decrease of ||F(z_k)||_2^2 for Euclidean EG via PEP and analyzes Euclidean EG step-size bounds; strictly Euclidean setting (h(z) = (1/2)||z||_2^2)."
+    },
+    {
+      "venue": "B",
+      "id": "cai_oikonomou_zheng_2022_neurips",
+      "url": "https://arxiv.org/abs/2204.09228",
+      "summary": "Yang Cai, Argyris Oikonomou, and Weiqiang Zheng (2022), Finite-Time Last-Iterate Convergence for Learning in Multi-Player Games, NeurIPS 2022 (arXiv:2204.09228).",
+      "notes": "Proves tight O(1/sqrt(T)) constrained Euclidean EG and OGDA last-iterate rates via tangent residuals; strictly Euclidean geometry."
+    },
+    {
+      "venue": "B",
+      "id": "gorbunov_taylor_gidel_2022_neurips",
+      "url": "https://arxiv.org/abs/2205.08446",
+      "summary": "Eduard Gorbunov, Adrien Taylor, and Gauthier Gidel (2022), Last-Iterate Convergence of Optimistic Gradient Method for Monotone Variational Inequalities, NeurIPS 2022 (arXiv:2205.08446).",
+      "notes": "Computer-aided PEP proof of O(1/N) last-iterate convergence for Euclidean Past Extragradient / OGDA."
+    },
+    {
+      "venue": "B",
+      "id": "titov_ablaev_alkousa_stonyakin_gasnikov_2022",
+      "url": "https://arxiv.org/abs/2207.09544",
+      "summary": "A. A. Titov, S. S. Ablaev, M. S. Alkousa, F. S. Stonyakin, and A. V. Gasnikov (2022), Some Adaptive First-order Methods for Variational Inequalities with Relatively Strongly Monotone Operators and Generalized Smoothness (arXiv:2207.09544v3).",
+      "notes": "Develops adaptive Mirror-Prox schemes under relative strong monotonicity and generalized smoothness; distinct from our exact closed-form constant-step Bregman MP/OMD contraction laws and exact 2-multiplier LDL^T baseline."
+    },
+    {
+      "venue": "C",
+      "id": "dragomir_taylor_daspremont_bolte_2022",
+      "url": "https://arxiv.org/abs/1911.08510",
+      "summary": "Radu-Alexandru Dragomir, Adrien Taylor, Alexandre d'Aspremont, and Jerome Bolte (2022), Optimal Complexity and Certification of Bregman First-Order Methods (arXiv:1911.08510).",
+      "notes": "Applies Bregman PEP to convex minimization (NoLips), proving O(1/k) optimality; does not treat Mirror-Prox, OMD, or monotone VIs."
+    },
+    {
+      "venue": "C",
+      "id": "azizian_iutzeler_malick_mertikopoulos_2024_siopt",
+      "url": "https://arxiv.org/abs/2211.08043",
+      "summary": "Waiss Azizian, Franck Iutzeler, Jerome Malick, and Panayotis Mertikopoulos (2024), The Rate of Convergence of Bregman Proximal Methods: Local Geometry Versus Regularity Versus Sharpness, SIOPT (doi:10.1137/23M1580218; arXiv:2211.08043).",
+      "notes": "Characterizes local asymptotic convergence rates near boundary solutions via Legendre exponent; does not address single-step non-monotonicity of residuals at interior points or exact finite step-size bifurcation curves."
+    },
+    {
+      "venue": "D",
+      "id": "daskalakis_panageas_2019_itcs",
+      "url": "https://arxiv.org/abs/1807.04252",
+      "summary": "Constantinos Daskalakis and Ioannis Panageas (2019), Last-Iterate Convergence: Zero-Sum Games and Constrained Min-Max Optimization, ITCS 2019 (arXiv:1807.04252v5).",
+      "notes": "Establishes last-iterate convergence of OMWU for sufficiently small step sizes in zero-sum games; does not determine the exact critical bifurcation threshold gamma_crit^OMWU = 1/(sqrt(3)*omega_A), critical center-manifold stability, or exact attracting EMP period-4 limit cycles."
+    },
+    {
+      "venue": "D",
+      "id": "wei_lee_zhang_luo_2021_iclr",
+      "url": "https://arxiv.org/abs/2006.09517",
+      "summary": "Chen-Yu Wei, Chung-Wei Lee, Mengxiao Zhang, and Haipeng Luo (2021), Linear Last-iterate Convergence in Constrained Saddle-point Optimization, ICLR 2021 (arXiv:2006.09517).",
+      "notes": "Proves linear last-iterate convergence of OGDA and OMWU in constrained bilinear games for sufficiently small step sizes; does not determine exact critical thresholds, critical center-manifold stability, or attracting EMP limit cycles."
+    },
+    {
+      "venue": "D",
+      "id": "cen_wei_chi_2021_neurips",
+      "url": "https://arxiv.org/abs/2105.15186",
+      "summary": "Shicong Cen, Yuting Wei, and Yuejie Chi (2021), Fast Policy Extragradient Methods for Competitive Games with Entropy Regularization, NeurIPS 2021 (arXiv:2105.15186).",
+      "notes": "Studies entropy-regularized extragradient methods for competitive games with small step sizes; complementary to our exact unregularized EMP/OMWU phase transitions."
+    },
+    {
+      "venue": "E",
+      "id": "chakraborty_nedic_2025",
+      "url": "https://arxiv.org/abs/2507.23395",
+      "summary": "Abhishek Chakraborty and Angelia Nedic (2025), Popov Mirror-Prox Method for Variational Inequalities (arXiv:2507.23395v2).",
+      "notes": "Analyzes Popov Mirror-Prox under polynomial growth and Holder continuity; does not prove exact Bregman-vs-Euclidean asymmetric shrinkage, third-order curvature residual obstructions, or exact rational LDL^T contraction frontiers."
+    },
+    {
+      "venue": "E",
+      "id": "orabona_2026_omwu",
+      "url": "https://arxiv.org/abs/2606.11773",
+      "summary": "Francesco Orabona (2026), Last-Iterate Convergence of Optimistic Multiplicative Weight Update (arXiv:2606.11773v1, June 2026).",
+      "notes": "Recent June 2026 preprint proving asymptotic last-iterate convergence of OMWU for small enough learning rate without uniqueness; complementary to our exact critical stability threshold gamma_crit^OMWU = 1/(sqrt(3)*omega_A), Jury factorization, and critical center-manifold proof."
+    },
+    {
+      "venue": "E",
+      "id": "su_vlatakis_xiong_2026_ommp",
+      "url": "https://arxiv.org/abs/2609.38835",
+      "summary": "Yiheng Su, Emmanouil-Vasileios Vlatakis-Gkaragkounis, and Pucheng Xiong (2026), Average-and Last-Iterate Lower Bounds for Optimistic Matrix Mirror-Prox in Quantum Zero-Sum Games (arXiv:2609.38835v1, Sep 2026).",
+      "notes": "Recent September 2026 preprint establishing polynomial last-iterate lower bounds for quantum matrix OMMP at small fixed step sizes; distinct from our exact finite step-size phase diagram, critical center-manifold stability, and attracting period-4 limit cycle theorem."
+    },
+    {
+      "venue": "E",
+      "id": "greenberg_loizou_2026",
+      "url": "https://arxiv.org/abs/2610.16886",
+      "summary": "Ezra Greenberg and Nicolas Loizou (2026), Extragradient and Past Extragradient Methods for (L_0,L_1)-Lipschitz Variational Inequalities (arXiv:2610.16886v1, Oct 2026).",
+      "notes": "Recent October 2026 preprint studying Euclidean extragradient and past extragradient under generalized (L_0,L_1)-Lipschitzness; part of the recent Euclidean baseline noted for Theorem 3C(1)."
+    }
+  ],
+  "unresolved_gaps": [
+    "OpenAlex rate-limited (HTTP 429) several secondary title-search queries after returning verified counts for Nemirovski (2004), Lu-Freund-Nesterov (2018), and Bauschke-Bolte-Teboulle (2017); all secondary anchors were verified directly via primary arXiv API XML records.",
+    "Zenodo API coverage is limited to keyword/phrase index queries and cannot exhaustively certify global absence of non-indexed preprints."
+  ],
+  "recall_caveat": "NOT_FOUND or PARTIAL_OVERLAP reflects absence of exact matching proofs across the 5 surveyed venues as of 2026-12-07 and does not mathematically guarantee global priority."
+}
