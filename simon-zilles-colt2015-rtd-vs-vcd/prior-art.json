@@ -1,0 +1,164 @@
+{
+  "target_open_problem": {
+    "title": "Open Problem: Recursive Teaching Dimension Versus VC Dimension",
+    "authors": [
+      "Hans U. Simon",
+      "Sandra Zilles"
+    ],
+    "venue": "Proceedings of The 28th Conference on Learning Theory (COLT 2015)",
+    "series": "JMLR: Workshop and Conference Proceedings (PMLR)",
+    "volume": 40,
+    "pages": "1770-1772 (paper pp. 1-3)",
+    "year": 2015,
+    "url": "https://proceedings.mlr.press/v40/Simon15b.html",
+    "pdf_url": "http://proceedings.mlr.press/v40/Simon15b.pdf",
+    "status_as_of_2026_11_29": "OPEN (linear upper bound RTD(C) = O(VCD(C)) remains unresolved; best general upper bound since COLT 2017 is O(d^2) with constant 39.3752, best worst-case ratio lower bound since NeurIPS 2016 is 5/3)"
+  },
+  "step0_screening_summary": {
+    "date_checked": "2026-11-29",
+    "pmlr_volumes_scanned": [40, 49, 65, 75, 99, 125, 134, 178, 195, 247, 291, 336],
+    "eliminated_during_step0_as_solved_or_addressed": [
+      {
+        "pmlr_id": "v178/open-problem-fountoulakis22a",
+        "title": "Running time complexity of accelerated l1-regularized PageRank",
+        "reason": "Resolved positively in Sep 2026 by Mingji Yang (arXiv:2609.12076) and analyzed by Fountoulakis & Martinez-Rubio (arXiv:2602.21138)."
+      },
+      {
+        "pmlr_id": "v40/Guzman15",
+        "title": "The Oracle Complexity of Smooth Convex Optimization in Nonstandard Settings",
+        "reason": "Resolved in Sep 2026 by Martinez-Rubio, Bullins, Guzman (arXiv:2609.20687) and Martinez-Rubio, Bullins, Guzman, Molina (arXiv:2609.21880)."
+      },
+      {
+        "pmlr_id": "v178/open-problem-vakili22a",
+        "title": "Regret Bounds for Noise-Free Kernel-Based Bandits",
+        "reason": "Resolved by Salgia-Vakili-Zhao (2023/2024) and Iwazaki (arXiv:2502.19006, NeurIPS 2025)."
+      },
+      {
+        "pmlr_id": "v99/perotto19a",
+        "title": "Risk of Ruin in Multiarmed Bandits",
+        "reason": "Resolved by Riou, Honda, and Sugiyama, 'The Survival Bandit Problem' (arXiv:2206.03019)."
+      },
+      {
+        "pmlr_id": "v99/viering19a",
+        "title": "Monotonicity of Learning",
+        "reason": "Addressed by Mhammedi (NeurIPS 2021, arXiv:2011.14126), Pestov (2021), and black-box monotone wrappers (arXiv:2202.05246)."
+      },
+      {
+        "pmlr_id": "v99/daniely19a",
+        "title": "Is Margin Sufficient for Non-Interactive Private Distributed Learning?",
+        "reason": "Resolved negatively by Dagan and Feldman (arXiv:1911.04014, STOC 2020)."
+      },
+      {
+        "pmlr_id": "v247/azize24a",
+        "title": "What is the Complexity of Joint Differential Privacy in Linear Contextual Bandits?",
+        "reason": "Addressed for adversarial contexts with polylog(T) privacy cost by Saha, Abernethy, Li, and Ziani ('Adversarial Contextual Bandits via Private Online Confidence Oracles')."
+      },
+      {
+        "pmlr_id": "v49/chen16b",
+        "title": "Best Arm Identification: Almost Instance-Wise Optimality and the Gap Entropy Conjecture",
+        "reason": "Gap Entropy Conjecture resolved positively in Sep 2026 by Aronow, Kallus, and Lopatto."
+      },
+      {
+        "pmlr_id": "v125/van-erven20a",
+        "title": "Fast and Optimal Online Portfolio Selection",
+        "reason": "Resolved by Jezequel, Ostrovskii, and Gaillard (arXiv:2209.13932, Math. Oper. Res.)."
+      },
+      {
+        "pmlr_id": "v125/steinke20b",
+        "title": "Information Complexity of VC Learning",
+        "reason": "Proper CMI refuted by Haghifam et al. (arXiv:2011.02970); improper eCMI O(d) resolved by Hanneke and Wang (arXiv:2610.10600)."
+      },
+      {
+        "pmlr_id": "v134/open-problem-vakili21a",
+        "title": "Tight Online Confidence Intervals for RKHS Elements",
+        "reason": "Resolved by Lattimore (2023) and Hu & Simchi-Levi."
+      },
+      {
+        "pmlr_id": "v247/vakili24a",
+        "title": "Order Optimal Regret Bounds for Kernel-Based Reinforcement Learning",
+        "reason": "Minimax regret resolved for Sobolev RKHS by Hu & Simchi-Levi (arXiv:2610.34045)."
+      },
+      {
+        "pmlr_id": "v49/orabona16",
+        "title": "Parameter-Free and Scale-Free Online Algorithms",
+        "reason": "Resolved negatively by Cutkosky and Boahen (2017)."
+      }
+    ]
+  },
+  "search_queries_for_target": [
+    "\"Recursive Teaching Dimension Versus VC Dimension\" \"Simon\" \"Zilles\" open problem solved OR linear bound 2020..2026",
+    "\"recursive teaching dimension\" \"VC dimension\" \"5/3\" OR \"2\" OR \"3/2\" OR \"d log d\" OR \"Hu\" 2018..2026",
+    "\"TDmin\" OR \"recursive teaching dimension\" \"lower bound\" \"Warmuth\" OR \"Kuhlmann\" OR \"Simon\" \"Zilles\" arXiv 2017..2026",
+    "\"recursive teaching dimension\" \"Chen, Cheng, and Tang\" OR \"5/3\" OR \"7/4\" OR \"9/5\" OR \"superlinear\" OR \"exceeds 5/3\" 2017..2026",
+    "\"recursive teaching dimension\" \"VC dimension\" arXiv 2020 OR 2021 OR 2022 OR 2023 OR 2024 OR 2025 OR 2026",
+    "arXiv API query: all:recursive AND all:teaching AND all:dimension"
+  ],
+  "prior_art": [
+    {
+      "authors": ["Sandra Zilles", "Steffen Lange", "Robert Holte", "Martin Zinkevich"],
+      "year": 2011,
+      "title": "Models of cooperative teaching and learning",
+      "venue": "Journal of Machine Learning Research (JMLR) 12:349-384",
+      "contribution": "Introduced the recursive teaching model and Recursive Teaching Dimension (RTD)."
+    },
+    {
+      "authors": ["Christian Kuhlmann"],
+      "year": 1999,
+      "title": "On teaching and learning intersection-closed concept classes",
+      "venue": "EuroCOLT 1999, pp. 168-182",
+      "contribution": "Proved f(2, 3) = 1 and constructed finite classes with RTD(C) = (3/2) VCD(C)."
+    },
+    {
+      "authors": ["Thorsten Doliwa", "Gaojian Fan", "Hans Ulrich Simon", "Sandra Zilles"],
+      "year": 2014,
+      "title": "Recursive teaching dimension, VC-dimension and sample compression",
+      "venue": "Journal of Machine Learning Research (JMLR) 15:3107-3131",
+      "contribution": "Proved RTD(C) = VCD(C) for maximum classes and VCD=1, RTD <= VCD for intersection-closed classes, equivalence of RTD = O(VCD) with TDmin = O(VCD), and published Warmuth's 10-concept class on 5 points achieving VCD=2, RTD=3."
+    },
+    {
+      "authors": ["Shay Moran", "Amir Shpilka", "Avi Wigderson", "Amir Yehudayoff"],
+      "year": 2015,
+      "title": "Teaching and compressing for low VC-dimension",
+      "venue": "FOCS 2015 / arXiv:1502.06187",
+      "contribution": "Proved f(3, 6) <= 3 and RTD(C) = O(d * 2^d * log log |C|)."
+    },
+    {
+      "authors": ["Xi Chen", "Yu Cheng", "Bo Tang"],
+      "year": 2016,
+      "title": "On the Recursive Teaching Dimension of VC Classes",
+      "venue": "NeurIPS 2016",
+      "contribution": "Proved first size-independent bound RTD(C) <= 2^(d+1)(d-2) + d + 4 (Lemma 4 / Eq. 1, giving 6, 23, 72, 201 for d=2,3,4,5 and O(d * 2^d) generally) and constructed classes with VCD(C_k) = 3k, RTD(C_k) = 5k (ratio 5/3)."
+    },
+    {
+      "authors": ["Lunjia Hu", "Ruihan Wu", "Tianhong Li", "Liwei Wang"],
+      "year": 2017,
+      "title": "Quadratic Upper Bound for Recursive Teaching Dimension of Finite VC Classes",
+      "venue": "COLT 2017 (PMLR 65) / arXiv:1702.05677",
+      "contribution": "Proved single-step recurrence f(x+1, z) <= f(x, y) + ceil(((y+1)(x-1)+1)/(2y-z+2)), yielding RTD(C) <= 39.3752 d^2 - 3.6330 d = O(d^2), and noted f(x, y) = O((log y)^2) for y < 2^x (Section 4)."
+    },
+    {
+      "authors": ["Pasin Manurangsi"],
+      "year": 2023,
+      "title": "A Note on Hardness of Computing Recursive Teaching Dimension",
+      "venue": "arXiv:2307.09792",
+      "contribution": "Proved computing RTD requires n^(Omega(log n)) time under ETH."
+    },
+    {
+      "authors": ["Hans U. Simon"],
+      "year": 2025,
+      "title": "RTD-Conjecture and Concept Classes Induced by Graphs",
+      "venue": "arXiv:2502.09453",
+      "contribution": "Confirmed the linear RTD conjecture for two families of graph-induced concept classes (stars and connected sets), showing RTD equals VCD or VCD - 1, while confirming the general conjecture remains open."
+    },
+    {
+      "authors": ["Spencer Compton", "Chirag Pabbaraju", "Nikita Zhivotovskiy"],
+      "year": 2025,
+      "title": "Lower bounds on greedy teaching set constructions",
+      "venue": "COLT 2025 / arXiv:2505.03223",
+      "contribution": "Proved lower bounds showing natural k-greedy teaching set algorithms (for k <= c*d) cannot directly settle TDmin = O(d), and confirmed O(d^2) from Hu-Wu-Li-Wang (COLT 2017) remains the best general upper bound."
+    }
+  ],
+  "exact_delta": {
+    "summary": "Introduces the Downward-Shifting Fiber Projection Lemma (and proves its exact tightness), yielding a new Multi-Step Shifting Recurrence f(x+m, z) <= f(x, y) + k for arbitrary step sizes 1 <= m <= k that strictly generalizes Hu-Wu-Li-Wang (COLT 2017, Lemma 7) as the m=1 special case. Delivers two major advances over the 2017 general quadratic state of the art plus explicit finite bounds: (1) an exact 4-zone rational schedule proving RTD(C) <= (323/12) d^2 - (71/12) d (approx 26.9167 d^2 - 5.9167 d) for all d >= 1 with zero transcendental approximations, strictly beating 39.3752 d^2 - 3.6330 d for every d >= 1; (2) a refined 8-zone rational schedule achieving leading constant 200619734275/7793885424 approx 25.7407 d^2 (34.6272% reduction over COLT 2017 and within ~0.635% of the numerical variational benchmark C* approx 25.5783 d^2); (3) explicit discrete m=1 certificates reproducing d=1..4 (1, 6, 23, 72 from Kuhlmann 1999 and Chen et al. 2016 Lemma 4) and tightening d=5 from 201 to 190; and (4) explicit finite-constant sparse/sub-exponential inequalities (Theorems 4A-4B; noting Hu et al. Sec. 4 already gives asymptotic f(x,y) = O((log y)^2) for y < 2^x)."
+  }
+}
