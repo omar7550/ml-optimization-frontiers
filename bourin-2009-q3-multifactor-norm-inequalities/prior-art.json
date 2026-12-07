@@ -1,0 +1,221 @@
+{
+  "problem_slug": "bourin_2009_q3_multifactor_norm_inequalities",
+  "audit_date": "2026-12-03",
+  "domain": "ml_theory_matrix_analysis",
+  "primary_source": {
+    "authors": [
+      "Jean-Christophe Bourin"
+    ],
+    "year": 2009,
+    "title": "Matrix subadditivity inequalities and block-matrices",
+    "venue": "International Journal of Mathematics",
+    "volume": "20",
+    "issue": "6",
+    "pages": "679-691",
+    "doi": "10.1142/S0129167X09005509",
+    "arxiv": "0805.1954",
+    "exact_target": "Question 3 (multi-factor inequality, Section 1, p. 6 of arXiv:0805.1954v1): for A, B >= 0 and p = sum_{i=1}^m p_i, q = sum_{i=1}^m q_i (p_i, q_i >= 0), does ||A^p + B^q|| <= ||(A^{p_1}+B^{q_1})...(A^{p_m}+B^{q_m})|| hold for all unitarily invariant norms (editorial correction of literal preprint typos A^p+B^p and subscript n), together with the m >= 3 multi-factor extension of Audenaert (2015, ELA 30:80-84, published Theorem 3.1 & Eqs. (3.1)-(3.3); arXiv:1411.6234 Theorem 1 & Eqs. (7)-(9)) for commuting PSD m-tuples and positive functions.",
+    "pedigree_live_citations": {
+      "openalex_id": "https://openalex.org/W1987108451",
+      "openalex_cited_by_count": 55,
+      "opencitations_coci_v2_count": 38,
+      "semantic_scholar_status": "HTTP 429 rate-limited during audit",
+      "crossref_status": "HTTP 429 rate-limited during audit",
+      "meets_50_citation_gate": true
+    }
+  },
+  "companion_source": {
+    "authors": [
+      "Koenraad M. R. Audenaert"
+    ],
+    "year": 2015,
+    "title": "A norm inequality for pairs of commuting positive semidefinite matrices",
+    "venue": "Electronic Journal of Linear Algebra",
+    "volume": "30",
+    "pages": "80-84",
+    "doi": "10.13001/1081-3810.2829",
+    "arxiv": "1411.6234",
+    "openalex_id": "https://openalex.org/W1531567542",
+    "openalex_cited_by_count": 25,
+    "opencitations_coci_v2_count": 19,
+    "what_it_resolved": "Proved m = 2 case of Bourin (2009) Question 3 via published Theorem 3.1 and Eqs. (3.1)-(3.3) (where Eq. (3.1) includes an intermediate bound whose outer inequality corresponds to arXiv:1411.6234 Theorem 1 and Eq. (7), and Eqs. (3.2)-(3.3) correspond to arXiv Eqs. (8)-(9)) for all K commuting PSD pairs (A_k, B_k) and all non-negative functions f, g (not necessarily monotone); the explicit sandwich form (Q3-sand) was established by Hayajneh, Hayajneh, and Kittaneh (Math. Inequal. Appl. 20(1):225-232, 2017, Eq. (15) and Corollary 1)."
+  },
+  "step0_five_angle_audit": {
+    "angle_a_primary_and_author_followups": {
+      "status": "checked_verbatim",
+      "sources_read": [
+        "Bourin (2009), arXiv:0805.1954v1 (full text inspected verbatim; Question 3 p. 6, Question 4 p. 6-7, Conjectures 2-4 pp. 7-11; publisher PDF returned HTTP 403 and HAL record hal-00477638v1 provides metadata only)",
+        "Johnson & Hillar (2002), Eigenvalues of Words in Two Positive Definite Letters, SIAM J. Matrix Anal. Appl. 23(4):916-928, doi:10.1137/S0895479801387073 (Fact 1.6 gives the 2x2 simultaneous unitary entrywise-positive reduction underlying Theorem 1; Theorem 1.10 already establishes the qualitative negative trace of words like A^8 B^8 A B and nested projections in d = 3, which Theorem 3 illustrates with explicit rational M_3(Q)_+ witnesses)",
+        "Bourin (2010), A matrix subadditivity inequality for symmetric norms, Proc. Amer. Math. Soc. 138(2):495-504, doi:10.1090/S0002-9939-09-10103-X, arXiv:0906.1447 (40 live OpenAlex cites; proves Conjectures 1-3 for normal/Hermitian block subadditivity, does not address Question 3 multi-factor)",
+        "Audenaert (2015), arXiv:1411.6234 / ELA 30:80-84 (published Theorem 3.1 & Eqs. (3.1)-(3.3), where Eq. (3.1) includes an intermediate bound whose outer inequality matches arXiv Eq. (7); resolves m = 2 Question 3; does not prove or refute m >= 3)"
+      ],
+      "findings": "Bourin (2009) Question 3 multi-factor (m >= 3) is explicitly left open in the primary source and is not resolved in Bourin (2010) or Audenaert (2015)."
+    },
+    "angle_b_live_citation_graph_and_2023_2026_citing_papers": {
+      "status": "checked",
+      "bourin_2009_citing_count": {
+        "openalex": 55,
+        "opencitations": 38
+      },
+      "audenaert_2015_citing_count": {
+        "openalex": 25,
+        "opencitations": 19
+      },
+      "key_citing_papers_audited": [
+        {
+          "authors": "M. Lin",
+          "year": 2016,
+          "title": "Remarks on two recent results of Audenaert",
+          "doi": "10.1016/j.laa.2015.10.002",
+          "openalex_cites": 33,
+          "overlap": "Alternative proof and refinements of Audenaert's m = 2 inequalities; no m >= 3 phase diagram or zero-product refutation."
+        },
+        {
+          "authors": "M. Hayajneh, S. Hayajneh, F. Kittaneh",
+          "year": 2017,
+          "title": "Remarks on some norm inequalities for positive semidefinite matrices and questions of Bourin",
+          "doi": "10.7153/mia-20-16",
+          "openalex_cites": 19,
+          "overlap": "Inspected verbatim (PDF). Treats m = 2 sandwich inequality (eq. 15) and 4-parameter Hilbert-Schmidt crossed-Heinz inequality (Theorem 1, eq. 16); does not address m >= 3."
+        },
+        {
+          "authors": "J. Zhao, Q. Jiang",
+          "year": 2019,
+          "title": "A note on 'Remarks on some inequalities for positive semidefinite matrices and questions for Bourin'",
+          "doi": "10.7153/jmi-2019-13-51",
+          "openalex_cites": 2,
+          "overlap": "Inspected verbatim (PDF). Weak log-majorization refinement of Audenaert's m = 2 pair inequality only."
+        },
+        {
+          "authors": "Xiaoyan Xiao, Feng Zhang, Yuxin Cao, Chunwen Zhang",
+          "year": 2024,
+          "title": "Some matrix inequalities related to norm and singular values",
+          "venue": "AIMS Mathematics 9(2):4205-4210",
+          "doi": "10.3934/math.2024207",
+          "overlap": "Abstract and citation metadata checked via OpenAlex and publisher page; studies normal log-majorization and m = 2 conditions."
+        },
+        {
+          "authors": "J. Zhao",
+          "year": 2024,
+          "title": "Inequalities of singular values and unitarily invariant norms for sums and products of matrices",
+          "doi": "10.1007/s11117-024-01053-4",
+          "overlap": "Studies sums/products and t-geometric means related to m = 2 Bourin/Audenaert inequalities."
+        },
+        {
+          "authors": "F. Kittaneh, E. Ricard",
+          "year": 2025,
+          "title": "On a question of Bourin",
+          "doi": "10.1016/j.laa.2025.02.004",
+          "openalex_cites": 6,
+          "overlap": "Addresses Bourin (2009) Question 4 (crossed-Heinz inequality for t in [1/4, 3/4]); orthogonal to Question 3 multi-factor."
+        },
+        {
+          "authors": "S. Hayajneh, F. Kittaneh",
+          "year": 2025,
+          "title": "A log-majorization version of Audenaert's inequality",
+          "doi": "10.1016/j.jmaa.2025.129372",
+          "openalex_cites": 1,
+          "overlap": "Log-majorization variants of Audenaert's m = 2 pair inequality; orthogonal to m >= 3 commuting-tuple phase transition and zero-product refutations."
+        },
+        {
+          "authors": "T. Zhang",
+          "year": 2026,
+          "title": "Bourin-type inequalities for tau-measurable operators in fully symmetric spaces",
+          "arxiv": "2602.00358",
+          "overlap": "Inspected verbatim (PDF). Extends Kittaneh-Ricard (2025) on Question 4 (crossed-Heinz) to semifinite von Neumann algebras; orthogonal to Question 3."
+        },
+        {
+          "authors": "Mohammad Sababheh, Jean-Christophe Bourin",
+          "year": 2026,
+          "title": "Crossed-Heinz Inequalities",
+          "arxiv": "2610.04567",
+          "overlap": "Addresses Bourin (2009) Question 4 (crossed-Heinz inequalities, Oct 2026); orthogonal to Question 3 multi-factor."
+        },
+        {
+          "authors": "Y. Tian, J. Xu",
+          "year": 2026,
+          "title": "A proof of Bourin's crossed-Heinz conjecture",
+          "arxiv": "2611.35532",
+          "overlap": "Resolves Bourin (2009) Question 4 (crossed-Heinz) for all t in (0, 1) (Nov 26, 2026); completely orthogonal to Question 3 multi-factor."
+        }
+      ],
+      "api_notes": "OpenAlex /works?search and /works?filter=cites returned HTTP 429 from this IP; single-work DOI lookup (https://api.openalex.org/works/https://doi.org/<doi>) and OpenCitations COCI v2 (citations/doi:...) succeeded cleanly and provided all reproduced counts and citing DOI lists."
+    },
+    "angle_c_exact_phrase_web_and_arxiv_searches": {
+      "status": "checked",
+      "queries": [
+        "arXiv API: ti:\"Bourin\" AND (cat:math.FA OR cat:math.SP) -> 5 hits (all crossed-Heinz / Question 4)",
+        "arXiv API: all:\"Conjecture 4\" AND all:\"Bourin\" -> 0 hits",
+        "Web search: \"Audenaert\" \"A norm inequality for pairs of commuting positive semidefinite matrices\" \"three\" OR \"m matrices\" OR \"counterexample\" OR \"fails\"",
+        "Web search: \"Bourin\" \"Question 3\" OR \"A^{p_1}+B^{q_1}\" OR \"A_k B_k C_k\" OR \"three commuting\" \"unitarily invariant\""
+      ],
+      "findings": "No arXiv preprint or published paper resolves multi-factor Bourin (2009) Question 3 (m >= 3) or establishes the (m, K, p) refutation phase diagram and zero-product collapse of multi-factor Audenaert (2015) Theorem 1 & Eq. (8)."
+    },
+    "angle_d_independent_registries_and_sitemaps": {
+      "status": "checked",
+      "checked_sources": [
+        {
+          "source": "https://evidencepress.org/sitemap.xml",
+          "bytes": 1029779,
+          "relevant_hits": 0,
+          "notes": "1 unrelated keyword hit ('commuting-permutations-few-orbits'); 0 hits for Bourin or Audenaert."
+        },
+        {
+          "source": "https://rstation.ai/sitemap.xml",
+          "bytes": 616,
+          "relevant_hits": 0
+        },
+        {
+          "source": "https://lefttosolve.com/sitemap.xml",
+          "bytes": 4414362,
+          "relevant_hits": 0
+        },
+        {
+          "source": "site:aixiv.science Bourin OR Audenaert OR \"commuting positive semidefinite\"",
+          "relevant_hits": 0,
+          "notes": "Only returns original Audenaert 2015 (arXiv:1411.6234) abstract."
+        }
+      ]
+    },
+    "angle_e_zenodo_and_github": {
+      "status": "checked",
+      "zenodo_queries": [
+        {
+          "query": "Bourin AND Audenaert",
+          "hits": 0
+        },
+        {
+          "query": "Bourin AND \"Question 3\"",
+          "hits": 0
+        },
+        {
+          "query": "Audenaert AND commuting AND positive",
+          "hits": 0
+        }
+      ],
+      "github_queries": [
+        {
+          "query": "Bourin Audenaert",
+          "total_count": 0
+        },
+        {
+          "query": "\"Question 3\" Bourin",
+          "total_count": 0
+        }
+      ]
+    }
+  },
+  "novelty_assessment": {
+    "status": "genuinely_novel_partial_resolution_and_multifactor_classifications",
+    "already_known_ingredients": [
+      "Johnson & Hillar (SIAM J. Matrix Anal. Appl. 23(4):916-928, 2002): Fact 1.6 gives the simultaneous unitary entrywise-positive reduction of two 2x2 PSD matrices underlying Theorem 1; Theorem 1.10 already establishes the qualitative negative trace of words like A^8 B^8 A B (and nested projections by spectral expansion) in d = 3, which Theorem 3 illustrates with explicit small rational M_3(Q)_+ witnesses.",
+      "Audenaert (ELA 30:80-84, 2015, published Theorem 3.1 & Eqs. (3.1)-(3.3); arXiv:1411.6234 Theorem 1 & Eqs. (7)-(9)) resolves the m = 2 case for all K commuting PSD pairs; Hayajneh, Hayajneh, & Kittaneh (Math. Inequal. Appl. 20(1):225-232, 2017, Eq. (15) & Corollary 1) prove the explicit m = 2 sandwich inequality (Q3-sand)."
+    ],
+    "summary": "No direct prior publication match was located within the searched sources (subject to API rate-limit, paywall, and GitHub code-search authentication constraints) for Theorems 1, 2, or 4-7: (1) complete affirmative resolution of multi-factor Bourin (2009) Question 3 for all m >= 1 and all co-monotone non-negative functions in M_2(C) via Ky Fan dominance (Theorem 1, building on Johnson-Hillar Fact 1.6); (2) universal trace-norm bound for (m, K) = (3, 2) in all dimensions d >= 1 (Theorem 2); (3) sharp Schatten-p phase threshold at p = 1 for (m, K) = (3, 2) with exact refutation for every p in (1, inf] (Theorem 4); (4) simultaneous unbounded collapse of every unitarily invariant norm at (3, 3) and (4, 2) (and all larger m, K) via closed-form rational families (Theorem 5); (5) complete (m, K) non-vanishing dichotomy across all m, K >= 2 with exact zero-product witnesses at (4, 3) and (5, 2) (Theorem 6); and (6) strictly positive definite, squared-Lagrange positive polynomial, and all-m >= 3 signed integer-power counterexamples showing strict necessity of p_i, q_i >= 0 in Bourin Question 3 (Theorem 7). Theorem 3 records explicit rational M_3(Q)_+ witnesses illustrating the qualitative Johnson-Hillar (2002, Thm. 1.10) d = 3, m = 4 obstruction."
+  },
+  "unresolved_gaps": [
+    "Non-negative-exponent Bourin (2009) Question 3 (p_i, q_i >= 0) for m >= 3 in dimension d >= 3 remains open beyond the m = 3 trace-norm case proved in Theorem 2 (Theorem 3 proves that entrywise positivity and term-by-term trace positivity cannot resolve m >= 4, d >= 3).",
+    "The exact optimal supremum of ||L||_op / ||R||_op for commuting PSD triples at (m, K) = (3, 2) is bracketed between sqrt(2) and 2 in d = 2 (and between sqrt(2) and d in general d); pinpointing the exact sharp constant remains open.",
+    "Full text of paywalled Elsevier/Springer articles (Lin 2016 LAA, Zhao 2024 Positivity, Hayajneh-Kittaneh 2025 JMAA) could not be downloaded behind paywall, though their titles, OpenAlex metadata, abstracts, and citing context confirm they address m = 2 pair inequalities and log-majorization refinements rather than m >= 3 refutations."
+  ]
+}
