@@ -1,0 +1,186 @@
+{
+  "problem_id": "sarah_page_exact_stepsize_frontiers",
+  "problem": "Exact nonlinear step-size stability frontiers, p = 2/3 phase transition, unbiased shadow-iterate O(1/K) convergence, sharpened h = 1/2 and first super-(1/L) Polyak-Lojasiewicz linear convergence, exact nonconvex L-smooth frontier on (0, p_1] union [p_2, 1] with certified rank-1 intermediate bound and constrained 1D spectral witness ceiling with infinite Theta(1/sqrt(p)) convex-vs-nonconvex separation, and exact finite-m and infinite-m stability characterization of epoch-based SARAH (Nguyen-Liu-Scheinberg-Takac, ICML 2017).",
+  "verdict": "PARTIAL_OVERLAP",
+  "exact_match": "partial",
+  "step0_sweep_date": "2026-12-04",
+  "angles_completed": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "no_exact_duplicate_found_in_searched_sources": true,
+  "novelty_scope_breakdown": {
+    "newly_proved_in_this_package": [
+      "Theorem 1(a)-(c): Under individual L-smoothness and component convexity (f_i in F_{0,L}), exact necessary and sufficient nonlinear step-size stability frontier h_cvx*(p) = (2 - 3p + 2*sqrt(2p(1-p)))/(2(1-p)) for p in (0, 2/3) and h_cvx*(p) = 2 for p in [2/3, 1] for convex PAGE / Loopless SARAH (L2S) across all real Hilbert spaces, with a sharp phase transition at p = 2/3; closed-form distance-free quadratic potential yielding O(1/K) gradient-norm decay without assuming existence of a minimizer (telescoping from k = 0 for p < 1 or canonical p = 1, and from k = 1 for arbitrary v_0 at p = 1); exact unbiased shadow iterate z_k = x_k - (eta/p)*(v_k - grad f(x_k)) yielding O(1/K) ergodic objective convergence and uniform second-moment boundedness across the entire frontier; strict all-p dominance h_cvx*(p) > h_LSVRG^quad(p) = 1 - (3/2)p + sqrt(2p(1+p)) > 1 over the exact 1D quadratic stability upper bound of Kovalev-Horvath-Richtarik's (ALT 2020) lagged-snapshot L-SVRG recursion; and matching 1D m-active-of-n quadratic necessity via det(I_3 - M_PAGE) = a*h*p*(2p + (2 - 3p)*a*h - (1 - p)*(2 - a)*a*h^2) with Krein-Rutman strict cone positivity M_PAGE^2(K \\ {0}) subset int(K) giving exponential mean-square divergence from every nonzero deterministic initialization for all 0 < p < 1 (including heterogeneous rational a in (0, 1) on [2/3, 1)) and h > h_cvx*(p), plus the dense rational boundary family p(m) = m^2/(m^2 + 2) with strictly positive-definite stationary covariances Sigma* > 0.",
+      "Theorem 2(a)-(b): Under individual L-smoothness, component convexity, and global mu-PL, building on Condat & Richtarik (arXiv:2509.00737, Theorem 2.1, Corollary 2.1, Theorem 2.2) who already established all-(p, q) linear convergence of single-sample PAGE for eta < 1/L (rate min{q/4, p/3} at h = 1/2) and O((n + kappa) log(1/eps)) complexity (matching Theorem 2.2 up to logarithmic factors): (a) an automatically nonnegative 3-term quadratic potential V_k^PL = f(x_k) - f_* + (1/(12pL))*((3 - p + p^2)||grad f(x_k)||^2 - 6<grad f(x_k), v_k> + (4 - p)||v_k||^2) >= f(x_k) - f_* with closed-form rate rho_*(p, q) = p*q/(3p + 4q) certified across all (p, q) in (0, 1]^2 by nine exact Bernstein certificates, strictly improving Condat-Richtarik's h = 1/2 rate whenever q < p/4 (up to 4/3x as q/p -> 0+, equality at q = p/4, while Condat-Richtarik is larger for q > p/4), with iteration bound K = max{0, ceil((4n + 3*kappa)*log(V_0^PL/eps))} (when V_0^PL > 0) and expected component-gradient cost n + (3 - 2/n)*K = O((n + kappa) log(1/eps)); and (b) the FIRST global mu-PL linear convergence across the entire super-(1/L) convex frontier 0 < eta*L < h_cvx*(p) (breaking Condat & Richtarik's strict eta < 1/L barrier), with five exact rational h in {1, 5/4, 3/2} Schur certificates (all with Q_k >= 0 unconditionally) achieving up to 3.2x Li et al. (ICML 2021, Theorem 5 / Corollary 6) and 3.2x to 6.4x Condat & Richtarik's Theorem 2.1 rate at any admissible eta < 1/L (since sup_{h < 1} rho_CR(h) <= q/4).",
+      "Theorem 3(a)-(c): Nonconvex L-smooth convergence of PAGE / L2S via the one-step rank-1 bias-shifted quadratic potential family V_k^nc(c, alpha) = f(x_k) - f_inf + (c/L~)*||grad f(x_k) - alpha*v_k||^2 and nonconvex interpolation inequalities N_1, N_2, revealing two cubic phase transitions p_1 in (0, 1) (root of p^3 - 5p^2 + 9p - 4 = 0, approx 0.64679) and p_2 in (0, 1) (root of p^3 - 4p^2 + 20p - 16 = 0, approx 0.93365): exact necessary and sufficient frontier h_nc*(p) = sqrt(p/(1-p)) on (0, p_1], certified sufficient rank-1 bound h_rk1(p) = p*sqrt(4 - p)/(2 - p - sqrt(p(1-p))) on (p_1, p_2) (including explicit rational regression certificate at p = 9/10, h = 19/10, alpha = 71/50), and exact necessary and sufficient full-GD frontier h_nc*(p) = 2 on [p_2, 1]; exact constrained a_bar in [0, 1] 1D signed-quadratic spectral witness ceiling h_wit(p) equal to sqrt(p/(1-p)) on (0, 2/3], sqrt(40p - 34p^2 - 8)/(4(1-p)) on (2/3, 6/7), and 2 on [6/7, 1] (leaving both the maximal threshold over arbitrary (c, alpha) and the general nonlinear threshold inside [h_rk1(p), h_wit(p)] on (p_1, p_2) transparently open); strict all-p dominance over Li-Bao-Zhang-Richtarik (ICML 2021, Theorem 1); and infinite Theta(1/sqrt(p)) convex-vs-nonconvex separation on (0, p_1].",
+      "Theorem 4(a)-(c): Exact finite-m closed-form second-moment identity for epoch-based SARAH (Nguyen-Liu-Scheinberg-Takac, ICML 2017) on 1D k-active-of-n convex quadratics for all h > 0 (proved via suffix-product independence with zero division by R_j at h = 1, plus exact h = 2 closed forms 1 - 2(1+r)(1-r^m) + m(1-r^2) and Cesaro random-iterate counterpart); exact infinite-epoch contraction law lim_{m->inf} E[x_m^2]/x_0^2 = (1-a)h/(2-h) for all h in (0, 2), resolving the classical eta <= 1/L vs. eta < 2/L paradox across all h > 1 (1 < h < 2 via a = 1/n large m despite inner-loop contraction of Lemma 3; h = 2 via explicit finite witness a = 7/8, m = 2 giving 53/32 and 103/96; h > 2 via a = 1 for all m >= 1); exact m = 2 sharp ceilings h_last^quad(2) = 7/4 (a* = 16/21) and h_rand^quad(2) = 47/24 (a* = 288/329); and exact matched p = 1/m = 1/2 ordering 7/4 < h_cvx*(1/2) = 1/2 + sqrt(2) < 47/24."
+    ],
+    "prior_art_partial_overlaps_attributed": [
+      "L. M. Nguyen, J. Liu, K. Scheinberg, and M. Takac (ICML 2017, PMLR 70:2613-2621; arXiv:1703.00102) introduced SARAH, proved inner-loop recursive gradient variance bound E[||grad P(w_t) - v_t||^2] <= (eta*L/(2 - eta*L))*E[||grad P(w_0)||^2] for all eta < 2/L in Lemma 3 (following the preceding recursive variance identity in Lemma 2), and proved convex convergence for eta <= 1/L (Theorems 2-3) and strongly convex convergence for sigma_m = 1/(mu*eta*(m+1)) + eta*L/(2 - eta*L) < 1 (requiring eta < 1/L, Theorem 4). Neither exact finite-m/infinite-m stability ceilings nor sharpness of eta <= 1/L as m, n -> inf nor loopless exact frontiers were established.",
+      "B. Li, M. Ma, and G. B. Giannakis (AISTATS 2020, PMLR 108:223-233; arXiv:1906.02351) introduced LoopLess SARAH (L2S) and proved convex convergence for eta < 1/L (Theorem 1), nonconvex L2S convergence for eta <= (sqrt(4m+1) - 1)/(2mL) = O(1/(L*sqrt(m))) (Theorem 2), and strongly convex linear convergence only for eta < 2/(3L) with O((n + kappa^2) log(1/eps)) complexity in Theorem 3 and Corollary 5 for L2S-SC (which uses a modified recursion with a step-back/rollback upon refresh). None of their bounds broke eta = 1/L, identified the p = 2/3 phase transition, achieved O((n + kappa) log(1/eps)) PL complexity, or established sharpness.",
+      "Z. Li, H. Bao, X. Zhang, and P. Richtarik (ICML 2021, PMLR 139:6286-6295; arXiv:2008.10898) introduced PAGE (identical to single-sample L2S at minibatch b' = 1) under Assumption 2 (average/mean-square L-smoothness) and proved nonconvex O(n + sqrt(n)/eps^2) convergence for eta <= 1/(L*(1 + sqrt((1-p)/(p*b')))) (Theorem 1; Theorem 2 is a lower bound) and nonconvex PL linear convergence for eta <= min{1/(L*(1 + sqrt((1-p)/(p*b')))), p/(2*mu)} giving O((n + sqrt(n)*kappa) log(1/eps)) at b' = 1 (Theorem 5 / Corollary 6). Our Theorem 3 strictly improves their nonconvex step-size ceiling across all p in (0, 1] via exact nonconvex L-smooth interpolation and proves exact sharpness on (0, p_1] union [p_2, 1]; our Theorems 1 and 2 establish exact convex and super-(1/L) PL frontiers under individual L-smoothness and component convexity.",
+      "L. Condat and P. Richtarik (2025/2026; arXiv:2509.00737, 'Convergence Analysis of the ProbAbilistic Gradient Estimator Algorithm for Weakly Convex Finite-Sum Optimization') analyzed PAGE under tau-weakly convex individually-L-smooth components. In the convex-component (tau = 0) global mu-PL regime, their Theorem 2.1, Corollary 2.1, and Theorem 2.2 already proved all-(p, q) linear convergence for eta < 1/L with contraction factor rho_CR(eta) = min{eta*L*(1 - eta*L)*q, p*(1 - eta*L)/(2 - eta*L)} (at h = 1/2, min{q/4, p/3}; globally <= q/4 for all eta < 1/L) and O((n + kappa) log(1/eps)) complexity (matching their Theorem 2.2 lower bound up to logarithmic factors). Their analysis strictly requires eta < 1/L when tau = 0. Our Theorem 2 credits them explicitly, sharpens their h = 1/2 rate on q < p/4 via an automatically nonnegative 3-term potential certified by 9 exact Bernstein certificates, and breaks eta = 1/L for the first time across the entire frontier 0 < eta*L < h_cvx*(p).",
+      "D. Kovalev, S. Horvath, and P. Richtarik (ALT 2020, PMLR 117:482-490; arXiv:1901.08689, 'Don't Jump Through Hoops and Remove Those Loops: SVRG and Katyusha are Better Without the Outer Loop') introduced lagged-snapshot L-SVRG; our Theorem 1(b) explicitly defines their recursion and compares our exact nonlinear convex PAGE frontier against the exact 1D quadratic stability upper bound h_LSVRG^quad(p) = 1 - (3/2)p + sqrt(2p(1+p)) of lagged-snapshot L-SVRG.",
+      "D. Driggs, J. Liang, and C.-B. Schonlieb (JMLR 23(24):1-43, 2022; arXiv:1906.01133, 'On Biased Stochastic Gradient Estimation') presented a unified analysis of biased variance-reduced stochastic gradient methods including SARAH and SAG/SAGA in convex, strongly convex, and nonconvex composite settings without exact nonlinear step-size frontiers or sharpness.",
+      "S. Horvath, L. Lei, P. Richtarik, and M. I. Jordan (SIAM J. Math. Data Sci. (SIMODS) 4(2):634-648, 2022; arXiv:2002.05359, 'Adaptivity of Stochastic Gradient Methods for Nonconvex Optimization') introduced Geom-SARAH (geometrized epoch-length SARAH) achieving adaptivity to target accuracy and PL modulus without establishing exact convex/nonconvex step-size stability frontiers.",
+      "A. Tyurin, L. Sun, K. Burlachenko, and P. Richtarik (2022; arXiv:2206.02275, 'Sharper Rates and Flexible Framework for Nonconvex SGD with Client and Data Sampling') generalized PAGE to flexible unbiased client/data sampling mechanisms with sharper smoothness constants for nonconvex SGD (note: live arXiv verification confirmed arXiv:2206.02275 rather than arXiv:2206.02277).",
+      "Y. Peng, Z. Tang, and W. Jia (2026; arXiv:2609.00045, 'Dense Weak Hiding: Closing Complexity Gaps in Nonconvex and PL Finite-Sum Optimization under Individual Smoothness') proved matching Omega(n + sqrt(n)*Delta*L_max/eps^2) nonconvex and (for kappa_max >= sqrt(n)) Omega(n + kappa_max*sqrt(n)*log(Delta/eps)) PL lower bounds under individual smoothness.",
+      "A. Lodhi (2026; arXiv:2611.01523, 'Variance Reduction Note 3: The Convergence of PAGE') provided a self-contained expository proof of standard smooth nonconvex PAGE convergence.",
+      "L. M. Nguyen, M. van Dijk, D. T. Phan, P. H. Nguyen, T.-W. Weng, and J. R. Kalagnanam (Comput. Optim. Appl. 82:413-444, 2022; DOI 10.1007/s10589-022-00375-x) analyzed finite-sum smooth nonconvex SARAH with step sizes O(1/(L*sqrt(m))) without exact convex/nonconvex step-size frontiers or sharpness.",
+      "A. B. Taylor and F. Bach (COLT 2019, PMLR 99:2922-2973; arXiv:1902.00947) introduced computer-aided potential-function PEP analysis for SGD and SAGA; verbatim inspection of colt_paper.tex confirms 0 occurrences of SARAH or loopless recursive gradient methods.",
+      "Y. Drori and M. Teboulle (Math. Program. 2014) and A. B. Taylor, J. M. Hendrickx, and F. Glineur (Math. Program. 2017) established the exact smooth convex and smooth nonconvex interpolation inequalities used as standard building blocks in our Lyapunov certificates; we credit them explicitly."
+    ]
+  },
+  "pedigree_verification": {
+    "primary_anchor": {
+      "citation": "L. M. Nguyen, J. Liu, K. Scheinberg, and M. Takac (2017), 'SARAH: A Novel Method for Machine Learning Problems Using Stochastic Recursive Gradient', Proceedings of the 34th International Conference on Machine Learning (ICML 2017), PMLR 70:2613-2621",
+      "arxiv_id": "1703.00102",
+      "pmlr_url": "https://proceedings.mlr.press/v70/nguyen17b.html",
+      "openalex_id": "https://openalex.org/W2594182398",
+      "openalex_citation_count": 731,
+      "semantic_scholar_paper_id": "db4d0e45560ceda35b6212036513bd4ab59ce99d",
+      "semantic_scholar_citation_count": 763,
+      "semantic_scholar_influential_citation_count": 128,
+      "verified_date": "2026-12-04"
+    },
+    "co_anchor_l2s": {
+      "citation": "B. Li, M. Ma, and G. B. Giannakis (2020), 'On the Convergence of SARAH and Beyond', Proceedings of the 23rd International Conference on Artificial Intelligence and Statistics (AISTATS 2020), PMLR 108:223-233",
+      "arxiv_id": "1906.02351",
+      "pmlr_url": "https://proceedings.mlr.press/v108/li20a.html",
+      "openalex_id": "https://openalex.org/W2948815070",
+      "openalex_citation_count": 25,
+      "verified_date": "2026-12-04"
+    },
+    "co_anchor_page": {
+      "citation": "Z. Li, H. Bao, X. Zhang, and P. Richtarik (2021), 'PAGE: A Simple and Optimal Probabilistic Gradient Estimator for Nonconvex Optimization', Proceedings of the 38th International Conference on Machine Learning (ICML 2021), PMLR 139:6286-6295",
+      "arxiv_id": "2008.10898",
+      "pmlr_url": "https://proceedings.mlr.press/v139/li21a.html",
+      "openalex_id": "https://openalex.org/W3171665446",
+      "openalex_citation_count": 222,
+      "verified_date": "2026-12-04"
+    },
+    "co_anchor_lsvrg": {
+      "citation": "D. Kovalev, S. Horvath, and P. Richtarik (2020), 'Don't Jump Through Hoops and Remove Those Loops: SVRG and Katyusha are Better Without the Outer Loop', Proceedings of the 31st International Conference on Algorithmic Learning Theory (ALT 2020), PMLR 117:482-490",
+      "arxiv_id": "1901.08689",
+      "pmlr_url": "https://proceedings.mlr.press/v117/kovalev20a.html",
+      "openalex_id": "https://openalex.org/W2911829788",
+      "openalex_citation_count": 163,
+      "verified_date": "2026-12-04"
+    },
+    "co_anchor_condat_richtarik": {
+      "citation": "L. Condat and P. Richtarik (2025/2026), 'Convergence Analysis of the ProbAbilistic Gradient Estimator Algorithm for Weakly Convex Finite-Sum Optimization', arXiv:2509.00737",
+      "arxiv_id": "2509.00737",
+      "openalex_id": "https://openalex.org/W4414743736",
+      "openalex_citation_count": 0,
+      "verified_date": "2026-12-04"
+    },
+    "venue_tier": "ICML 2017 / ALT 2020 / AISTATS 2020 / ICML 2021 (Primary anchor SARAH live-verified at 731 OpenAlex citations and 763 Semantic Scholar / 128 influential citations; PAGE live-verified at 222 OpenAlex citations; L-SVRG live-verified at 163 OpenAlex citations on 2026-12-04)"
+  },
+  "primary_source": {
+    "authors": [
+      "Lam M. Nguyen",
+      "Jie Liu",
+      "Katya Scheinberg",
+      "Martin Takac"
+    ],
+    "title": "SARAH: A Novel Method for Machine Learning Problems Using Stochastic Recursive Gradient",
+    "venue": "Proceedings of the 34th International Conference on Machine Learning (ICML 2017), PMLR 70:2613-2621",
+    "year": 2017,
+    "arxiv_url": "https://arxiv.org/abs/1703.00102"
+  },
+  "evidence": [
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/1703.00102",
+      "quote": "Lemma 3 (lem_bound_var_diff_str_02): Suppose that Assumptions 1 and 2 hold. Consider v_t defined as (eq:vt) in SARAH with eta < 2/L. Then for any t >= 1, E[||grad P(w_t) - v_t||^2] <= (eta*L/(2 - eta*L)) [E[||v_0||^2] - E[||v_t||^2]] (following the recursive variance identity in Lemma 2). Theorems 2-3 require eta <= 1/L; Theorem 4 requires sigma_m := 1/(mu*eta*(m+1)) + eta*L/(2 - eta*L) < 1.",
+      "notes": "Verbatim inspection of arXiv:1703.00102 LaTeX source (sarah_arxiv.tex). Confirms exact numbering: Lemma 3 (not Lemma 2) is the convex < 2/L variance bound, while multi-epoch convex/strongly convex convergence theorems restrict to eta <= 1/L (or < 1/L)."
+    },
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/1906.02351",
+      "quote": "Theorem 1: eta < 1/L for convex L2S. Theorem 2: eta in (0, (sqrt(4m+1) - 1)/(2mL)] = O(1/(L*sqrt(m))) for nonconvex L2S. L2S-SC differs from L2S in that when B_t = 1, x_t steps back slightly as in Line 7. Theorem 3 & Corollary 5 (5th corollary, coro.l2s_nc): Choose eta < 2/(3L) and m = Theta(kappa^2). When Assumptions 1 -- 3 hold, the complexity of L2S-SC is O((n + kappa^2) ln(1/eps)).",
+      "notes": "Verbatim inspection of arXiv:1906.02351 LaTeX source (L2S_Arxiv.tex, Li, Ma, and Giannakis, AISTATS 2020). Confirms Corollary 5 numbering and the modified step-back/rollback recursion of L2S-SC."
+    },
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/2008.10898",
+      "quote": "Assumption 2 (asp:smooth): Average L-smoothness E_i[||grad f_i(x) - grad f_i(y)||^2] <= L^2 ||x - y||^2. Theorem 1 (thm:finite): nonconvex finite-sum eta <= 1/(L*(1 + sqrt((1-p)/(p*b')))). Theorem 2 (thm:lb): lower bound. Theorem 5 (thm:finite-pl) & Corollary 6 (cor:finite-pl): finite-sum PL linear convergence for eta <= min{1/(L*(1 + sqrt((1-p)/(p*b')))), p/(2*mu)}, giving O((n + sqrt(n)*kappa) log(1/eps)) at b' = 1.",
+      "notes": "Verbatim inspection of arXiv:2008.10898 LaTeX source (arxiv_icml-camera-ready-page.tex, Li, Bao, Zhang, and Richtarik, ICML 2021). Confirms exact numbering: Assumption 2 (mean-square smoothness), Theorem 1 (nonconvex), Theorem 2 (lower bound), Theorem 5 / Corollary 6 (finite-sum PL)."
+    },
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/html/2509.00737",
+      "quote": "Theorem 2.1 (linear convergence): Suppose f is mu-PL... gamma <= 1/(L*(1 + sqrt(4*tau/(L+tau))*sqrt((1-p)/p))), with the additional requirement gamma < 1/L if tau = 0... rho := max(1 - (1 - 2b)*gamma*mu, 1 - p*(1 - 1/(2a))) < 1. Corollary 2.1: in the convex case tau = 0, with gamma proportional to 1/L and p proportional to 1/n, the complexity of PAGE is O((kappa + n)*log(Psi^0/eps)). Theorem 2.2: lower bound Omega~((kappa + n)*log(eps^{-1})) (matching up to logarithmic factors).",
+      "notes": "Live inspection of Condat & Richtarik arXiv:2509.00737 HTML on 2026-12-04. Explicitly credited in Theorem 2: they proved all-(p, q) convex-component PL linear convergence for gamma < 1/L (rate min{q/4, p/3} at h = 1/2; <= q/4 for all gamma < 1/L) and O((n + kappa) log(1/eps)) complexity, without breaking gamma = 1/L."
+    },
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/1901.08689",
+      "quote": "Kovalev, Horvath, & Richtarik (ALT 2020, PMLR 117:482-490): lagged-snapshot L-SVRG sets w^{k+1} = x^k with probability p and w^{k+1} = w^k with probability 1 - p.",
+      "notes": "Verified verbatim from arXiv:1901.08689 source; used to scope the exact 1D quadratic stability upper bound h_LSVRG^quad(p) in Theorem 1(b)."
+    },
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/1906.01133",
+      "quote": "D. Driggs, J. Liang, and C.-B. Schonlieb, 'On Biased Stochastic Gradient Estimation' (JMLR 23(24):1-43, 2022; arXiv:1906.01133): uniform analysis of biased stochastic gradient methods including SARAH and SAG/SAGA.",
+      "notes": "Verified via arXiv API on 2026-12-04."
+    },
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/2002.05359",
+      "quote": "S. Horvath, L. Lei, P. Richtarik, and M. I. Jordan, 'Adaptivity of Stochastic Gradient Methods for Nonconvex Optimization' (SIMODS 4(2):634-648, 2022; arXiv:2002.05359): Geometrized SARAH (Geom-SARAH).",
+      "notes": "Verified via arXiv API on 2026-12-04."
+    },
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/2206.02275",
+      "quote": "A. Tyurin, L. Sun, K. Burlachenko, and P. Richtarik, 'Sharper Rates and Flexible Framework for Nonconvex SGD with Client and Data Sampling' (arXiv:2206.02275, 2022): generalizes PAGE to arbitrary unbiased sampling mechanisms.",
+      "notes": "Verified via arXiv API on 2026-12-04 (confirming exact ID arXiv:2206.02275)."
+    },
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/2609.00045",
+      "quote": "Y. Peng, Z. Tang, and W. Jia, 'Dense Weak Hiding: Closing Complexity Gaps in Nonconvex and PL Finite-Sum Optimization under Individual Smoothness' (arXiv:2609.00045, 2026): proves Omega(n + sqrt(n)*Delta*L_max/eps^2) nonconvex and (for kappa_max >= sqrt(n)) Omega(n + kappa_max*sqrt(n)*log(Delta/eps)) PL lower bounds under individual smoothness.",
+      "notes": "Verified via arXiv API on 2026-12-04."
+    },
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/2611.01523",
+      "quote": "A. Lodhi, 'Variance Reduction Note 3: The Convergence of PAGE' (arXiv:2611.01523, 2026): expository self-contained convergence proof for smooth nonconvex PAGE.",
+      "notes": "Verified via arXiv API on 2026-12-04."
+    },
+    {
+      "venue": "B",
+      "url": "https://api.openalex.org/works/https://doi.org/10.48550/arXiv.1703.00102",
+      "quote": "OpenAlex live DOI lookups on 2026-12-04: SARAH (W2594182398, cited_by_count: 731); PAGE (W3171665446, cited_by_count: 222); L-SVRG (W2911829788, cited_by_count: 163); L2S (W2948815070, cited_by_count: 25); Condat & Richtarik 2509.00737 (W4414743736, cited_by_count: 0). Semantic Scholar Graph API (db4d0e45560ceda35b6212036513bd4ab59ce99d): SARAH citationCount = 763, influentialCitationCount = 128.",
+      "notes": "Direct OpenAlex DOI lookups succeeded without rate limiting and independently verify >= 50 citations on SARAH (731), PAGE (222), and L-SVRG (163), corroborating Semantic Scholar's 763 citations for SARAH."
+    },
+    {
+      "venue": "C",
+      "url": "https://arxiv.org/abs/1902.00947",
+      "quote": "Verbatim keyword scan of colt_paper.tex (Taylor and Bach, COLT 2019, 'Stochastic first-order methods: non-asymptotic and computer-aided analyses via potential functions') returned 0 occurrences of 'SARAH' and 0 occurrences of 'loopless'.",
+      "notes": "Confirmed Taylor & Bach (2019) did not analyze SARAH, L2S, or PAGE."
+    },
+    {
+      "venue": "D",
+      "url": "https://api.github.com/repos/PerformanceEstimation/PEPit/git/trees/master?recursive=1",
+      "quote": "PEPit stochastic_and_randomized_convex_minimization directory contains only: point_saga.py, randomized_coordinate_descent_smooth_convex.py, randomized_coordinate_descent_smooth_strongly_convex.py, saga.py, sgd.py, sgd_overparametrized.py. AutoLyap repository tree contains 0 variance-reduced or stochastic algorithm files.",
+      "notes": "Direct GitHub API tree inspection of both PerformanceEstimation/PEPit and AutoLyap/AutoLyap on 2026-12-04 confirmed zero SARAH, L2S, or PAGE implementations or theorems."
+    },
+    {
+      "venue": "E",
+      "url": "https://zenodo.org/api/records?q=%22SARAH%22+AND+%22step+size%22+AND+%22tight%22&sort=mostrecent&size=5",
+      "quote": "Zenodo API returned 0 hits for '\"SARAH\" AND \"step size\" AND \"tight\"', 0 hits for '\"loopless SARAH\"', and 0 hits for '\"recursive gradient\" AND \"stability frontier\"'. Web trackers evidencepress.org, lefttosolve.com, rstation.ai, and aixiv.science contained no matching SARAH or PAGE optimization entries (English word 'page' appeared only as generic HTML text).",
+      "notes": "Checked Zenodo REST API and all four alternative preprint/conjecture trackers on 2026-12-04."
+    }
+  ],
+  "unresolved_gaps": [
+    "Paywalled publisher PDFs without open arXiv copies were screened via metadata and web search summaries only.",
+    "The exact general nonlinear nonconvex step-size frontier on the intermediate interval p in (p_1, p_2) inside [h_rk1(p), h_wit(p)] remains open and is documented transparently in Section 7 of proof.md."
+  ],
+  "recall_caveat": "PARTIAL_OVERLAP reflects honest attribution of Nguyen et al. (ICML 2017) for SARAH and Lemma 3 (< 2/L variance bound) / convex <= 1/L analysis, Li-Ma-Giannakis (AISTATS 2020) for L2S and Corollary 5 (L2S-SC < 2/(3L) rollback analysis), Li-Bao-Zhang-Richtarik (ICML 2021) for PAGE nonconvex Theorem 1 and PL Theorem 5 / Corollary 6 under Assumption 2 mean-square smoothness, Condat-Richtarik (arXiv:2509.00737) for all-(p, q) convex-component PL linear convergence at eta < 1/L and O((n + kappa) log(1/eps)) optimality, Kovalev-Horvath-Richtarik (ALT 2020) for lagged-snapshot L-SVRG, Driggs et al. (JMLR 2022), Horvath et al. (SIMODS 2022), Tyurin et al. (arXiv:2206.02275), Peng et al. (arXiv:2609.00045), Lodhi (arXiv:2611.01523), and Drori-Teboulle / Taylor-Hendrickx-Glineur for smooth convex/nonconvex interpolation inequalities. Absence of prior proofs of our exact convex frontier, p = 2/3 phase transition, shadow-iterate theorem, super-(1/L) PL contraction, exact nonconvex frontiers on (0, p_1] union [p_2, 1] / certified rank-1 intermediate bound / exact constrained witness ceiling, and finite/infinite-m SARAH characterizations in the searched venues does not mathematically guarantee global novelty outside indexed sources."
+}
