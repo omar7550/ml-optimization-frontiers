@@ -1,0 +1,180 @@
+{
+  "problem_id": "kim_fessler_2018_fista_pep",
+  "problem": "Complete analytical resolution of the two explicitly stated Performance Estimation Problem (PEP) global-optimality conjectures of Donghwan Kim and Jeffrey A. Fessler (SIAM Journal on Optimization 28(1):223-250, 2018; arXiv:1608.03861v5): (1) Section 3.4 Conjecture on problem (HD), conjecturing that the FISTA parameter choice (t_i^2 = T_i in Lemma 3.1) is a global minimizer of the cost-function relaxed PEP optimization (HD) over all fixed-step first-order method (FSFOM) step-coefficient matrices h; and (2) Section 4.3 Conjecture on problem (HD') and its quadratic program (4.12), conjecturing that the FPGM-OCG switching schedule with m = floor(N/2) is a global minimizer of the composite-gradient-mapping relaxed PEP optimization (HD').",
+  "verdict": "NOT_FOUND",
+  "exact_match": "no",
+  "regime_by_regime_verdicts": {
+    "conjecture_1_cost_function_HD_fista_global_optimality_and_uniqueness": {
+      "verdict": "NOT_FOUND",
+      "exact_match": "no",
+      "notes": "Kim and Fessler (SIOPT 2018, Section 3.4) proved that FISTA achieves the best bound within the restricted GFPGM family of Lemma 3.1 and conjectured based on numerical SDP experiments that it is a global minimizer of (HD) over all FSFOM step matrices h, explicitly leaving a proof (such as via KKT conditions) as future work. No prior proof of global optimality or uniqueness of FISTA in (HD) was located across all searched venues through 2026-12-03. Theorem 1 proves both global optimality and strict uniqueness of FISTA (unique active step matrix h_act and unique dual certificate) for every N >= 1 via 2x2 principal minors and Schur complements, plus strict Slater strong duality with the primal Gram SDP (P2)."
+    },
+    "conjecture_2_cgm_HD_prime_exact_reduction_to_quadratic_program": {
+      "verdict": "NOT_FOUND",
+      "exact_match": "no",
+      "notes": "Kim and Fessler (SIOPT 2018, Section 4.3) observed numerically that the bilinear SDP optimization (HD') appears equivalent to the constrained concave quadratic program max_{t in T_N} Q_N(t). No prior analytical proof of this exact equivalence was located through 2026-12-03. Theorem 2 proves exact equivalence with zero gap for every N >= 1, constructs the exact unique global maximizer t* with switching index m*(N) = #{i in {0,...,N-1} : 2*t_i^F + i <= N + 1}, certifies it via an exact algebraic Lagrangian identity Q_N(t*) - Q_N(t) = sum_i (1+mu_i)(t_i - t_i*)^2 + sum_{j<m*} mu_j (T_j - t_j^2) >= ||t - t*||_2^2, and proves strict global uniqueness of the resulting algorithm FPGM-OCG* in (HD')."
+    },
+    "conjecture_2_fpgm_ocg_floor_N_over_2_threshold_dichotomy_and_refutation": {
+      "verdict": "NOT_FOUND",
+      "exact_match": "no",
+      "notes": "Kim and Fessler (SIOPT 2018, Section 4.3) conjectured that the switching index m = floor(N/2) yields the global minimizer of (HD') for all N. No prior work located proving either the exact range of validity or the refutation for large N. Theorem 3 proves that m = floor(N/2) is optimal if and only if Delta_{floor(N/2)-1} <= 3 (N even) or <= 4 (N odd), where Delta_k = 2*t_k^F - k is strictly increasing and grows as (1/2) ln(k+1) + Theta(1). Exact rational arithmetic certifies Delta_11 < 3 < Delta_12 and Delta_106 < 4 < Delta_107, proving that Conjecture 2 holds for N in {1,...,25} U {27,29,...,215} (120 horizons) and is FALSE -- with strictly positive suboptimality gap B_{D'}(h^KF) > B_{D'}(h*) -- for every even N >= 26 and every odd N >= 217 (hence all N >= 216), with switching-index deficit floor(N/2) - m*(N) = (1/4) ln(N/2) + O(1) -> infinity and quadratic-program gap Q_N(t*) - Q_N(t^KF) = (1/192) (ln N)^3 + O((ln N)^2) -> infinity."
+    },
+    "distinct_unrelaxed_composite_pep_context": {
+      "verdict": "PARTIAL",
+      "exact_match": "no",
+      "notes": "For the DISTINCT unrelaxed composite PEP problem (HP) (using full smooth-convex interpolation + subgradient monotonicity rather than the Beck-Teboulle descent relaxation (D)), Jang, Das Gupta, and Ryu (Mathematical Programming, 2025; arXiv:2305.15704) introduced OptISTA achieving a factor-2 better leading constant than FISTA; similarly, for smooth/prox-grad gradient-norm minimization under tighter relaxations, Lee, Park, and Ryu (NeurIPS 2021; arXiv:2106.10439) achieved O(1/N^4) on squared composite gradient mapping norm via M-OGM-G/FISTA-G, and Park and Ryu (arXiv:2110.11035) proved optimality of OBL-F_flat for a different unconstrained smooth-convex inequality set. None of these papers addresses or resolves Kim and Fessler's (SIOPT 2018) conjectures on the specific relaxed PEP problems (HD) and (HD') or the FPGM-OCG switching-index threshold."
+    }
+  },
+  "step0_sweep_date": "2026-12-03",
+  "primary_source": {
+    "authors": [
+      "Donghwan Kim",
+      "Jeffrey A. Fessler"
+    ],
+    "title": "Another Look at the Fast Iterative Shrinkage/Thresholding Algorithm (FISTA)",
+    "venue": "SIAM Journal on Optimization, 28(1), 223-250, 2018",
+    "year": 2018,
+    "publication_date": "2018-01-30",
+    "openalex_issue_date": "2018-01-01",
+    "doi": "https://doi.org/10.1137/16m108940x",
+    "pmid": "29805242",
+    "arxiv_id": "1608.03861v5",
+    "arxiv_published_date": "2016-08-12",
+    "arxiv_updated_date": "2018-01-23",
+    "openalex_id": "https://openalex.org/W2512211375",
+    "cited_by_count": 104,
+    "cited_by_count_source": "OpenAlex live work endpoint (/works/W2512211375)",
+    "cited_by_count_verified_date": "2026-12-03",
+    "semantic_scholar_citation_count": 94,
+    "opencitations_citation_count": 58,
+    "target_claims": [
+      "Section 3.4 (Optimizing step coefficients of FSFOM using the cost function form of PEP, problem (HD)): conjecture that the feasible point in Lemma 3.1 (SIAM; Lemma 2 in arXiv:1608.03861v5) with t_i^2 = T_i (corresponding to FPGM / FISTA) is a global minimizer of (HD).",
+      "Section 4.3 (Optimizing step coefficients of FSFOM using the composite gradient mapping form of PEP, problem (HD')): conjecture that the global minimizer h_hat_{D'} of (HD') corresponds to GFPGM step coefficients (3.8) with the switching schedule (4.9) (t_i = t_i^F for i = 0,...,floor(N/2)-1 and t_i = (N-i+1)/2 for i = floor(N/2),...,N-1; FPGM-OCG, SIAM numbering), and that minimizing bound (4.8) via the constrained quadratic program (4.10) is equivalent to optimizing (HD')."
+    ],
+    "verbatim_quotes": [
+      "[SIAM J. Optim. 28(1):223-250, 2018, Section 3.4; Lemma 2 in arXiv:1608.03861v5] We optimized (HD) numerically for many choices of N using a SDP solver [cvx, gb08] and based on our numerical results (not shown) we conjecture that the feasible point in Lemma 3.1 with t_i^2 = T_i that corresponds to FPGM (FISTA) is a global minimizer of (HD). It is straightforward to show that the step coefficients in Lemma 3.1 with t_i^2 = T_i give the smallest bound of (D) and (3.10) among all feasible points in Lemma 3.1, but showing optimality among all possible feasible points of (HD) may require further derivations as in [Kim-Fessler 2016, Lemma 3] using KKT conditions, which we leave as future work.",
+      "[SIAM J. Optim. 28(1):223-250, 2018, Section 4.3] We also noticed numerically that finding the t_i that minimizes the bound (4.8), i.e., solving the following constrained quadratic problem (4.10), is equivalent to optimizing (HD'). This means that the solution of (4.10) numerically appears equivalent to (4.9), the (conjectured) solution of (HD').",
+      "[SIAM J. Optim. 28(1):223-250, 2018, Section 4.3] Based on this numerical evidence, we conjecture that the solution h_hat_{D'} of problem (HD') corresponds to (3.8) with (4.9)."
+    ]
+  },
+  "angles_completed": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "forward_citation_sweep": {
+    "openalex_cited_by_count": 104,
+    "semantic_scholar_citations_screened": 94,
+    "opencitations_citations_screened": 58,
+    "union_unique_citing_works_screened": 102,
+    "screening_date": "2026-12-03",
+    "key_related_works_inspected_in_full_tex": [
+      {
+        "authors": "Donghwan Kim, Jeffrey A. Fessler",
+        "title": "Fast dual proximal gradient algorithms with rate O(1/k^1.5) for convex minimization",
+        "year": 2016,
+        "arxiv_id": "1609.09441",
+        "relevance": "Applies GFPGM to dual proximal gradient with backtracking; does not address global optimality of (HD) or (HD')."
+      },
+      {
+        "authors": "Alexandre d'Aspremont, Damien Scieur, Adrien Taylor",
+        "title": "Acceleration Methods",
+        "year": 2021,
+        "doi": "https://doi.org/10.1561/2400000036",
+        "arxiv_id": "2101.09545",
+        "relevance": "Survey monograph citing Kim and Fessler (2018) in proximal/composite overview; does not address (HD) or (HD') conjectures."
+      },
+      {
+        "authors": "Jongmin Lee, Chanwoo Park, Ernest K. Ryu",
+        "title": "A Geometric Structure of Acceleration and Its Role in Making Gradients Small Fast",
+        "year": 2021,
+        "arxiv_id": "2106.10439",
+        "relevance": "Achieves O(1/K^4) squared composite gradient mapping norm via a different method (FISTA-G / M-OGM-G) outside the Kim-Fessler (D') relaxation; cites Kim and Fessler (2018) only for the prior O(1/K^3) FPGM-m rate."
+      },
+      {
+        "authors": "Chanwoo Park, Ernest K. Ryu",
+        "title": "Optimal First-Order Algorithms as a Function of Inequalities",
+        "year": 2021,
+        "arxiv_id": "2110.11035",
+        "relevance": "Studies minimax-optimal algorithms for unconstrained smooth-convex inequality sets (OBL-F_flat); does not consider composite proximal inequalities (eq:ineq), (HD), or (HD')."
+      },
+      {
+        "authors": "Shuvomoy Das Gupta, Bart P. G. Van Parys, Ernest K. Ryu",
+        "title": "Branch-and-bound performance estimation programming: a unified methodology for constructing optimal optimization methods",
+        "year": 2024,
+        "arxiv_id": "2203.07305",
+        "relevance": "Cites Kim and Fessler (2018) as background on composite PEP; does not solve (HD) or (HD')."
+      },
+      {
+        "authors": "Jaeyeon Kim, Asuman Ozdaglar, Chanwoo Park, Ernest K. Ryu",
+        "title": "Time-Reversed Dissipation Induces Duality Between Minimizing Gradient Norm and Function Value",
+        "year": 2023,
+        "arxiv_id": "2305.06628",
+        "relevance": "Reconstructs Theorem 3.3 of Kim and Fessler (2018) via a dissipative energy function; does not prove global optimality of FISTA in (HD) or analyze (HD') / FPGM-OCG."
+      },
+      {
+        "authors": "Uijeong Jang, Shuvomoy Das Gupta, Ernest K. Ryu",
+        "title": "Computer-assisted design of accelerated composite optimization methods: OptISTA",
+        "year": 2025,
+        "doi": "https://doi.org/10.1007/s10107-025-02258-5",
+        "arxiv_id": "2305.15704",
+        "relevance": "Constructs OptISTA for the unrelaxed composite PEP (HP), improving FISTA's constant by factor 2; cites Kim and Fessler (2018) for GFPGM and FPGM-OCG without resolving (HD) or (HD')."
+      },
+      {
+        "authors": "Kansei Ushiyama",
+        "title": "A sqrt(2)-accelerated FISTA for composite strongly convex problems",
+        "year": 2025,
+        "arxiv_id": "2509.09295v3",
+        "arxiv_updated_date": "2026-08-06",
+        "relevance": "Studies strongly convex composite optimization; cites Kim and Fessler (2018) only in related-work overview."
+      },
+      {
+        "authors": "Daniel Berg Thomsen, Manu Upadhyaya, Baptiste Goujaud, Aymeric Dieuleveut, Adrien Taylor",
+        "title": "Finding Simple Proofs for First-Order Optimization",
+        "year": 2026,
+        "arxiv_id": "2607.08753v1",
+        "arxiv_published_date": "2026-07-09",
+        "relevance": "Cites Kim and Fessler (2018) as background on PEP-enabled proof discovery; does not address (HD) or (HD')."
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/1608.03861v5",
+      "quote": "[SIAM J. Optim. 28(1):223-250, 2018, Sections 3.4 & 4.3] we conjecture that the feasible point in Lemma 3.1 with t_i^2 = T_i that corresponds to FPGM (FISTA) is a global minimizer of (HD) ... Based on this numerical evidence, we conjecture that the solution h_hat_{D'} of problem (HD') corresponds to (3.8) with (4.9).",
+      "notes": "Confirmed in both SIAM J. Optim. 28(1):223-250 (online Jan 30, 2018; Lemmas 3.1/4.1, equations (3.8), (4.8)-(4.10)) and arXiv:1608.03861v5 (updated 2018-01-23; Lemmas 2/3). No erratum or corrigendum posted by Kim or Fessler."
+    },
+    {
+      "venue": "B",
+      "url": "https://api.openalex.org/works/W2512211375",
+      "quote": "cited_by_count: 104; Semantic Scholar returned 94 citing papers and OpenCitations v2 returned 58 citing DOIs (102 unique works screened through 2026-12-03).",
+      "notes": "Record screen of 102 unique citing works from Semantic Scholar and OpenCitations (OpenAlex forward-list endpoint returned HTTP 429) plus targeted full-text inspection of the named PEP/optimization follow-up preprints above; zero works prove or refute either conjecture. Provisional coverage caveats apply for non-indexed full texts, Zenodo/arXiv metadata-only queries, and restricted public claim trackers (Evidence Press / aiXiv)."
+    },
+    {
+      "venue": "C",
+      "url": "https://export.arxiv.org/api/query?search_query=all:%22FPGM-OCG%22",
+      "quote": "0 arXiv entries match exact label 'FPGM-OCG' outside Kim & Fessler (2018) and brief related-work citations in OptISTA (arXiv:2305.15704).",
+      "notes": "Web searches for '(HD)', '(HD')', 'FPGM-OCG', 'global minimizer', and 't_i^2 = T_i' returned only the primary paper and general PEP surveys."
+    },
+    {
+      "venue": "D",
+      "url": "https://doi.org/10.1137/16m108940x",
+      "quote": "SIAM Journal on Optimization 28(1):223-250 (2018); PEPit / PESTO literature cites FPGM-OCG and GFPGM as baseline methods.",
+      "notes": "No entry in optimization convergence tables, PEPit documentation, or subsequent PEP monographs resolves (HD) or (HD') or notes the N >= 26 breakdown of floor(N/2) in FPGM-OCG."
+    },
+    {
+      "venue": "E",
+      "url": "https://api.semanticscholar.org/graph/v1/paper/ARXIV:1608.03861/citations",
+      "quote": "Web search across github.com, zenodo.org, evidencepress.org, and rstation.ai returned 0 hits claiming proof or refutation of Kim & Fessler (2018) (HD) or (HD').",
+      "notes": "Screened recent 2024-2026 preprints on arXiv and web indexes through 2026-12-03."
+    }
+  ],
+  "unresolved_gaps": [
+    "OpenAlex unauthenticated list-filter endpoint (filter=cites:W2512211375) returned HTTP 429 daily budget exhaustion on the shared IP; the direct OpenAlex work endpoint (/works/W2512211375) succeeded (confirming cited_by_count = 104), and 102 unique citing works were screened across Semantic Scholar (94) and OpenCitations v2 (58) plus full-text web and arXiv sweeps.",
+    "Zenodo direct REST API returned HTTP 403 to scripted requests; Zenodo was screened via site:zenodo.org web search instead."
+  ],
+  "recall_caveat": "NOT_FOUND means no prior proof or refutation was located in these venues through 2026-12-03; it does not mathematically guarantee novelty."
+}
