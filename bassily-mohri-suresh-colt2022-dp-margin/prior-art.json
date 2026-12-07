@@ -1,0 +1,142 @@
+{
+  "target_problem": {
+    "title": "Open Problem: Better Differentially Private Learning Algorithms with Margin Guarantees",
+    "authors": [
+      "Raef Bassily",
+      "Mehryar Mohri",
+      "Ananda Theertha Suresh"
+    ],
+    "venue": "Proceedings of the 35th Annual Conference on Learning Theory (COLT 2022)",
+    "year": 2022,
+    "pmlr_volume": 178,
+    "pages": "5638-5643",
+    "pmlr_url": "https://proceedings.mlr.press/v178/open-problem-bassily22a.html",
+    "pdf_url": "https://proceedings.mlr.press/v178/open-problem-bassily22a/open-problem-bassily22a.pdf",
+    "companion_paper": {
+      "title": "Differentially Private Learning with Margin Guarantees",
+      "venue": "Advances in Neural Information Processing Systems (NeurIPS 2022)",
+      "arxiv_id": "2204.10376"
+    }
+  },
+  "no_exact_duplicate_found_in_searched_sources": true,
+  "scope_classification": "substantial_partial_resolution",
+  "sweep_date": "2026-11-29",
+  "search_methodology": {
+    "sources_queried": [
+      "PMLR COLT Open Problem track volumes (2014-2025: vols 35, 40, 49, 65, 75, 99, 125, 134, 178, 195, 247, 291)",
+      "OpenAlex API citation graph for COLT 2022 open problem and NeurIPS 2022 companion paper (2022-2026)",
+      "Mehryar Mohri's publication list and OpenTCS open-problem tracker",
+      "Web search across arXiv, NeurIPS, ICML, COLT, AISTATS, STOC, FOCS, OpenReview (2022-2026)"
+    ],
+    "keyword_queries": [
+      "\"Better Differentially Private Learning Algorithms with Margin Guarantees\" Bassily Mohri Suresh COLT 2022",
+      "\"Differentially Private\" \"kernel\" \"margin\" \"Random Fourier Features\" OR \"m^2 d\" OR \"m^3 d\" 2022..2026",
+      "\"Differentially Private\" \"neural networks\" \"margin\" \"width\" OR \"network size\" \"Frobenius\" 2022..2026",
+      "\"Optimal differentially private kernel learning with random projection\" Lee Park Ahn 2025",
+      "\"Private Nystrom\" OR \"differentially private\" \"Nystrom\" kernel 2024..2025",
+      "\"differentially private\" \"random features\" interpolation 2024..2025",
+      "Wang Zhu Wang 2025 differentially private kernel OR neural network margin",
+      "\"Privacy for Free in Efficient Agnostic Halfspace Learning\" Racca Sanyal Singhal 2026",
+      "\"Borsuk-Ulam and Replicable Learning of Large-Margin Halfspaces\" Blondal 2025..2026",
+      "Sellke 2023 \"On the Depth Dependence of Neural Network Rademacher Complexity\""
+    ]
+  },
+  "eliminated_candidates_in_this_sweep": [
+    {
+      "paper": "Warmuth & Koolen (COLT 2014, PMLR 35)",
+      "title": "Open Problem: Shifting Experts on Easy Data",
+      "reason": "Substantially resolved by Zheng, Luo, Diakonikolas & Wang (NeurIPS 2019)."
+    },
+    {
+      "paper": "Kale (COLT 2014, PMLR 35)",
+      "title": "Open Problem: Efficient Online Sparse Regression",
+      "reason": "Resolved in the negative by Foster, Kale & Karloff (COLT 2016) unless NP in BPP."
+    },
+    {
+      "paper": "Orabona & Pal (COLT 2016, PMLR 49)",
+      "title": "Open Problem: Parameter-Free and Scale-Free Online Algorithms",
+      "reason": "Resolved by Cutkosky (2019) and Mhammedi & Koolen (NeurIPS 2020)."
+    },
+    {
+      "paper": "Feragen & Hauberg (COLT 2016, PMLR 49)",
+      "title": "Open Problem: Kernel methods on manifolds and metric spaces",
+      "reason": "Recent partial answer posted externally; skipped to avoid overlap."
+    },
+    {
+      "paper": "Agarwal et al. (COLT 2017, PMLR 65)",
+      "title": "Open Problem: First-Order Regret Bounds for Contextual Bandits",
+      "reason": "Resolved by Allen-Zhu, Bubeck & Li (ICML 2018)."
+    },
+    {
+      "paper": "Woodworth & Srebro (COLT 2019, PMLR 99)",
+      "title": "Open Problem: The Oracle Complexity of Convex Optimization with Limited Memory",
+      "reason": "Substantially resolved by Marsden, Sharan, Sidford & Valiant (STOC 2022) and Blanchard, Zhang & Jaillet (2023/2024)."
+    },
+    {
+      "paper": "Foster, Krishnamurthy & Luo (COLT 2020, PMLR 125)",
+      "title": "Open Problem: Model Selection for Contextual Bandits",
+      "reason": "Substantially resolved by Marinov & Zimmert (NeurIPS 2021)."
+    }
+  ],
+  "related_literature_checked_for_target": [
+    {
+      "citation": "Bassily, Mohri & Suresh (NeurIPS 2022, arXiv:2204.10376)",
+      "title": "Differentially Private Learning with Margin Guarantees",
+      "status": "Companion baseline paper establishing O_tilde(md) (reported as O(md log max(d,m) + eps m^2 log(m)/log^{3/2}(1/delta)) in Theorem 3.2) for linear classifiers, O_tilde(m^3 d) for shift-invariant kernel classifiers (via D = m^2 log(2m/beta) RFFs in Algorithm 3), and width-dependent pure-DP bounds for feed-forward sigmoid networks with sigma_eta(a) = (1 - e^{-eta a/2})/(1 + e^{-eta a/2}) = tanh(eta a / 4)."
+    },
+    {
+      "citation": "Lee, Park & Ahn (arXiv:2507.17544, 2025)",
+      "title": "Optimal differentially private kernel learning with random projection",
+      "status": "No exact overlap: studies minimax excess risk for squared loss and smooth locally strongly convex losses via Gaussian process RKHS projections requiring Gram matrix computation, not non-smooth rho-hinge margin bounds or sub-O(m^3 d) shift-invariant RFF constructions."
+    },
+    {
+      "citation": "Jain & Thakurta (ICML 2013, PMLR Vol. 28)",
+      "title": "Differentially Private Learning with Kernels",
+      "status": "Foundational private kernel learning framework via interactive/output perturbation and random projections for smooth/regularized empirical risk minimization; does not establish sub-O(m^3 d) Bochner block-concatenated RFF runtime reductions for Bassily-Mohri-Suresh's non-smooth rho-hinge margin guarantee under only ||h||_H <= Lambda."
+    },
+    {
+      "citation": "Lee, Ahn & Park (NeurIPS 2024)",
+      "title": "Differential Privacy in Scalable General Kernel Learning via K-means Nystrom Random Features",
+      "status": "No exact overlap: develops scalable private kernel ERM and private kernel mean embedding release using K-means Nystrom data-dependent landmark approximations for general kernels rather than data-independent Bochner RFF block amplification for non-smooth rho-hinge margin bounds with the BMS rate and runtime."
+    },
+    {
+      "citation": "Private random-feature interpolation literature (arXiv:2412.04785, 2024)",
+      "title": "Differentially private learning with random features in the interpolation / squared-loss regime",
+      "status": "No exact overlap: analyzes squared-loss / regression risk or overparameterized interpolation rather than distribution-free rho-hinge margin guarantees under only ||h||_H <= Lambda."
+    },
+    {
+      "citation": "Wang, Zhu & Wang (ICML 2025, PMLR Vol. 267)",
+      "title": "Adapting to Linear Separable Subsets with Large-Margin in Differentially Private Learning",
+      "status": "No exact overlap: studies adaptive differentially private large-margin linear ERM on linearly separable subsets rather than shift-invariant kernel RFF runtime reductions or width-independent pure-DP margin bounds for arbitrary-depth Frobenius-bounded ReLU/sigmoid networks."
+    },
+    {
+      "citation": "Racca, Sanyal & Singhal (2026)",
+      "title": "Privacy for Free in Efficient Agnostic Halfspace Learning",
+      "status": "No exact overlap: studies distribution-specific (Gaussian/log-concave marginal) agnostic halfspace learning rather than distribution-free margin bounds for kernel classifiers or feed-forward neural networks."
+    },
+    {
+      "citation": "Blondal, Hatami, Hatami, Lalov & Tretiak (2025/2026)",
+      "title": "Borsuk-Ulam and Replicable Learning of Large-Margin Halfspaces",
+      "status": "No exact overlap: studies list replicability and Littlestone disambiguation of large-margin halfspaces."
+    },
+    {
+      "citation": "Golowich, Rakhlin & Shamir (COLT 2018)",
+      "title": "Size-Independent Sample Complexity of Neural Networks",
+      "status": "Non-private Rademacher complexity bound O(r Lambda^L sqrt(L) / sqrt(m)) for positive-homogeneous 1-Lipschitz Frobenius-norm-bounded neural networks; used as a building block only for the ReLU generalization step in Theorem 2 (explicitly not invoked in Theorem 3)."
+    },
+    {
+      "citation": "Sellke (2023, arXiv:2306.01992)",
+      "title": "On Size-Independent Sample Complexity of ReLU Networks",
+      "status": "Non-private size-independent ReLU sample complexity refinement (eliminating explicit depth dependence under additional norm-ratio conditions); cited in Theorem 2 to avoid overclaiming optimality of the sqrt(L) factor."
+    },
+    {
+      "citation": "Rahimi & Recht (NeurIPS 2007, 2008); Rudi & Rosasco (NeurIPS 2017); Bach (JMLR 2017)",
+      "title": "Random Fourier Features and RKHS integral representations",
+      "status": "Prior RFF literature either requires L_infty Fourier density assumptions (Rahimi-Recht 2008, Chaudhuri-Monteleoni-Sarwate 2011) or analyzes ridge regression / squared loss (Rudi-Rosasco 2017). No searched source combines exact L_2(P_K)-isometry + Markov + block concatenation with DP rho-hinge margin learning under only ||h||_H <= Lambda."
+    }
+  ],
+  "conclusions": {
+    "open_problem_1_assessment": "No exact duplicate was found in the searched primary sources. Theorem 1 provides a substantial partial resolution for globally continuous, positive-definite, shift-invariant kernels on R^d with an O(d)-time Bochner sampling oracle, reducing the kernel DP margin runtime from O_tilde(m^3 d) to O_tilde(m d * max{1, min(1, eps) m}) (factor m speedup at eps = Theta(1), up to quadratic O(m^2) speedup at eps = O(1/m)), with m = 1 handled directly via h^Priv = 0.",
+    "open_problem_2_assessment": "No exact duplicate was found in the searched primary sources. Theorems 2 and 3 provide a substantial partial resolution by establishing width- and dimension-independent pure (eps, 0)-DP margin bounds for arbitrary-depth L Frobenius-bounded ReLU networks and Companion Section 5's exact sigmoid networks sigma_eta(a) = tanh(eta a / 4). Closing the remaining gap to COLT 2022's displayed target bound (quadratic margin dependence (r Lambda^L / rho)^2 / (eps m) and removing the depth/finite-cover overhead) remains open."
+  }
+}
