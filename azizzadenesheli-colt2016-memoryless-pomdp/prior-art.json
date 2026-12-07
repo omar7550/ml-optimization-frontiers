@@ -1,0 +1,150 @@
+{
+  "problem_id": "azizzadenesheli_lazaric_anandkumar_colt2016_memoryless_pomdp",
+  "target_problem": {
+    "title": "Open Problem: Approximate Planning of POMDPs in the class of Memoryless Policies",
+    "authors": [
+      "Kamyar Azizzadenesheli",
+      "Alessandro Lazaric",
+      "Animashree Anandkumar"
+    ],
+    "venue": "Proceedings of the 29th Annual Conference on Learning Theory (COLT 2016)",
+    "year": 2016,
+    "pmlr_volume": 49,
+    "pages": "1639-1642",
+    "pmlr_url": "https://proceedings.mlr.press/v49/azizzadenesheli16b.html",
+    "pdf_url": "https://proceedings.mlr.press/v49/azizzadenesheli16b.pdf",
+    "arxiv_url": "https://arxiv.org/abs/1608.04996",
+    "ordos_url": "https://ordos-problems.github.io/",
+    "ordos_id": "ORDOS-161"
+  },
+  "verdict": "NOT_FOUND",
+  "exact_match": "no",
+  "no_exact_duplicate_found_for_novel_theorems": true,
+  "sweep_date": "2026-12-02",
+  "search_cutoff_date": "December 2, 2026",
+  "angles_completed": ["A", "B", "C", "D", "E"],
+  "prior_art_positioning": {
+    "randomized_memoryless_reachability_clause_gadget": {
+      "status": "ESTABLISHED_IN_PRIOR_ART",
+      "credit": [
+        "Ali Asadi, Krishnendu Chatterjee, Raimundo Saona, Ali Shafiee (UAI 2025, PMLR Vol. 286, Section 3.3, Appendix B, Figure 3, https://proceedings.mlr.press/v286/asadi25b.html), 'Limit-sure Reachability for Small Memory Policies in POMDPs is NP-complete'"
+      ],
+      "details": "Asadi, Chatterjee, Saona & Shafiee (UAI 2025, 'Limit-sure Reachability for Small Memory Policies in POMDPs is NP-complete', Section 3.3, Appendix B, Figure 3) already introduced the sequential clause-testing gadget (uniform clause selection, literal-position states, variable observations, binary truth actions, and success/failure branches) against randomized memoryless policies in the reachability setting (achieving 1 vs <= 1 - 1/m, from which repeated testing yields non-ergodic absorbing gaps). Our novel hardness contribution is strictly the strictly ergodic (omega_pi > 0 everywhere), positively sigma-state-revealing (sigma_min(O) >= sigma and ||Ov||_1 >= sigma ||v||_1 for sigma in (0, 1)), uniformly O(1)-mixing and O(1)-bias-span average-reward and constant-discount construction and its exact stationary and 5-step Doeblin analysis."
+    },
+    "deterministic_memoryless_inapproximability_and_bounded_preimage": {
+      "status": "ESTABLISHED_IN_PRIOR_ART",
+      "credit": [
+        "Michael L. Littman (SAB 1994), 'Memoryless policies: Theoretical limitations and practical results'",
+        "Dmitri Burago, Michel de Rougemont, Anatol Slissenko (TCS 1996), 'On the Complexity of Partially Observed Markov Decision Processes'",
+        "Martin Mundhenk, Judy Goldsmith, Christopher Lusena, Eric Allender (JACM 2000), 'Complexity of finite-horizon Markov decision process problems'",
+        "Christopher Lusena, Judy Goldsmith, Martin Mundhenk (JAIR 2001, arXiv:1106.0242, Theorems 4.1, 4.2, 6.1, 6.2), 'Nonapproximability Results for Partially Observable Markov Decision Processes'"
+      ],
+      "details": "Lusena, Goldsmith & Mundhenk (2001, Theorems 6.1 and 6.2) prove NP-completeness and epsilon-inapproximability specifically for DETERMINISTIC stationary policies pi_s : O -> A using non-ergodic absorbing-sink constructions. Burago, de Rougemont & Slissenko (1996) give bounded-color-multiplicity reachability approximation algorithms under deterministic observations. Neither addresses stochastic memoryless policies in strictly ergodic, positively sigma-state-revealing average-reward POMDPs."
+    },
+    "irrational_optima_and_stochastic_vs_deterministic_gaps": {
+      "status": "ESTABLISHED_IN_PRIOR_ART",
+      "credit": [
+        "Michael L. Littman (1996, Brown University PhD thesis, Section 6.2.2), 'Algorithms for Sequential Decision Making'",
+        "J. Andrew Bagnell, Sham M. Kakade, Andrew Y. Ng, Jeff G. Schneider (NeurIPS 2003, Section 4.1), 'Policy Search by Dynamic Programming'"
+      ],
+      "details": "Littman (1996, Section 6.2.2) gave an earlier example with an irrational optimal stochastic memoryless probability, and Bagnell, Kakade, Ng & Schneider (NeurIPS 2003, Section 4.1) report the known arbitrarily large stochastic-vs-deterministic gap. Our Theorem 4 is scoped strictly to explicit minimal 3-state, strictly ergodic, state-only binary-reward average-reward realizations (plus a proof of 3-state minimality under state-only rewards for arbitrary finite observation alphabets and action sets, contrasted with a 2-state state-action reward example attaining p* = sqrt(5) - 2)."
+    },
+    "exact_stochastic_blind_controller_hardness": {
+      "status": "ESTABLISHED_IN_PRIOR_ART",
+      "credit": [
+        "Nikos Vlassis, Michael L. Littman, David Barber (ACM TOCT 2012, arXiv:1107.3090, Theorems 1-2 & Section 6), 'On the Computational Complexity of Stochastic Controller Optimization in POMDPs'",
+        "Sebastian Junges, Nils Jansen, Ralf Wimmer, Tim Quatmann, Leonore Winterer, Joost-Pieter Katoen, Bernd Becker (UAI 2018), 'Finite-State Controllers of POMDPs using Parameter Synthesis'",
+        "Krishnendu Chatterjee, Martin Chmelik, Mathieu Tracol (2016) and related formal-verification ETR-completeness analyses"
+      ],
+      "details": "Vlassis, Littman & Barber (2012) prove that EXACT optimization of single-observation stochastic blind controllers (|Y| = 1) in discounted MDPs is NP-hard (via Motzkin-Straus with O(1/n^2) gap) and sqrt-sum-hard, and explicitly leave approximate optimization of single-observation blind controllers open in Section 6. Our Theorem 3 uses |Y| = n + 3m + 3 observations and therefore does NOT resolve Vlassis et al.'s |Y| = 1 blind-controller approximation question; VLB is cited strictly as related prior work."
+    },
+    "history_dependent_planning_in_observable_pomdps": {
+      "status": "ESTABLISHED_IN_PRIOR_ART_FOR_HISTORY_DEPENDENT_POLICIES",
+      "credit": [
+        "Noah Golowich, Ankur Moitra, Dhruv Rohatgi (FOCS 2022, arXiv:2201.04735), 'Planning in Observable POMDPs in Quasipolynomial Time'"
+      ],
+      "details": "Golowich, Moitra & Rohatgi (FOCS 2022) prove a finite-horizon quasipolynomial-time planning algorithm (runtime (XAY)^{O(sigma^{-4} log(XH/eps))}) for gamma-observable POMDPs with observation-based rewards in the class of short-memory history-dependent policies. At a fixed constant discount factor lambda and fixed constant accuracy eps, the effective truncation horizon H_eff = O((1/(1-lambda)) log(1/eps)) is constant so direct history-tree planning is already polynomial even without observability; for super-constant horizons under sigma-observability, GMR yields quasipolynomial time. Our Theorem 3 establishes the separation against STOCHASTIC MEMORYLESS policies, for which computing a (1 - eps)-additively optimal policy — as well as distinguishing V* > 1 - (5/8) eps from < (3/8) eps (and consequently two-sided numerical value estimation within error < (1/2)(1 - eps) or sound lower estimation within 1 - eps; choosing eps <= 2 eps' rules out two-sided error < 1/2 - eps' for any constant eps' in (0, 1/2)) — remains NP-hard even at constant lambda and sigma-observability."
+    },
+    "identifying_observation_determinism_spectral_rl_and_geometry": {
+      "status": "RELATED_NON_RESOLVING_PRIOR_ART",
+      "credit": [
+        "Yanjie Li, Baoqun Yin, Hongsheng Xi (EJOR 2011), 'Finding optimal memoryless policies of POMDPs under the expected average reward criterion'",
+        "Guido Montufar, Keyan Ghazi-Zahedi, Nihat Ay (2015, arXiv:1503.07206), 'Geometry and Determinism of Optimal Stationary Control in Partially Observable Markov Decision Processes'",
+        "Kamyar Azizzadenesheli, Alessandro Lazaric, Animashree Anandkumar (COLT 2016, PMLR Vol. 49, pp. 193-256, https://proceedings.mlr.press/v49/azizzadenesheli16a.html, arXiv:1602.07764), 'Reinforcement Learning of POMDPs using Spectral Methods'",
+        "Johannes Muller, Guido Montufar (2022, arXiv:2110.07409, Proposition 7), 'The Geometry of Memoryless Stochastic Policy Optimization in Infinite-Horizon POMDPs'",
+        "Memoryless Policy Iteration for Episodic POMDPs (Dec 2025, arXiv:2512.11082)",
+        "Onno Eberhard, Claire Vernade, Michael Muhlebach (May 2026, arXiv:2605.28276), 'Commit to the Bit: Reactive Reinforcement Learning Done Right'",
+        "Ryan A. Anderson, Guido Montufar (ICML 2026, arXiv:2606.03048), 'The Value Function Semi-Algebraic Set in Partially Observable Markov Decision Processes'"
+      ],
+      "details": "Montufar, Ghazi-Zahedi & Ay (2015) and Muller & Montufar (2022, Proposition 7) provide precedent for deterministic choices at identifying observations and related discounted perturbation analyses. Azizzadenesheli et al. (COLT 2016a) study spectral POMDP RL assuming invertible action transition matrices, full-column-rank O, and a positive exploration floor (our lazy shift (3I + T_a)/4 provides invertibility while bridging a nonzero exploration floor is left outside scope). None of these papers proves our strictly ergodic, positively sigma-state-revealing inapproximability or bounded-ambiguity unichain LP approximation bounds."
+    }
+  },
+  "our_novel_contributions": [
+    "Theorem 1 (Strong Additive and Multiplicative Inapproximability via Elementary 3-SAT): For every rational sigma in (0, 1) and every rational delta in (0, 1/2) that are polynomial-time computable (when state-dependent) with poly(X) binary encoding length (covering constant parameters, sigma = 1 - X^{-c} in O(log X) bits, and delta = 2^{-X} in O(X) bits), both policy-output approximation (finding a stochastic memoryless policy pi with eta(pi; M) >= eta*(M) - (1 - (3/2) delta) or eta(pi; M) >= delta * eta*(M)) and promise-value decision independent of policy representation (distinguishing eta*(M) > 1 - delta from eta*(M) < delta/2; consequently no polynomial-time numerical estimate achieves two-sided absolute error < (1/2)(1 - (3/2) delta) or sound lower estimation eta_hat <= eta*(M) within additive error 1 - (3/2) delta, and as a parameter-choice corollary choosing delta <= (4/3) eps' rules out two-sided error < 1/2 - eps' for any constant eps' in (0, 1/2)) in strictly ergodic, sigma-state-revealing (both sigma_min(O) >= sigma and ||Ov||_1 >= sigma ||v||_1), binary-action (|A| = 2), binary-reward (r in {0, 1}) average-reward POMDPs are NP-hard, with every positive transition probability at least gamma / X = Theta((1-sigma)^3 eps^2 / X^2) and polynomial mixing time. The same bounds hold separately at the deterministic-observation endpoint sigma = 0 without invoking the sigma-state-revealing condition.",
+    "Theorem 2 (Uniform Constant Mixing Time and Constant Bias Span Inapproximability): Applying Lemma 1's gap-preserving distinct-variable padding to Hastad (JACM 2001, Theorem 6.5) yields a distinct-variable E3SAT gap of 1 vs 1 - 1/64. Combining this with our strictly ergodic clause-testing reduction and 5-step Doeblin minorization P_pi^5(x, S) >= rho_0 = (1-sigma)^3 delta^2 / 32768 independent of X, for every fixed rational sigma in (0, 1) (and separately sigma = 0) and every constant eps in (0, 1) (using rational delta = eps/2 for rational eps, or rational eps_tilde in (0, eps] in general), computing a (1 - eps)-additively optimal stochastic memoryless policy — as well as distinguishing eta*(M) > 1 - delta from eta*(M) < delta/2 (consequently ruling out two-sided value estimation within < (1/2)(1 - (3/2) delta) or sound lower estimation within 1 - (3/2) delta; as a separate parameter-choice corollary, choosing rational eps <= (8/3) eps' with delta = eps/2 rules out two-sided error < 1/2 - eps' for any constant eps' in (0, 1/2)) — remains NP-hard even under uniformly O(1) mixing time and uniformly O(1) bias span sp(h_pi) <= 5/rho_0 = 163840 / ((1-sigma)^3 delta^2).",
+    "Theorem 3 (Discounted Infinite-Horizon Extension and Separation from History-Dependent Planning): Using the exact telescoping identity |V_pi^(lambda)(S) - eta(pi)| <= (1 - lambda) sp(h_pi), Theorems 1 and 2 transfer to normalized infinite-horizon discounted POMDPs at the X-independent rational constant discount factor lambda = 1 - (1-sigma)^3 eps^3 / 5242880 for rational sigma in [0, 1) and rational eps in (0, 1) (or using a rational construction parameter eps_tilde in (0, eps] for a general real target tolerance), proving a sharp separation between memoryless planning (computing a (1 - eps)-additively optimal stochastic memoryless policy, or distinguishing V* > 1 - (5/8) eps from < (3/8) eps — and consequently two-sided value estimation within < (1/2)(1 - eps) or sound lower estimation within 1 - eps, with parameter-choice corollary ruling out two-sided error < 1/2 - eps' for any constant eps' in (0, 1/2) — is NP-hard even at constant lambda and sigma-observability) and history-dependent planning (polynomial at constant (lambda, eps) and quasipolynomial (XAY)^{O(sigma^{-4} log(XH/eps))} for super-constant horizons under sigma-observability via Golowich-Moitra-Rohatgi, FOCS 2022).",
+    "Theorem 4 (Minimal 3-State State-Only-Reward Separation and Irrationality): Explicit minimal 3-state, 2-action, 2-observation strictly ergodic state-only binary-reward average-reward POMDPs achieving (a) max_{DM} eta(pi) < eps vs max_{SM} eta(pi) > 1 - eps for any eps in (0, 1), and (b) unique optimal ambiguous-observation probability p* = (11 sqrt(2) - 12)/9 in (0, 1) \\ Q with exact irrational optimal value 22(37 - 10 sqrt(2))/1169 (with arbitrary action mixture at y_R), together with proof of 3-state minimality under state-only rewards for arbitrary finite observation alphabets and action sets via coordinate-by-coordinate linear-fractional corner optimality, contrasted with a 2-state state-action reward example attaining unique maximizer p* = sqrt(5) - 2.",
+    "Theorem 5 & Corollary 5b (Positive Tractability Regimes): Constructive Ambiguous-Observation Simplex Lattice + Reduced-MDP Dual LP algorithm that computes N = max(1, ceil((1 - sigma_min^state)(r_max + H) A / (4 eps))) in poly(L_in + bits(H)) time and solves at most binom(N + A - 1, A - 1)^k <= (N + 1)^{k(A-1)} exact unichain average-reward MDP LPs in poly(L_in + log N) time each, yielding a fully polynomial additive approximation scheme under a polynomial grid-width promise (constant k, A, bits(H) = poly(L_in), and N = poly(L_in, 1/eps), e.g., r_max + H = poly(L_in, 1/eps)) while explicitly noting that even for k = 1, A = 2, O(b)-bit binary-encoded instances can make N exponential via either bias span H = 2^{b-1} or reward magnitude r_max = 2^b even at H = 0; whenever (1 - sigma_min^state)(r_max + H) <= eps, a single LP suffices for arbitrary k in poly(L_in + L_pi) time (poly(L_in) for a built-in deterministic or uniform partial policy)."
+  ],
+  "evidence": [
+    {
+      "venue": "A",
+      "url": "https://proceedings.mlr.press/v49/azizzadenesheli16b.pdf",
+      "quote": "The open problem is to come up with a method to find an exact or an approximate optimal stochastic memoryless policy for POMDP models... Therefore, proposing a novel method to find the exact or approximated optimal memoryless policy (policy with performance epsilon-close to the performance of optimal policy) or limited history dependent policy is the next step in the world of POMDP planning.",
+      "notes": "Primary COLT 2016 Open Problem statement (PMLR Vol. 49, pp. 1639-1642; also arXiv:1608.04996), listed as open on ORDOS-161 (https://ordos-problems.github.io/)."
+    },
+    {
+      "venue": "A",
+      "url": "https://proceedings.mlr.press/v49/azizzadenesheli16a.html",
+      "quote": "At the end of the episode, an optimization oracle returns the optimal memoryless planning policy which maximizes the expected reward based on the estimated POMDP model.",
+      "notes": "Companion COLT 2016 (PMLR Vol. 49, pp. 193-256; arXiv:1602.07764) spectral POMDP RL paper by the same authors, assuming ergodic dynamics, invertible action transition matrices, full-column-rank O, and a positive exploration floor."
+    },
+    {
+      "venue": "A",
+      "url": "https://proceedings.mlr.press/v286/asadi25b.html",
+      "quote": "Limit-sure Reachability for Small Memory Policies in POMDPs is NP-complete: sequential clause-testing gadget (Section 3.3, Appendix B, Figure 3) against randomized memoryless policies in reachability POMDPs.",
+      "notes": "Asadi, Chatterjee, Saona & Shafiee (UAI 2025, PMLR 286, 'Limit-sure Reachability for Small Memory Policies in POMDPs is NP-complete'): prior art for the sequential clause-testing gadget in non-ergodic reachability POMDPs (1 vs <= 1 - 1/m). Does NOT cover strictly ergodic (omega_pi > 0), positively sigma-state-revealing, uniformly O(1)-mixing/O(1)-bias-span average-reward or constant-discount POMDPs."
+    },
+    {
+      "venue": "B",
+      "url": "https://arxiv.org/abs/1106.0242",
+      "quote": "A stationary policy pi_s (for M) is a function pi_s : O -> A, mapping each observation... Theorem 6.2 The stationary infinite-horizon value of POMDPs under total discounted or average performance can be epsilon-approximated if and only if P = NP.",
+      "notes": "Lusena, Goldsmith & Mundhenk (JAIR 2001): applies strictly to DETERMINISTIC stationary policies pi_s : O -> A and non-ergodic absorbing-sink constructions."
+    },
+    {
+      "venue": "B",
+      "url": "https://arxiv.org/abs/1107.3090",
+      "quote": "Theorem 1. The stochastic-blind-policy problem is NP-hard... Theorem 2. The stochastic-blind-policy problem is sqrt-sum-hard... [Section 6:] in particular the complexity of approximate optimization for this class of stochastic controllers.",
+      "notes": "Vlassis, Littman & Barber (ACM TOCT 2012): proves exact NP-hardness and sqrt-sum-hardness for single-observation (|Y|=1) discounted stochastic blind controllers, leaving approximate optimization of blind controllers open (distinct from our multi-observation POMDPs)."
+    },
+    {
+      "venue": "B",
+      "url": "https://api.openalex.org/works?search=Approximate+Planning+of+POMDPs+in+the+class+of+Memoryless+Policies",
+      "quote": "W2766320967 | 2017 | cites=0 | Open Problem: Approximate Planning of POMDPs in the class of Memoryless Policies",
+      "notes": "OpenAlex forward-citation audit through December 2, 2026 of Azizzadenesheli et al. (COLT 2016b), Vlassis et al. (2012), Li et al. (2011), and Muller & Montufar (2022): no prior proof establishing strictly ergodic, positively sigma-state-revealing average-reward / constant-discount inapproximability for stochastic memoryless policies was found."
+    },
+    {
+      "venue": "C",
+      "url": "https://arxiv.org/abs/2201.04735",
+      "quote": "We give a quasipolynomial-time algorithm for planning in observable POMDPs... short-memory policies that depend only on the last O(gamma^-4 log(1/(eps(1-beta)))) observations and actions.",
+      "notes": "Golowich, Moitra & Rohatgi (FOCS 2022): finite-horizon quasipolynomial-time planning for short-memory history-dependent policies under gamma-observability and observation-based rewards (whereas constant-(lambda, eps) effective horizon is already constant/polynomial for history-dependent policies)."
+    },
+    {
+      "venue": "D",
+      "url": "https://arxiv.org/abs/2110.07409",
+      "quote": "We show that the (discounted) state-action frequencies and the expected cumulative reward are rational functions of the policy... Proposition 7.",
+      "notes": "Montufar, Ghazi-Zahedi & Ay (2015, arXiv:1503.07206), Muller & Montufar (2022, arXiv:2110.07409, Prop. 7), and Anderson & Montufar (ICML 2026, arXiv:2606.03048): precedent on deterministic choices at identifying observations, discounted perturbation bounds, and semi-algebraic value-set geometry."
+    },
+    {
+      "venue": "E",
+      "url": "https://arxiv.org/abs/2605.28276",
+      "quote": "We examine the challenge of learning optimal reactive policies in finite environments featuring deterministic observations (or hard state aggregation). They introduce a novel algorithm called Committed Q-learning... under a newly defined condition called rewire-robustness.",
+      "notes": "Checked recent 2025-2026 preprints (arXiv:2512.11082, arXiv:2605.28276, arXiv:2606.03048), ORDOS-161, and publicly discoverable Zenodo/rStation records through December 2, 2026."
+    }
+  ],
+  "unresolved_gaps": [
+    "Paywalled full text of some historical formal-verification conference proceedings (e.g., certain LNCS chapters on bounded-memory reachability) was checked via abstracts, OpenAlex metadata, and arXiv preprints rather than publisher PDFs.",
+    "Zenodo and rStation coverage is limited to publicly discoverable indexed records as of December 2, 2026."
+  ],
+  "recall_caveat": "NOT_FOUND means no prior proof of our strictly ergodic, positively sigma-state-revealing, uniformly O(1)-mixing/O(1)-bias-span average-reward and constant-discount stochastic memoryless inapproximability theorems (Theorems 1-3) or our unichain bounded-ambiguity LP approximation bounds (Theorem 5 & Corollary 5b) was located in publicly discoverable records across these venues through December 2, 2026 (while explicitly crediting Asadi et al. UAI 2025 for the reachability clause-testing gadget and Littman 1996 / Bagnell et al. 2003 / Montufar et al. 2015 / Muller & Montufar 2022 for their respective precedents); this does not mathematically guarantee novelty."
+}
