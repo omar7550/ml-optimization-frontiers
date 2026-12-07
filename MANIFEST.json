@@ -1,6 +1,6 @@
 {
   "repository": "omar7550/ml-optimization-frontiers",
-  "module_count": 106,
+  "module_count": 107,
   "modules": [
     {
       "folder": "3block-admm-exact-convergence-frontier",
@@ -267,6 +267,12 @@
       "file_count": 6,
       "has_verify_sh": true,
       "has_checksums": false
+    },
+    {
+      "folder": "em-mm-alternating-minimization-exact-pep-frontiers",
+      "file_count": 7,
+      "has_verify_sh": true,
+      "has_checksums": true
     },
     {
       "folder": "fast-rates-unbounded-loss-frontiers",

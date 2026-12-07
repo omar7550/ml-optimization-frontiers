@@ -2,7 +2,7 @@
 
 Consolidated repository of standalone exact-arithmetic (`Fraction`, quotient-field, and symbolic `LDL^T`) Lyapunov proofs, Performance Estimation Problem (PEP) convergence frontiers, counterexamples, and COLT open-problem certificates. Each subdirectory preserves its full original Git history and standalone `./verify.sh`.
 
-**Total imported modules:** 106
+**Total imported modules:** 107
 
 | Folder | Files | `verify.sh` | Source Commit | Summary |
 | :--- | ---: | :---: | :--- | :--- |
@@ -40,6 +40,7 @@ Consolidated repository of standalone exact-arithmetic (`Fraction`, quotient-fie
 | [`dragomir-mp2022-iga-inertia/`](./dragomir-mp2022-iga-inertia) | 6 | yes | `967af2eae2` | Complete finite-vs-unbounded dichotomy and exact tight rates for IGA under relative smoothness (Dragomir et al., Math. Prog. 2022, Sec. 4.5.3) |
 | [`dual-averaging-vs-mirror-descent-exact-pep-frontiers/`](./dual-averaging-vs-mirror-descent-exact-pep-frontiers) | 6 | yes | `ac7d532eb8` | Exact PEP, constrained-face separations, relative-smoothness frontiers, support-identification transitions, and entropic simplex phase diagrams for Dual Averaging vs. Mirror Descent (1,857 zero-float checks) |
 | [`dykstra-exact-pep-frontiers/`](./dykstra-exact-pep-frontiers) | 6 | yes | `b93fb024b7` | Exact worst-case PEP rates, rebound ceilings, and over-relaxation limit-cycle obstructions for Dykstra's cyclic projections algorithm |
+| [`em-mm-alternating-minimization-exact-pep-frontiers/`](./em-mm-alternating-minimization-exact-pep-frontiers) | 7 | yes | `cf1351ed4e` | Exact  PEP & 1-step  frontiers, nonzero-residual curvature LMIs & complete period-2 analysis, singular-Jacobian exponent transition across all $\delta \ge 0$, period-2 damping chattering & gradient-spike ceilings, & complete 12-direction /// separations (1,012 zero-float checks; PDF-only) |
 | [`fast-rates-unbounded-loss-frontiers/`](./fast-rates-unbounded-loss-frontiers) | 6 | yes | `0ee9d6589c` | Unbounded-loss fast rates: tail-coupled v-PPC, exact square-root PPC-to-central law, minimax compactness dichotomy, and L1/L2 uniqueness thresholds |
 | [`feedback-graphs-sunburst-colt2022/`](./feedback-graphs-sunburst-colt2022) | 6 | yes | `788b6259dc` | Sunburst number characterization, burn-in-free phase-LP regret, hubbed-sunburst lower bounds, and generalized corona optimality (Marinov-Mohri-Zimmert, COLT 2022) |
 | [`frank-wolfe-exact-pep-frontiers/`](./frank-wolfe-exact-pep-frontiers) | 6 | yes | `5910455491` | Exact PEP bounds, duality-gap monotone energy, AFW-vs-PFW separations, and boundary phase transitions for Frank-Wolfe variants (1,269 zero-float rational checks) |

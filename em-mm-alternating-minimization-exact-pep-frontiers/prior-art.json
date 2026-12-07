@@ -1,0 +1,717 @@
+{
+  "schema_version": "step0-prior-art-v3",
+  "problem_id": "em_mm_alternating_minimization_exact_frontiers",
+  "problem": "Exact Performance Estimation Problem (PEP) contraction frontiers for two-block Alternating Minimization (2-BCD), Simultaneous Block-Jacobi, over-relaxed AM/SOR, and relative-smoothness Majorization-Minimization (MM); exact non-quadratic C^{1,1} over-relaxation monotonicity collapse threshold; sharp B = 2 vs. B = 3 smooth non-convergence phase transition with pure-rational polynomial and dyadic Powell-type 6-cycles, globally C^{1,1} coercive squared-collar extension, proximal cycle-breaking threshold tau_crit = 0, and non-separable nonsmooth stall obstruction; exact linear-Gaussian EM missing-information contraction, minimax over-relaxation, and finite-step non-monotonicity/escape thresholds; exact symmetric 2-GMM zero-SNR O(1/sqrt(t)) vs. positive-SNR d-dimensional spectral phase transition and Banach-certified 3-component GMM spurious local-optimum gap; and explicit named bidirectional pure-rational separations across 2-BCD, EM, AEM, MM, GD, 3-block AM, and pure Newton.",
+  "verdict": "PARTIAL_OVERLAP",
+  "exact_match": false,
+  "step0_sweep_date": "2026-12-07",
+  "angles_completed": [
+    "A",
+    "C",
+    "D",
+    "E"
+  ],
+  "angles_blocked": [
+    "B"
+  ],
+  "no_exact_duplicate_found_in_searched_sources": true,
+  "venue_audit_log": {
+    "arxiv_api": {
+      "url": "https://export.arxiv.org/api/query?search_query=all%3A%22alternating%20minimization%22%20AND%20all%3A%22performance%20estimation%22&max_results=8&sortBy=submittedDate&sortOrder=descending",
+      "http_status": 200,
+      "checked_date": "2026-12-07",
+      "summary": "Live arXiv API metadata-field (all:) queries returned HTTP 200: 0 hits for majorization-minimization + performance estimation, 0 hits for overrelaxed/over-relaxed EM, 0 hits for Powell + coordinate descent + cycle, 1 hit for expectation maximization + performance estimation (arXiv:1710.08632v2, unrelated distributed relative measurements), 1 hit for alternating minimization + performance estimation (arXiv:2507.16675v2, Kamri-Glineur-Hendrickx-Necoara on numerical PEP for cyclic BCD), and 24 hits for EM + Gaussian mixture titles including 2024-2026 preprints (arXiv:2411.05591v2, 2506.06584v2, 2506.11850v1, 2509.08237v2, 2610.07551v1)."
+    },
+    "openalex_api": {
+      "url": "https://api.openalex.org/works?search=Maximum+Likelihood+from+Incomplete+Data+via+the+EM+Algorithm",
+      "http_status": 429,
+      "checked_date": "2026-12-07",
+      "summary": "Unauthenticated OpenAlex query returned HTTP 429 Rate Limit Exceeded due to shared IP daily quota; automated forward-citation list retrieval via OpenAlex was blocked (Angle B recorded in angles_blocked)."
+    },
+    "semantic_scholar_api": {
+      "url": "https://api.semanticscholar.org/graph/v1/paper/arXiv:1408.2156",
+      "http_status": 429,
+      "checked_date": "2026-12-07",
+      "summary": "Unauthenticated Semantic Scholar Graph API query for arXiv:1408.2156 returned HTTP 429 Too Many Requests; automated forward-citation list retrieval via Semantic Scholar was blocked (Angle B recorded in angles_blocked)."
+    },
+    "opencitations_api": {
+      "url": "https://opencitations.net/index/api/v2/citation-count/doi:10.1111/j.2517-6161.1977.tb01600.x",
+      "http_status": 200,
+      "checked_date": "2026-12-07",
+      "summary": "Live OpenCitations Index v2 citation-count endpoint (which returns aggregate citation totals rather than a screened forward-citation list) and doi.org Handle resolution returned HTTP 200 for 15 foundational DOIs: Dempster-Laird-Rubin 1977 (33254), Wu 1983 (2231), Tseng 2001 (1557), Hunter-Lange 2004 (1386), Grippo-Sciandrone 2000 (541), Xu-Jordan 1996 (527), Young 1954 (505), Beck-Tetruashvili 2013 (394), Lange-Hunter-Yang 2000 (376), Varadhan-Roland 2008 (305), Powell 1973 (244), Bauschke-Bolte-Teboulle 2017 (239), Balakrishnan-Wainwright-Yu 2017 (201), Mairal 2015 (166), and Taylor-Hendrickx-Glineur 2017 (118)."
+    },
+    "zenodo_api": {
+      "url": "https://zenodo.org/api/records?q=%22over-relaxed%20EM%22&sort=mostrecent&size=3",
+      "http_status": 200,
+      "checked_date": "2026-12-07",
+      "summary": "Live Zenodo REST API queries returned HTTP 200: 0 records for \"over-relaxed EM\", 18 records for \"majorization-minimization\" (wireless/federated/Collatz applications, none on exact rational PEP frontiers), 10 records for \"alternating minimization\" (wireless IRS/SWIPT applications), and 330 unquoted co-occurrence records for expectation maximization and performance estimation."
+    }
+  },
+  "pedigree_verification": {
+    "anchor_1_dempster_laird_rubin_1977": {
+      "doi": "10.1111/j.2517-6161.1977.tb01600.x",
+      "url": "https://doi.org/10.1111/j.2517-6161.1977.tb01600.x",
+      "opencitations_count": 33254,
+      "venue_tier": "Journal of the Royal Statistical Society: Series B, Vol. 39, No. 1, pp. 1-22, 1977",
+      "verified_date": "2026-12-07"
+    },
+    "anchor_2_wu_1983": {
+      "doi": "10.1214/aos/1176346060",
+      "url": "https://doi.org/10.1214/aos/1176346060",
+      "opencitations_count": 2231,
+      "venue_tier": "The Annals of Statistics, Vol. 11, No. 1, pp. 95-103, 1983",
+      "verified_date": "2026-12-07"
+    },
+    "anchor_3_powell_1973": {
+      "doi": "10.1007/BF01584660",
+      "url": "https://doi.org/10.1007/BF01584660",
+      "opencitations_count": 244,
+      "venue_tier": "Mathematical Programming, Vol. 4, pp. 193-201, 1973",
+      "verified_date": "2026-12-07"
+    },
+    "anchor_4_tseng_2001": {
+      "doi": "10.1023/A:1017501703105",
+      "url": "https://doi.org/10.1023/A:1017501703105",
+      "opencitations_count": 1557,
+      "venue_tier": "Journal of Optimization Theory and Applications, Vol. 109, No. 3, pp. 475-494, 2001",
+      "verified_date": "2026-12-07"
+    },
+    "anchor_5_balakrishnan_wainwright_yu_2017": {
+      "doi": "10.1214/16-AOS1435",
+      "arxiv_id": "1408.2156v1",
+      "url": "https://doi.org/10.1214/16-AOS1435",
+      "opencitations_count": 201,
+      "venue_tier": "The Annals of Statistics, Vol. 45, No. 1, pp. 77-120, 2017",
+      "verified_date": "2026-12-07"
+    },
+    "anchor_6_taylor_hendrickx_glineur_2017": {
+      "doi": "10.1007/s10107-016-1009-3",
+      "arxiv_id": "1502.05666v6",
+      "url": "https://doi.org/10.1007/s10107-016-1009-3",
+      "opencitations_count": 118,
+      "venue_tier": "Mathematical Programming, Vol. 161, pp. 307-345, 2017",
+      "verified_date": "2026-12-07"
+    }
+  },
+  "primary_sources": [
+    {
+      "authors": [
+        "David M. Young"
+      ],
+      "title": "Iterative methods for solving partial difference equations of elliptic type",
+      "venue": "Transactions of the American Mathematical Society, Vol. 76, No. 1, pp. 92-111",
+      "year": 1954,
+      "doi": "10.1090/S0002-9947-1954-0059635-7",
+      "url": "https://doi.org/10.1090/S0002-9947-1954-0059635-7",
+      "target_claim": "KNOWN source for classical SOR optimal relaxation factor omega*(rho) = 2/(1 + sqrt(1 - rho^2)) and spectral radius omega* - 1 for consistently ordered 2-cyclic matrices in Theorem 1(d)."
+    },
+    {
+      "authors": [
+        "M. J. D. Powell"
+      ],
+      "title": "On search directions for minimization algorithms",
+      "venue": "Mathematical Programming, Vol. 4, pp. 193-201",
+      "year": 1973,
+      "doi": "10.1007/BF01584660",
+      "url": "https://doi.org/10.1007/BF01584660",
+      "target_claim": "KNOWN source for the 3-variable C^1 nonconvex counterexample approaching a 6-vertex non-stationary cycle under exact cyclic coordinate search; compared directly with our exact dyadic initialization (r = 1/2), globally C^{1,1} coercive squared-collar extension, and degree-4 polynomial tie-break witness in Theorem 2."
+    },
+    {
+      "authors": [
+        "Arthur P. Dempster",
+        "Nan M. Laird",
+        "Donald B. Rubin"
+      ],
+      "title": "Maximum Likelihood from Incomplete Data via the EM Algorithm",
+      "venue": "Journal of the Royal Statistical Society: Series B (Methodological), Vol. 39, No. 1, pp. 1-22",
+      "year": 1977,
+      "doi": "10.1111/j.2517-6161.1977.tb01600.x",
+      "url": "https://doi.org/10.1111/j.2517-6161.1977.tb01600.x",
+      "target_claim": "KNOWN source for EM likelihood monotonicity via KL surplus and local Jacobian I_c^{-1} I_m governing missing-information convergence rate in Theorem 3."
+    },
+    {
+      "authors": [
+        "Thomas A. Louis"
+      ],
+      "title": "Finding the Observed Information Matrix when Using the EM Algorithm",
+      "venue": "Journal of the Royal Statistical Society: Series B (Methodological), Vol. 44, No. 2, pp. 226-233",
+      "year": 1982,
+      "doi": "10.1111/j.2517-6161.1982.tb01203.x",
+      "url": "https://doi.org/10.1111/j.2517-6161.1982.tb01203.x",
+      "target_claim": "KNOWN source for the observed-versus-complete-data missing-information identity I_obs = I_c - I_m underlying the linear-Gaussian EM contraction operator in Theorem 3(a)."
+    },
+    {
+      "authors": [
+        "C. F. Jeff Wu"
+      ],
+      "title": "On the Convergence Properties of the EM Algorithm",
+      "venue": "The Annals of Statistics, Vol. 11, No. 1, pp. 95-103",
+      "year": 1983,
+      "doi": "10.1214/aos/1176346060",
+      "url": "https://doi.org/10.1214/aos/1176346060",
+      "target_claim": "KNOWN source for global convergence of EM limit points to stationary points under regularity and distinction between stationary points and local maxima; anchor for Theorems 3 and 4."
+    },
+    {
+      "authors": [
+        "Xiao-Li Meng",
+        "Donald B. Rubin"
+      ],
+      "title": "Using EM to Obtain Asymptotic Variance-Covariance Matrices: The SEM Algorithm",
+      "venue": "Journal of the American Statistical Association, Vol. 86, No. 416, pp. 899-909",
+      "year": 1991,
+      "doi": "10.1080/01621459.1991.10475130",
+      "url": "https://doi.org/10.1080/01621459.1991.10475130",
+      "target_claim": "KNOWN source connecting the EM Jacobian rate matrix directly to the fraction of missing information in Theorem 3(a)."
+    },
+    {
+      "authors": [
+        "Xiao-Li Meng",
+        "Donald B. Rubin"
+      ],
+      "title": "Maximum Likelihood Estimation via the ECM Algorithm: A General Framework",
+      "venue": "Biometrika, Vol. 80, No. 2, pp. 267-278",
+      "year": 1993,
+      "doi": "10.1093/biomet/80.2.267",
+      "url": "https://doi.org/10.1093/biomet/80.2.267",
+      "target_claim": "KNOWN source for blockwise conditional-maximization EM (ECM), bridging EM and cyclic block coordinate minimization in Theorems 1-3."
+    },
+    {
+      "authors": [
+        "Lei Xu",
+        "Michael I. Jordan"
+      ],
+      "title": "On Convergence Properties of the EM Algorithm for Gaussian Mixtures",
+      "venue": "Neural Computation, Vol. 8, No. 1, pp. 129-151",
+      "year": 1996,
+      "doi": "10.1162/neco.1996.8.1.129",
+      "url": "https://doi.org/10.1162/neco.1996.8.1.129",
+      "target_claim": "Analyzes EM as a preconditioned gradient method on Gaussian mixtures and motivates EM vs. GD and Newton comparisons in Theorems 3 and 5."
+    },
+    {
+      "authors": [
+        "Luigi Grippo",
+        "Marco Sciandrone"
+      ],
+      "title": "On the convergence of the block nonlinear Gauss-Seidel method under convex constraints",
+      "venue": "Operations Research Letters, Vol. 26, No. 3, pp. 127-136",
+      "year": 2000,
+      "doi": "10.1016/S0167-6377(99)00074-7",
+      "url": "https://doi.org/10.1016/S0167-6377(99)00074-7",
+      "target_claim": "KNOWN source for cluster-point stationarity of two-block nonlinear Gauss-Seidel (alternating minimization) without uniqueness of block minimizers in Theorem 2(a)."
+    },
+    {
+      "authors": [
+        "Kenneth Lange",
+        "David R. Hunter",
+        "Ilsoon Yang"
+      ],
+      "title": "Optimization Transfer Using Surrogate Objective Functions",
+      "venue": "Journal of Computational and Graphical Statistics, Vol. 9, No. 1, pp. 1-20",
+      "year": 2000,
+      "doi": "10.1080/10618600.2000.10474858",
+      "url": "https://doi.org/10.1080/10618600.2000.10474858",
+      "target_claim": "Unifies EM and general surrogate optimization transfer (MM) with local linear convergence rate governed by surrogate curvature."
+    },
+    {
+      "authors": [
+        "Paul Tseng"
+      ],
+      "title": "Convergence of a Block Coordinate Descent Method for Nondifferentiable Minimization",
+      "venue": "Journal of Optimization Theory and Applications, Vol. 109, No. 3, pp. 475-494",
+      "year": 2001,
+      "doi": "10.1023/A:1017501703105",
+      "url": "https://doi.org/10.1023/A:1017501703105",
+      "target_claim": "KNOWN source for cluster-point stationarity under separable nonsmoothness and stalling under non-separable nonsmooth coupling in Theorem 2(a) and 2(d)."
+    },
+    {
+      "authors": [
+        "Ruslan Salakhutdinov",
+        "Sam Roweis"
+      ],
+      "title": "Adaptive Overrelaxed Bound Optimization Methods",
+      "venue": "Proceedings of the 20th International Conference on Machine Learning (ICML 2003), pp. 664-671",
+      "year": 2003,
+      "url": "https://cdn.aaai.org/ICML/2003/ICML03-087.pdf",
+      "target_claim": "KNOWN source (Proposition 2) for the minimax constant over-relaxation formula omega_mm = 2/(2 - gamma_min - gamma_max) and endpoint spectral-radius minimization in Theorem 3(b)."
+    },
+    {
+      "authors": [
+        "David R. Hunter",
+        "Kenneth Lange"
+      ],
+      "title": "A Tutorial on MM Algorithms",
+      "venue": "The American Statistician, Vol. 58, No. 1, pp. 30-37",
+      "year": 2004,
+      "doi": "10.1198/0003130042836",
+      "url": "https://doi.org/10.1198/0003130042836",
+      "target_claim": "Canonical exposition of Majorization-Minimization (MM) descent guarantees and quadratic/convexity-based surrogate constructions."
+    },
+    {
+      "authors": [
+        "Ravi Varadhan",
+        "Christophe Roland"
+      ],
+      "title": "Simple and Globally Convergent Methods for Accelerating the Convergence of Any EM Algorithm",
+      "venue": "Scandinavian Journal of Statistics, Vol. 35, No. 2, pp. 335-353",
+      "year": 2008,
+      "doi": "10.1111/j.1467-9469.2007.00585.x",
+      "url": "https://doi.org/10.1111/j.1467-9469.2007.00585.x",
+      "target_claim": "Introduces SQUAREM (squared iterative methods with monotonicity safeguarding) to accelerate EM without fixed-omega divergence; contextualizes our fixed-omega ceiling in Theorem 3."
+    },
+    {
+      "authors": [
+        "Amir Beck",
+        "Luba Tetruashvili"
+      ],
+      "title": "On the Convergence of Block Coordinate Descent Type Methods",
+      "venue": "SIAM Journal on Optimization, Vol. 23, No. 4, pp. 2037-2060",
+      "year": 2013,
+      "doi": "10.1137/120887679",
+      "url": "https://doi.org/10.1137/120887679",
+      "target_claim": "Establishes non-asymptotic sublinear and linear global convergence rates for cyclic block coordinate descent and alternating minimization on smooth convex objectives."
+    },
+    {
+      "authors": [
+        "Meisam Razaviyayn",
+        "Mingyi Hong",
+        "Zhi-Quan Luo"
+      ],
+      "title": "A Unified Convergence Analysis of Block Successive Minimization Methods for Nonsmooth Optimization",
+      "venue": "SIAM Journal on Optimization, Vol. 23, No. 2, pp. 1126-1153",
+      "year": 2013,
+      "doi": "10.1137/120891009",
+      "arxiv_id": "1209.2385v1",
+      "url": "https://arxiv.org/abs/1209.2385v1",
+      "target_claim": "KNOWN source for unified block successive upper-bound minimization (BSUM) and proximal block regularization stationarity theory in Theorem 2(d)."
+    },
+    {
+      "authors": [
+        "Julien Mairal"
+      ],
+      "title": "Incremental Majorization-Minimization Optimization with Application to Large-Scale Machine Learning",
+      "venue": "SIAM Journal on Optimization, Vol. 25, No. 2, pp. 829-855",
+      "year": 2015,
+      "doi": "10.1137/140957639",
+      "url": "https://doi.org/10.1137/140957639",
+      "target_claim": "Develops first-order surrogate MM convergence theory under smoothness and strong convexity."
+    },
+    {
+      "authors": [
+        "Ji Xu",
+        "Daniel Hsu",
+        "Arian Maleki"
+      ],
+      "title": "Global analysis of Expectation Maximization for mixtures of two Gaussians",
+      "venue": "NeurIPS 2016",
+      "year": 2016,
+      "arxiv_id": "1608.07630v1",
+      "url": "https://arxiv.org/abs/1608.07630v1",
+      "target_claim": "Proves global convergence of population EM for symmetric two-component Gaussian mixtures (Theorems 1-2); baseline for Theorem 4(a)-(b)."
+    },
+    {
+      "authors": [
+        "Chi Jin",
+        "Yuchen Zhang",
+        "Sivaraman Balakrishnan",
+        "Martin J. Wainwright",
+        "Michael I. Jordan"
+      ],
+      "title": "Local Maxima in the Likelihood of Gaussian Mixture Models: Structural Results and Algorithmic Consequences",
+      "venue": "NeurIPS 2016",
+      "year": 2016,
+      "arxiv_id": "1609.00978v1",
+      "url": "https://arxiv.org/abs/1609.00978v1",
+      "target_claim": "Demonstrates population-level spurious local maxima trapping EM in k >= 3 component Gaussian mixtures; distinguished from our finite-dataset 3-point Banach box and certified gap in Theorem 4(c)."
+    },
+    {
+      "authors": [
+        "Sivaraman Balakrishnan",
+        "Martin J. Wainwright",
+        "Bin Yu"
+      ],
+      "title": "Statistical guarantees for the EM algorithm: From population to sample-based analysis",
+      "venue": "The Annals of Statistics, Vol. 45, No. 1, pp. 77-120",
+      "year": 2017,
+      "doi": "10.1214/16-AOS1435",
+      "arxiv_id": "1408.2156v1",
+      "url": "https://doi.org/10.1214/16-AOS1435",
+      "target_claim": "Establishes local linear contraction and sample-level statistical radius guarantees for population and finite-sample EM on symmetric 2-GMM and mixtures of linear regressions."
+    },
+    {
+      "authors": [
+        "Constantinos Daskalakis",
+        "Christos Tzamos",
+        "Manolis Zampetakis"
+      ],
+      "title": "Ten Steps of EM Suffice for Mixtures of Two Gaussians",
+      "venue": "COLT 2017",
+      "year": 2017,
+      "arxiv_id": "1609.00368v5",
+      "url": "https://arxiv.org/abs/1609.00368v5",
+      "target_claim": "Proves global geometric convergence of population EM and finite-sample convergence of EM for balanced 2-GMM under their sample-complexity, initialization, and target-accuracy conditions."
+    },
+    {
+      "authors": [
+        "Heinz H. Bauschke",
+        "Jerome Bolte",
+        "Marc Teboulle"
+      ],
+      "title": "A Descent Lemma Beyond Lipschitz Gradient Continuity: First-Order Methods Revisited and Applications",
+      "venue": "Mathematics of Operations Research, Vol. 42, No. 2, pp. 330-348",
+      "year": 2017,
+      "doi": "10.1287/moor.2016.0817",
+      "url": "https://doi.org/10.1287/moor.2016.0817",
+      "target_claim": "Introduces relative smoothness with respect to a Legendre reference kernel h, framing the Bregman MM upper bound in Theorem 1(c)."
+    },
+    {
+      "authors": [
+        "Adrien B. Taylor",
+        "Julien M. Hendrickx",
+        "Francois Glineur"
+      ],
+      "title": "Smooth Strongly Convex Interpolation and Exact Worst-Case Performance of First-Order Methods",
+      "venue": "Mathematical Programming, Vol. 161, pp. 307-345",
+      "year": 2017,
+      "doi": "10.1007/s10107-016-1009-3",
+      "arxiv_id": "1502.05666v6",
+      "url": "https://doi.org/10.1007/s10107-016-1009-3",
+      "target_claim": "Provides necessary and sufficient F_{mu,L} interpolation inequalities used in the 3-point rank-2 LDL^T factorization in Theorem 1(c)."
+    },
+    {
+      "authors": [
+        "Haihao Lu",
+        "Robert M. Freund",
+        "Yurii Nesterov"
+      ],
+      "title": "Relatively Smooth Convex Optimization by First-Order Methods, and Applications",
+      "venue": "SIAM Journal on Optimization, Vol. 28, No. 1, pp. 333-354",
+      "year": 2018,
+      "doi": "10.1137/16M1099546",
+      "arxiv_id": "1610.05708v3",
+      "url": "https://arxiv.org/abs/1610.05708v3",
+      "target_claim": "KNOWN source (Theorem 3.1) for relative-smoothness / relative-strong-convexity linear contraction of Bregman gradient/MM updates in Theorem 1(c)."
+    },
+    {
+      "authors": [
+        "Adrien B. Taylor",
+        "Julien M. Hendrickx",
+        "Francois Glineur"
+      ],
+      "title": "Exact Worst-Case Convergence Rates of the Proximal Gradient Method for Composite Convex Minimization",
+      "venue": "Journal of Optimization Theory and Applications, Vol. 178, No. 2, pp. 455-476",
+      "year": 2018,
+      "doi": "10.1007/s10957-018-1298-1",
+      "arxiv_id": "1705.04398v4",
+      "url": "https://arxiv.org/abs/1705.04398v4",
+      "target_claim": "KNOWN source (Theorems 2.1 and 3.3) establishing the exact (1 - mu/L)^2 objective contraction and the three smooth interpolation multipliers whose zero-nonsmooth, step-1/L specialization yields the rank-2 LDL^T factorization in Theorem 1(c)."
+    },
+    {
+      "authors": [
+        "Raaz Dwivedi",
+        "Nhat Ho",
+        "Koulik Khamaru",
+        "Martin J. Wainwright",
+        "Michael I. Jordan",
+        "Bin Yu"
+      ],
+      "title": "Singularity, Misspecification, and the Convergence Rate of EM",
+      "venue": "The Annals of Statistics, Vol. 48, No. 6, pp. 3161-3182",
+      "year": 2020,
+      "doi": "10.1214/19-AOS1924",
+      "arxiv_id": "1810.00828v2",
+      "url": "https://arxiv.org/abs/1810.00828v2",
+      "target_claim": "KNOWN source (Theorem 2) proving O(1/sqrt(t)) population EM contraction for balanced zero-signal 2-GMM; compared with our explicit global Cauchy-Schwarz+Stein non-asymptotic two-sided rational envelope bracket in Theorem 4(b)."
+    },
+    {
+      "authors": [
+        "Yihong Wu",
+        "Harrison H. Zhou"
+      ],
+      "title": "Randomly initialized EM algorithm for two-component Gaussian mixture achieves near optimality in O(sqrt(n)) iterations",
+      "venue": "Mathematical Statistics and Learning, Vol. 4, No. 3/4, pp. 143-220",
+      "year": 2022,
+      "doi": "10.4171/msl/29",
+      "arxiv_id": "1908.10935v1",
+      "url": "https://doi.org/10.4171/msl/29",
+      "target_claim": "Proves sharp O(1/sqrt(t)) slow convergence of population EM at zero SNR and minimax statistical optimality under arbitrary SNR for symmetric 2-GMM; baseline for our global rational envelope bounds in Theorem 4(b)."
+    },
+    {
+      "authors": [
+        "Baptiste Goujaud",
+        "Celine Moucer",
+        "Francois Glineur",
+        "Julien M. Hendrickx",
+        "Adrien B. Taylor",
+        "Aymeric Dieuleveut"
+      ],
+      "title": "PEPit: computer-assisted worst-case analyses of first-order optimization methods in Python",
+      "venue": "Mathematical Programming Computation, Vol. 16, pp. 337-367",
+      "year": 2024,
+      "arxiv_id": "2201.04040v2",
+      "url": "https://arxiv.org/abs/2201.04040v2",
+      "target_claim": "Implements numerical PEP verification in Python including proximal-gradient and cyclic/randomized coordinate descent examples (relevant to Theorem 1(c)), with no named EM, over-relaxed EM, or MM modules."
+    },
+    {
+      "authors": [
+        "Manu Upadhyaya",
+        "Shuvomoy Das Gupta",
+        "Adrien B. Taylor",
+        "Sebastian Banert",
+        "Pontus Giselsson"
+      ],
+      "title": "The AutoLyap software suite for computer-assisted Lyapunov analyses of first-order methods",
+      "venue": "arXiv preprint",
+      "year": 2025,
+      "arxiv_id": "2506.24076v2",
+      "url": "https://arxiv.org/abs/2506.24076v2",
+      "target_claim": "Automates numerical Lyapunov SDP proofs for first-order methods including proximal-gradient examples (relevant to Theorem 1(c)), with no named EM, MM, or alternating-minimization modules."
+    },
+    {
+      "authors": [
+        "Yassine Kamri",
+        "Francois Glineur",
+        "Julien M. Hendrickx",
+        "Ion Necoara"
+      ],
+      "title": "On the Worst-Case Analysis of Cyclic Block Coordinate Descent type Algorithms",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "arxiv_id": "2507.16675v2",
+      "url": "https://arxiv.org/abs/2507.16675v2",
+      "target_claim": "v1 posted 2025-07-22, v2 posted 2026-08-19; extends numerical PEP to convex coordinate-wise smooth cyclic BCD and alternating minimization, complementary to our closed-form rational LDL^T quadratic/SOR/EM certificates and Powell 3-block cycling theorems."
+    },
+    {
+      "authors": [
+        "Xin Bing",
+        "Dehan Kong",
+        "Bingqing Li"
+      ],
+      "title": "Convergence and Optimality of the EM Algorithm Under Multi-Component Gaussian Mixture Models",
+      "venue": "arXiv preprint",
+      "year": 2025,
+      "arxiv_id": "2509.08237v2",
+      "url": "https://arxiv.org/abs/2509.08237v2",
+      "target_claim": "Recent multi-component GMM EM convergence analysis under separation conditions; complementary to our zero-float Banach-certified finite-dataset 3-component spurious fixed point in Theorem 4(c)."
+    },
+    {
+      "authors": [
+        "Yiran Zhang",
+        "Mo Zhou",
+        "Weihang Xu",
+        "Maryam Fazel",
+        "Simon S. Du"
+      ],
+      "title": "Is sqrt(d) Separation Necessary for Gradient EM to Learn Gaussian Mixtures in High Dimensions?",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "arxiv_id": "2610.07551v1",
+      "url": "https://arxiv.org/abs/2610.07551v1",
+      "target_claim": "Recent 2026 study of high-dimensional gradient-EM separation thresholds for Gaussian mixtures, distinct from our exact rational 2-GMM spectral/zero-SNR envelopes and 3-GMM Banach certificate."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "dlr_1977_louis_1982_wu_1983_meng_rubin_em",
+      "venue": "A",
+      "url": "https://doi.org/10.1111/j.2517-6161.1977.tb01600.x",
+      "summary": "Dempster-Laird-Rubin (1977, OpenCitations total 33254), Louis (1982, doi:10.1111/j.2517-6161.1982.tb01203.x), Wu (1983, OpenCitations total 2231), and Meng-Rubin (1991 SEM, 1993 ECM) establish EM likelihood monotonicity, missing-information identity I_obs = I_c - I_m, Jacobian rate I_c^{-1} I_m, and blockwise ECM.",
+      "notes": "Foundational KNOWN anchors for Theorem 3(a); Salakhutdinov-Roweis (ICML 2003, Prop. 2) establishes the minimax constant over-relaxation formula omega_mm = 2/(2 - gamma_min - gamma_max) in Theorem 3(b)."
+    },
+    {
+      "id": "powell_1973_grippo_2000_tseng_2001_razaviyayn_2013",
+      "venue": "A",
+      "url": "https://doi.org/10.1007/BF01584660",
+      "summary": "Powell (1973, OpenCitations total 244) constructs a C^1 3-variable nonconvex counterexample approaching a 6-vertex non-stationary cycle; Grippo-Sciandrone (2000, total 541), Tseng (2001, total 1557), and Razaviyayn-Hong-Luo (2013, arXiv:1209.2385v1) establish 2-block stationarity, nonsmooth stalling, and proximal block minimization.",
+      "notes": "Foundational KNOWN anchors for Theorem 2; novel components isolated as the degree-4 polynomial tie-break 6-cycle, dyadic initialization with globally C^{1,1} coercive squared-collar extension, and exact 1-step crossing constant tau_cross(c) = c/(2 + 4c)."
+    },
+    {
+      "id": "thg_2018_lfn_2018_bmm_and_gmm_anchors",
+      "venue": "A",
+      "url": "https://arxiv.org/abs/1705.04398v4",
+      "summary": "Taylor-Hendrickx-Glineur (2018, arXiv:1705.04398v4, Thms. 2.1 & 3.3), Lu-Freund-Nesterov (2018, arXiv:1610.05708v3, Thm. 3.1), Dwivedi et al. (2020, arXiv:1810.00828v2, Thm. 2), Wu-Zhou (2022, doi:10.4171/msl/29), and Jin et al. (2016, arXiv:1609.00978v1) anchor MM/PGM contraction and 2-GMM/3-GMM EM theory.",
+      "notes": "Direct primary-source overlaps explicitly credited as KNOWN in theorem_novelty; Theorem 1(c) credits THG (2018) for the exact (1 - mu/L)^2 contraction and three multipliers and isolates the explicit rank-2 closed-form LDL^T factorization."
+    },
+    {
+      "id": "opencitations_totals_and_blocked_forward_apis",
+      "venue": "B",
+      "url": "https://opencitations.net/index/api/v2/citation-count/doi:10.1111/j.2517-6161.1977.tb01600.x",
+      "summary": "Live OpenCitations Index v2 citation-count endpoint verified aggregate totals for 15 foundational DOIs (HTTP 200), while OpenAlex and Semantic Scholar returned HTTP 429; therefore Angle B is recorded in angles_blocked rather than angles_completed.",
+      "notes": "Because citation-count returns totals rather than a screened forward-citation list, automated forward-citation screening remains incomplete; known citing PEP papers (PEPit 2024, AutoLyap 2025, Kamri et al. 2026) were audited directly."
+    },
+    {
+      "id": "salakhutdinov_varadhan_bauschke_citations",
+      "venue": "B",
+      "url": "https://cdn.aaai.org/ICML/2003/ICML03-087.pdf",
+      "summary": "Salakhutdinov-Roweis (ICML 2003, Prop. 2), Varadhan-Roland (2008, SQUAREM, total 305), Lange-Hunter-Yang (2000, total 376), Hunter-Lange (2004, total 1386), and Bauschke-Bolte-Teboulle (2017, total 239) anchor over-relaxed EM and relative-smoothness MM.",
+      "notes": "Documents direct primary-source overlap for minimax constant over-relaxation in Proposition 2 of Salakhutdinov-Roweis (2003) and isolates the linear-Gaussian specialization and nonlinear 2-GMM escape witness."
+    },
+    {
+      "id": "arxiv_metadata_field_sweep_2026",
+      "venue": "C",
+      "url": "https://export.arxiv.org/api/query?search_query=all%3A%22majorization-minimization%22%20AND%20all%3A%22performance%20estimation%22&max_results=8&sortBy=submittedDate&sortOrder=descending",
+      "summary": "Live arXiv API metadata-field (all:) queries on 2026-12-07 returned 0 hits for majorization-minimization + PEP, 0 hits for overrelaxed/over-relaxed EM, 0 hits for Powell + coordinate descent + cycle, and 1 hit for alternating minimization + PEP (arXiv:2507.16675v2).",
+      "notes": "Note that arXiv API all: queries search metadata fields (title, authors, abstract, comments, categories) rather than PDF full text."
+    },
+    {
+      "id": "pepit_github_tree_audit_pinned_2026",
+      "venue": "D",
+      "url": "https://github.com/PerformanceEstimation/PEPit/tree/5a061a1b2dbe450b6bac42e2442942748f3b1f32",
+      "summary": "Pinned tree audit of PerformanceEstimation/PEPit at commit 5a061a1b2dbe450b6bac42e2442942748f3b1f32: contains proximal-gradient examples (directly relevant to Theorem 1(c)'s smooth quadratic-surrogate specialization) plus cyclic/randomized coordinate descent and alternate projections, with 0 named EM/MM/over-relaxed-EM modules.",
+      "notes": "Assesses both named module coverage and mathematical overlap via proximal-gradient examples."
+    },
+    {
+      "id": "autolyap_github_tree_audit_pinned_2026",
+      "venue": "D",
+      "url": "https://github.com/AutoLyap/AutoLyap/tree/255a2c3749fcd315fd79215e81cc935039fa3724",
+      "summary": "Pinned tree audit of AutoLyap/AutoLyap at commit 255a2c3749fcd315fd79215e81cc935039fa3724: contains proximal-gradient examples (relevant to Theorem 1(c)) and general first-order Lyapunov templates, with 0 named EM/MM/alternating-minimization modules.",
+      "notes": "Assesses both named module coverage and mathematical overlap via proximal-gradient examples."
+    },
+    {
+      "id": "kamri_glineur_hendrickx_necoara_2026",
+      "venue": "E",
+      "url": "https://arxiv.org/abs/2507.16675v2",
+      "summary": "Kamri, Glineur, Hendrickx, and Necoara (arXiv:2507.16675v2; v1 2025-07-22, v2 2026-08-19) propose necessary coordinate-wise smooth convex interpolation conditions for numerical PEP analysis of cyclic BCD, alternating minimization, and cyclic accelerated coordinate descent.",
+      "notes": "Focuses on numerical SDP upper bounds for convex coordinate-wise smooth BCD; distinct from our exact zero-float rational LDL^T quadratic/SOR/EM proofs, Powell 3-block cycling, and Gaussian-mixture EM theorems."
+    },
+    {
+      "id": "recent_2025_2026_gmm_em_and_zenodo_sweep",
+      "venue": "E",
+      "url": "https://arxiv.org/abs/2610.07551v1",
+      "summary": "Recent 2025-2026 arXiv preprints on GMM EM (arXiv:2509.08237v2 Bing-Kong-Li; arXiv:2610.07551v1 Zhang-Zhou-Xu-Fazel-Du) and live Zenodo REST API sweep (0 records for \"over-relaxed EM\", 18 wireless/applied records for \"majorization-minimization\", 10 wireless records for \"alternating minimization\") show no duplicate of our exact rational certificate package.",
+      "notes": "Recent 2025-2026 GMM EM preprints study high-dimensional sample/gradient-EM separation thresholds rather than exact zero-float Stein spectral gaps, rational zero-SNR brackets, or finite-dataset Banach-certified 3-GMM spurious optima."
+    }
+  ],
+  "theorem_novelty": {
+    "Theorem_1_exact_2bcd_bj_sor_and_relative_smooth_mm_frontiers": {
+      "classification": "PARTIAL_OVERLAP",
+      "rationale": "Combines KNOWN classical results (Young 1954 SOR, Lu-Freund-Nesterov 2018 Thm. 3.1 relative-smoothness Bregman contraction, Taylor-Hendrickx-Glineur 2018 Thms. 2.1 & 3.3 exact (1-mu/L)^2 contraction and 3 interpolation multipliers) with explicit exact-rational LDL^T factorizations, unified 2-block arbitrary-init vs. y-optimal manifold PEP bounds, and the exact C^{1,1} over-relaxation monotonicity collapse threshold.",
+      "claims": [
+        {
+          "claim": "2-block quadratic K-cycle PEP contraction rho^{4K-2} from arbitrary start vs. rho^4 on y-optimal manifold and Simultaneous Block-Jacobi rho^{2K} with block-rescaling covariance",
+          "status": "PARTIAL_OVERLAP",
+          "prior_art_comparison": "Extends classical Gauss-Seidel/Jacobi spectral analysis and Beck-Tetruashvili (2013) / Kamri et al. (2026) with explicit 4x4 LDL^T PEP certificates separating rho = 0 from 0 < rho < 1, exact top-right-singular-subspace attainment, and explicit two-sided kappa(H) bounds."
+        },
+        {
+          "claim": "Relative-smoothness / relative-PL Bregman MM upper bound (1 - mu_rel/L_rel)^K",
+          "status": "KNOWN",
+          "prior_art_comparison": "Direct consequence of Bauschke-Bolte-Teboulle (2017) and Lu-Freund-Nesterov (2018, Theorem 3.1)."
+        },
+        {
+          "claim": "Exact (1 - mu/L)^2 contraction for quadratic-surrogate strongly convex MM and its three smooth interpolation multipliers",
+          "status": "KNOWN",
+          "prior_art_comparison": "Zero-nonsmooth, step-1/L specialization of Taylor-Hendrickx-Glineur (2018, Theorems 2.1 & 3.3) and also covered by PEPit/AutoLyap proximal-gradient examples."
+        },
+        {
+          "claim": "Closed-form rational rank-2 unpivoted LDL^T factorization of the 3-point MM/GD Gram matrix over Q(mu, L)",
+          "status": "NEW",
+          "prior_art_comparison": "Explicit symbolic closed-form rank-2 factorization (D0, D1, L10, L20, L21) certified by polynomial coefficient identity over Q."
+        },
+        {
+          "claim": "Young 2-block SOR optimal omega*(rho) = 2/(1 + sqrt(1 - rho^2)) and spectral radius omega* - 1",
+          "status": "KNOWN",
+          "prior_art_comparison": "Classical theorem of Young (1954), proved here with determinant lower bound on (0, 2-omega*) and factored polynomial on [2-omega*, omega*) plus Pythagorean rational witnesses."
+        },
+        {
+          "claim": "Exact non-quadratic C^{1,1} over-relaxation monotonicity collapse threshold omega_mon(kappa) = 1 + 1/sqrt(kappa)",
+          "status": "NEW",
+          "prior_art_comparison": "Exact sharp threshold separating guaranteed monotonicity on [0, 1 + 1/sqrt(kappa)] from strict objective increase on asymmetric F_{mu,L} piecewise-quadratic witnesses."
+        }
+      ]
+    },
+    "Theorem_2_exact_2block_vs_3block_powell_cycling_and_proximal_threshold": {
+      "classification": "PARTIAL_OVERLAP",
+      "rationale": "Credits Grippo-Sciandrone (2000), Tseng (2001), Powell (1973), and Razaviyayn-Hong-Luo (2013) as KNOWN; isolates the degree-4 polynomial tie-break 6-cycle, the dyadic globally C^{1,1} coercive squared-collar Powell witness, and the exact 1-step proximal crossing constant tau_cross(c).",
+      "claims": [
+        {
+          "claim": "2-block smooth cluster-point stationarity without block-minimizer uniqueness and non-separable nonsmooth stalling",
+          "status": "KNOWN",
+          "prior_art_comparison": "Grippo-Sciandrone (2000) for 2-block stationarity and Tseng (2001) for non-separable nonsmooth BCD stalling."
+        },
+        {
+          "claim": "Proximal regularization removes smooth cyclic non-stationary cluster points for all tau > 0",
+          "status": "KNOWN",
+          "prior_art_comparison": "Special case of Grippo-Sciandrone (2000) and Razaviyayn-Hong-Luo (2013, BSUM) proximal block minimization."
+        },
+        {
+          "claim": "Coercive degree-4 C^infty polynomial exact 6-step periodic limit cycle under explicit tie-break",
+          "status": "NEW",
+          "prior_art_comparison": "Pure-rational polynomial complement to Powell (1973)'s C^1 piecewise construction, explicitly disclosing the symmetric tie-break."
+        },
+        {
+          "claim": "Dyadic rational unique-minimizer Powell witness (r = 1/2) with globally C^{1,1} coercive squared-collar extension and exact 1-step crossing constant tau_cross(c) = c/(2 + 4c)",
+          "status": "NEW",
+          "prior_art_comparison": "Refines Powell (1973)'s construction to exact dyadic arithmetic, extends it to a globally coercive C^{1,1} function with global L = 8, and proves the exact 1-step proximal crossing barrier."
+        }
+      ]
+    },
+    "Theorem_3_exact_em_missing_info_aem_minimax_and_escape_thresholds": {
+      "classification": "PARTIAL_OVERLAP",
+      "rationale": "Credits Dempster-Laird-Rubin (1977), Louis (1982), Meng-Rubin (1991, 1993), and Salakhutdinov-Roweis (ICML 2003, Prop. 2) as KNOWN; isolates the linear-Gaussian LDL^T contraction certificates, the gamma_min = 0 low-missing-information 2x cap specialization, and the exact sharp 1D 2-GMM escape threshold.",
+      "claims": [
+        {
+          "claim": "EM local Jacobian I_c^{-1} I_m, missing-information identity I_obs = I_c - I_m, and KL-surplus likelihood monotonicity",
+          "status": "KNOWN",
+          "prior_art_comparison": "Dempster-Laird-Rubin (1977), Louis (1982), Wu (1983), and Meng-Rubin (1991)."
+        },
+        {
+          "claim": "Minimax constant over-relaxation formula omega_mm = 2/(2 - gamma_min - gamma_max) and endpoint spectral-radius minimization",
+          "status": "KNOWN",
+          "prior_art_comparison": "Direct overlap with Salakhutdinov-Roweis (ICML 2003, Proposition 2)."
+        },
+        {
+          "claim": "Exact linear-Gaussian LDL^T contraction certificates and explicit gamma_min = 0 strict 2x constant-omega speedup ceiling",
+          "status": "PARTIAL_OVERLAP",
+          "prior_art_comparison": "Specializes Salakhutdinov-Roweis (2003, Prop. 2) to linear-Gaussian models with rational LDL^T Gram certificates and explicit mode-wise qualifications."
+        },
+        {
+          "claim": "Exact sharp global non-monotonicity and escape boundary omega_esc(theta_0) = 2*theta_0/(theta_0 - tanh(theta_0)) on 1D symmetric 2-GMM for every fixed omega > 2",
+          "status": "NEW",
+          "prior_art_comparison": "Proves uniqueness of the critical period-2 radius r(omega) solving tanh(r)/r = 1 - 2/omega and certified divergence |theta_k| -> inf for all |theta_0| > r(omega)."
+        }
+      ]
+    },
+    "Theorem_4_exact_2gmm_snr_phase_transitions_and_3gmm_spurious_optimum": {
+      "classification": "PARTIAL_OVERLAP",
+      "rationale": "Credits Xu-Hsu-Maleki (2016), Balakrishnan-Wainwright-Yu (2017), Daskalakis-Tzamos-Zampetakis (2017), Dwivedi et al. (2020, Thm. 2), Wu-Zhou (2022), and Jin et al. (2016) as KNOWN baselines; isolates the exact Stein orthogonal-vs-radial spectral gap, global unshifted Cauchy-Schwarz+Stein zero-SNR rational bracket, and finite-dataset 3-GMM Banach certificate.",
+      "claims": [
+        {
+          "claim": "Population 2-GMM EM convergence on positive SNR and O(1/sqrt(t)) zero-SNR contraction rate",
+          "status": "KNOWN",
+          "prior_art_comparison": "Xu-Hsu-Maleki (2016), Daskalakis-Tzamos-Zampetakis (2017), Dwivedi et al. (2020, Theorem 2), and Wu-Zhou (2022)."
+        },
+        {
+          "claim": "Exact Stein-identity spectral gap lambda_perp(s) - lambda_parallel(s) = s*e^{-s^2/2}*E[Z*tanh(sZ)*sech(sZ)] > 0 with zero-float polynomial/exponential brackets",
+          "status": "NEW",
+          "prior_art_comparison": "Explicit exact factorization and zero-float rational/exponential separation proving orthogonal directions strictly lag radial contraction for every s > 0."
+        },
+        {
+          "claim": "Global unshifted non-asymptotic zero-SNR two-sided rational bracket (theta_0^{-2} + 2t)^{-1/2} <= theta_t <= (theta_0^{-2} + t)^{-1/2} for all theta_0 > 0",
+          "status": "NEW",
+          "prior_art_comparison": "Refines Dwivedi et al. (2020, Thm. 2) and Wu-Zhou (2022) via a global Cauchy-Schwarz + Stein bound eliminating any burn-in time shift."
+        },
+        {
+          "claim": "Zero-float real-cube Banach-contraction strict local maximum and certified > 11/10 suboptimality gap on finite 3-point 1D GMM dataset {-6, -2, +6}",
+          "status": "NEW",
+          "prior_art_comparison": "Distinguished from Jin et al. (2016)'s population-level bad local maxima theorem by providing a constructive 3-point finite-dataset box with certified ||DM||_inf < 10^{-5} and strict local maximality."
+        }
+      ]
+    },
+    "Theorem_5_named_bidirectional_rational_separations": {
+      "classification": "PARTIAL_OVERLAP",
+      "rationale": "Synthesizes classical algorithm comparisons (Xu-Jordan 1996, Salakhutdinov-Roweis 2003, Varadhan-Roland 2008, Beck-Tetruashvili 2013) into explicit pure-rational infinite families for eight named pairings (including GD vs. 2-BCD on strongly convex nonsmooth f_ns and Pure Newton vs. genuine EM on linear-Gaussian and Pseudo-Huber scale-mixture models).",
+      "claims": [
+        {
+          "claim": "Named bidirectional separations across 2-BCD/EM vs. GD, GD vs. 2-BCD (nonsmooth) and 3-block AM (globally C^{1,1} coercive Powell), AEM vs. EM, and MM/EM vs. Pure Newton",
+          "status": "PARTIAL_OVERLAP",
+          "prior_art_comparison": "Gives explicit pure-rational witnesses, exact error metrics, latent scale-mixture formulation for Pseudo-Huber IRLS/EM, and a direct linear-Gaussian Newton-beats-EM witness."
+        }
+      ]
+    }
+  },
+  "unresolved_gaps": [
+    "OpenAlex and Semantic Scholar REST APIs returned HTTP 429 rate-limit responses during the 2026-12-07 sweep, and OpenCitations Index v2 citation-count returns aggregate totals rather than a screened forward-citation list; Angle B is therefore recorded in angles_blocked.",
+    "Publisher access restrictions limited full-text inspection of some legacy paywalled articles (including Powell 1973 and Young 1954), though their core statements were verified against secondary literature and mathematical derivation.",
+    "Exact closed-form K-step PEP contraction rates for cyclic B-block coordinate descent with B >= 3 on non-quadratic smooth strongly convex functions (beyond numerical PEP upper bounds in Kamri et al. 2026) remain open."
+  ],
+  "recall_caveat": "PARTIAL_OVERLAP reflects verified primary-source overlaps with foundational EM, MM, Young-SOR, Powell/Tseng/Grippo-Sciandrone/Razaviyayn-Hong-Luo BCD, Salakhutdinov-Roweis over-relaxed EM, Lu-Freund-Nesterov and Taylor-Hendrickx-Glineur proximal/Bregman gradient rates, and 2-GMM/3-GMM literature; with Angle B blocked by API rate limits, absence of an exact duplicate in audited sources does not guarantee absence in unscreened forward citations or paywalled venues."
+}
