@@ -1,0 +1,79 @@
+{
+  "target_problem": {
+    "title": "All-N Interior Higher-Dimensional Tightness, Minimum-Dimension Bounds, and Mixed-Schedule Tightness & Obstruction for Theorem 2.5 of Rotaru, Glineur, and Patrinos (Mathematical Programming, 2026; arXiv:2406.17506v2)",
+    "primary_source": {
+      "authors": ["Teodor Rotaru", "François Glineur", "Panagiotis Patrinos"],
+      "title": "Exact worst-case convergence rates of gradient descent: a complete analysis for all constant stepsizes over nonconvex and convex functions",
+      "venue": "Mathematical Programming (2026), DOI 10.1007/s10107-025-02313-1",
+      "arxiv_id": "arXiv:2406.17506v2",
+      "date": "2026-01",
+      "section_and_label": "Section 2.4 (Theorem 2.5, eq. (2.9)), Section 3 (Theorem 3.2 hypoconvex interpolation), Section 4.1 (Lemmas 4.2 and 4.3), Section 5 (Proposition 5.2), Section 5.2 (Lemmas 5.5 and 5.6), Section 5.3 (Proposition 5.7, Proposition 5.9, Conjecture 1, Proposition 5.10); earlier preprint arXiv:2203.00775 (§4.1 numerical higher-dimensional witnesses); also Teodor Rotaru PhD thesis (KU Leuven / UCLouvain, Feb 2026, Conjecture 3.6.1)",
+      "verbatim_statement": "Theorem 2.5: Let f in F_{mu, L}, with mu in (-inf, 0], and consider N iterations of (GD) starting from x_0 with stepsizes gamma_i L in (0, gamma_bar_L_1(kappa)], i = 0, ..., N-1, where gamma_bar_L_1(kappa) := 3 / (1 + kappa + sqrt(1 - kappa + kappa^2)) in [3/2, 2). Then (1/(2L)) min_{0 <= i <= N} ||nabla f(x_i)||^2 <= (f(x_0) - f_*) / (1 + sum_{i=0}^{N-1} gamma_i L p(gamma_i L, gamma_i mu)). For gamma_i L in (1, gamma_bar_L_1(kappa)], Section 5.3 leaves variable-stepsize tightness open via Conjecture 1."
+    },
+    "prior_baseline_in_repo": {
+      "path": "research/pep_breakthrough/rotaru_conj1_resolution/",
+      "summary": "Disproved Conjecture 1's d = 2 claim for all kappa < 0 and N >= 5 (and N >= 3 for kappa > kappa_3 ~ -2.052472835), proved boundary alternating higher-dimensional tightness in d = floor(N/2) + 2, and exhibited one strictly interior rank-3 witness at kappa = -1, N = 3, explicitly leaving general all-N, all-kappa < 0 strictly interior schedules and exact minimum-dimension bounds open."
+    },
+    "resolution_summary": "Establishes all-N interior tightness, minimum-dimension bounds, and mixed-schedule tightness/obstruction for Theorem 2.5 across (0, gamma_bar_L_1(kappa)]^N for all N >= 1 and all kappa = mu/L in (-inf, 0): (1) Proves 100% exact all-N, all-kappa < 0, all-schedule tightness on [1, gamma_bar_L_1(kappa)]^N (including every strictly interior schedule (1, gamma_bar_L_1(kappa))^N) via an explicit closed-form rational Backward-Tight Exact 2-Markov Gram matrix M^{2M} > 0 satisfying I_{j,i} == 0 identically for all j > i, I_{i,j} > 0 for all j >= i + 2 (via a 2-step strong induction certified by an exact 930/980-term all-positive-monomial multivariate polynomial certificate), and global minimum attainment via Lemma 5.5 at (x_N - g_N, 0, 0). (2) Establishes minimum-dimension bounds on (1, gamma_bar_L_1(kappa)]^N: d_min(1, kappa, h) = 2 for 1 < h < gamma_bar_L_1(kappa) and d_min = 1 at h = gamma_bar_L_1(kappa) (Prop. 5.2 quadratic), d_min(2, kappa, h) = 2 throughout (1, gamma_bar_L_1(kappa)]^2, d_min(N, kappa, h) <= N universally for all N >= 3 via exact corner-shift rank reduction (yielding d_min(3, kappa, h) in {2, 3}, with d_min = 2 on constant schedules and d_min = 3 on the 2D-impossible region). (3) Establishes mixed-schedule tightness for all short-then-long schedules in (0, 1]^m x (1, gamma_bar_L_1(kappa)]^{N-m} and a sufficient infinite-dimensional obstruction for long-then-short transitions h_i in (1, gamma_bar_L_1(kappa)), h_{i+1} in (0, 1) with h_{i+1} < h_i(h_i - 1)(2 - kappa h_i)/(2 - h_i - kappa h_i) (upgraded via compactness to a strict gap in every dimension d in [1, inf], witnessed by an explicit zero-float rational PEP dual certificate with gain +2307/740000 at kappa = -1, h = (3/2, 1/2), while selected pairs above h_crit such as (6/5, 1/2) remain tight).",
+    "search_cutoff_date": "2026-12-01",
+    "no_exact_duplicate_found_in_searched_sources": true
+  },
+  "searched_sources": [
+    {
+      "authors": ["Teodor Rotaru", "François Glineur", "Panagiotis Patrinos"],
+      "title": "Exact worst-case convergence rates of gradient descent: a complete analysis for all constant stepsizes over nonconvex and convex functions",
+      "venue": "Mathematical Programming (2026), DOI 10.1007/s10107-025-02313-1 / arXiv:2406.17506v2",
+      "year": 2026,
+      "relevance": "Primary source (35 forward citations indexed in OpenAlex as of 2026-12-01). Proves Theorem 2.5, proves 1D tightness for h_i in (0, 1] (Proposition 5.7) and 2D tightness for constant h in (1, gamma_bar_L_1(kappa)] (Proposition 5.10), and leaves variable-stepsize tightness open via Conjecture 1."
+    },
+    {
+      "authors": ["Teodor Rotaru"],
+      "title": "Exact Performance Analysis of Fundamental First-Order Optimization Methods",
+      "venue": "Joint PhD Dissertation, KU Leuven and UCLouvain (defended February 9, 2026)",
+      "year": 2026,
+      "relevance": "Reproduces Theorem 2.5 and Conjecture 1 (as Conjecture 3.6.1) for variable-stepsize weakly convex GD; does not prove all-N interior higher-dimensional tightness or the mixed long-then-short refutation."
+    },
+    {
+      "authors": ["OpenAlex Forward Citation Sweep of DOI 10.1007/s10107-025-02313-1 (W4400065037)"],
+      "title": "Complete audit of all 35 forward citations through 2026-12-01 (including arXiv:2603.24795, arXiv:2607.02053, arXiv:2607.08753, arXiv:2608.10418, arXiv:2608.26719, arXiv:2609.05710, arXiv:2609.11784, arXiv:2609.13765, arXiv:2609.35762, arXiv:2611.05242, arXiv:2611.06713, Zenodo 24525073)",
+      "venue": "OpenAlex API sweep (2026-12-01)",
+      "year": 2026,
+      "relevance": "All 35 citing works study smooth convex/strongly-convex stepsize acceleration, s-composability, PL-condition PEP, proximal/DCA gradient mapping, or automated Lyapunov/PEP tooling; none resolves Theorem 2.5 variable-stepsize tightness over weakly convex functions."
+    },
+    {
+      "authors": ["Evidence Press Sitemap & Zenodo / GitHub Sweep"],
+      "title": "Audit of evidencepress.org/sitemap.xml and GitHub repositories mentioning 2406.17506 or Rotaru-Glineur-Patrinos",
+      "venue": "Web / API audit (2026-12-01)",
+      "year": 2026,
+      "relevance": "Evidence Press covers only the distinct DCA gradient-mapping conjecture (arXiv:2506.01791v2 / Zenodo 10.5281/zenodo.24525073). GitHub search returns only the DCA conjecture repository and the prior Conjecture 1 refutation baseline; no prior all-N interior tightness proof, exact minimum-dimension characterization, or mixed-schedule non-tightness proof was found."
+    },
+    {
+      "authors": ["Hadi Abbaszadehpeivasti", "Etienne de Klerk", "Moslem Zamani"],
+      "title": "The exact worst-case convergence rate of the gradient method with fixed step lengths for L-smooth functions",
+      "venue": "Optimization Letters 16 (2022) / arXiv:2104.05468",
+      "year": 2022,
+      "relevance": "Establishes worst-case gradient-norm rates for L-smooth nonconvex GD (mu = -L); does not construct all-N variable-stepsize tightness witnesses for mu < 0 or analyze minimum attainment dimension or long-then-short non-tightness."
+    },
+    {
+      "authors": ["Adrien B. Taylor", "Julien M. Hendrickx", "François Glineur"],
+      "title": "Smooth strongly convex interpolation and exact worst-case performance of first-order methods",
+      "venue": "Mathematical Programming 161 (2017)",
+      "year": 2017,
+      "relevance": "Provides the exact necessary and sufficient F_{mu, L} interpolation conditions (extended to mu < 0 via minimal curvature subtraction) used throughout our primal Gram-matrix and dual PEP proofs."
+    },
+    {
+      "authors": ["Yoel Drori", "Ohad Shamir"],
+      "title": "The complexity of finding stationary points with stochastic gradient descent",
+      "venue": "ICML 2020 (Theorem 7)",
+      "year": 2020,
+      "relevance": "Origin of the global-minimum augmentation technique generalized to arbitrary mu <= 0 in Lemma 5.5 of Rotaru, Glineur, and Patrinos (2026)."
+    },
+    {
+      "authors": ["Robert Grone", "Charles R. Johnson", "Eduardo M. Sá", "Henry Wolkowicz"],
+      "title": "Positive definite completions of partial Hermitian matrices",
+      "venue": "Linear Algebra and its Applications 58 (1984)",
+      "year": 1984,
+      "relevance": "Classical chordal (banded) PSD completion theory explaining the maximum-determinant pentadiagonal-inverse (2-Markov) structure of our exact Gram matrix M^{2M}."
+    }
+  ]
+}
