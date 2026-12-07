@@ -1,0 +1,163 @@
+{
+  "problem_id": "ge_jain_kakade_kidambi_nagaraj_netrapalli_colt2019_query_bad_points",
+  "target_problem": {
+    "title": "Open Problem: Do Good Algorithms Necessarily Query Bad Points?",
+    "authors": [
+      "Rong Ge",
+      "Prateek Jain",
+      "Sham M. Kakade",
+      "Rahul Kidambi",
+      "Dheeraj M. Nagaraj",
+      "Praneeth Netrapalli"
+    ],
+    "venue": "Proceedings of the 32nd Annual Conference on Learning Theory (COLT 2019)",
+    "year": 2019,
+    "pmlr_volume": 99,
+    "pages": "3190-3193",
+    "pmlr_url": "https://proceedings.mlr.press/v99/ge19b.html",
+    "pdf_url": "https://proceedings.mlr.press/v99/ge19b/ge19b.pdf"
+  },
+  "verdict": "PARTIAL",
+  "exact_match": "partial",
+  "no_exact_duplicate_found_for_novel_theorems": true,
+  "sweep_date": "2026-12-02",
+  "search_cutoff": "2026-12-02 (PMLR, arXiv, Zenodo, OpenReview, GitHub, and targeted literature through December 2, 2026; private/non-indexed rStation notes and the remainder of December 2026 are outside verified coverage)",
+  "angles_completed": ["A", "B", "C", "D", "E"],
+  "prior_art_settlement_breakdown": {
+    "special_case_1_nonsmooth_sco_assumption_2": {
+      "status": "ALREADY_SETTLED_IN_PRIOR_ART",
+      "credit": [
+        "Ashok Cutkosky (ICML 2019, arXiv:1903.00974), 'Anytime Online-to-Batch Conversions, Optimism, and Acceleration'",
+        "Yurii Nesterov and Vladimir Shikhman (2015), 'Quasi-monotone subgradient methods for nonsmooth convex minimization'",
+        "Wei Tao, Zhisong Pan, Gaowei Wu, Qing Tao (2018/2021), 'Primal averaging'",
+        "Aaron Defazio, Xingyu Alice Yang, Harsh Mehta, Konstantin Mishchenko, Ahmed Khaled, Ashok Cutkosky (NeurIPS 2024, arXiv:2405.15682), 'The Road Less Scheduled' (at interpolation parameter beta = 1)",
+        "Connor Brown (2025, arXiv:2508.06743, Theorem 3), 'Analysis of Schedule-Free Nonconvex Optimization' (same constant-step primal-averaging beta=1 endpoint for best-iterate stationarity)",
+        "Chuyu Hu, Huanran Chen, Shitong Shao, Yinpeng Dong (2026, arXiv:2610.22945, Theorem B.8), 'Large Diffusion Models Need More Than EMA' (same scalar noisy quadratic for beta < 1, proving decay of the averaged sequence x_t)"
+      ],
+      "details": "Cutkosky's anytime online-to-batch conversion is black-box: pairing it with a projected base learner leaves Ge et al.'s scalar linear-span model w_t = w_1 + sum_{j<t} alpha_j^(t) g_j, whereas pairing it with an admissible unconstrained base learner (such as unconstrained quadratic FTRL on linearized losses or unconstrained OGD with step sizes eta_t = D/(G sqrt(t))) stays strictly inside the scalar linear-span model and achieves O(DG/sqrt(t)) anytime without the log(t) barrier of Harvey et al. (COLT 2019) for vanilla SGD. We credit Cutkosky (2019) and Defazio et al. (2024) upfront and claim zero novelty for Special Case 1, while distinguishing our Theorem 1 query-point excess-risk statistics from Brown (2025, best-iterate stationarity) and Hu et al. (2026, averaged sequence x_t)."
+    },
+    "special_case_3_deterministic_gradient_norm_sigma_0": {
+      "status": "ALREADY_SETTLED_IN_PRIOR_ART",
+      "credit": [
+        "Pierre Vernimmen and Francois Glineur (Sept 2026, arXiv:2609.05710v1), 'Can Acceleration in Gradient-Norm Minimization Be Anytime? Sharp Last-Iterate Limits in Smooth Convex Optimization'"
+      ],
+      "details": "For deterministic (sigma = 0) L-smooth convex functions with initial gap Delta, Vernimmen & Glineur (Sept 2026) prove that every horizon-independent non-adaptive linear-span method satisfies limsup_{N->infty} N * sup_{F in F_{0,L}(Delta)} ||grad F(x_N)||^2 / (L Delta) >= 1/2 (their 1/2 constant is for the performance measure normalized by L Delta, corresponding to L Delta / 2 on our unnormalized fixed-gap class F_{0,L}(Delta); note also that their limsup_N sup_F quantifier allows the hard objective F to depend on the horizon N). We credit Vernimmen & Glineur (2026) upfront and strictly isolate our novel stochastic (sigma > 0) strongly-convex and Delta-bounded smooth gradient-norm theorems under the stronger fixed-objective quantifier sup_F limsup_T."
+    },
+    "special_case_2_strongly_convex_least_squares_assumption_3": {
+      "status": "OPEN_PRIOR_TO_THIS_WORK",
+      "details": "Ge et al. (NeurIPS 2019, arXiv:1904.12838, Theorems 4 and 15) proved an Omega(kappa_Ge / log(kappa_Ge + 1)) anytime lower bound ONLY for vanilla SGD (w_{t+1} = w_t - eta_t g_t) under a step-size cap, using a Gaussian active-coordinate construction, where their kurtosis parameter kappa_Ge := R^2 / mu satisfies kappa_kurt = R^2 / mu >= kappa := L / mu in general. Prior art (Cutkosky 2019, Defazio et al. 2024, Brown 2025, Hu et al. 2026, Morwani et al. 2025, Varre et al. 2021, Wu et al. 2022, Liu & Zhou 2024, Zamani & Glineur 2023/2025, Attia & Koren 2024-2026) did NOT resolve whether general non-adaptive linear algorithms w_t = sum_{j<t} alpha_j^(t) g_j can bridge the kappa gap on strongly convex streaming least squares under Assumption (3) and fourth-moment multiplicative covariate noise, nor whether an unconditional non-adaptive lower bound holds."
+    },
+    "special_case_3_stochastic_gradient_norm_sigma_gt_0": {
+      "status": "OPEN_PRIOR_TO_THIS_WORK",
+      "details": "While Allen-Zhu (NeurIPS 2018) and Foster et al. (COLT 2019) established near-matching finite-horizon complexity bounds for finding epsilon-stationary points under the first-moment criterion E[||grad F(w_hat)||] <= epsilon (distinguishing local stochastic first-order vs. global/statistical-learning oracles, with local-oracle complexity O~(sqrt(L Delta)/epsilon + sigma^2/epsilon^2) on smooth convex functions and O~(sigma^2/epsilon^2) up to log factors on general smooth strongly convex functions, while Polyak-Ruppert averaging achieves exact asymptotic <= sigma^2/T on smooth strongly convex quadratics), anytime query-point suboptimality for general non-adaptive linear algorithms in the stochastic (sigma > 0) smooth convex and strongly convex regimes remained unresolved."
+    }
+  },
+  "our_novel_contributions": [
+    "Theorem 1 (Failure of Primal Averaging / Schedule-Free / Cutkosky SC on Special Case 2 — Additive Assumption-(3) Oracle): (1) Constant-gamma Schedule-Free SGD for beta in [0, 1) queries points y_t with non-vanishing risk >= (1/2)(1-beta)^2 gamma^2 h^2 sigma^2 (strictly proved Theta(1) on 0 < gamma h (1-beta) < 2 via the exact decoupled (e_t^x, e_t^y) recursion, diverging at least linearly at = 2 with exact quadratic divergence >= (2/9) t^2 = Omega(t^2) at beta=1/2, gamma=4, h=sigma=1, and exponentially for > 2, distinct from the averaged sequence x_t in Hu et al. 2026); (2) constant-gamma primal averaging (Schedule-Free at beta=1) converges to the exact discrete limit lim_{t->infty} E[F_h(w_t)-F_h(w*)] = gamma h sigma^2 / 6 > 0 (rate O(t^{-1/2})) for all gamma > 0, h > 0, w_1 in R; and (3) Cutkosky's strongly convex Algorithm 2 with unrestricted FTL incurs linear Theta(kappa) exact discrete normalized excess risk for both unit weights (Cor. 4: kappa^2/(4 kappa - 3)) and linear weights (Cor. 5: 16 kappa^2/(48 kappa - 21)).",
+    "Theorem 2 (Unconditional Impossibility for ALL Non-Adaptive Algorithms on Special Case 2): For EVERY arbitrary infinite strictly lower-triangular matrix A (no scale invariance, positivity, or finite-memory assumptions), on H = diag(L I_{d/2}, mu I_{d/2}) under BOTH the additive Gaussian Assumption-(3) oracle AND an explicit rank-1 streaming least-squares realization (a_t = sqrt(d h_{i_t}) e_{i_t}, y_t = a_t^T w* + eps_t, R^2 = dL) via exact pathwise triangular representation and martingale variance transfer (Lemma 1.2), limsup_{T->infty} E[F(w_T)-F(w*)] / (sigma^2 d / T) >= Omega(log(kappa)/log(log(kappa))), via 8 (66 tau)^(16 tau - 1) >= kappa^2 on weighted tail Hilbert spaces H_{8 tau, T_2}. Answers Ge et al.'s Core Question AFFIRMATIVELY.",
+    "Theorem 3 & Proposition 3b (Sharp Omega(sqrt(kappa)) Full-Spectrum Scale-Invariant Lower Bound vs. O((log kappa)^2) 2-Eigenvalue Discrete Realization): Every transfer-symbol family in the scale-invariant class A_SI([mu, L]) satisfies V(L) = ||K_L||_{H^2(C_+)}^2 >= (9/32) (kappa/(kappa-1))^2 sqrt(kappa) (hence Assumption-(3) normalized variance sup_{h in [mu,L]} (1/2) V(h) >= (9/64) (kappa/(kappa-1))^2 sqrt(kappa) > (9/64) sqrt(kappa)) for all kappa >= 4, proved via Hardy space H^2(C_+), slit-plane square root, direct Harnack inequality on the positive harmonic function Re(q) > 0 (without subtracting a_0), and Cauchy's evaluation bound at x* = sqrt(kappa)/4. In stark contrast, on Ge et al.'s 2-eigenvalue spectrum {mu, L}, Proposition 3b constructs an explicit m-state discrete non-adaptive realization achieving exact discrete query-point limits O((log kappa)^2) at h = L and O(log kappa) at h = mu.",
+    "Theorem 4 (Positive Breakthrough — Two-State Rational-Gain Non-Adaptive Algorithm Achieving O(sqrt(kappa) sigma^2 d / T) Anytime under Full Multiplicative Noise): Explicit O(1)-memory non-adaptive recursion with rational parameter s >= max(2, sqrt(kappa)) (e.g., s = max(2, ceil(sqrt(kappa)))), exact rational gains c_0 = s^2 + s/2 and c_1 = -s^2 + 3s/2, and step coefficients alpha_j^(t) = -c_0/(L(j+t_0)) - c_1(j+t_0)/(L(t+t_0)^2) (rational multiples of 1/L) quadratically bridges Ge et al.'s Omega(kappa/log kappa) SGD barrier down to limsup <= (3/4) s (for sigma > 0) and non-asymptotic (75/64) s sigma^2 d / (T + t_0) + O((T+t_0)^{-5/4}) for arbitrary d-dimensional streaming least squares under Assumption (3) and fourth-moment multiplicative covariate noise E[||a||^2 a a^T] <= R^2 H (both well-specified and misspecified), proved via an exact Cayley-Hamilton primal Lowner matrix S_{3/4}(gamma) and a pure-integer Bernstein positivity certificate.",
+    "Theorem 5 (Special Case 3 — Exact Isomorphism & Stochastic Gradient-Norm Resolution under Additive Assumption-(2) Oracle): Exact identity between Assumption-(2) squared gradient norm and 2 * Assumption-(3) function-value risk (with factor-h bias rescaling w*_{A3} = sqrt(h) w* matching bias identically), yielding (i) unconditional Omega(log kappa / log log kappa) anytime gradient-norm lower bound for all non-adaptive algorithms on a single fixed strongly convex smooth quadratic at fixed initial gap Delta > 0 (cutoff may depend on Delta; eventual constant is independent of Delta), (ii) unconditional +infinity blowup under the fixed-objective quantifier sup_{F in F_{0,L}(Delta)} limsup_{T->infty} for sigma > 0, (iii) sharp scale-invariant variance lower bound V(L) >= (9/32) (kappa/(kappa-1))^2 sqrt(kappa) on A_SI([mu, L]), and (iv) matching O(sqrt(kappa) sigma^2 / T) anytime gradient-norm upper bound via Theorem 4's two-state algorithm under fixed marginal coordinate second moments (E[zeta_{t,i}^2] <= sigma_i^2 independent of t with sum_i sigma_i^2 <= sigma^2)."
+  ],
+  "remaining_open_components": [
+    "Closing the gap between the unconditional Omega(log(kappa)/log(log(kappa))) lower bound (Theorem 2, which uses only 2 eigenvalues) and the sharp Omega(sqrt(kappa)) lower bound for scale-invariant transfer symbols (Theorem 3, which uses the full spectral interval [mu, L]) for arbitrary non-scale-invariant lower-triangular matrices A on the full spectral interval [mu, L].",
+    "Extending the O(sqrt(kappa)) positive non-adaptive anytime algorithm (Theorem 4) from streaming least squares / quadratic objectives to general non-quadratic L-smooth mu-strongly convex objectives under Assumption (3) or Assumption (2) for gradient norm."
+  ],
+  "evidence": [
+    {
+      "venue": "A",
+      "url": "https://proceedings.mlr.press/v99/ge19b/ge19b.pdf",
+      "quote": "Consider a non-adaptive algorithm with access to a stochastic first order oracle. The question we ask is: Does this algorithm have to query sub-optimal iterates (compared to the minimax rates) infinitely often (i.e. in a lim sup sense)?",
+      "notes": "Primary problem statement (COLT 2019, PMLR Vol. 99, pp. 3190-3193), defining non-adaptive algorithms w_t = sum_{j<t} alpha_j^(t) grad f(w_j; xi_j) and listing the three explicit special cases on p. 3."
+    },
+    {
+      "venue": "A",
+      "url": "https://arxiv.org/abs/1904.12838",
+      "quote": "There exists a universal constant C > 0, and a problem instance, such that for SGD algorithm with any eta_t <= 1/2kappa for all t, we have lim sup_{T->infty} (E[f(w_T)] - f(w*)) / (sigma^2 d / T) >= C kappa / log(kappa + 1).",
+      "notes": "Ge, Kakade, Kidambi & Netrapalli (NeurIPS 2019, Theorem 15 & Theorem 4): anytime lower bound for vanilla SGD's final iterate under a step-size cap using a Gaussian active-coordinate construction on streaming least squares under Assumption (3). Note that Ge et al. denote the kurtosis condition number R^2/mu by kappa (our kappa_kurt >= kappa := L/mu); does not cover general non-adaptive linear combinations w_t = sum_{j<t} alpha_j^(t) g_j."
+    },
+    {
+      "venue": "C",
+      "url": "https://arxiv.org/abs/1903.00974",
+      "quote": "We close this gap by introducing a black-box modification to any online learning algorithm whose iterates converge to the optimum in stochastic scenarios... Again, the critical difference is that in Algorithm 1, the actual outputs where the gradients are evaluated are the averaged outputs of the online learner.",
+      "notes": "Cutkosky (ICML 2019): settles Special Case 1 (non-smooth convex and strongly convex SCO under Assumption (2)) via black-box primal averaging / anytime online-to-batch (noting that a projected base learner exits Ge et al.'s scalar linear-span model, while unconstrained quadratic FTRL/OGD stays inside it). Does not bridge the kappa gap under Assumption (3): our Theorem 1 proves Algorithm 1 has exact non-vanishing risk gamma h sigma^2 / 6 and Algorithm 2 with unrestricted FTL incurs linear Theta(kappa) variance under both unit weights (Cor. 4: kappa^2/(4 kappa - 3)) and linear weights (Cor. 5: 16 kappa^2/(48 kappa - 21))."
+    },
+    {
+      "venue": "C",
+      "url": "https://arxiv.org/abs/2405.15682",
+      "quote": "Theorem 2 actually provides a 'grand unification' of a number of different online-to-batch conversions... This method is recovered by our Theorem 2 by setting w_t = 1 and beta_t = 1 for all t.",
+      "notes": "Defazio et al. (NeurIPS 2024, 'The Road Less Scheduled'): unifies Polyak averaging (beta=0), Cutkosky/primal averaging (beta=1), and Zamani-Glineur linear decay (beta_t = t/T). For beta in [0, 1), Theorem 1 bounds the averaged point x_T rather than the query point y_T; at constant gamma, both beta=1 and beta<1 query points with non-vanishing risk on quadratics under Assumption (3)."
+    },
+    {
+      "venue": "C",
+      "url": "https://arxiv.org/abs/2508.06743",
+      "quote": "Analysis of Schedule-Free Nonconvex Optimization",
+      "notes": "Connor Brown (2025, arXiv:2508.06743, Theorem 3): studies Schedule-Free optimization via Lyapunov analysis and observes the same constant-step primal-averaging (beta = 1) endpoint behavior for best-iterate stationarity. Distinct from our Theorem 1(2), which proves the exact asymptotic query-point excess-risk limit lim_{t->infty} E[F_h(w_t) - F_h(w*)] = gamma h sigma^2 / 6 on 1D quadratics under Assumption (3)."
+    },
+    {
+      "venue": "C",
+      "url": "https://arxiv.org/abs/2610.22945",
+      "quote": "Large Diffusion Models Need More Than EMA",
+      "notes": "Chuyu Hu, Huanran Chen, Shitong Shao & Yinpeng Dong (Oct 2026, arXiv:2610.22945, Theorem B.8): analyzes the same scalar noisy quadratic for constant-step Schedule-Free SGD with beta < 1, proving convergence/decay of the averaged sequence x_t. Strictly distinct from our Theorem 1(1), which bounds the query-point sequence y_t = (1-beta) z_t + beta x_t away from zero (Theta(1) under 0 < gamma h (1-beta) < 2, diverging otherwise)."
+    },
+    {
+      "venue": "E",
+      "url": "https://arxiv.org/abs/2609.05710",
+      "quote": "We show instead that an Omega(N^{-1}) lower bound must hold for infinitely many horizons. More precisely, if G_N(A) denotes the bound on the squared gradient norm after N iterations for a method A, we prove that lim sup_{N->infty} N G_N(A) >= 1/2 for any method A.",
+      "notes": "Vernimmen & Glineur (Sept 2026): settles the deterministic (sigma = 0) non-strongly-convex L-smooth gradient-norm anytime barrier for non-adaptive linear-span methods under the horizon-dependent objective quantifier limsup_N N sup_F ||grad F(x_N)||^2 / (L Delta) >= 1/2 (constant L Delta / 2 unnormalized on F_{0,L}(Delta)). Strictly distinct from our stochastic (sigma > 0) results (Theorem 5), which use the stronger fixed-objective quantifier sup_F limsup_T; in the strongly convex setting F_{mu,L}(Delta), deterministic methods achieve exponential convergence with zero polynomial barrier, yet stochastic noise forces unconditional Omega(log kappa / log log kappa) and scale-invariant Omega(sqrt(kappa)) lower bounds."
+    },
+    {
+      "venue": "C",
+      "url": "https://arxiv.org/abs/1902.04686",
+      "quote": "We give nearly matching upper and lower bounds on the oracle complexity of finding epsilon-stationary points (||grad F(x)|| <= epsilon) in stochastic convex optimization.",
+      "notes": "Foster, Sekhari, Shamir, Srebro, Sridharan & Woodworth (COLT 2019, Theorem 1), complementing Allen-Zhu (NeurIPS 2018, arXiv:1801.02982, Theorem 3): establishes near-matching finite-horizon complexity bounds for finding epsilon-stationary points under the first-moment criterion E[||grad F(w_hat)||] <= epsilon (squared first-moment rate (E[||grad F(w_hat)||])^2), distinguishing local stochastic first-order vs. global/statistical-learning oracle models (local-oracle complexity O~(sqrt(L Delta)/epsilon + sigma^2/epsilon^2) on smooth convex functions, and leading stochastic term O~(sigma^2/epsilon^2) in the small-epsilon regime up to log factors alongside initialization/optimization terms on general smooth strongly convex functions); does not study anytime non-adaptive query-point bounds."
+    },
+    {
+      "venue": "C",
+      "url": "https://arxiv.org/abs/2502.02431",
+      "quote": "In this work, we establish explicit connections between accelerated SGD variants and several recently proposed optimizers, including Schedule-Free optimizers, AdEMAMix, MARS, and Lion.",
+      "notes": "Morwani, Vyas, Zhang & Kakade (2025): relates Schedule-Free and AdEMAMix to accelerated SGD (Jain et al. 2018); does not construct anytime O(sqrt(kappa) sigma^2 d / T) query-point non-adaptive schemes or prove anytime non-adaptive lower bounds for Ge et al. (COLT 2019)."
+    },
+    {
+      "venue": "C",
+      "url": "https://arxiv.org/abs/2312.08531",
+      "quote": "we revisit the last-iterate convergence of stochastic gradient methods and provide the first unified way to prove the convergence rates both in expectation and in high probability",
+      "notes": "Liu & Zhou (ICLR 2024): unified last-iterate SGD bounds without compact domain or bounded noise; does not address non-adaptive linear query recursions bridging the kappa gap on streaming least squares under Assumption (3)."
+    },
+    {
+      "venue": "C",
+      "url": "https://arxiv.org/abs/2307.11134",
+      "quote": "Proposes an optimal subgradient method using a linearly decaying step-size rule that achieves a last-iterate convergence rate of BR / sqrt(N+1)",
+      "notes": "Zamani & Glineur (arXiv 2023 / SIOPT 2025): finite-horizon exact last-iterate convergence of subgradient methods (requires knowing horizon N)."
+    },
+    {
+      "venue": "C",
+      "url": "https://arxiv.org/abs/2102.03183",
+      "quote": "we study the noiseless model in the fundamental least-squares setup... last iterate of stochastic gradient descent (SGD) with constant step-size",
+      "notes": "Varre, Pillaud-Vivien & Flammarion (COLT 2021): noiseless interpolation regime (sigma = 0) for constant-step SGD on least squares."
+    },
+    {
+      "venue": "C",
+      "url": "https://arxiv.org/abs/2110.06198",
+      "quote": "for last iterate SGD with (tail) geometrically decaying stepsize, we prove nearly matching upper and lower bounds on the excess risk",
+      "notes": "Wu, Zou, Braverman, Gu & Kakade (ICML 2022): fixed-horizon decaying-step SGD last iterate for overparameterized linear regression; requires horizon T and uses vanilla SGD."
+    },
+    {
+      "venue": "E",
+      "url": "https://arxiv.org/abs/2609.15257",
+      "quote": "we prove an anytime last-iterate convergence rate of O(t^{-1/4}) for both the gradient-mapping norm and restricted gap",
+      "notes": "Kim & Alacaoglu (Sept 2026): Halpern anchoring for stochastic monotone variational inequalities; different oracle/problem class from streaming least squares under Assumption (3)."
+    },
+    {
+      "venue": "E",
+      "url": "https://zenodo.org/api/records?q=%22Do+Good+Algorithms+Necessarily+Query+Bad+Points%22&sort=mostrecent",
+      "quote": "0 matching records returned on Zenodo API for '\"Do Good Algorithms Necessarily Query Bad Points\"' and '\"Query Bad Points\"' as of December 2, 2026.",
+      "notes": "Verified no Zenodo preprint or computer-assisted resolution exists for Ge et al. (COLT 2019) as of search cutoff December 2, 2026."
+    }
+  ],
+  "unresolved_gaps": [
+    "OpenAlex API and Semantic Scholar Graph API returned HTTP 429 rate-limit responses during automated forward-citation polling; compensated via direct arXiv API full-text/title sweeps, Zenodo API queries, PMLR verification, and targeted web search across COLT/NeurIPS/ICML/ICLR/SIOPT/OpenReview/GitHub through December 2, 2026.",
+    "Private or non-indexed rStation notes and publications appearing after December 2, 2026 (remainder of December 2026) are outside verified coverage."
+  ],
+  "recall_caveat": "NOT_FOUND for our novel Theorems 1-5 means no prior proof was located across the searched venues (PMLR, arXiv, Zenodo, GitHub, OpenReview, and targeted literature) up to the search cutoff date of December 2, 2026 (excluding private/non-indexed rStation notes and the remainder of December 2026); it does not mathematically guarantee novelty."
+}
