@@ -1,6 +1,6 @@
 {
   "repository": "omar7550/ml-optimization-frontiers",
-  "module_count": 112,
+  "module_count": 113,
   "modules": [
     {
       "folder": "3block-admm-exact-convergence-frontier",
@@ -533,6 +533,14 @@
       "file_count": 7,
       "has_verify_sh": true,
       "has_checksums": true
+    },
+    {
+      "folder": "natural-gradient-kfac-empirical-fisher-exact-pep-frontiers",
+      "previous_repo": "omar7550/3block-admm-exact-convergence-frontier",
+      "imported_commit": "ec6e8ee092d953ee9b4012c14402cf9e800048e7",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
     },
     {
       "folder": "nie-warmuth-colt2013-hadamard-boosting",

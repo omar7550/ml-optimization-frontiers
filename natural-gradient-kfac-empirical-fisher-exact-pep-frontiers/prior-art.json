@@ -1,0 +1,718 @@
+{
+  "schema_version": "step0-prior-art-v2",
+  "sweep_date": "2026-12-07",
+  "problem_slug": "natural_gradient_kfac_empirical_fisher_exact_frontiers",
+  "problem": "Exact Performance Estimation Frontiers, Empirical-Fisher Divergence Walls, K-FAC Kronecker-Correlation Breakdowns, Finite-Step Reparameterization-Invariance Breaking, and Complete Multi-Way Separations for Natural Gradient Descent (NGD), Empirical Fisher (EF), Kronecker-Factored Approximate Curvature (K-FAC), and Generalized Gauss-Newton (GGN)",
+  "verdict": "PARTIAL_OVERLAP",
+  "exact_match": false,
+  "angles_completed": ["A", "C", "E"],
+  "angles_blocked": ["B", "D"],
+  "pedigree_verification": [
+    {
+      "id": "amari_1998",
+      "authors": "Shun-ichi Amari",
+      "year": 1998,
+      "title": "Natural Gradient Works Efficiently in Learning",
+      "venue": "Neural Computation, Vol. 10, No. 2, pp. 251-276",
+      "doi": "10.1162/089976698300017746",
+      "url": "https://doi.org/10.1162/089976698300017746",
+      "http_status": 200,
+      "crossref_citations_2026_12_07": 2161,
+      "openalex_id": "W1970789124",
+      "openalex_citations_2026_12_07": 4038,
+      "opencitations_2026_12_07": 2095
+    },
+    {
+      "id": "martens_grosse_2015",
+      "authors": "James Martens and Roger Grosse",
+      "year": 2015,
+      "title": "Optimizing Neural Networks with Kronecker-factored Approximate Curvature",
+      "venue": "Proceedings of the 32nd International Conference on Machine Learning (ICML 2015), PMLR 37:2408-2417",
+      "arxiv_id": "1503.05671v7",
+      "url": "https://proceedings.mlr.press/v37/martens15.html",
+      "http_status": 200
+    },
+    {
+      "id": "martens_2020",
+      "authors": "James Martens",
+      "year": 2020,
+      "title": "New Insights and Perspectives on the Natural Gradient Method",
+      "venue": "Journal of Machine Learning Research, Vol. 21, No. 146, pp. 1-76",
+      "arxiv_id": "1412.1193v11",
+      "url": "https://jmlr.org/papers/v21/17-678.html",
+      "http_status": 200
+    },
+    {
+      "id": "kunstner_hennig_balles_2019",
+      "authors": "Frederik Kunstner, Philipp Hennig, and Lukas Balles (NeurIPS 2019 edition; arXiv v3 order: Kunstner, Balles, and Hennig)",
+      "year": 2019,
+      "title": "Limitations of the Empirical Fisher Approximation for Natural Gradient Descent",
+      "venue": "Advances in Neural Information Processing Systems 32 (NeurIPS 2019), pp. 4156-4167",
+      "arxiv_id": "1905.12558v3",
+      "url": "https://papers.nips.cc/paper_files/paper/2019/hash/46a558d97954d0692411c861cf78ef79-Abstract.html",
+      "http_status": 200
+    },
+    {
+      "id": "george_et_al_2018",
+      "authors": "Thomas George, Cesar Laurent, Xavier Bouthillier, Nicolas Ballas, and Pascal Vincent",
+      "year": 2018,
+      "title": "Fast Approximate Natural Gradient Descent in a Kronecker-factored Eigenbasis",
+      "venue": "Advances in Neural Information Processing Systems 31 (NeurIPS 2018), pp. 9573-9583",
+      "arxiv_id": "1806.03884v2",
+      "url": "https://papers.nips.cc/paper_files/paper/2018/hash/48000647b315f6f00f913caa757a70b3-Abstract.html",
+      "http_status": 200
+    },
+    {
+      "id": "zhang_martens_grosse_2019",
+      "authors": "Guodong Zhang, James Martens, and Roger Grosse",
+      "year": 2019,
+      "title": "Fast Convergence of Natural Gradient Descent for Over-Parameterized Neural Networks",
+      "venue": "Advances in Neural Information Processing Systems 32 (NeurIPS 2019), pp. 8082-8093",
+      "arxiv_id": "1905.10961v2",
+      "url": "https://papers.nips.cc/paper_files/paper/2019/hash/1da546f25222c1ee710cf7e2f7a3ff0c-Abstract.html",
+      "http_status": 200
+    },
+    {
+      "id": "taylor_hendrickx_glineur_2017",
+      "authors": "Adrien B. Taylor, Julien M. Hendrickx, and Francois Glineur",
+      "year": 2017,
+      "title": "Smooth strongly convex interpolation and exact worst-case performance of first-order methods",
+      "venue": "Mathematical Programming, Vol. 161, pp. 307-345",
+      "doi": "10.1007/s10107-016-1009-3",
+      "url": "https://doi.org/10.1007/s10107-016-1009-3",
+      "http_status": 200,
+      "crossref_citations_2026_12_07": 134,
+      "openalex_id": "W1962121538",
+      "openalex_citations_2026_12_07": 363,
+      "opencitations_2026_12_07": 118
+    },
+    {
+      "id": "taylor_hendrickx_glineur_2017_pg",
+      "authors": "Adrien B. Taylor, Julien M. Hendrickx, and Francois Glineur",
+      "year": 2017,
+      "title": "Exact worst-case convergence rates of the proximal gradient method for composite convex minimization",
+      "venue": "Journal of Optimization Theory and Applications 178:455-476 (arXiv:1705.04398v4)",
+      "arxiv_id": "1705.04398v4",
+      "url": "https://arxiv.org/abs/1705.04398v4",
+      "http_status": 200
+    },
+    {
+      "id": "schraudolph_2002",
+      "authors": "Nicol N. Schraudolph",
+      "year": 2002,
+      "title": "Fast Curvature Matrix-Vector Products for Second-Order Gradient Descent",
+      "venue": "Neural Computation, Vol. 14, No. 7, pp. 1723-1738",
+      "doi": "10.1162/08997660260028683",
+      "url": "https://doi.org/10.1162/08997660260028683",
+      "http_status": 200,
+      "crossref_citations_2026_12_07": 158,
+      "openalex_id": "W2130984546",
+      "openalex_citations_2026_12_07": 461,
+      "opencitations_2026_12_07": 166
+    },
+    {
+      "id": "bernacchia_2018",
+      "authors": "Alberto Bernacchia, Mate Lengyel, and Guillaume Hennequin",
+      "year": 2018,
+      "title": "Exact natural gradient in deep linear networks and its application to the nonlinear case",
+      "venue": "Advances in Neural Information Processing Systems 31 (NeurIPS 2018)",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2018/hash/7f018eb7b301a66658931cb8a93fd6e8-Abstract.html",
+      "http_status": 200
+    },
+    {
+      "id": "cai_et_al_2019",
+      "authors": "Tianle Cai, Ruiqi Gao, Jikai Hou, Siyu Chen, Dong Wang, Di He, Zhihua Zhang, and Liwei Wang",
+      "year": 2019,
+      "title": "Gram-Gauss-Newton Method: Learning Overparameterized Neural Networks for Regression Problems",
+      "venue": "arXiv preprint arXiv:1905.11675v2",
+      "arxiv_id": "1905.11675v2",
+      "url": "https://arxiv.org/abs/1905.11675v2",
+      "http_status": 200
+    },
+    {
+      "id": "gustafson_1968",
+      "authors": "Karl Gustafson",
+      "year": 1968,
+      "title": "The angle of an operator and positive operator products",
+      "venue": "Bulletin of the American Mathematical Society, Vol. 74, No. 3, pp. 488-492",
+      "doi": "10.1090/S0002-9904-1968-11974-3",
+      "url": "https://doi.org/10.1090/S0002-9904-1968-11974-3",
+      "http_status": 200
+    },
+    {
+      "id": "may_1976",
+      "authors": "Robert M. May",
+      "year": 1976,
+      "title": "Simple mathematical models with very complicated dynamics",
+      "venue": "Nature, Vol. 261, pp. 459-467",
+      "doi": "10.1038/261459a0",
+      "url": "https://doi.org/10.1038/261459a0",
+      "http_status": 200
+    },
+    {
+      "id": "bottou_curtis_nocedal_2018",
+      "authors": "Leon Bottou, Frank E. Curtis, and Jorge Nocedal",
+      "year": 2018,
+      "title": "Optimization Methods for Large-Scale Machine Learning",
+      "venue": "SIAM Review, Vol. 60, No. 2, pp. 223-311",
+      "doi": "10.1137/16M1080173",
+      "url": "https://doi.org/10.1137/16M1080173",
+      "http_status": 200,
+      "crossref_citations_2026_12_07": 2411,
+      "openalex_id": "W2436219157",
+      "openalex_citations_2026_12_07": 5068,
+      "opencitations_2026_12_07": 2190
+    },
+    {
+      "id": "amari_park_fukumizu_2000",
+      "authors": "Shun-ichi Amari, Hyeyoung Park, and Kenji Fukumizu",
+      "year": 2000,
+      "title": "Adaptive Method of Realizing Natural Gradient Learning for Multilayer Perceptrons",
+      "venue": "Neural Computation, Vol. 12, No. 6, pp. 1399-1409",
+      "doi": "10.1162/089976600300015420",
+      "url": "https://doi.org/10.1162/089976600300015420",
+      "http_status": 200,
+      "crossref_citations_2026_12_07": 127,
+      "openalex_id": "W2166347285",
+      "openalex_citations_2026_12_07": 222,
+      "opencitations_2026_12_07": 129
+    },
+    {
+      "id": "pascanu_bengio_2014",
+      "authors": "Razvan Pascanu and Yoshua Bengio",
+      "year": 2014,
+      "title": "Revisiting Natural Gradient for Deep Networks",
+      "venue": "ICLR 2014 (arXiv:1301.3584v7)",
+      "arxiv_id": "1301.3584v7",
+      "url": "https://arxiv.org/abs/1301.3584v7",
+      "http_status": 200
+    },
+    {
+      "id": "ollivier_2015",
+      "authors": "Yann Ollivier",
+      "year": 2015,
+      "title": "Riemannian metrics for neural networks I: feedforward networks",
+      "venue": "Information and Inference, Vol. 4, No. 2, pp. 108-153 (arXiv:1303.0818v5)",
+      "arxiv_id": "1303.0818v5",
+      "url": "https://arxiv.org/abs/1303.0818v5",
+      "http_status": 200
+    },
+    {
+      "id": "karakida_osawa_2020",
+      "authors": "Ryo Karakida and Kazuki Osawa",
+      "year": 2020,
+      "title": "Understanding Approximate Fisher Information for Fast Convergence of Natural Gradient Descent in Wide Neural Networks",
+      "venue": "Advances in Neural Information Processing Systems 33 (NeurIPS 2020), arXiv:2010.00879v3",
+      "arxiv_id": "2010.00879v3",
+      "url": "https://arxiv.org/abs/2010.00879v3",
+      "http_status": 200
+    },
+    {
+      "id": "eschenhagen_et_al_2023",
+      "authors": "Runa Eschenhagen, Alexander Immer, Richard E. Turner, Frank Schneider, and Philipp Hennig",
+      "year": 2023,
+      "title": "Kronecker-Factored Approximate Curvature for Modern Neural Network Architectures",
+      "venue": "Advances in Neural Information Processing Systems 36 (NeurIPS 2023), arXiv:2311.00636v2",
+      "arxiv_id": "2311.00636v2",
+      "url": "https://arxiv.org/abs/2311.00636v2",
+      "http_status": 200
+    }
+  ],
+  "primary_sources": [
+    {
+      "authors": "Shun-ichi Amari",
+      "year": 1998,
+      "title": "Natural Gradient Works Efficiently in Learning",
+      "venue": "Neural Computation 10(2):251-276",
+      "url": "https://doi.org/10.1162/089976698300017746",
+      "http_status": 200,
+      "relevance": "Introduces natural gradient descent (Sections 2-3), Fisher information Riemannian metric, and continuous-time reparameterization invariance."
+    },
+    {
+      "authors": "Karl Gustafson",
+      "year": 1968,
+      "title": "The angle of an operator and positive operator products",
+      "venue": "Bulletin of the American Mathematical Society 74(3):488-492",
+      "url": "https://doi.org/10.1090/S0002-9904-1968-11974-3",
+      "http_status": 200,
+      "relevance": "Establishes the classical Kantorovich/operator-angle sharp cosine-squared floor 4*r1^2*r2^2/(r1^2+r2^2)^2 credited as KNOWN in Theorem 2 Part 3."
+    },
+    {
+      "authors": "Robert M. May",
+      "year": 1976,
+      "title": "Simple mathematical models with very complicated dynamics",
+      "venue": "Nature 261:459-467",
+      "url": "https://doi.org/10.1038/261459a0",
+      "http_status": 200,
+      "relevance": "Classical logistic-map dynamics x_{k+1} = r*x_k*(1-x_k) credited as KNOWN in Theorem 4 Part 2 (realized by reciprocal-chart discrete NGD with r = 1 + eta)."
+    },
+    {
+      "authors": "Nicol N. Schraudolph",
+      "year": 2002,
+      "title": "Fast Curvature Matrix-Vector Products for Second-Order Gradient Descent",
+      "venue": "Neural Computation 14(7):1723-1738",
+      "url": "https://doi.org/10.1162/08997660260028683",
+      "http_status": 200,
+      "relevance": "Formalizes the Generalized Gauss-Newton (GGN) curvature matrix and its fast matrix-vector products for composite losses."
+    },
+    {
+      "authors": "James Martens and Roger Grosse",
+      "year": 2015,
+      "title": "Optimizing Neural Networks with Kronecker-factored Approximate Curvature",
+      "venue": "ICML 2015, PMLR 37:2408-2417",
+      "url": "https://proceedings.mlr.press/v37/martens15.html",
+      "http_status": 200,
+      "relevance": "Introduces K-FAC factorization E[a a^T x s s^T] approx E[a a^T] x E[s s^T] (Sections 3-4, Eq. 9) and factored Tikhonov damping."
+    },
+    {
+      "authors": "Adrien B. Taylor, Julien M. Hendrickx, and Francois Glineur",
+      "year": 2017,
+      "title": "Smooth strongly convex interpolation and exact worst-case performance of first-order methods",
+      "venue": "Mathematical Programming 161:307-345",
+      "url": "https://doi.org/10.1007/s10107-016-1009-3",
+      "http_status": 200,
+      "relevance": "Establishes exact F_{mu,L} interpolation inequalities (Theorem 4) used in Theorem 1."
+    },
+    {
+      "authors": "Adrien B. Taylor, Julien M. Hendrickx, and Francois Glineur",
+      "year": 2017,
+      "title": "Exact worst-case convergence rates of the proximal gradient method for composite convex minimization",
+      "venue": "JOTA 178:455-476 (arXiv:1705.04398v4)",
+      "url": "https://arxiv.org/abs/1705.04398v4",
+      "http_status": 200,
+      "relevance": "Proves Theorems 2.1, 3.1, and 3.3 giving the exact rate rho(eta; m, M)^{2K}, quadratic equality cases, and the three smooth-interpolation multipliers (rho, 1-rho, rho*(1-rho)) directly credited as KNOWN in Theorem 1."
+    },
+    {
+      "authors": "Alberto Bernacchia, Mate Lengyel, and Guillaume Hennequin",
+      "year": 2018,
+      "title": "Exact natural gradient in deep linear networks and its application to the nonlinear case",
+      "venue": "NeurIPS 2018",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2018/hash/7f018eb7b301a66658931cb8a93fd6e8-Abstract.html",
+      "http_status": 200,
+      "relevance": "Derives exact continuous-time natural gradient trajectories in deep linear networks, contrasted with our discrete-time finite-step frontiers."
+    },
+    {
+      "authors": "Thomas George, Cesar Laurent, Xavier Bouthillier, Nicolas Ballas, and Pascal Vincent",
+      "year": 2018,
+      "title": "Fast Approximate Natural Gradient Descent in a Kronecker-factored Eigenbasis",
+      "venue": "NeurIPS 2018, pp. 9573-9583 (arXiv:1806.03884v2)",
+      "url": "https://papers.nips.cc/paper_files/paper/2018/hash/48000647b315f6f00f913caa757a70b3-Abstract.html",
+      "http_status": 200,
+      "relevance": "Introduces EKFAC diagonal rescaling, proves Frobenius optimality in Appendix A.1 Lemma 1 and Theorem 2, and cautions that Frobenius optimality gives no preconditioning guarantee."
+    },
+    {
+      "authors": "Frederik Kunstner, Philipp Hennig, and Lukas Balles",
+      "year": 2019,
+      "title": "Limitations of the Empirical Fisher Approximation for Natural Gradient Descent",
+      "venue": "NeurIPS 2019, pp. 4156-4167 (arXiv v3 order: Kunstner, Balles, and Hennig, arXiv:1905.12558v3)",
+      "url": "https://papers.nips.cc/paper_files/paper/2019/hash/46a558d97954d0692411c861cf78ef79-Abstract.html",
+      "http_status": 200,
+      "relevance": "Establishes the EF covariance decomposition (Eq. 18), inverse-gradient scaling and distortions (Section 4.3), and the small-step/oscillation tradeoff (Appendix E), directly credited as KNOWN and sharpened in Theorem 2."
+    },
+    {
+      "authors": "Guodong Zhang, James Martens, and Roger Grosse",
+      "year": 2019,
+      "title": "Fast Convergence of Natural Gradient Descent for Over-Parameterized Neural Networks",
+      "venue": "NeurIPS 2019, pp. 8082-8093 (arXiv:1905.10961v2)",
+      "url": "https://papers.nips.cc/paper_files/paper/2019/hash/1da546f25222c1ee710cf7e2f7a3ff0c-Abstract.html",
+      "http_status": 200,
+      "relevance": "Analyzes NGD and K-FAC linear convergence rates in over-parameterized networks (Sections 3-4)."
+    },
+    {
+      "authors": "Tianle Cai, Ruiqi Gao, Jikai Hou, Siyu Chen, Dong Wang, Di He, Zhihua Zhang, and Liwei Wang",
+      "year": 2019,
+      "title": "Gram-Gauss-Newton Method: Learning Overparameterized Neural Networks for Regression Problems",
+      "venue": "arXiv:1905.11675v2",
+      "url": "https://arxiv.org/abs/1905.11675v2",
+      "http_status": 200,
+      "relevance": "Analyzes GGN convergence for overparameterized regression; contrasted with our finite-dimensional non-canonical NGD vs GGN separations."
+    },
+    {
+      "authors": "James Martens",
+      "year": 2020,
+      "title": "New Insights and Perspectives on the Natural Gradient Method",
+      "venue": "JMLR 21(146):1-76 (arXiv:1412.1193v11)",
+      "url": "https://jmlr.org/papers/v21/17-678.html",
+      "http_status": 200,
+      "relevance": "Comprehensive unification of NGD, GGN (Section 9.2), damping (Section 10), empirical Fisher (Section 11), and finite-step reparameterization invariance loss (Section 12)."
+    },
+    {
+      "authors": "Christian Goodbrake",
+      "year": 2023,
+      "title": "Unnatural Algorithms in Machine Learning",
+      "venue": "arXiv:2312.04739v1",
+      "url": "https://arxiv.org/abs/2312.04739v1",
+      "http_status": 200,
+      "relevance": "Examines small-learning-rate reparameterization invariance breaking of discrete natural gradient algorithms."
+    }
+  ],
+  "theorem_novelty": {
+    "theorem_1_exact_damped_ngd_ggn_pep_frontiers_and_ldlt_certificates": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "KNOWN core: Taylor-Hendrickx-Glineur (arXiv:1705.04398v4, Theorems 2.1, 3.1, and 3.3) already proves the sharp rate rho(eta; m, M)^{2K}, quadratic equality cases, and the exact three smooth-interpolation multipliers (rho, 1-rho, rho*(1-rho)) when the nonsmooth term is zero. Amari (1998) and Martens (2020, Sections 9-10) establish damped NGD/GGN.",
+      "novel_contribution": "Transfers the known THG rate and multipliers via the P_lambda-isometric change of coordinates under alpha*F <= H <= beta*F, deriving the damped relative curvature bounds m_lambda, M_lambda, monotonic condition-number interpolation law, unit-step stabilization condition (lambda >= 0 and lambda > f_max*(beta/2 - 1)), and explicit rank-1 (off-minimax distance) and rank-2 (objective) symbolic rational LDL^T Gram representations over Q[m_lambda, M_lambda, eta].",
+      "claim_verdicts": {
+        "1a_damped_curvature_sandwich_and_monotonic_kappa": "NEW",
+        "1b_sharp_rate_and_thg_multipliers": "KNOWN",
+        "1b_explicit_symbolic_gram_factorizations": "PARTIAL_OVERLAP",
+        "1d_unit_step_damping_stabilization_threshold": "NEW"
+      }
+    },
+    "theorem_2_exact_empirical_fisher_rebound_ceilings_and_phase_transitions": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "KNOWN core: Kunstner-Balles-Hennig (arXiv:1905.12558v3; NeurIPS 2019 as Kunstner-Hennig-Balles) already gives the EF covariance decomposition (Eq. 18), inverse-gradient scaling and curvature distortions (Section 4.3), and the small-step/oscillation tradeoff (Appendix E); Martens (2020, Section 11) analyzes EF limitations; Gustafson (1968) / Kantorovich gives the sharp operator-angle constant.",
+      "novel_contribution": "Derives the universal model-agnostic Sherman-Morrison block-PD LDL^T per-step decrease ceiling L(theta_k) - L(theta_{k+1}) < eta and Omega(||e_0||_H^2 / eta) stagnation wall, completes the exact 1D damped EF period-2 bifurcation diagram across A = eta*h/lambda (both symmetric cycles on A > 2 with super-attracting {+-1/8} at A = 8/3 and asymmetric cycles uv = 1, (u+v)^2 = A on A > 4 with multiplier 9 - 2A, super-attracting on Q(sqrt(2)) at A = 9/2), verifies the anisotropic alignment minimizer g prop (a^2*r1, b^2*r2), and gives finite-e_0 rational witnesses where EF strictly beats minimax GD.",
+      "claim_verdicts": {
+        "2a_ef_covariance_decomposition_and_inverse_scaling": "KNOWN",
+        "2a_universal_sherman_morrison_per_step_ceiling": "NEW",
+        "2b_complete_1d_symmetric_and_asymmetric_period2_diagram": "NEW",
+        "2c_kantorovich_operator_angle_constant": "KNOWN",
+        "2c_finite_step_ef_beats_minimax_gd_witness": "NEW"
+      }
+    },
+    "theorem_3_exact_kfac_correlation_instability_wall_and_ekfac_frontier": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "KNOWN core: Martens and Grosse (2015, Sections 3-4) introduce K-FAC and factored damping; George et al. (arXiv:1806.03884v2, Appendix A.1 Lemma 1 and Theorem 2) prove Frobenius optimality of EKFAC and explicitly caution that it supplies no preconditioning guarantee.",
+      "novel_contribution": "Constructs zero-mean true-Fisher linear-Gaussian realizations proving the exact 4x4 K-FAC Pearson-correlation instability threshold rho_crit(q1) = q1/(1-q1), additive/factored damping thresholds, the exact 4x4 EKFAC spectral improvement frontier (kappa_EKFAC = (1+c)/(1-c) while K-FAC diverges for delta < 1/2 and large r), and the exact p >= 3 off-diagonal EKFAC divergence wall c > 1/(p-1) with explicit 9x9 pivoted LDL^T certificates.",
+      "claim_verdicts": {
+        "3_kfac_and_ekfac_frobenius_optimality_and_caveat": "KNOWN",
+        "3a_exact_4x4_kfac_correlation_instability_threshold": "NEW",
+        "3b_exact_4x4_ekfac_improvement_frontier": "NEW",
+        "3c_exact_p3_ekfac_off_diagonal_divergence_wall": "NEW"
+      }
+    },
+    "theorem_4_exact_discrete_reparameterization_breaking_and_bifurcations": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "KNOWN core: Amari (1998) establishes continuous-time invariance; Martens (2020, Section 12) and Goodbrake (2023) analyze finite-step invariance loss; May (1976) establishes classical logistic-map dynamics x_{k+1} = (1+eta)*x_k*(1-x_k).",
+      "novel_contribution": "Constructs the explicit global C^infinity rational diffeomorphism phi_eps(theta) = theta/(1+theta^2) + eps*theta proving exact strictly attracting Q(sqrt(3)) period-2 cycles {+-sqrt(3)} with multiplier (1-eta)^2 for every real eta in (0, 2) (super-attracting at eta = 1, eps = 1/2), pure rational period-2 cycles {-2, +2} at eta = 1 and eta = 2/15, the discrete-NGD reciprocal-chart realization of the logistic map with exact 1-step survival set (0, 1 + 1/eta), and exact non-quadratic NGD vs GD vs cubic-convergent Newton bifurcations.",
+      "claim_verdicts": {
+        "4b_classical_logistic_map_dynamics": "KNOWN",
+        "4b_reciprocal_chart_ngd_logistic_realization": "PARTIAL_OVERLAP",
+        "4a_global_rational_diffeomorphism_attracting_cycles_all_eta": "NEW",
+        "4c_exact_nonquadratic_ngd_gd_newton_bifurcations": "NEW"
+      }
+    },
+    "theorem_5_exact_complete_rational_multiway_separations": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "Prior work (Amari 1998, Martens 2020, Kunstner et al. 2019, Martens-Grosse 2015) documents qualitative pairwise contrasts (e.g. NGD vs GD, true Fisher vs empirical Fisher, NGD vs GGN on non-canonical losses).",
+      "novel_contribution": "Assembles a unified 22-direction zero-float rational suite separating all 10 unordered pairs among {Exact-NGD, EF, K-FAC, GGN, GD} plus Exact-NGD vs Newton in both directions with directly executed statistical/composite models, including the 6-channel Gaussian NLS composite model M_6(M) for K-FAC >> NGD/GGN, the M^4 correlated-scale isotropic GD/EF >> K-FAC witness, and exact Exponential-mean / Cauchy NGD != GGN witnesses.",
+      "claim_verdicts": {
+        "5_qualitative_pairwise_contrasts": "PARTIAL_OVERLAP",
+        "5_explicit_22_direction_direct_rational_witness_suite": "NEW"
+      }
+    }
+  },
+  "sweep_log": [
+    {
+      "angle": "A",
+      "venue": "arXiv",
+      "query": "natural gradient / empirical fisher / K-FAC / EKFAC / Gauss-Newton / PEP exact convergence",
+      "date": "2026-12-07",
+      "status": "completed",
+      "result_count": 15,
+      "screened_count": 15,
+      "exclusion_notes": "Screened 15 versioned arXiv primary records including Taylor-Hendrickx-Glineur 1705.04398v4 (credited KNOWN for Theorem 1 rate/multipliers), Kunstner-Balles-Hennig 1905.12558v3 (credited KNOWN for EF Eq. 18, Sec. 4.3, App. E), George et al. 1806.03884v2 (credited KNOWN for App. A.1 Lem. 1/Thm. 2), Martens-Grosse 1503.05671v7, Martens 1412.1193v11, Cai et al. 1905.11675v2 (8 authors), Zhang et al. 1905.10961v2, and Goodbrake 2312.04739v1."
+    },
+    {
+      "angle": "B",
+      "venue": "Citation graphs (OpenAlex / Semantic Scholar / Crossref)",
+      "query": "Forward citation traversal from Amari 1998, Martens-Grosse 2015, Kunstner 2019, George 2018",
+      "date": "2026-12-07",
+      "status": "blocked",
+      "result_count": 0,
+      "screened_count": 0,
+      "exclusion_notes": "Semantic Scholar Graph API and OpenAlex search returned HTTP 429 rate limits without API keys; citation-count snapshots alone do not constitute a forward-citation traversal, so Angle B is honestly marked blocked."
+    },
+    {
+      "angle": "C",
+      "venue": "GitHub (PEPit and AutoLyap)",
+      "query": "File tree inspection of PerformanceEstimation/PEPit and AutoLyap/AutoLyap plus gradient_descent.py",
+      "date": "2026-12-07",
+      "status": "completed",
+      "result_count": 680,
+      "screened_count": 680,
+      "exclusion_notes": "Inspected full file trees of PerformanceEstimation/PEPit (299 files) and AutoLyap/AutoLyap (381 files) plus gradient_descent.py (which covers smooth convex objective gap from initial distance bound); zero files implement NGD, EF, K-FAC, EKFAC, or GGN PEP certificates."
+    },
+    {
+      "angle": "D",
+      "venue": "Domain databases and trackers (Zenodo / aiXiv)",
+      "query": "Zenodo keyword sample and aiXiv check",
+      "date": "2026-12-07",
+      "status": "blocked",
+      "result_count": 4,
+      "screened_count": 4,
+      "exclusion_notes": "Only 4 top Zenodo records were sampled out of large keyword hit sets and aiXiv was unreachable; therefore Angle D is honestly marked blocked rather than exhaustively completed."
+    },
+    {
+      "angle": "E",
+      "venue": "Primary proceedings and DOI metadata (JMLR, PMLR, NeurIPS, DOI)",
+      "query": "Direct HTTP 200 verification of JMLR, PMLR, NeurIPS, and DOI primary publications",
+      "date": "2026-12-07",
+      "status": "completed",
+      "result_count": 11,
+      "screened_count": 11,
+      "exclusion_notes": "Directly verified 11 primary published editions on JMLR (Martens 2020), PMLR (Martens-Grosse 2015), NeurIPS (Bernacchia 2018, George 2018, Kunstner 2019, Zhang 2019), and DOI/Nature/AMS/Math.Program./Neural Comput. (Amari 1998, Gustafson 1968, May 1976, Schraudolph 2002, Taylor-Hendrickx-Glineur 2017)."
+    }
+  ],
+  "evidence": [
+    {
+      "venue": "A",
+      "id": "arxiv_1705_04398",
+      "anchor_id": "taylor_hendrickx_glineur_2017_pg",
+      "url": "https://arxiv.org/abs/1705.04398v4",
+      "http_status": 200,
+      "summary": "Taylor, Hendrickx, and Glineur (2017, arXiv:1705.04398v4), Exact worst-case convergence rates of the proximal gradient method for composite convex minimization.",
+      "notes": "Theorems 2.1, 3.1, and 3.3 directly establish the sharp rate rho(eta; m, M)^{2K}, quadratic equality cases, and the three smooth-interpolation multipliers (rho, 1-rho, rho*(1-rho)) credited as KNOWN in Theorem 1."
+    },
+    {
+      "venue": "A",
+      "id": "arxiv_1503_05671",
+      "anchor_id": "martens_grosse_2015",
+      "url": "https://arxiv.org/abs/1503.05671v7",
+      "http_status": 200,
+      "summary": "Martens and Grosse (2015, arXiv:1503.05671v7, ICML 2015), Optimizing Neural Networks with Kronecker-factored Approximate Curvature.",
+      "notes": "Defines K-FAC A x S approximation (Section 3, Eq. 9) and factored damping; does not derive exact correlation-threshold instability walls or rational LDL^T spectral distortion ceilings."
+    },
+    {
+      "venue": "A",
+      "id": "arxiv_1412_1193",
+      "anchor_id": "martens_2020",
+      "url": "https://arxiv.org/abs/1412.1193v11",
+      "http_status": 200,
+      "summary": "Martens (2014/2020, arXiv:1412.1193v11, JMLR 2020), New Insights and Perspectives on the Natural Gradient Method.",
+      "notes": "Unifies NGD, GGN (Section 9.2), damping (Section 10), empirical Fisher (Section 11), and finite-step invariance loss (Section 12)."
+    },
+    {
+      "venue": "A",
+      "id": "arxiv_1905_12558",
+      "anchor_id": "kunstner_hennig_balles_2019",
+      "url": "https://arxiv.org/abs/1905.12558v3",
+      "http_status": 200,
+      "summary": "Kunstner, Balles, and Hennig (2019, arXiv:1905.12558v3; NeurIPS 2019 as Kunstner, Hennig, and Balles), Limitations of the Empirical Fisher Approximation for Natural Gradient Descent.",
+      "notes": "Establishes EF covariance decomposition (Eq. 18), inverse-gradient scaling and distortions (Section 4.3), and the small-step/oscillation tradeoff (Appendix E), credited as KNOWN and sharpened in Theorem 2."
+    },
+    {
+      "venue": "A",
+      "id": "arxiv_1806_03884",
+      "anchor_id": "george_et_al_2018",
+      "url": "https://arxiv.org/abs/1806.03884v2",
+      "http_status": 200,
+      "summary": "George, Laurent, Bouthillier, Ballas, and Vincent (2018, arXiv:1806.03884v2, NeurIPS 2018), Fast Approximate Natural Gradient Descent in a Kronecker-factored Eigenbasis.",
+      "notes": "Proves Frobenius optimality of EKFAC in Appendix A.1 Lemma 1 and Theorem 2 and explicitly cautions that it supplies no preconditioning guarantee."
+    },
+    {
+      "venue": "A",
+      "id": "arxiv_1905_10961",
+      "anchor_id": "zhang_martens_grosse_2019",
+      "url": "https://arxiv.org/abs/1905.10961v2",
+      "http_status": 200,
+      "summary": "Zhang, Martens, and Grosse (2019, arXiv:1905.10961v2, NeurIPS 2019), Fast Convergence of Natural Gradient Descent for Overparameterized Neural Networks.",
+      "notes": "Proves fast linear convergence of NGD and K-FAC for wide networks under NTK-like assumptions; does not establish exact finite-d K-FAC correlation instability thresholds."
+    },
+    {
+      "venue": "A",
+      "id": "arxiv_1905_11675",
+      "anchor_id": "cai_et_al_2019",
+      "url": "https://arxiv.org/abs/1905.11675v2",
+      "http_status": 200,
+      "summary": "Cai, Gao, Hou, Chen, Wang, He, Zhang, and Wang (2019, arXiv:1905.11675v2), Gram-Gauss-Newton Method: Learning Overparameterized Neural Networks for Regression Problems.",
+      "notes": "Studies GGN convergence on overparameterized least squares (all 8 authors listed); does not treat non-canonical NGD vs GGN separations."
+    },
+    {
+      "venue": "A",
+      "id": "arxiv_1301_3584",
+      "url": "https://arxiv.org/abs/1301.3584v7",
+      "http_status": 200,
+      "summary": "Pascanu and Bengio (2013/2014, arXiv:1301.3584v7, ICLR 2014), Revisiting Natural Gradient for Deep Networks.",
+      "notes": "Connects natural gradient to Hessian-Free and Krylov subspace methods; no exact PEP or rational LDL^T bounds."
+    },
+    {
+      "venue": "A",
+      "id": "arxiv_1303_0818",
+      "url": "https://arxiv.org/abs/1303.0818v5",
+      "http_status": 200,
+      "summary": "Ollivier (2013/2015, arXiv:1303.0818v5), Riemannian metrics for neural networks I: feedforward networks.",
+      "notes": "Studies quasi-diagonal and unit-wise Riemannian metrics and continuous-time invariance; does not construct finite-step discrete diffeomorphism limit cycles."
+    },
+    {
+      "venue": "A",
+      "id": "arxiv_1808_07172",
+      "url": "https://arxiv.org/abs/1808.07172v1",
+      "http_status": 200,
+      "summary": "Amari, Karakida, and Oizumi (2018, arXiv:1808.07172v1), Fisher Information and Natural Gradient Learning of Random Deep Networks.",
+      "notes": "Computes asymptotic spectral distributions of Fisher matrices in random wide networks; orthogonal to our exact rational worst-case frontiers."
+    },
+    {
+      "venue": "A",
+      "id": "arxiv_2010_00879",
+      "url": "https://arxiv.org/abs/2010.00879v3",
+      "http_status": 200,
+      "summary": "Karakida and Osawa (2020, arXiv:2010.00879v3, NeurIPS 2020), Understanding Approximate Fisher Information for Fast Convergence of Natural Gradient Descent in Wide Neural Networks.",
+      "notes": "Analyzes K-FAC and diagonal Fisher in mean-field wide limits; does not give exact finite-dimensional correlation instability thresholds or EKFAC off-diagonal divergence walls."
+    },
+    {
+      "venue": "A",
+      "id": "arxiv_2201_12250",
+      "url": "https://arxiv.org/abs/2201.12250v2",
+      "http_status": 200,
+      "summary": "Benzing (2022, arXiv:2201.12250v2), Gradient Descent on Neurons and its Link to Approximate Second-Order Optimization.",
+      "notes": "Relates K-FAC to neuron-wise gradient descent without exact PEP frontiers or multi-way rational separations."
+    },
+    {
+      "venue": "A",
+      "id": "arxiv_2311_00636",
+      "url": "https://arxiv.org/abs/2311.00636v2",
+      "http_status": 200,
+      "summary": "Eschenhagen, Immer, Turner, Schneider, and Hennig (2023, arXiv:2311.00636v2, NeurIPS 2023), Kronecker-Factored Approximate Curvature for Modern Neural Network Architectures.",
+      "notes": "Extends K-FAC to weight-sharing architectures; does not derive exact rational K-FAC/EKFAC instability walls."
+    },
+    {
+      "venue": "A",
+      "id": "arxiv_2312_04739",
+      "url": "https://arxiv.org/abs/2312.04739v1",
+      "http_status": 200,
+      "summary": "Goodbrake (2023, arXiv:2312.04739v1), Unnatural Algorithms in Machine Learning.",
+      "notes": "Discusses finite-step invariance failure in natural gradient methods without constructing global rational diffeomorphisms with exact attracting Q(sqrt(3)) limit cycles for every real eta in (0, 2)."
+    },
+    {
+      "venue": "A",
+      "id": "arxiv_2406_06420",
+      "url": "https://arxiv.org/abs/2406.06420v2",
+      "http_status": 200,
+      "summary": "Wu, Yu, Zhang, and Woodland (2024, arXiv:2406.06420v2), An Improved Empirical Fisher Approximation for Natural Gradient Descent.",
+      "notes": "Proposes empirical Fisher variance adjustments; does not prove our Theorem 2 exact rebound ceilings or symmetric/asymmetric period-2 bifurcations."
+    },
+    {
+      "venue": "A",
+      "id": "arxiv_2504_19259",
+      "url": "https://arxiv.org/abs/2504.19259v2",
+      "http_status": 200,
+      "summary": "Datar and Ay (2025, arXiv:2504.19259v2), Convergence Properties of Natural Gradient Descent for Minimizing KL Divergence.",
+      "notes": "Analyzes discrete-time NGD on KL divergence without global diffeomorphism limit-cycle constructions."
+    },
+    {
+      "venue": "C",
+      "id": "github_pepit_tree",
+      "url": "https://github.com/PerformanceEstimation/PEPit",
+      "http_status": 200,
+      "summary": "Live GitHub tree inspection of PerformanceEstimation/PEPit (master branch, 299 files) on 2026-12-07 found 0 files matching natural, fisher, kfac, ekfac, gauss_newton, or ggn.",
+      "notes": "Confirms PEPit contains no NGD, empirical Fisher, K-FAC, EKFAC, or GGN worst-case PEP modules."
+    },
+    {
+      "venue": "C",
+      "id": "github_pepit_gd_reference",
+      "url": "https://github.com/PerformanceEstimation/PEPit/blob/master/PEPit/examples/unconstrained_convex_minimization/gradient_descent.py",
+      "http_status": 200,
+      "summary": "Live inspection of PerformanceEstimation/PEPit gradient_descent.py confirmed it covers the smooth convex objective gap from an initial distance bound.",
+      "notes": "Distinct from our smooth strongly convex damped Fisher-curvature mismatch PEP setting in Theorem 1 (which directly credits Taylor-Hendrickx-Glineur arXiv:1705.04398v4)."
+    },
+    {
+      "venue": "C",
+      "id": "github_autolyap_tree",
+      "url": "https://github.com/AutoLyap/AutoLyap",
+      "http_status": 200,
+      "summary": "Live GitHub tree inspection of AutoLyap/AutoLyap (main branch, 381 files) on 2026-12-07 found 0 files matching natural, fisher, kfac, ekfac, gauss_newton, or ggn.",
+      "notes": "Confirms AutoLyap has no automated Lyapunov certificates for NGD, EF, K-FAC, or GGN."
+    },
+    {
+      "venue": "E",
+      "id": "doi_amari_1998",
+      "anchor_id": "amari_1998",
+      "url": "https://doi.org/10.1162/089976698300017746",
+      "http_status": 200,
+      "summary": "Primary DOI record for Amari (Neural Computation 1998): Crossref 2161 citations, OpenAlex W1970789124 4038 citations, OpenCitations 2095 citations (verified 2026-12-07).",
+      "notes": "Foundational natural gradient anchor establishing Riemannian steepest descent and continuous-time parameterization invariance."
+    },
+    {
+      "venue": "E",
+      "id": "doi_thg_2017",
+      "anchor_id": "taylor_hendrickx_glineur_2017",
+      "url": "https://doi.org/10.1007/s10107-016-1009-3",
+      "http_status": 200,
+      "summary": "Primary DOI record for Taylor, Hendrickx, and Glineur (Math. Program. 2017): Crossref 134 citations, OpenAlex W1962121538 363 citations, OpenCitations 118 citations (verified 2026-12-07).",
+      "notes": "Provides the exact F_{mu,L} interpolation inequalities (Theorem 4) underlying Theorem 1."
+    },
+    {
+      "venue": "E",
+      "id": "doi_schraudolph_2002",
+      "anchor_id": "schraudolph_2002",
+      "url": "https://doi.org/10.1162/08997660260028683",
+      "http_status": 200,
+      "summary": "Primary DOI record for Schraudolph (Neural Computation 2002): Crossref 158 citations, OpenAlex W2130984546 461 citations, OpenCitations 166 citations (verified 2026-12-07).",
+      "notes": "Primary GGN reference defining curvature-matrix-vector products for composite losses."
+    },
+    {
+      "venue": "E",
+      "id": "doi_gustafson_1968",
+      "anchor_id": "gustafson_1968",
+      "url": "https://doi.org/10.1090/S0002-9904-1968-11974-3",
+      "http_status": 200,
+      "summary": "Primary DOI record for Gustafson (Bull. AMS 1968, 74(3):488-492), The angle of an operator and positive operator products.",
+      "notes": "Classical Kantorovich/operator-angle sharp alignment bound credited as KNOWN in Theorem 2 Part 3."
+    },
+    {
+      "venue": "E",
+      "id": "doi_may_1976",
+      "anchor_id": "may_1976",
+      "url": "https://doi.org/10.1038/261459a0",
+      "http_status": 200,
+      "summary": "Primary DOI record for May (Nature 1976, 261:459-467), Simple mathematical models with very complicated dynamics.",
+      "notes": "Classical logistic-map dynamics credited as KNOWN in Theorem 4 Part 2 (reciprocal-chart NGD realization)."
+    },
+    {
+      "venue": "E",
+      "id": "neurips_bernacchia_2018",
+      "anchor_id": "bernacchia_2018",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2018/hash/7f018eb7b301a66658931cb8a93fd6e8-Abstract.html",
+      "http_status": 200,
+      "summary": "Primary NeurIPS 2018 record for Bernacchia, Lengyel, and Hennequin (2018), Exact natural gradient in deep linear networks and its application to the nonlinear case.",
+      "notes": "Exact deep-linear NGD analysis in continuous time, contrasted with our discrete-time finite-step frontiers."
+    },
+    {
+      "venue": "E",
+      "id": "jmlr_martens_2020",
+      "url": "https://jmlr.org/papers/v21/17-678.html",
+      "http_status": 200,
+      "summary": "Primary JMLR proceedings record for James Martens (JMLR 2020, Vol. 21, No. 146, pp. 1-76), New Insights and Perspectives on the Natural Gradient Method.",
+      "notes": "Canonical primary source for NGD vs GGN non-canonical differences (Section 9.2), damping (Section 10), empirical Fisher (Section 11), and invariance (Section 12)."
+    },
+    {
+      "venue": "E",
+      "id": "pmlr_martens_grosse_2015",
+      "url": "https://proceedings.mlr.press/v37/martens15.html",
+      "http_status": 200,
+      "summary": "Primary PMLR proceedings record for James Martens and Roger Grosse (ICML 2015, PMLR 37:2408-2417), Optimizing Neural Networks with Kronecker-factored Approximate Curvature.",
+      "notes": "Canonical primary source for K-FAC (Theorem 3 and Theorem 5)."
+    },
+    {
+      "venue": "E",
+      "id": "neurips_kunstner_2019",
+      "url": "https://papers.nips.cc/paper_files/paper/2019/hash/46a558d97954d0692411c861cf78ef79-Abstract.html",
+      "http_status": 200,
+      "summary": "Primary NeurIPS 2019 record for Kunstner, Hennig, and Balles (2019), Limitations of the Empirical Fisher Approximation for Natural Gradient Descent.",
+      "notes": "Canonical primary NeurIPS edition (note author order Kunstner, Hennig, Balles vs. arXiv v3 order Kunstner, Balles, Hennig)."
+    },
+    {
+      "venue": "E",
+      "id": "neurips_george_2018",
+      "url": "https://papers.nips.cc/paper_files/paper/2018/hash/48000647b315f6f00f913caa757a70b3-Abstract.html",
+      "http_status": 200,
+      "summary": "Primary NeurIPS 2018 record for George et al. (2018), Fast Approximate Natural Gradient Descent in a Kronecker-factored Eigenbasis.",
+      "notes": "Canonical primary NeurIPS record for EKFAC analyzed in Theorem 3."
+    },
+    {
+      "venue": "E",
+      "id": "neurips_zhang_2019",
+      "url": "https://papers.nips.cc/paper_files/paper/2019/hash/1da546f25222c1ee710cf7e2f7a3ff0c-Abstract.html",
+      "http_status": 200,
+      "summary": "Primary NeurIPS 2019 record for Zhang, Martens, and Grosse (2019), Fast Convergence of Natural Gradient Descent for Over-Parameterized Neural Networks.",
+      "notes": "Canonical primary source for NGD/K-FAC over-parameterized convergence theory."
+    }
+  ],
+  "unresolved_gaps": [
+    "Angle B (forward citation graph traversal): Semantic Scholar Graph API and OpenAlex search returned HTTP 429 rate limits without API keys; citation-count snapshots do not replace a full forward-citation sweep, so Angle B is explicitly recorded in angles_blocked.",
+    "Angle D (domain databases and preprint trackers): Only 4 top Zenodo records were sampled out of large keyword result sets and aiXiv was unreachable; therefore Angle D is explicitly recorded in angles_blocked.",
+    "Paywalled publisher PDFs for journal articles (Amari 1998, Gustafson 1968, May 1976, Schraudolph 2002, Taylor-Hendrickx-Glineur 2017) were audited via DOI/Crossref metadata and open arXiv/proceedings editions; novelty subclaims remain provisional with respect to unindexed or paywalled technical reports."
+  ],
+  "recall_caveat": "Angles A (versioned arXiv), C (GitHub PEPit and AutoLyap), and E (JMLR, PMLR, NeurIPS, DOI primary records) were completed on 2026-12-07; Angles B (forward citation graphs) and D (exhaustive domain databases/aiXiv) were blocked by rate limits/unavailability. Accordingly, all novelty classifications are provisional with respect to unsearched citation graphs and paywalled monographs."
+}

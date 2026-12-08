@@ -2,7 +2,7 @@
 
 Consolidated repository of standalone exact-arithmetic (`Fraction`, quotient-field, and symbolic `LDL^T`) Lyapunov proofs, Performance Estimation Problem (PEP) convergence frontiers, counterexamples, and COLT open-problem certificates. Each subdirectory preserves its full original Git history and standalone `./verify.sh`.
 
-**Total imported modules:** 112
+**Total imported modules:** 113
 
 | Folder | Files | `verify.sh` | Source Commit | Summary |
 | :--- | ---: | :---: | :--- | :--- |
@@ -118,6 +118,7 @@ Consolidated repository of standalone exact-arithmetic (`Fraction`, quotient-fie
 | [`zero-sum-game-sample-complexity-colt2025/`](./zero-sum-game-sample-complexity-colt2025) | 6 | yes | `afd4df30b8` | Resolution and zero-float verifier for Maiti (COLT 2025): Optimal Instance-Dependent Sample Complexity for Zero-Sum Matrix Games |
 | [`zeroth-order-finite-difference-exact-pep-frontiers`](zeroth-order-finite-difference-exact-pep-frontiers/) | Zeroth-Order & Finite-Difference Optimization | `proof.pdf` | `1,742` |
 | [kaczmarz-randomized-greedy-block-exact-pep-frontiers](./kaczmarz-randomized-greedy-block-exact-pep-frontiers/) | Randomized, Over-Relaxed, Extended, Greedy/Motzkin, & Block Kaczmarz Exact Frontiers | [`proof.pdf`](./kaczmarz-randomized-greedy-block-exact-pep-frontiers/proof.pdf) | `./verify.sh` (2,059 checks) |
+| [natural-gradient-kfac-empirical-fisher-exact-pep-frontiers](./natural-gradient-kfac-empirical-fisher-exact-pep-frontiers/) | Natural Gradient (NGD), GGN, Empirical Fisher, K-FAC, & EKFAC Exact Frontiers | [`proof.pdf`](./natural-gradient-kfac-empirical-fisher-exact-pep-frontiers/proof.pdf) | `./verify.sh` (895 checks) |
 
 ## Quick Integrity Check
 
