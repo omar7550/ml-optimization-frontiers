@@ -1,0 +1,485 @@
+{
+  "schema_version": "step0-prior-art-v2",
+  "sweep_date": "2026-12-07",
+  "problem_slug": "zeroth_order_finite_difference_exact_frontiers",
+  "problem_title": "Exact Finite-Dimension Contraction Frontiers, Rotation Phase Transitions, Central-vs-Forward Bias and Non-Quadratic Period-2 Collapse, Effective-Rank Spectral Adaptation, Noisy Smoothing Ceilings, and Complete 20-Pair Separations for Zeroth-Order Optimization",
+  "exact_match": false,
+  "verdict": "PARTIAL_OVERLAP",
+  "angles_completed": ["A", "C", "E"],
+  "angles_blocked": ["B", "D"],
+  "no_exact_duplicate_found_in_searched_sources": true,
+  "primary_anchors": [
+    {
+      "id": "nesterov_spokoiny_2017",
+      "authors": "Yurii Nesterov and Vladimir Spokoiny",
+      "year": 2017,
+      "title": "Random Gradient-Free Minimization of Convex Functions",
+      "venue": "Foundations of Computational Mathematics, Vol. 17, pp. 527-566",
+      "doi": "10.1007/s10208-015-9296-2",
+      "openalex_id": "https://openalex.org/W2149479912",
+      "url": "https://doi.org/10.1007/s10208-015-9296-2",
+      "openalex_citations_verified_2026_12_07": 1470,
+      "opencitations_verified_2026_12_07": 569
+    },
+    {
+      "id": "spall_1992",
+      "authors": "James C. Spall",
+      "year": 1992,
+      "title": "Multivariate Stochastic Approximation Using a Simultaneous Perturbation Gradient Approximation",
+      "venue": "IEEE Transactions on Automatic Control, Vol. 37, No. 3, pp. 332-341",
+      "doi": "10.1109/9.119632",
+      "openalex_id": "https://openalex.org/W2124289529",
+      "url": "https://doi.org/10.1109/9.119632",
+      "openalex_citations_verified_2026_12_07": 2978,
+      "opencitations_verified_2026_12_07": 1778
+    },
+    {
+      "id": "duchi_jordan_wainwright_wibisono_2015",
+      "authors": "John C. Duchi, Michael I. Jordan, Martin J. Wainwright, and Andre Wibisono",
+      "year": 2015,
+      "title": "Optimal Rates for Zero-Order Convex Optimization: The Power of Two Function Evaluations",
+      "venue": "IEEE Transactions on Information Theory, Vol. 61, No. 5, pp. 2788-2806 (arXiv:1312.2139v2)",
+      "doi": "10.1109/TIT.2015.2409256",
+      "arxiv_id": "1312.2139v2",
+      "openalex_id": "https://openalex.org/W2171830216",
+      "url": "https://arxiv.org/abs/1312.2139v2",
+      "openalex_citations_verified_2026_12_07": 705,
+      "opencitations_verified_2026_12_07": 260
+    },
+    {
+      "id": "ghadimi_lan_2013",
+      "authors": "Saeed Ghadimi and Guanghui Lan",
+      "year": 2013,
+      "title": "Stochastic First- and Zeroth-Order Methods for Nonconvex Stochastic Programming",
+      "venue": "SIAM Journal on Optimization, Vol. 23, No. 4, pp. 2341-2368 (arXiv:1309.5549v1)",
+      "doi": "10.1137/120880811",
+      "arxiv_id": "1309.5549v1",
+      "openalex_id": "https://openalex.org/W2963470657",
+      "url": "https://arxiv.org/abs/1309.5549v1",
+      "openalex_citations_verified_2026_12_07": 2216,
+      "opencitations_verified_2026_12_07": 680
+    },
+    {
+      "id": "malladi_et_al_2023_mezo",
+      "authors": "Sadhika Malladi, Tianyu Gao, Eshaan Nichani, Alex Damian, Jason D. Lee, Danqi Chen, and Sanjeev Arora",
+      "year": 2023,
+      "title": "Fine-Tuning Language Models with Just Forward Passes",
+      "venue": "Advances in Neural Information Processing Systems 36 (NeurIPS 2023, arXiv:2305.17333v3)",
+      "arxiv_id": "2305.17333v3",
+      "url": "https://arxiv.org/abs/2305.17333v3"
+    },
+    {
+      "id": "kiefer_wolfowitz_1952",
+      "authors": "J. Kiefer and J. Wolfowitz",
+      "year": 1952,
+      "title": "Stochastic Estimation of the Maximum of a Regression Function",
+      "venue": "The Annals of Mathematical Statistics, Vol. 23, No. 3, pp. 462-466",
+      "doi": "10.1214/aoms/1177729392",
+      "openalex_id": "https://openalex.org/W2009797711",
+      "url": "https://doi.org/10.1214/aoms/1177729392",
+      "openalex_citations_verified_2026_12_07": 2781,
+      "crossref_citations_verified_2026_12_07": 1637,
+      "opencitations_verified_2026_12_07": 1604
+    },
+    {
+      "id": "shamir_2017",
+      "authors": "Ohad Shamir",
+      "year": 2017,
+      "title": "An Optimal Algorithm for Bandit and Zero-Order Convex Optimization with Two-Point Feedback",
+      "venue": "Journal of Machine Learning Research, Vol. 18, No. 52, pp. 1-11 (arXiv:1507.08752v1)",
+      "arxiv_id": "1507.08752v1",
+      "url": "https://arxiv.org/abs/1507.08752v1"
+    },
+    {
+      "id": "taylor_bach_2019",
+      "authors": "Adrien Taylor and Francis Bach",
+      "year": 2019,
+      "title": "Stochastic first-order methods: non-asymptotic and computer-aided analyses via potential functions",
+      "venue": "Proceedings of COLT 2019, PMLR Vol. 99, pp. 2934-2992 (arXiv:1902.00947v2)",
+      "arxiv_id": "1902.00947v2",
+      "url": "https://arxiv.org/abs/1902.00947v2"
+    },
+    {
+      "id": "lam_li_zhang_2021",
+      "authors": "Henry Lam, Haidong Li, and Xuhui Zhang",
+      "year": 2021,
+      "title": "Minimax Efficient Finite-Difference Stochastic Gradient Estimators Using Black-Box Function Evaluations",
+      "venue": "Operations Research Letters, Vol. 49, No. 1, pp. 40-47 (arXiv:2007.04443v2)",
+      "doi": "10.1016/j.orl.2020.10.013",
+      "arxiv_id": "2007.04443v2",
+      "url": "https://arxiv.org/abs/2007.04443v2"
+    },
+    {
+      "id": "feng_wang_2023",
+      "authors": "Yasong Feng and Tianyu Wang",
+      "year": 2023,
+      "title": "Stochastic zeroth-order gradient and Hessian estimators: variance reduction and refined bias bounds",
+      "venue": "Information and Inference: A Journal of the IMA, Vol. 12, No. 3, pp. 1514-1545",
+      "doi": "10.1093/imaiai/iaad014",
+      "url": "https://doi.org/10.1093/imaiai/iaad014"
+    },
+    {
+      "id": "berahas_cao_choromanski_scheinberg_2022",
+      "authors": "Albert S. Berahas, Liyuan Cao, Krzysztof Choromanski, and Katya Scheinberg",
+      "year": 2022,
+      "title": "A Theoretical and Empirical Comparison of Gradient Approximations in Derivative-Free Optimization",
+      "venue": "Foundations of Computational Mathematics, Vol. 22, No. 2, pp. 507-560 (arXiv:1905.01332v5)",
+      "doi": "10.1007/s10208-021-09513-z",
+      "arxiv_id": "1905.01332v5",
+      "openalex_id": "https://openalex.org/W2943305848",
+      "url": "https://arxiv.org/abs/1905.01332v5",
+      "openalex_citations_verified_2026_12_07": 282,
+      "crossref_citations_verified_2026_12_07": 113,
+      "opencitations_verified_2026_12_07": 100
+    },
+    {
+      "id": "kozak_molinari_rosasco_tenorio_villa_2023",
+      "authors": "David Kozak, Cesare Molinari, Lorenzo Rosasco, Luis Tenorio, and Silvia Villa",
+      "year": 2023,
+      "title": "Zeroth Order Optimization with Orthogonal Random Directions",
+      "venue": "Mathematical Programming, Vol. 199, pp. 1179-1219 (arXiv:2107.03941v2)",
+      "arxiv_id": "2107.03941v2",
+      "url": "https://arxiv.org/abs/2107.03941v2"
+    },
+    {
+      "id": "ren_tang_li_2023",
+      "authors": "Zhaolin Ren, Yujie Tang, and Na Li",
+      "year": 2023,
+      "title": "Escaping Saddle Points in Zeroth-Order Optimization: the Power of Two-Point Estimators",
+      "venue": "Proceedings of ICML 2023 (arXiv:2209.13555v3)",
+      "arxiv_id": "2209.13555v3",
+      "url": "https://arxiv.org/abs/2209.13555v3"
+    },
+    {
+      "id": "taylor_hendrickx_glineur_2017",
+      "authors": "Adrien B. Taylor, Julien M. Hendrickx, and Francois Glineur",
+      "year": 2017,
+      "title": "Smooth Strongly Convex Interpolation and Exact Worst-Case Performance of First-Order Methods",
+      "venue": "Mathematical Programming, Vol. 161, pp. 307-345 (arXiv:1502.05666v6)",
+      "doi": "10.1007/s10107-016-1009-3",
+      "arxiv_id": "1502.05666v6",
+      "url": "https://arxiv.org/abs/1502.05666v6"
+    },
+    {
+      "id": "rando_molinari_rosasco_villa_2025",
+      "authors": "Marco Rando, Cesare Molinari, Lorenzo Rosasco, and Silvia Villa",
+      "year": 2025,
+      "title": "A Structured Tour of Optimization with Finite Differences",
+      "venue": "arXiv preprint arXiv:2505.19720v1 (2025-05-26)",
+      "arxiv_id": "2505.19720v1",
+      "url": "https://arxiv.org/abs/2505.19720v1"
+    },
+    {
+      "id": "zo_exact_value_complexity_2026",
+      "authors": "Wendao Wu, Haihan Zhang, Chenheng Zhang, Yanyi Li, Chunyuan Zheng, Cong Fang, Haoxuan Li, and Zhouchen Lin",
+      "year": 2026,
+      "title": "Near-Optimal Exact-Value Zeroth-Order Complexity for Smooth Strongly Convex Optimization",
+      "venue": "arXiv preprint arXiv:2609.18728v2 (2026)",
+      "arxiv_id": "2609.18728v2",
+      "url": "https://arxiv.org/abs/2609.18728v2"
+    },
+    {
+      "id": "zo_noisy_minimax_2026",
+      "authors": "Haihan Zhang, Wendao Wu, Chenheng Zhang, Yanyi Li, Chunyuan Zheng, Cong Fang, Haoxuan Li, and Zhouchen Lin",
+      "year": 2026,
+      "title": "Sharp Minimax Rates for Highly Smooth Strongly Convex Zeroth-Order Optimization",
+      "venue": "arXiv preprint arXiv:2610.00276v2 (2026)",
+      "arxiv_id": "2610.00276v2",
+      "url": "https://arxiv.org/abs/2610.00276v2"
+    }
+  ],
+  "per_theorem_novelty": {
+    "theorem_1_exact_finite_d_contraction_and_rotation_phase_transition": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "Taylor-Bach (COLT 2019, arXiv:1902.00947v2, App. I.2 Thm. 17) and PEPit's randomized_coordinate_descent_smooth_strongly_convex.py already establish the interpolation argument and exact endpoint distance factor for c = d; Malladi et al. (2023, arXiv:2305.17333v3, App. G) give the spherical and Gaussian fourth-moment identities; Feng-Wang (2023, doi:10.1093/imaiai/iaad014) give the Stiefel central variance (d/q - 1)||g||^2 on quadratics; Rando et al. (2025, arXiv:2505.19720v1, Sec. 2.3 & App. D) recover the scalar iid-vs-Haar finite-population factor.",
+      "novel_contribution": "Synthesizes the full matrix finite-population covariance identity Cov(Orth-q)(M) = ((d-q)/(d-1))*Cov(iid-Sph-q)(M), derives the exact (d, q, kappa) 1-step objective phase boundary (2q - d + 2)*kappa vs q + 2 (cross-mode dominance for all d >= 4 at q = 1), proves exact Sherman-Morrison multi-step stability (2.12) via diagonal similarity to a symmetric diagonal-minus-rank-1 matrix, and establishes the exact Rademacher SPSA vs Spherical rotation phase transition v_1^T diag(Q) v_1 = (2L + tr(Q))/(d+2) (reducing in d = 2 to the kappa-independent threshold sin^2(2*theta_star) = 1/2, theta_star = pi/8).",
+      "claim_verdicts": {
+        "1_fourth_moment_sph_gauss_identities": "KNOWN",
+        "1_orth_q_scalar_variance_and_fpc": "KNOWN",
+        "1_orth_q_full_matrix_fpc_identity": "PARTIAL_OVERLAP",
+        "1a_directional_limit_distance_frontier": "KNOWN",
+        "1b_exact_dq_objective_phase_boundary": "NEW",
+        "1c_sherman_morrison_multistep_stability": "PARTIAL_OVERLAP",
+        "1d_spsa_vs_sph_rotation_phase_transition": "NEW"
+      }
+    },
+    "theorem_2_central_vs_forward_bias_floor_and_c11_stability_collapse": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "Nesterov-Spokoiny (2017), Spall (1992), and Berahas et al. (2022) compare central vs forward finite-difference bias orders O(delta^2) vs O(delta).",
+      "novel_contribution": "Derives the exact Wick sixth-moment Forward-ZO variance tensor on quadratics and exact stationary floors (explicitly evaluated at the fastest noiseless step size eta = 1/(c*L) alongside inf_{eta->0} = 0), distinguishes deterministic +1-direction Forward-FD from symmetric randomized Forward-ZO, proves exact zero-gap 1D F_{mu,L}(R) fixed-point bias ceilings (sqrt(kappa)-1)/(sqrt(kappa)+1) and sqrt(kappa)/(sqrt(kappa)+1) with local curvature sqrt(mu*L), proves branchwise exact GD convergence vs Central-FD flip bifurcation at eta = 2/sqrt(mu*L) with exact centered rescaled quadratic map z -> a*z + z^2 (multiplier 4 + 2a - a^2 in (-1, 1)), and constructs pure-rational attracting period-2 limit cycles on h_{1,4}.",
+      "claim_verdicts": {
+        "2a_wick_sixth_moment_forward_floor": "NEW",
+        "2b_universal_c11_fixed_point_bias_ceilings": "NEW",
+        "2c_branchwise_gd_vs_central_fd_period2_collapse": "NEW"
+      }
+    },
+    "theorem_3_effective_rank_mezo_spectral_adaptation_and_barrier": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "Malladi et al. (2023, MeZO, arXiv:2305.17333v3) proved effective-rank dependence of MeZO on low-rank landscapes; Duchi et al. (2015), Shamir (2017), and 2026 exact-value complexity results (arXiv:2609.18728v2) study query barriers.",
+      "novel_contribution": "Establishes the exact two-regime 1-step effective-rank contraction law with critical threshold r_tr(kappa) = 2 - 2/kappa (in (0, 2)) across the realizable range 1 + (d-1)/kappa <= r <= d - 1 + 1/kappa, proves that in the trace-dominated regime r >= r_tr(kappa), r*kappa >= kappa + d - 1 > d forces Sph-ZO to strictly dominate diagonal Rade-SPSA on worst-case initialization (while exhibiting realizable balanced-regime reversals such as diag(10000, 1, ..., 1) in R^32), computes exact d-step matched-budget ratios ||B_eta^d||_1 from the moment recurrence (strictly separating ||B_{eta_*}^d||_1 from rho_star^d when mixing into smaller column sums, e.g. Q = diag(2, 1): 398/625 < 16/25), and derives both asymptotic branches (d/(4r) for r >= 2 vs 2d/(r+2)^2 for 1 < r < 2, d >= 3) of the 1-step-power bound.",
+      "claim_verdicts": {
+        "3a_effective_rank_two_regime_1step_frontier": "PARTIAL_OVERLAP",
+        "3a_realizable_sph_dominance_over_spsa_worst_case": "NEW",
+        "3b_exact_dstep_moment_recurrence_and_branchwise_asymptotics": "NEW",
+        "3b_isotropic_omega_d_fresh_direction_barrier": "PARTIAL_OVERLAP"
+      }
+    },
+    "theorem_4_noisy_oracle_optimal_smoothing_and_class_separation": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "Lam-Li-Zhang (ORL 2021, arXiv:2007.04443v2, Thm. 1 with n=2, a=M, b=sigma^2) already establish the exact central-difference minimax risk (3^{1/3}/4)*M^{2/3}*sigma^{4/3} and optimal radius (3*sigma/M)^{1/3} on C^{2,1}_M; Kiefer-Wolfowitz (1952), Spall (1992), Berahas et al. (2022), and 2026 noisy minimax analyses (arXiv:2610.00276v2) study noisy finite-difference tradeoffs (while Ghadimi-Lan 2013 Eq. 3.12 uses paired shared-xi stochastic queries rather than independent additive query errors).",
+      "novel_contribution": "Clearly separates stationary iterate MSE floors on isotropic quadratics (exact (2q-1)x Orth-q stabilization at shared eta = 1/(d*L), 4x Forward-vs-Central noise variance, and Forward-ZO Theta(sigma) quadratic floor in Q(sqrt(2))) from class-wide pointwise unit-direction 1D gradient-MSE bounds (proving exact C^{1,1} ceiling (sqrt(2)/4)*(L-mu)*sigma with exact feasible delta^2 window and explicit mu = L vanishing-bias case, while crediting Lam-Li-Zhang Thm. 1 as KNOWN for the C^{2,1}_M constant and documenting the 105x 1D Gaussian eighth-moment factor).",
+      "claim_verdicts": {
+        "4a_noisy_quad_stationary_mse_and_2q_minus_1_stabilization": "PARTIAL_OVERLAP",
+        "4b_forward_zo_quadratic_sigma_floor": "NEW",
+        "4c_pointwise_c21_minimax_constant_lam_li_zhang": "KNOWN",
+        "4c_pointwise_c11_class_bound_and_feasible_window": "PARTIAL_OVERLAP"
+      }
+    },
+    "theorem_5_complete_20_pair_bidirectional_separations": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "Individual pairwise contrasts appear piecemeal across Spall (1992), Nesterov-Spokoiny (2017), Berahas et al. (2022), Malladi et al. (2023), and Ren-Tang-Li (ICML 2023, arXiv:2209.13555v3, escaping saddle points with perturbed two-point estimators).",
+      "novel_contribution": "Certifies all 20 ordered strict pairwise separations across {Sph-ZO, Gauss-ZO, Rade-SPSA, CD-FD, Fwd-ZO} under a unified objective metric and matched evaluation budgets with explicit initializations and direction laws, including: (a) Pairs 5-6 exact Gaussian objective integration E[f(x_1)] < 295/60000 < 29671/6000000 = f(x_0) at eta = 1/100 vs pointwise outward increase f(x_1) > f(x_0) for all eta > 0 under Sph-ZO and Rade-SPSA on a positive degree-6 polynomial; (b) Pairs 3, 7, 11 exact 16-step moment-recurrence wins on common x_0 = (1, 50, 0, ..., 0); and (c) Pair 20 exact 2-step fresh-Rademacher 4-evaluation Fwd-ZO escape E[f(x_2)] = -97125975/536870912 < 0 from the strict local maximum (strict saddle) x_0 = 0 where CD-FD freezes at 0.",
+      "claim_verdicts": {
+        "5_pairs_1_2_4_8_9_10_12_to_16_quadratic_separations": "PARTIAL_OVERLAP",
+        "5_pairs_3_7_11_low_rank_exact_16step_matched_x0": "NEW",
+        "5_pairs_5_6_degree6_objective_gauss_dominance": "NEW",
+        "5_pairs_17_to_20_fwd_saddle_escape_incl_exact_2step": "PARTIAL_OVERLAP"
+      }
+    }
+  },
+  "searched_sources": [
+    "Angle A (arXiv API live queries 2026-12-07): verified version-pinned anchors 1309.5549v1, 1312.2139v2, 1502.05666v6, 1507.08752v1, 1902.00947v2, 1905.01332v5, 2007.04443v2, 2107.03941v2, 2209.13555v3, 2305.17333v3, 2505.19720v1, 2609.18728v2, 2610.00276v2",
+    "Angle B (OpenAlex search & Semantic Scholar live queries 2026-12-07): BLOCKED by HTTP 429 rate limits on search endpoints (OpenCitations COCI and 7 individual OpenAlex DOI lookups succeeded, recorded under Angles A/C)",
+    "Angle C (GitHub PEPit & AutoLyap tree inspection + Crossref/OpenCitations DOI checks 2026-12-07): audited PEPit (299 files, identifying randomized_coordinate_descent_smooth_strongly_convex.py as the c=d antecedent) and AutoLyap (381 files), plus publisher DOIs 10.1016/j.orl.2020.10.013 and 10.1093/imaiai/iaad014",
+    "Angle D (Zenodo REST API 2026-12-07): BLOCKED for individual record full-text verification (record URLs returned HTTP 403 on follow-up inspection); explicitly marked blocked",
+    "Angle E (Targeted recent 2025-2026 arXiv preprint sweep 2026-12-07): inspected Rando et al. (2505.19720v1), Ren-Tang-Li (2209.13555v3), exact-value complexity (2609.18728v2), and noisy minimax (2610.00276v2)"
+  ],
+  "sweep_log": [
+    {
+      "angle": "A",
+      "venue": "arXiv",
+      "query": "zeroth-order finite difference SPSA MeZO orthogonal contraction smoothing",
+      "date": "2026-12-07",
+      "status": "completed",
+      "result_count": 20,
+      "screened_count": 20,
+      "exclusion_notes": "Screened all 20 primary and citing arXiv records; identified exact antecedents in Taylor-Bach (1902.00947v2, App. I.2 Thm. 17), Lam-Li-Zhang (2007.04443v2, Thm. 1), Malladi et al. (2305.17333v3, App. G), Ren-Tang-Li (2209.13555v3), and Rando et al. (2505.19720v1, Sec. 2.3 & App. D), explicitly marked KNOWN/PARTIAL_OVERLAP."
+    },
+    {
+      "angle": "B",
+      "venue": "OpenAlex / Semantic Scholar",
+      "query": "zeroth-order finite difference exact PEP contraction",
+      "date": "2026-12-07",
+      "status": "blocked",
+      "result_count": 0,
+      "screened_count": 0,
+      "exclusion_notes": "Semantic Scholar and OpenAlex search endpoints returned HTTP 429 rate limits; angle B is marked blocked rather than complete."
+    },
+    {
+      "angle": "C",
+      "venue": "GitHub (PEPit & AutoLyap) / Crossref / OpenCitations",
+      "query": "PEPit (299 files) & AutoLyap (381 files) tree audit + DOI metadata checks",
+      "date": "2026-12-07",
+      "status": "completed",
+      "result_count": 680,
+      "screened_count": 680,
+      "exclusion_notes": "Confirmed PEPit implements randomized_coordinate_descent_smooth_strongly_convex.py (c=d antecedent, credited as KNOWN in Thm 1a); confirmed neither repository implements SPSA rotation thresholds, Wick sixth-moment Forward-ZO floors, C^{1,1} period-2 limit cycles, or 20-pair separations."
+    },
+    {
+      "angle": "D",
+      "venue": "Zenodo",
+      "query": "\"zeroth-order\" \"performance estimation\"",
+      "date": "2026-12-07",
+      "status": "blocked",
+      "result_count": 0,
+      "screened_count": 0,
+      "exclusion_notes": "Zenodo record inspection URLs returned HTTP 403 on independent replay; angle D is marked blocked rather than complete."
+    },
+    {
+      "angle": "E",
+      "venue": "Recent 2025-2026 arXiv Preprints",
+      "query": "arXiv 2025-2026 zeroth-order minimax, finite difference, and saddle escape",
+      "date": "2026-12-07",
+      "status": "completed",
+      "result_count": 6,
+      "screened_count": 6,
+      "exclusion_notes": "Screened Rando et al. (2505.19720v1), Ren-Tang-Li (2209.13555v3), 2609.18728v2 (exact-value complexity), and 2610.00276v2 (noisy minimax); none duplicates our exact SPSA rotation threshold, Wick sixth-moment floor, C^{1,1} period-2 limit cycle, or 20-pair objective separation table."
+    }
+  ],
+  "evidence": [
+    {
+      "venue": "A",
+      "id": "taylor_bach_2019_colt_thm17",
+      "anchor_id": "taylor_bach_2019",
+      "url": "https://arxiv.org/abs/1902.00947v2",
+      "source_locator": "Appendix I.2, Theorem 17 (uniform random coordinate projection c=d endpoint distance factor)",
+      "subclaims": ["1a_directional_limit_distance_frontier"],
+      "summary": "Adrien Taylor and Francis Bach (COLT 2019, arXiv:1902.00947v2) prove the exact endpoint distance contraction factor for c = d via interpolation.",
+      "notes": "Substituting step delta_k = d*eta in Appendix I.2 Theorem 17 recovers our (2.7) for c = d since expected squared distance depends only on the first two estimator moments; attributed as KNOWN."
+    },
+    {
+      "venue": "A",
+      "id": "lam_li_zhang_2021_orl_thm1",
+      "anchor_id": "lam_li_zhang_2021",
+      "url": "https://arxiv.org/abs/2007.04443v2",
+      "source_locator": "Theorem 1 (n=2, a=M, b=sigma^2 gives delta* = (3*sigma/M)^{1/3} and risk (3^{1/3}/4)*M^{2/3}*sigma^{4/3})",
+      "subclaims": ["4c_pointwise_c21_minimax_constant_lam_li_zhang"],
+      "summary": "Henry Lam, Haidong Li, and Xuhui Zhang (ORL 2021, pp. 40-47, doi:10.1016/j.orl.2020.10.013, arXiv:2007.04443v2) derive the exact central-difference minimax risk over pointwise third-order remainder classes.",
+      "notes": "Setting n=2, a=M, b=sigma^2 in Theorem 1 yields our exact C^{2,1}_M radius (3*sigma/M)^{1/3} and MSE ceiling (3^{1/3}/4)*M^{2/3}*sigma^{4/3}; attributed as KNOWN."
+    },
+    {
+      "venue": "A",
+      "id": "malladi_et_al_2023_mezo_appg",
+      "anchor_id": "malladi_et_al_2023_mezo",
+      "url": "https://arxiv.org/abs/2305.17333v3",
+      "source_locator": "Appendix G (spherical and Gaussian fourth-moment identities) & Sec. 3 (local effective rank r)",
+      "subclaims": ["1_fourth_moment_sph_gauss_identities", "3a_effective_rank_two_regime_1step_frontier"],
+      "summary": "Malladi et al. (NeurIPS 2023, arXiv:2305.17333v3) establish spherical and Gaussian fourth-moment identities (Appendix G) and effective-rank scaling for MeZO.",
+      "notes": "Spherical and Gaussian fourth-moment identities are attributed as KNOWN; Theorem 3 extends effective-rank analysis to exact two-regime 1-step frontiers, realizable Sph-vs-SPSA dominance, and exact d-step moment recurrences."
+    },
+    {
+      "venue": "A",
+      "id": "ghadimi_lan_2013_eq312",
+      "anchor_id": "ghadimi_lan_2013",
+      "url": "https://arxiv.org/abs/1309.5549v1",
+      "source_locator": "Eq. (3.12) (paired shared-xi stochastic two-point queries, distinct from independent additive query errors)",
+      "subclaims": ["4a_noisy_quad_stationary_mse_and_2q_minus_1_stabilization"],
+      "summary": "Ghadimi and Lan (SIOPT 2013, arXiv:1309.5549v1) analyze randomized stochastic gradient-free methods using paired evaluations sharing the same stochastic sample xi.",
+      "notes": "Explicitly distinguished from our independent additive query-error model in Theorem 4 where distinct queries draw independent noise realizations xi."
+    },
+    {
+      "venue": "A",
+      "id": "shamir_2017_jmlr_twopoint",
+      "anchor_id": "shamir_2017",
+      "url": "https://arxiv.org/abs/1507.08752v1",
+      "source_locator": "Sections 2-3 (two-point spherical/Rademacher convex oracle complexity)",
+      "subclaims": ["3b_isotropic_omega_d_fresh_direction_barrier"],
+      "summary": "Ohad Shamir (JMLR 2017, arXiv:1507.08752v1) establishes optimal two-point feedback rates for zeroth-order convex optimization.",
+      "notes": "Separate versioned record for Shamir (2017), distinct from Kiefer-Wolfowitz (1952)."
+    },
+    {
+      "venue": "A",
+      "id": "duchi_et_al_2015_tit",
+      "anchor_id": "duchi_jordan_wainwright_wibisono_2015",
+      "url": "https://arxiv.org/abs/1312.2139v2",
+      "source_locator": "Theorem 1 & Proposition 1 (two-point Gaussian and spherical minimax rates)",
+      "subclaims": ["3b_isotropic_omega_d_fresh_direction_barrier", "4a_noisy_quad_stationary_mse_and_2q_minus_1_stabilization"],
+      "summary": "Duchi, Jordan, Wainwright, and Wibisono (IEEE TIT 2015, arXiv:1312.2139v2) establish minimax rates for two-point zeroth-order convex optimization.",
+      "notes": "Foundational two-point minimax benchmark complemented by our exact finite-(d, q, kappa) contraction frontiers and exact d-step moment recurrences."
+    },
+    {
+      "venue": "A",
+      "id": "berahas_et_al_2022_focm",
+      "anchor_id": "berahas_cao_choromanski_scheinberg_2022",
+      "url": "https://arxiv.org/abs/1905.01332v5",
+      "source_locator": "Sections 2-4 (comparative gradient-approximation bias/variance bounds for FD, Gaussian, spherical, orthogonal)",
+      "subclaims": ["2a_wick_sixth_moment_forward_floor", "4c_pointwise_c11_class_bound_and_feasible_window"],
+      "summary": "Berahas, Cao, Choromanski, and Scheinberg (FoCM 2022, arXiv:1905.01332v5) compare gradient approximations in derivative-free optimization.",
+      "notes": "Closest comparative gradient-approximation study; does not derive our Wick sixth-moment Forward-ZO stationary floors, SPSA rotation phase transition, or C^{1,1} period-2 limit cycles."
+    },
+    {
+      "venue": "A",
+      "id": "kozak_et_al_2023_orthogonal_zo",
+      "anchor_id": "kozak_molinari_rosasco_tenorio_villa_2023",
+      "url": "https://arxiv.org/abs/2107.03941v2",
+      "source_locator": "Sections 2-3 (orthogonal random directions variance reduction)",
+      "subclaims": ["1_orth_q_full_matrix_fpc_identity", "4a_noisy_quad_stationary_mse_and_2q_minus_1_stabilization"],
+      "summary": "Kozak, Molinari, Rosasco, Tenorio, and Villa (Math. Program. 2023, arXiv:2107.03941v2) analyze orthogonal random directions in zeroth-order optimization.",
+      "notes": "Credited for orthogonal random directions; Theorem 1 derives the full matrix finite-population covariance identity and exact (d, q, kappa) objective phase boundary."
+    },
+    {
+      "venue": "C",
+      "id": "feng_wang_2023_imaiai",
+      "anchor_id": "feng_wang_2023",
+      "url": "https://doi.org/10.1093/imaiai/iaad014",
+      "source_locator": "Stiefel central estimator variance formula specializing to (d/q - 1)||g||^2 on quadratics",
+      "subclaims": ["1_orth_q_scalar_variance_and_fpc"],
+      "summary": "Yasong Feng and Tianyu Wang (Information and Inference 2023, doi:10.1093/imaiai/iaad014) establish Stiefel central gradient estimator variance formulas.",
+      "notes": "Recovers the scalar variance (d/q - 1)||g||^2 on quadratics (attributed as KNOWN); our Lemma 1 gives the full matrix operator Cov(Orth-q)(M) = ((d-q)/(d-1))*Cov(iid-Sph-q)(M)."
+    },
+    {
+      "venue": "C",
+      "id": "kiefer_wolfowitz_1952_ams",
+      "anchor_id": "kiefer_wolfowitz_1952",
+      "url": "https://doi.org/10.1214/aoms/1177729392",
+      "source_locator": "Section 1 (central coordinate finite-difference stochastic approximation)",
+      "subclaims": ["5_pairs_1_2_4_8_9_10_12_to_16_quadratic_separations"],
+      "summary": "J. Kiefer and J. Wolfowitz (Ann. Math. Stat. 1952, doi:10.1214/aoms/1177729392) introduce coordinate finite-difference stochastic approximation.",
+      "notes": "Separate primary anchor for coordinate finite differences (CD-FD)."
+    },
+    {
+      "venue": "C",
+      "id": "nesterov_spokoiny_2017_focm",
+      "anchor_id": "nesterov_spokoiny_2017",
+      "url": "https://doi.org/10.1007/s10208-015-9296-2",
+      "source_locator": "Sections 2-5 (Gaussian smoothing, forward and central random gradient-free bounds)",
+      "subclaims": ["1_fourth_moment_sph_gauss_identities", "2a_wick_sixth_moment_forward_floor"],
+      "summary": "Nesterov and Spokoiny (FoCM 2017, doi:10.1007/s10208-015-9296-2) establish Gaussian smoothing bounds for gradient-free convex optimization.",
+      "notes": "Foundational anchor for Gaussian ZO-GD and forward/central smoothing."
+    },
+    {
+      "venue": "C",
+      "id": "spall_1992_tac_spsa",
+      "anchor_id": "spall_1992",
+      "url": "https://doi.org/10.1109/9.119632",
+      "source_locator": "Sections II-III (Rademacher SPSA estimator and asymptotic variance comparison)",
+      "subclaims": ["1d_spsa_vs_sph_rotation_phase_transition", "5_pairs_1_2_4_8_9_10_12_to_16_quadratic_separations"],
+      "summary": "James C. Spall (IEEE TAC 1992, doi:10.1109/9.119632) introduces Simultaneous Perturbation Stochastic Approximation (SPSA).",
+      "notes": "Primary anchor for Rademacher SPSA; Theorem 1(d) derives the exact finite-d SPSA-vs-Spherical rotation phase boundary sin^2(2*theta_star) = 1/2 in d=2."
+    },
+    {
+      "venue": "C",
+      "id": "pepit_randomized_coord_descent",
+      "url": "https://github.com/PerformanceEstimation/PEPit/blob/master/PEPit/examples/stochastic_and_randomized_convex_minimization/randomized_coordinate_descent_smooth_strongly_convex.py",
+      "source_locator": "PEPit randomized_coordinate_descent_smooth_strongly_convex.py (c=d antecedent) & AutoLyap tree (381 files)",
+      "subclaims": ["1a_directional_limit_distance_frontier", "1b_exact_dq_objective_phase_boundary"],
+      "summary": "PEPit implements randomized_coordinate_descent_smooth_strongly_convex.py (corresponding to the c=d distance antecedent of Taylor-Bach 2019); neither PEPit nor AutoLyap implements SPSA rotation thresholds, Wick sixth-moment Forward-ZO floors, or C^{1,1} period-2 limit cycles.",
+      "notes": "Explicitly credits PEPit's randomized coordinate example as the c=d antecedent."
+    },
+    {
+      "venue": "E",
+      "id": "rando_molinari_rosasco_villa_2025_tour",
+      "anchor_id": "rando_molinari_rosasco_villa_2025",
+      "url": "https://arxiv.org/abs/2505.19720v1",
+      "source_locator": "Section 2.3 & Appendix D (scalar iid-vs-Haar finite-population factor in directional limit)",
+      "subclaims": ["1_orth_q_scalar_variance_and_fpc", "1_orth_q_full_matrix_fpc_identity"],
+      "summary": "Rando, Molinari, Rosasco, and Villa (2025, arXiv:2505.19720v1) survey finite-difference optimization and recover the scalar iid-vs-Haar finite-population factor.",
+      "notes": "Scalar finite-population factor attributed as KNOWN; Lemma 1 extends to the full matrix covariance operator identity."
+    },
+    {
+      "venue": "E",
+      "id": "ren_tang_li_2023_saddle",
+      "anchor_id": "ren_tang_li_2023",
+      "url": "https://arxiv.org/abs/2209.13555v3",
+      "source_locator": "Sections 2-3 (escaping saddle points via perturbed symmetric two-point estimators)",
+      "subclaims": ["5_pairs_17_to_20_fwd_saddle_escape_incl_exact_2step"],
+      "summary": "Ren, Tang, and Li (ICML 2023, arXiv:2209.13555v3) analyze escaping saddle points with perturbed symmetric two-point zeroth-order estimators.",
+      "notes": "Contrasts with our Pair 17-20 witness where unperturbed symmetric central estimators vanish identically at the even strict local maximum x_0 = 0 while uncached 2-eval Fwd-ZO escapes deterministically."
+    },
+    {
+      "venue": "E",
+      "id": "zo_exact_value_complexity_2026_ref",
+      "anchor_id": "zo_exact_value_complexity_2026",
+      "url": "https://arxiv.org/abs/2609.18728v2",
+      "source_locator": "2026 exact-value zeroth-order complexity bounds (distinct oracle/algorithmic class quantifiers)",
+      "subclaims": ["3b_isotropic_omega_d_fresh_direction_barrier"],
+      "summary": "Recent 2026 preprint (arXiv:2609.18728v2) on exact-value complexity of zeroth-order optimization.",
+      "notes": "Related 2026 complexity study with different oracle and risk quantifiers from our fresh-direction quadratic moment-operator bounds."
+    },
+    {
+      "venue": "E",
+      "id": "zo_noisy_minimax_2026_ref",
+      "anchor_id": "zo_noisy_minimax_2026",
+      "url": "https://arxiv.org/abs/2610.00276v2",
+      "source_locator": "2026 noisy zeroth-order minimax bounds (distinct risk quantifiers)",
+      "subclaims": ["4a_noisy_quad_stationary_mse_and_2q_minus_1_stabilization", "4c_pointwise_c11_class_bound_and_feasible_window"],
+      "summary": "Recent 2026 preprint (arXiv:2610.00276v2) on minimax rates for noisy zeroth-order optimization.",
+      "notes": "Related 2026 minimax study with different oracle/risk quantifiers from our exact stationary quadratic floors and pointwise 1D C^{1,1} feasible windows."
+    }
+  ],
+  "unresolved_gaps": [
+    "Angle B (OpenAlex search and Semantic Scholar) returned HTTP 429 rate limits, and Angle D (Zenodo individual record URLs) returned HTTP 403 on follow-up inspection; both are explicitly marked in angles_blocked.",
+    "Exact multi-step PEP contraction frontiers for non-quadratic F_{mu,L}(R^d) at finite delta > 0 in dimension d >= 2 remain an open direction."
+  ],
+  "recall_caveat": "PARTIAL_OVERLAP reflects claim-level attribution across completed venues (A, C, E) with Angles B and D explicitly marked blocked; all identified exact antecedents (Taylor-Bach Thm. 17, Lam-Li-Zhang Thm. 1, Malladi et al. App. G, Feng-Wang, Rando et al. Sec. 2.3/App. D, and PEPit randomized coordinate descent) are marked KNOWN."
+}

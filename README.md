@@ -2,7 +2,7 @@
 
 Consolidated repository of standalone exact-arithmetic (`Fraction`, quotient-field, and symbolic `LDL^T`) Lyapunov proofs, Performance Estimation Problem (PEP) convergence frontiers, counterexamples, and COLT open-problem certificates. Each subdirectory preserves its full original Git history and standalone `./verify.sh`.
 
-**Total imported modules:** 109
+**Total imported modules:** 110
 
 | Folder | Files | `verify.sh` | Source Commit | Summary |
 | :--- | ---: | :---: | :--- | :--- |
@@ -115,6 +115,7 @@ Consolidated repository of standalone exact-arithmetic (`Fraction`, quotient-fie
 | [`tseng-2000-fbf-exact-contraction/`](./tseng-2000-fbf-exact-contraction) | 6 | yes | `e7f70b6638` | Exact tight contraction factors, universal relaxation ceiling, 3-cyclic EG trichotomy, and strict 2-step submultiplicativity for Tseng (2000) FBF splitting |
 | [`yan-2018-pd3o-exact-stepsize-frontier/`](./yan-2018-pd3o-exact-stepsize-frontier) | 6 | yes | `83c9b45f67` | Exact step-size frontiers, one-parameter lifted Lyapunov theory, ergodic gap rates, and PD3O-PDDY isospectrality for standard PD3O (Yan 2018 / Dai-Yan 2026) |
 | [`zero-sum-game-sample-complexity-colt2025/`](./zero-sum-game-sample-complexity-colt2025) | 6 | yes | `afd4df30b8` | Resolution and zero-float verifier for Maiti (COLT 2025): Optimal Instance-Dependent Sample Complexity for Zero-Sum Matrix Games |
+| [`zeroth-order-finite-difference-exact-pep-frontiers`](zeroth-order-finite-difference-exact-pep-frontiers/) | Zeroth-Order & Finite-Difference Optimization | `proof.pdf` | `1,742` |
 
 ## Quick Integrity Check
 
