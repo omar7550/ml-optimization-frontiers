@@ -2,7 +2,7 @@
 
 Consolidated repository of standalone exact-arithmetic (`Fraction`, quotient-field, and symbolic `LDL^T`) Lyapunov proofs, Performance Estimation Problem (PEP) convergence frontiers, counterexamples, and COLT open-problem certificates. Each subdirectory preserves its full original Git history and standalone `./verify.sh`.
 
-**Total imported modules:** 111
+**Total imported modules:** 112
 
 | Folder | Files | `verify.sh` | Source Commit | Summary |
 | :--- | ---: | :---: | :--- | :--- |
@@ -117,6 +117,7 @@ Consolidated repository of standalone exact-arithmetic (`Fraction`, quotient-fie
 | [`yan-2018-pd3o-exact-stepsize-frontier/`](./yan-2018-pd3o-exact-stepsize-frontier) | 6 | yes | `83c9b45f67` | Exact step-size frontiers, one-parameter lifted Lyapunov theory, ergodic gap rates, and PD3O-PDDY isospectrality for standard PD3O (Yan 2018 / Dai-Yan 2026) |
 | [`zero-sum-game-sample-complexity-colt2025/`](./zero-sum-game-sample-complexity-colt2025) | 6 | yes | `afd4df30b8` | Resolution and zero-float verifier for Maiti (COLT 2025): Optimal Instance-Dependent Sample Complexity for Zero-Sum Matrix Games |
 | [`zeroth-order-finite-difference-exact-pep-frontiers`](zeroth-order-finite-difference-exact-pep-frontiers/) | Zeroth-Order & Finite-Difference Optimization | `proof.pdf` | `1,742` |
+| [kaczmarz-randomized-greedy-block-exact-pep-frontiers](./kaczmarz-randomized-greedy-block-exact-pep-frontiers/) | Randomized, Over-Relaxed, Extended, Greedy/Motzkin, & Block Kaczmarz Exact Frontiers | [`proof.pdf`](./kaczmarz-randomized-greedy-block-exact-pep-frontiers/proof.pdf) | `./verify.sh` (2,059 checks) |
 
 ## Quick Integrity Check
 

@@ -1,0 +1,560 @@
+{
+  "schema_version": "step0-prior-art-v2",
+  "sweep_date": "2026-12-07",
+  "problem_slug": "kaczmarz_randomized_greedy_block_exact_frontiers",
+  "problem_title": "Exact Zero-Float Rational Frontiers for Randomized, Over-Relaxed, Extended, Greedy/Motzkin, and Block Kaczmarz Methods",
+  "exact_match": false,
+  "verdict": "PARTIAL_OVERLAP",
+  "angles_completed": ["A", "C", "E"],
+  "angles_blocked": ["B", "D"],
+  "no_exact_duplicate_found_in_searched_sources": true,
+  "primary_anchors": [
+    {
+      "id": "kaczmarz1937",
+      "authors": "Stefan Kaczmarz (English translation by P. C. Parks)",
+      "year": 1937,
+      "title": "Angenaherte Auflosung von Systemen linearer Gleichungen (1937; English translation: Approximate solution of systems of linear equations, 1993)",
+      "venue": "Bulletin International de l'Academie Polonaise des Sciences et des Lettres A35:355-357 (reprinted Int. J. Control 57(6):1269-1271, 1993)",
+      "doi": "10.1080/00207179308934446",
+      "url": "https://doi.org/10.1080/00207179308934446",
+      "crossref_citations_verified_2026_12_07": 158
+    },
+    {
+      "id": "agmon1954",
+      "authors": "Shmuel Agmon",
+      "year": 1954,
+      "title": "The Relaxation Method for Linear Inequalities",
+      "venue": "Canadian Journal of Mathematics 6:382-392",
+      "doi": "10.4153/CJM-1954-037-2",
+      "openalex_id": "https://openalex.org/W2329579984",
+      "url": "https://doi.org/10.4153/CJM-1954-037-2",
+      "openalex_citations_verified_2026_12_07": 611
+    },
+    {
+      "id": "motzkin1954",
+      "authors": "Theodore S. Motzkin, I. J. Schoenberg",
+      "year": 1954,
+      "title": "The Relaxation Method for Linear Inequalities",
+      "venue": "Canadian Journal of Mathematics 6:393-404",
+      "doi": "10.4153/CJM-1954-038-x",
+      "openalex_id": "https://openalex.org/W2321466613",
+      "url": "https://doi.org/10.4153/CJM-1954-038-x",
+      "openalex_citations_verified_2026_12_07": 523
+    },
+    {
+      "id": "strohmer2009",
+      "authors": "Thomas Strohmer, Roman Vershynin",
+      "year": 2009,
+      "title": "A Randomized Kaczmarz Algorithm with Exponential Convergence",
+      "venue": "Journal of Fourier Analysis and Applications 15(2):262-278",
+      "doi": "10.1007/s00041-008-9030-4",
+      "openalex_id": "https://openalex.org/W2048305372",
+      "url": "https://doi.org/10.1007/s00041-008-9030-4",
+      "openalex_citations_verified_2026_12_07": 1111,
+      "crossref_citations_verified_2026_12_07": 729,
+      "opencitations_verified_2026_12_07": 648
+    },
+    {
+      "id": "needell2010",
+      "authors": "Deanna M. Needell",
+      "year": 2010,
+      "title": "Randomized Kaczmarz solver for noisy linear systems",
+      "venue": "BIT Numerical Mathematics 50(2):395-403",
+      "doi": "10.1007/s10543-010-0265-5",
+      "arxiv_id": "0902.0958v2",
+      "openalex_id": "https://openalex.org/W2949745249",
+      "url": "https://arxiv.org/abs/0902.0958v2",
+      "openalex_citations_verified_2026_12_07": 332,
+      "crossref_citations_verified_2026_12_07": 226,
+      "opencitations_verified_2026_12_07": 216
+    },
+    {
+      "id": "zouzias2013",
+      "authors": "Anastasios Zouzias, Nikolaos M. Freris",
+      "year": 2013,
+      "title": "Randomized Extended Kaczmarz for Solving Least Squares",
+      "venue": "SIAM Journal on Matrix Analysis and Applications 34(2):773-793",
+      "doi": "10.1137/120889897",
+      "arxiv_id": "1205.5770v3",
+      "openalex_id": "https://openalex.org/W1988844573",
+      "url": "https://arxiv.org/abs/1205.5770v3",
+      "openalex_citations_verified_2026_12_07": 390,
+      "crossref_citations_verified_2026_12_07": 283,
+      "opencitations_verified_2026_12_07": 254
+    },
+    {
+      "id": "needell2014",
+      "authors": "Deanna M. Needell, Joel A. Tropp",
+      "year": 2014,
+      "title": "Paved with good intentions: Analysis of a randomized block Kaczmarz method",
+      "venue": "Linear Algebra and its Applications 441:199-221",
+      "doi": "10.1016/j.laa.2012.12.022",
+      "arxiv_id": "1208.3805v3",
+      "openalex_id": "https://openalex.org/W1977769089",
+      "url": "https://arxiv.org/abs/1208.3805v3",
+      "openalex_citations_verified_2026_12_07": 393,
+      "crossref_citations_verified_2026_12_07": 269,
+      "opencitations_verified_2026_12_07": 240
+    },
+    {
+      "id": "agaskar2014",
+      "authors": "Ameya Agaskar, Chuang Wang, Yue M. Lu",
+      "year": 2014,
+      "title": "Randomized Kaczmarz algorithms: Exact MSE analysis and optimal sampling probabilities",
+      "venue": "2014 IEEE Global Conference on Signal and Information Processing (GlobalSIP)",
+      "doi": "10.1109/GlobalSIP.2014.7032145",
+      "url": "https://doi.org/10.1109/GlobalSIP.2014.7032145"
+    },
+    {
+      "id": "wang2015",
+      "authors": "Chuang Wang, Ameya Agaskar, Yue M. Lu",
+      "year": 2015,
+      "title": "Randomized Kaczmarz Algorithm for Inconsistent Linear Systems: An Exact MSE Analysis",
+      "venue": "arXiv preprint arXiv:1502.00190v1",
+      "arxiv_id": "1502.00190v1",
+      "url": "https://arxiv.org/abs/1502.00190v1"
+    },
+    {
+      "id": "oswald2015",
+      "authors": "Peter Oswald, Weiqi Zhou",
+      "year": 2015,
+      "title": "Convergence analysis for Kaczmarz-type methods in a Hilbert space framework",
+      "venue": "Linear Algebra and its Applications 478:131-161",
+      "doi": "10.1016/j.laa.2015.03.028",
+      "openalex_id": "https://openalex.org/W2050916698",
+      "url": "https://doi.org/10.1016/j.laa.2015.03.028",
+      "openalex_citations_verified_2026_12_07": 39,
+      "crossref_citations_verified_2026_12_07": 22,
+      "opencitations_verified_2026_12_07": 21
+    },
+    {
+      "id": "gower2015",
+      "authors": "Robert M. Gower, Peter Richtarik",
+      "year": 2015,
+      "title": "Randomized Iterative Methods for Linear Systems",
+      "venue": "SIAM Journal on Matrix Analysis and Applications 36(4):1660-1690",
+      "doi": "10.1137/15M1025487",
+      "arxiv_id": "1506.03296v5",
+      "openalex_id": "https://openalex.org/W3099862346",
+      "url": "https://arxiv.org/abs/1506.03296v5",
+      "openalex_citations_verified_2026_12_07": 393,
+      "crossref_citations_verified_2026_12_07": 223,
+      "opencitations_verified_2026_12_07": 216
+    },
+    {
+      "id": "ma2015",
+      "authors": "Anna Ma, Deanna M. Needell, Aaditya Ramdas",
+      "year": 2015,
+      "title": "Convergence Properties of the Randomized Extended Gauss-Seidel and Kaczmarz Methods",
+      "venue": "SIAM Journal on Matrix Analysis and Applications 36(4):1590-1604",
+      "doi": "10.1137/15M1014425",
+      "openalex_id": "https://openalex.org/W2963227338",
+      "url": "https://doi.org/10.1137/15M1014425",
+      "openalex_citations_verified_2026_12_07": 253,
+      "crossref_citations_verified_2026_12_07": 188,
+      "opencitations_verified_2026_12_07": 171
+    },
+    {
+      "id": "nutini2016",
+      "authors": "Julie Nutini, Behrooz Sepehry, Issam Laradji, Mark Schmidt, Hoyt Koepke, Alim Virani",
+      "year": 2016,
+      "title": "Convergence Rates for Greedy Kaczmarz Algorithms, and Faster Randomized Kaczmarz Rules Using the Orthogonality Graph",
+      "venue": "arXiv preprint arXiv:1612.07838v1",
+      "arxiv_id": "1612.07838v1",
+      "url": "https://arxiv.org/abs/1612.07838v1"
+    },
+    {
+      "id": "falt2017",
+      "authors": "Mattias Falt, Pontus Giselsson",
+      "year": 2017,
+      "title": "Optimal Convergence Rates for Generalized Alternating Projections",
+      "venue": "arXiv preprint arXiv:1703.10547v1",
+      "arxiv_id": "1703.10547v1",
+      "url": "https://arxiv.org/abs/1703.10547v1"
+    },
+    {
+      "id": "deloera2017",
+      "authors": "Jesus A. De Loera, Jamie Haddock, Deanna Needell",
+      "year": 2017,
+      "title": "A Sampling Kaczmarz-Motzkin Algorithm for Linear Feasibility",
+      "venue": "SIAM Journal on Scientific Computing 39(5):S66-S87",
+      "doi": "10.1137/16M1073807",
+      "arxiv_id": "1605.01418v6",
+      "openalex_id": "https://openalex.org/W2346899376",
+      "url": "https://arxiv.org/abs/1605.01418v6",
+      "openalex_citations_verified_2026_12_07": 110,
+      "crossref_citations_verified_2026_12_07": 72,
+      "opencitations_verified_2026_12_07": 70
+    },
+    {
+      "id": "haddock2018",
+      "authors": "Jamie Haddock, Deanna Needell",
+      "year": 2018,
+      "title": "On Motzkin's Method for Inconsistent Linear Systems",
+      "venue": "arXiv preprint arXiv:1802.03126v2",
+      "arxiv_id": "1802.03126v2",
+      "url": "https://arxiv.org/abs/1802.03126v2"
+    },
+    {
+      "id": "bai2018",
+      "authors": "Zhong-Zhi Bai, Wen-Ting Wu",
+      "year": 2018,
+      "title": "On Greedy Randomized Kaczmarz Method for Solving Large Sparse Linear Systems",
+      "venue": "SIAM Journal on Scientific Computing 40(1):A592-A606",
+      "doi": "10.1137/17M1137747",
+      "openalex_id": "https://openalex.org/W2793070439",
+      "url": "https://doi.org/10.1137/17M1137747",
+      "openalex_citations_verified_2026_12_07": 324,
+      "crossref_citations_verified_2026_12_07": 260,
+      "opencitations_verified_2026_12_07": 204
+    },
+    {
+      "id": "du2019",
+      "authors": "Kui Du",
+      "year": 2019,
+      "title": "Tight upper bounds for the convergence of the randomized extended Kaczmarz and Gauss-Seidel algorithms",
+      "venue": "Numerical Linear Algebra with Applications 26(3):e2233",
+      "doi": "10.1002/nla.2233",
+      "openalex_id": "https://openalex.org/W2963911949",
+      "url": "https://doi.org/10.1002/nla.2233",
+      "openalex_citations_verified_2026_12_07": 99,
+      "crossref_citations_verified_2026_12_07": 79
+    },
+    {
+      "id": "necoara2019",
+      "authors": "Ion Necoara",
+      "year": 2019,
+      "title": "Faster Randomized Block Kaczmarz Algorithms",
+      "venue": "SIAM Journal on Matrix Analysis and Applications 40(4):1425-1452",
+      "doi": "10.1137/19M1251643",
+      "arxiv_id": "1902.09946v1",
+      "openalex_id": "https://openalex.org/W2917346882",
+      "url": "https://arxiv.org/abs/1902.09946v1",
+      "openalex_citations_verified_2026_12_07": 182,
+      "crossref_citations_verified_2026_12_07": 141
+    },
+    {
+      "id": "moorman2020",
+      "authors": "Jacob D. Moorman, Thomas K. Tu, Denali Molitor, Deanna Needell",
+      "year": 2020,
+      "title": "Randomized Kaczmarz with Averaging",
+      "venue": "BIT Numerical Mathematics / arXiv:2002.04126v1",
+      "arxiv_id": "2002.04126v1",
+      "url": "https://arxiv.org/abs/2002.04126v1"
+    },
+    {
+      "id": "steinerberger2020",
+      "authors": "Stefan Steinerberger",
+      "year": 2020,
+      "title": "Randomized Kaczmarz converges along small singular vectors",
+      "venue": "SIAM Journal on Matrix Analysis and Applications / arXiv:2006.16978v2",
+      "arxiv_id": "2006.16978v2",
+      "url": "https://arxiv.org/abs/2006.16978v2"
+    },
+    {
+      "id": "zhang2021",
+      "authors": "Yanjun Zhang, Hanyu Li",
+      "year": 2021,
+      "title": "Preconvergence of the randomized extended Kaczmarz method",
+      "venue": "arXiv preprint arXiv:2105.04924v1",
+      "arxiv_id": "2105.04924v1",
+      "url": "https://arxiv.org/abs/2105.04924v1"
+    },
+    {
+      "id": "entezari2025",
+      "authors": "Alireza Entezari, Arunava Banerjee",
+      "year": 2025,
+      "title": "Lyapunov Exponent Bounds for Random Products of Relaxed Projections",
+      "venue": "arXiv preprint arXiv:2503.09469v5",
+      "arxiv_id": "2503.09469v5",
+      "url": "https://arxiv.org/abs/2503.09469v5"
+    },
+    {
+      "id": "yu2026",
+      "authors": "Runbo Yu, Jelena Diakonikolas",
+      "year": 2026,
+      "title": "Tight Convergence Bounds for the Classical Kaczmarz Method",
+      "venue": "arXiv preprint arXiv:2609.32034v1",
+      "arxiv_id": "2609.32034v1",
+      "url": "https://arxiv.org/abs/2609.32034v1"
+    }
+  ],
+  "per_theorem_novelty": {
+    "theorem_1_exact_finite_mn_contraction_and_overrelaxation_phase_diagram": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "1-step OR-RK contraction 1 - omega*(2-omega)*mu and unique optimality of omega = 1 are KNOWN (Strohmer-Vershynin 2009; Entezari-Banerjee 2025, arXiv:2503.09469v5, which also develops second-moment spectral analysis of RK over-relaxation); exact consistent second-moment lifts are KNOWN (Agaskar-Wang-Lu 2014); 2-row cyclic optimal omega_star = 2/(1+sqrt(1-rho^2)) and rate are the 2-line case of Falt-Giselsson (2017, arXiv:1703.10547v1, Thm. 1, KNOWN); Steinerberger (2020) studies directional small-singular-vector decay.",
+      "novel_contribution": "Specializes the second-moment lift to rotation-invariant equi-angular projectors P_+ = (A^T 1)(A^T 1)^T/||A^T 1||^2 yielding closed-form 2x2 operator T_n(omega, rho), proves via a 2D invariant cone and W-self-adjoint Perron derivative that for every n >= 2 and rho in (0,1), over-relaxation omega > 1 strictly improves k-step contraction (for every k >= 2, exists omega > 1) and the asymptotic Perron rate despite omega = 1 being uniquely optimal at k = 1, and exhibits exact 3-row cyclic under-relaxation witnesses (exact factor 27x on Mercedes-Benz at omega = 11/12 and >17.5x on a rational 3-row unit frame).",
+      "claim_verdicts": {
+        "1a_one_step_orrk_contraction_and_omega1_optimality": "KNOWN",
+        "1b_equiangular_all_k_cone_and_perron_overrelaxation_derivative": "PARTIAL_OVERLAP",
+        "1c_two_row_cyclic_omega_star_falt_giselsson_thm1": "KNOWN",
+        "1c_three_row_cyclic_underrelaxation_witnesses": "NEW"
+      }
+    },
+    "theorem_2_inconsistent_horizon_uniform_bias_and_rek_zero_horizon": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "Inconsistent lift and stationary MSE for arbitrary positive sampling at omega = 1 are KNOWN (Wang-Agaskar-Lu 2015, arXiv:1502.00190v1); the relaxation-scaled noisy recurrence and Needell horizon (omega/(2-omega))*||r||^2/sigma_min^2 are KNOWN (Needell 2010; Moorman et al. 2020, arXiv:2002.04126v1, Cor. 1 at q=1); Du (2019, doi:10.1002/nla.2233) and Zhang-Li (2021, arXiv:2105.04924v1, Eq. 2) establish the updated-z REK k*gamma^k/||A||_F^2 upper bound (KNOWN).",
+      "novel_contribution": "Extends the stationary covariance convergence and trace identity E[||A e_inf||^2] = (omega/(2-omega))||r||^2 to general omega in (0,2), proves the necessary-and-sufficient stationary-covariance support criterion for zero-gap horizon attainment alongside an explicit counterexample where Sigma_noise lies solely in the sigma_min-eigenspace yet row coupling drops the horizon strictly (7/16 < 1/2), notes generically nonzero omega-independent uniform-RK bias (including an unequal-norm zero-bias cancellation witness), and certifies exact tight-frame equality for Du's updated-z REK via rational LDL^T and joint branch replay.",
+      "claim_verdicts": {
+        "2a_inconsistent_stationary_mean_bias_lift": "PARTIAL_OVERLAP",
+        "2b_relaxed_needell_horizon_moorman_cor1": "KNOWN",
+        "2b_stationary_cov_support_criterion_and_counterexample": "NEW",
+        "2c_du_updated_z_rek_jordan_upper_bound": "KNOWN"
+      }
+    },
+    "theorem_3_greedy_motzkin_grk_row_norm_reversal_and_trapping": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "The universal 1-step GRK midpoint lower bound follows directly from Bai-Wu's (2018, doi:10.1137/17M1137747) active-set definition (KNOWN); Nutini et al. (2016, arXiv:1612.07838v1) compare MD/MR greedy rules against randomized rules (KNOWN); Haddock-Needell (2018, arXiv:1802.03126v2) analyze Motzkin on inconsistent systems.",
+      "novel_contribution": "Establishes the exact diagonal reversal boundary sum_{j=2}^{n-1}(d_j^2 - d_1^2 d_n^2 / d_j^2) > 0 (exact geometric mean d_2 = sqrt(d_1 d_3) at n = 3) with bidirectional Theta(n) heavy/light outlier ratios separating MR-Motzkin and RN-RK, proves exact 2x2 GRK worst-case contraction 1/2 alongside an explicit 4x4 counterexample (7400/9553 > 3/4) showing the balanced vector can miss GRK's diagonal worst case, and exhibits an explicit 4x3 unit-norm Pythagorean 15-step tie-free greedy trap where both RK and CK strictly beat MD-Motzkin.",
+      "claim_verdicts": {
+        "3a_grk_midpoint_dominance_bai_wu_nutini": "KNOWN",
+        "3b_diagonal_geometric_mean_reversal_and_grk_counterexample": "NEW",
+        "3c_four_by_three_pythagorean_greedy_trapping_witness": "NEW"
+      }
+    },
+    "theorem_4_block_kaczmarz_paving_coherence_phase_transition": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "Standard block-projector RBK contraction analysis is KNOWN (Needell-Tropp 2014, arXiv:1208.3805v3; Gower-Richtarik 2015, arXiv:1506.03296v5; Necoara 2019, arXiv:1902.09946v1).",
+      "novel_contribution": "Derives exact matched-row-access formulas comparing uniform RBK against tau-step equal-norm scalar RK: Theta(1/(1-rho)) block-win speedup on orthogonal coherent blocks, an exact nontrivial principal-angle phase transition at eta_star = sqrt(2)-1 in Q(sqrt(2)) on 4x3 full-row-rank unit-norm intra-orthogonal blocks sharing one row above which 2-step scalar RK strictly beats 1-step RBK, and full-matrix pseudoinverse replay of rank-1 redundant block exponential loss for p >= 2.",
+      "claim_verdicts": {
+        "4abc_block_projector_framework_needell_tropp_gower": "KNOWN",
+        "4a_orthogonal_coherent_block_speedup_formula": "PARTIAL_OVERLAP",
+        "4b_principal_angle_eta_star_sqrt2_minus_1_phase_transition": "NEW"
+      }
+    },
+    "theorem_5_complete_20_pair_bidirectional_separations": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "Synthesizes pairwise comparisons across Kaczmarz (1937), Strohmer-Vershynin (2009), Zouzias-Freris (2013), Needell-Tropp (2014), Oswald-Zhou (2015), Nutini et al. (2016), Haddock-Needell (2018), Du (2019), and Yu-Diakonikolas (2026).",
+      "novel_contribution": "Certifies all 20 ordered strict pairwise squared-error separations across {RK, CK, MD-Motzkin, RBK, REK} via direct exact rational matrix/vector/branch updates under matched row-projection budgets (and confirms all 8 REK inequalities also hold when charging REK's column projection), including a 6-row kappa=1 tight frame giving 9.1198x per-epoch RK over CK squared-error separation.",
+      "claim_verdicts": {
+        "5_complete_20_pair_direct_rational_separation_suite": "PARTIAL_OVERLAP",
+        "5_six_row_tight_frame_rk_over_ck_witness": "NEW"
+      }
+    }
+  },
+  "searched_sources": [
+    "Angle A (arXiv API live query 2026-12-07): verified versioned arXiv metadata for Needell (0902.0958v2), Zouzias-Freris (1205.5770v3), Needell-Tropp (1208.3805v3), Wang-Agaskar-Lu (1502.00190v1), Gower-Richtarik (1506.03296v5), De Loera-Haddock-Needell (1605.01418v6), Nutini et al. (1612.07838v1), Falt-Giselsson (1703.10547v1), Haddock-Needell (1802.03126v2), Necoara (1902.09946v1), Moorman et al. (2002.04126v1), Steinerberger (2006.16978v2), Zhang-Li (2105.04924v1), Entezari-Banerjee (2503.09469v5), and Yu-Diakonikolas (2609.32034v1).",
+    "Angle B (Crossref / OpenAlex forward-citation & full-text search 2026-12-07): BLOCKED for exhaustive full-text forward-citation replay (individual DOI metadata verified under Angle E).",
+    "Angle C (GitHub API repository tree & source inspection 2026-12-07): verified PerformanceEstimation/PEPit (299 files) and AutoLyap/AutoLyap (381 files) contain zero Kaczmarz PEP files.",
+    "Angle D (Zenodo full-text record replay 2026-12-07): BLOCKED for full-text record replay (search queries returned 0 matching records).",
+    "Angle E (Publisher DOI metadata via Crossref API 2026-12-07): verified Kaczmarz (1993 trans.), Agmon (1954), Motzkin-Schoenberg (1954), Strohmer-Vershynin (2009), Zouzias-Freris (SIMAX 34(2):773-793), Agaskar-Wang-Lu (GlobalSIP 2014), Oswald-Zhou (2015), Ma-Needell-Ramdas (2015), Bai-Wu (2018), and Du (2019)."
+  ],
+  "sweep_log": [
+    {
+      "angle": "A",
+      "venue": "arXiv API",
+      "query": "id_list + title search for RK, OR-RK, REK, GRK, Motzkin, RBK, alternating projections",
+      "date": "2026-12-07",
+      "status": "completed",
+      "result_count": 15,
+      "screened_count": 15,
+      "exclusion_notes": "Pinned all 15 versioned arXiv anchors including Entezari-Banerjee (2503.09469v5), Wang-Agaskar-Lu (1502.00190v1), Falt-Giselsson (1703.10547v1), Haddock-Needell (1802.03126v2), Moorman et al. (2002.04126v1), Steinerberger (2006.16978v2), and Zhang-Li (2105.04924v1); overlapping results marked KNOWN."
+    },
+    {
+      "angle": "B",
+      "venue": "Crossref / OpenAlex Forward-Citation Search",
+      "query": "forward citation graph & full-text search for Kaczmarz exact phase transitions",
+      "date": "2026-12-07",
+      "status": "blocked",
+      "result_count": 0,
+      "screened_count": 0,
+      "exclusion_notes": "Exhaustive OpenAlex/Crossref full-text forward-citation sweeps hit HTTP 429 rate limits; marked blocked rather than complete (verified DOIs recorded under Angle E)."
+    },
+    {
+      "angle": "C",
+      "venue": "GitHub (PEPit & AutoLyap)",
+      "query": "recursive git tree inspection of PerformanceEstimation/PEPit and AutoLyap/AutoLyap",
+      "date": "2026-12-07",
+      "status": "completed",
+      "result_count": 680,
+      "screened_count": 680,
+      "exclusion_notes": "Confirmed zero Kaczmarz files in PEPit (299 files) and AutoLyap (381 files); PEPit contains only generic alternate_projections.py."
+    },
+    {
+      "angle": "D",
+      "venue": "Zenodo",
+      "query": "\"Greedy Randomized Kaczmarz\" OR \"Randomized Extended Kaczmarz\"",
+      "date": "2026-12-07",
+      "status": "blocked",
+      "result_count": 0,
+      "screened_count": 0,
+      "exclusion_notes": "Zero matching Zenodo records returned and full-text record replay unavailable; marked blocked rather than complete."
+    },
+    {
+      "angle": "E",
+      "venue": "Publisher DOIs (SIAM, Springer, Elsevier, Wiley, IEEE, CJM)",
+      "query": "Crossref DOI verification of journal citations and primary theorems",
+      "date": "2026-12-07",
+      "status": "completed",
+      "result_count": 10,
+      "screened_count": 10,
+      "exclusion_notes": "Verified exact DOIs and volume/issue citations (including Zouzias-Freris SIMAX 34(2):773-793, Agaskar-Wang-Lu GlobalSIP 2014, Bai-Wu SISC 2018, and Du NLAA 2019)."
+    }
+  ],
+  "evidence": [
+    {
+      "venue": "A",
+      "id": "ev_entezari2025",
+      "anchor_id": "entezari2025",
+      "url": "https://arxiv.org/abs/2503.09469v5",
+      "source_locator": "Sections 2-4 (relaxed RK 1-step contraction 1 - omega*(2-omega)*mu, omega=1 minimizer, and second-moment over-relaxation spectral analysis)",
+      "subclaims": ["1a_one_step_orrk_contraction_and_omega1_optimality", "1b_equiangular_all_k_cone_and_perron_overrelaxation_derivative"],
+      "summary": "Entezari and Banerjee (2025, arXiv:2503.09469v5) establish the 1-step relaxed RK bound 1 - omega*(2-omega)*mu with minimizer omega = 1 and analyze second-moment and almost-sure exponents of relaxed projection products.",
+      "notes": "1-step contraction and omega=1 minimality attributed as KNOWN; our Theorem 1b specializes to rotation-invariant equi-angular projectors with closed-form 2D cone and W-self-adjoint Perron derivatives across all n >= 2 and k >= 2."
+    },
+    {
+      "venue": "E",
+      "id": "ev_agaskar2014",
+      "anchor_id": "agaskar2014",
+      "url": "https://doi.org/10.1109/GlobalSIP.2014.7032145",
+      "source_locator": "Sections II-III (exact consistent RK second-moment lift and optimal sampling)",
+      "subclaims": ["1b_equiangular_all_k_cone_and_perron_overrelaxation_derivative"],
+      "summary": "Agaskar, Wang, and Lu (GlobalSIP 2014) introduce the exact second-moment matrix lift for consistent Randomized Kaczmarz.",
+      "notes": "Exact consistent second-moment lift attributed as prior art; our Theorem 1b derives the closed-form 2x2 equi-angular reduction for general omega in (0,2)."
+    },
+    {
+      "venue": "A",
+      "id": "ev_wang2015",
+      "anchor_id": "wang2015",
+      "url": "https://arxiv.org/abs/1502.00190v1",
+      "source_locator": "Sections II-IV (exact inconsistent RK second-moment lift and stationary MSE for arbitrary positive sampling at omega=1)",
+      "subclaims": ["2a_inconsistent_stationary_mean_bias_lift", "2b_stationary_cov_support_criterion_and_counterexample"],
+      "summary": "Wang, Agaskar, and Lu (2015, arXiv:1502.00190v1) derive the exact inconsistent RK lift and stationary MSE for arbitrary positive sampling probabilities at unit relaxation.",
+      "notes": "Unit-relaxation inconsistent lift and arbitrary-sampling MSE credited; our Theorem 2 extends the stationary covariance and trace identity to omega in (0,2) and establishes the exact stationary-covariance support criterion + counterexample."
+    },
+    {
+      "venue": "A",
+      "id": "ev_moorman2020",
+      "anchor_id": "moorman2020",
+      "url": "https://arxiv.org/abs/2002.04126v1",
+      "source_locator": "Corollary 1 at q=1 (relaxed noisy RK recurrence bound and relaxation-scaled convergence horizon)",
+      "subclaims": ["2b_relaxed_needell_horizon_moorman_cor1"],
+      "summary": "Moorman, Tu, Molitor, and Needell (2020, arXiv:2002.04126v1, Cor. 1 at q=1) establish the relaxed noisy RK recurrence and relaxation-scaled horizon (omega/(2-omega))*||r||^2/sigma_min^2.",
+      "notes": "Relaxation-scaled noisy recurrence and horizon explicitly attributed as KNOWN."
+    },
+    {
+      "venue": "A",
+      "id": "ev_falt2017",
+      "anchor_id": "falt2017",
+      "url": "https://arxiv.org/abs/1703.10547v1",
+      "source_locator": "Theorem 1 (two-line optimal over-relaxation parameter omega_star and contraction rate for generalized alternating projections)",
+      "subclaims": ["1c_two_row_cyclic_omega_star_falt_giselsson_thm1"],
+      "summary": "Falt and Giselsson (2017, arXiv:1703.10547v1, Thm. 1) derive the exact optimal over-relaxation parameter and contraction rate for alternating projections between two subspaces, specializing to our 2-row cyclic omega_star.",
+      "notes": "2-row cyclic omega_star and rate explicitly attributed as KNOWN."
+    },
+    {
+      "venue": "A",
+      "id": "ev_steinerberger2020",
+      "anchor_id": "steinerberger2020",
+      "url": "https://arxiv.org/abs/2006.16978v2",
+      "source_locator": "Sections 1-2 (directional convergence of RK along small singular vectors)",
+      "subclaims": ["1b_equiangular_all_k_cone_and_perron_overrelaxation_derivative"],
+      "summary": "Steinerberger (2020, arXiv:2006.16978v2) analyzes directional RK convergence along small singular vectors.",
+      "notes": "Credited as related directional-decay prior art for Theorem 1b."
+    },
+    {
+      "venue": "E",
+      "id": "ev_du2019",
+      "anchor_id": "du2019",
+      "url": "https://doi.org/10.1002/nla.2233",
+      "source_locator": "Theorem 1 (updated-z REK variant and tight k*gamma^k/||A||_F^2 upper bound)",
+      "subclaims": ["2c_du_updated_z_rek_jordan_upper_bound"],
+      "summary": "Du (NLAA 2019, doi:10.1002/nla.2233) analyzes the updated-z REK variant and proves the tight upper bound gamma^k(||e_0||^2 + (k/||A||_F^2)||u_0||^2).",
+      "notes": "Updated-z REK variant and k*gamma^k bound explicitly attributed as KNOWN (distinct from Zouzias-Freris Alg. 3 which uses z_k)."
+    },
+    {
+      "venue": "A",
+      "id": "ev_zhang2021",
+      "anchor_id": "zhang2021",
+      "url": "https://arxiv.org/abs/2105.04924v1",
+      "source_locator": "Equation (2) (reproducing Du 2019 k*gamma^k/||A||_F^2 upper bound for updated-z REK)",
+      "subclaims": ["2c_du_updated_z_rek_jordan_upper_bound"],
+      "summary": "Zhang and Li (2021, arXiv:2105.04924v1, Eq. 2) reproduce the k*gamma^k/||A||_F^2 bound and credit it to Du (2019).",
+      "notes": "Confirms Du (2019) attribution for Theorem 2c's upper bound."
+    },
+    {
+      "venue": "A",
+      "id": "ev_zouzias2013",
+      "anchor_id": "zouzias2013",
+      "url": "https://arxiv.org/abs/1205.5770v3",
+      "source_locator": "Algorithm 3 (original REK using z_k in the row projection step; journal SIMAX 34(2):773-793)",
+      "subclaims": ["2c_du_updated_z_rek_jordan_upper_bound", "5_complete_20_pair_direct_rational_separation_suite"],
+      "summary": "Zouzias and Freris (SIMAX 34(2):773-793, arXiv:1205.5770v3) introduce Randomized Extended Kaczmarz (Algorithm 3 uses previous z_k in the row step).",
+      "notes": "Distinguished explicitly from Du's updated-z variant used in Theorem 2c."
+    },
+    {
+      "venue": "A",
+      "id": "ev_nutini2016",
+      "anchor_id": "nutini2016",
+      "url": "https://arxiv.org/abs/1612.07838v1",
+      "source_locator": "Sections 2-4 (MD-Motzkin / MR-Motzkin greedy rules compared against randomized Kaczmarz)",
+      "subclaims": ["3a_grk_midpoint_dominance_bai_wu_nutini"],
+      "summary": "Nutini et al. (2016, arXiv:1612.07838v1) analyze Max-Distance and Max-Residual greedy Kaczmarz rules versus randomized sampling rules.",
+      "notes": "Core 1-step greedy-vs-random dominance attributed as KNOWN."
+    },
+    {
+      "venue": "E",
+      "id": "ev_bai2018",
+      "anchor_id": "bai2018",
+      "url": "https://doi.org/10.1137/17M1137747",
+      "source_locator": "Section 2 (GRK active-set threshold epsilon_k directly yielding the midpoint lower bound)",
+      "subclaims": ["3a_grk_midpoint_dominance_bai_wu_nutini", "3b_diagonal_geometric_mean_reversal_and_grk_counterexample"],
+      "summary": "Bai and Wu (SISC 2018, doi:10.1137/17M1137747) introduce Greedy Randomized Kaczmarz whose active-set threshold directly yields the midpoint 1-step lower bound.",
+      "notes": "1-step midpoint lower bound attributed as KNOWN; Theorem 3b adds exact 2x2 GRK rate 1/2 and the 4x4 counterexample 7400/9553 > 3/4."
+    },
+    {
+      "venue": "A",
+      "id": "ev_haddock2018",
+      "anchor_id": "haddock2018",
+      "url": "https://arxiv.org/abs/1802.03126v2",
+      "source_locator": "Sections 2-3 (Motzkin's method behavior and convergence horizons on inconsistent linear systems)",
+      "subclaims": ["5_complete_20_pair_direct_rational_separation_suite"],
+      "summary": "Haddock and Needell (2018, arXiv:1802.03126v2) analyze Motzkin's method on inconsistent linear systems.",
+      "notes": "Credited for inconsistent Motzkin context in Theorem 5 Pair #15."
+    },
+    {
+      "venue": "A",
+      "id": "ev_needell2014",
+      "anchor_id": "needell2014",
+      "url": "https://arxiv.org/abs/1208.3805v3",
+      "source_locator": "Sections 2-3 (paved randomized block Kaczmarz orthogonal block projector framework)",
+      "subclaims": ["4abc_block_projector_framework_needell_tropp_gower", "4a_orthogonal_coherent_block_speedup_formula"],
+      "summary": "Needell and Tropp (LAA 2014, arXiv:1208.3805v3) establish the paved randomized block Kaczmarz framework.",
+      "notes": "Standard block-projector framework attributed as KNOWN."
+    },
+    {
+      "venue": "A",
+      "id": "ev_gower2015",
+      "anchor_id": "gower2015",
+      "url": "https://arxiv.org/abs/1506.03296v5",
+      "source_locator": "Sections 2-4 (sketch-and-project block Kaczmarz contraction analysis)",
+      "subclaims": ["4abc_block_projector_framework_needell_tropp_gower"],
+      "summary": "Gower and Richtarik (SIMAX 2015, arXiv:1506.03296v5) unify randomized scalar and block Kaczmarz via sketch-and-project.",
+      "notes": "Block sketch-and-project framework attributed as KNOWN."
+    },
+    {
+      "venue": "A",
+      "id": "ev_yu2026",
+      "anchor_id": "yu2026",
+      "url": "https://arxiv.org/abs/2609.32034v1",
+      "source_locator": "Sections 1-3 (tight convergence bounds for unit-relaxation classical cyclic Kaczmarz)",
+      "subclaims": ["1c_three_row_cyclic_underrelaxation_witnesses", "5_six_row_tight_frame_rk_over_ck_witness"],
+      "summary": "Yu and Diakonikolas (2026, arXiv:2609.32034v1) establish tight bounds for unit-relaxation classical cyclic Kaczmarz.",
+      "notes": "Recent 2026 cyclic-Kaczmarz benchmark; complemented by our 3-row under-relaxation witnesses and 6-row kappa=1 RK-over-CK tight frame."
+    },
+    {
+      "venue": "C",
+      "id": "ev_github_pepit_autolyap",
+      "url": "https://github.com/PerformanceEstimation/PEPit/blob/master/PEPit/examples/low_dimensional_worst_cases_scenarios/alternate_projections.py",
+      "source_locator": "Repository trees (PEPit 299 files, AutoLyap 381 files) and alternate_projections.py",
+      "subclaims": ["1b_equiangular_all_k_cone_and_perron_overrelaxation_derivative", "4b_principal_angle_eta_star_sqrt2_minus_1_phase_transition"],
+      "summary": "GitHub tree inspection of PerformanceEstimation/PEPit and AutoLyap/AutoLyap confirmed zero Kaczmarz-specific PEP files; PEPit includes only generic alternating projections.",
+      "notes": "Confirms no duplicate PEPit/AutoLyap rationalized suite for Theorems 1-5."
+    }
+  ],
+  "unresolved_gaps": [
+    "Angle B (exhaustive OpenAlex/Crossref full-text forward-citation sweeps) and Angle D (Zenodo full-text record replay) are explicitly marked blocked rather than complete.",
+    "Paywalled publisher full-text PDFs behind Springer, SIAM, Elsevier, IEEE, and Wiley were not scraped directly; verification used versioned arXiv preprints and Crossref DOI metadata."
+  ],
+  "recall_caveat": "PARTIAL_OVERLAP reflects honest claim-level attribution across completed venues (A, C, E) with Angles B and D marked blocked; all identified exact antecedents (Strohmer-Vershynin 2009, Needell 2010, Agaskar-Wang-Lu 2014, Wang-Agaskar-Lu 2015, Nutini et al. 2016, Falt-Giselsson 2017 Thm. 1, Bai-Wu 2018, Du 2019 / Zhang-Li 2021 Eq. 2, Moorman et al. 2020 Cor. 1, Entezari-Banerjee 2025, Needell-Tropp 2014, Gower-Richtarik 2015) are explicitly credited."
+}
