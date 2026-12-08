@@ -2,7 +2,7 @@
 
 Consolidated repository of standalone exact-arithmetic (`Fraction`, quotient-field, and symbolic `LDL^T`) Lyapunov proofs, Performance Estimation Problem (PEP) convergence frontiers, counterexamples, and COLT open-problem certificates. Each subdirectory preserves its full original Git history and standalone `./verify.sh`.
 
-**Total imported modules:** 108
+**Total imported modules:** 109
 
 | Folder | Files | `verify.sh` | Source Commit | Summary |
 | :--- | ---: | :---: | :--- | :--- |
@@ -87,6 +87,7 @@ Consolidated repository of standalone exact-arithmetic (`Fraction`, quotient-fie
 | [`reid-williamson-2011-extended-convolution-restricted-fdiv/`](./reid-williamson-2011-extended-convolution-restricted-fdiv) | 6 | yes | `19c54f16db` | Exact resolution of Reid & Williamson (JMLR 2011) open problems on extended infimal convolution spectral factorization, self-similar CLT, and restricted f-divergence integral representations |
 | [`renyi-entropy-norm-conjecture-disproof/`](./renyi-entropy-norm-conjecture-disproof) | 6 | yes | `1f1338515f` | Disproof of Madiman-Melbourne-Xu (2017) Conjecture 3.22 on Renyi entropy-power norms for kappa-concave random vectors across all finite p >= 1 and d >= 2 |
 | [`renyi-pinsker-sixth-order-exact-frontiers/`](./renyi-pinsker-sixth-order-exact-frontiers) | 6 | yes | `bba332d348` | Exact Renyi-Pinsker phase transitions (alpha_1*, alpha_2*, c_infty) and sixth-order rational lower bounds resolving Gilardoni's (2006/2010) open questions |
+| [`restarted-nag-fista-ogm-exact-pep-frontiers/`](./restarted-nag-fista-ogm-exact-pep-frontiers) | 7 | yes | `dfc994c51e` | Exact single-cycle LDL^T certificates, optimal restart-period phase diagrams, O'Donoghue-Candes function-vs-gradient thresholds, non-quadratic C^{1,1} failures, sublevel Holderian-growth frontiers, and rational separations for Restarted NAG, FISTA, and OGM (1,524 zero-float checks; PDF-only) |
 | [`rfb-prg-exact-stepsize-frontiers/`](./rfb-prg-exact-stepsize-frontiers) | 6 | yes | `bcfcfa83ed` | Exact step-size frontiers, coupled over-relaxation, sharp 3-operator Semi-RFB simplex, closed q_A=3 phase transition, and super-1/(2L) R-linear convergence for Malitsky PRG and Cevher-Vu RFB |
 | [`rotaru-glineur-patrinos-conj1-refutation/`](./rotaru-glineur-patrinos-conj1-refutation) | 7 | yes | `64cbc92a1a` | Complete disproof of Conjecture 1 of Rotaru, Glineur & Patrinos (Math. Prog. 2026) for all kappa < 0, plus Block-Markov LDL^T boundary tightness and d=2 vs d=3 separation |
 | [`rotaru-glineur-patrinos-thm25-all-n-tightness/`](./rotaru-glineur-patrinos-thm25-all-n-tightness) | 6 | yes | `9d2f508592` | All-N interior tightness, minimum-dimension bounds, and mixed-schedule obstruction for Rotaru-Glineur-Patrinos (2026) Theorem 2.5 |

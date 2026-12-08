@@ -1,0 +1,580 @@
+{
+  "schema_version": "step0-prior-art-v2",
+  "sweep_date": "2026-12-07",
+  "problem_slug": "restarted_nag_exact_frontiers",
+  "problem_title": "Exact Certificate Frontiers, Optimal Restart-Period Phase Diagrams, O'Donoghue-Candes Function-vs-Gradient Restart Thresholds, Non-Quadratic C^{1,1} Restart-Failure Bifurcations, Sublevel Holderian-Growth Frontiers, and Pure-Rational Separations for Restarted Accelerated Gradient Methods",
+  "exact_match": false,
+  "verdict": "PARTIAL_OVERLAP",
+  "angles_completed": ["A", "C", "D", "E"],
+  "angles_blocked": ["B"],
+  "no_exact_duplicate_found_in_searched_sources": true,
+  "primary_anchors": [
+    {
+      "id": "odonoghue_candes_2015",
+      "authors": "Brendan O'Donoghue and Emmanuel J. Candes",
+      "year": 2015,
+      "title": "Adaptive Restart for Accelerated Gradient Schemes",
+      "venue": "Foundations of Computational Mathematics, Vol. 15, pp. 715-732 (online 2013)",
+      "doi": "10.1007/s10208-013-9150-3",
+      "arxiv_id": "1204.3982v1",
+      "url": "https://arxiv.org/abs/1204.3982v1",
+      "crossref_citations_verified_2026_12_07": 476,
+      "opencitations_verified_2026_12_07": 443
+    },
+    {
+      "id": "nesterov_2013",
+      "authors": "Yurii Nesterov",
+      "year": 2013,
+      "title": "Gradient methods for minimizing composite functions",
+      "venue": "Mathematical Programming, Vol. 140, pp. 125-161 (online 2012)",
+      "doi": "10.1007/s10107-012-0629-5",
+      "url": "https://doi.org/10.1007/s10107-012-0629-5",
+      "crossref_citations_verified_2026_12_07": 991,
+      "opencitations_verified_2026_12_07": 928
+    },
+    {
+      "id": "drori_teboulle_2014",
+      "authors": "Yoel Drori and Marc Teboulle",
+      "year": 2014,
+      "title": "Performance of first-order methods for smooth convex minimization: a novel approach",
+      "venue": "Mathematical Programming, Vol. 145, pp. 451-482",
+      "doi": "10.1007/s10107-013-0653-0",
+      "arxiv_id": "1206.3209v2",
+      "url": "https://arxiv.org/abs/1206.3209v2"
+    },
+    {
+      "id": "su_boyd_candes_2016",
+      "authors": "Weijie Su, Stephen Boyd, and Emmanuel J. Candes",
+      "year": 2016,
+      "title": "A Differential Equation for Modeling Nesterov's Accelerated Gradient Method: Theory and Insights",
+      "venue": "Journal of Machine Learning Research, Vol. 17, No. 153, pp. 1-43",
+      "arxiv_id": "1503.01243v2",
+      "url": "https://arxiv.org/abs/1503.01243v2"
+    },
+    {
+      "id": "roulet_daspremont_2020",
+      "authors": "Vincent Roulet and Alexandre d'Aspremont",
+      "year": 2020,
+      "title": "Sharpness, Restart, and Acceleration",
+      "venue": "SIAM Journal on Optimization, Vol. 30, No. 1, pp. 262-289 (NeurIPS 2017)",
+      "doi": "10.1137/18M1224568",
+      "arxiv_id": "1702.03828v2",
+      "url": "https://arxiv.org/abs/1702.03828v2",
+      "crossref_citations_verified_2026_12_07": 43,
+      "opencitations_verified_2026_12_07": 46
+    },
+    {
+      "id": "fercoq_qu_2019",
+      "authors": "Olivier Fercoq and Zheng Qu",
+      "year": 2019,
+      "title": "Adaptive restart of accelerated gradient methods under local quadratic growth condition",
+      "venue": "IMA Journal of Numerical Analysis, Vol. 39, No. 4, pp. 2069-2095",
+      "doi": "10.1093/imanum/drz007",
+      "arxiv_id": "1709.02300v1",
+      "url": "https://arxiv.org/abs/1709.02300v1",
+      "crossref_citations_verified_2026_12_07": 33,
+      "opencitations_verified_2026_12_07": 35
+    },
+    {
+      "id": "renegar_grimmer_2022",
+      "authors": "James Renegar and Benjamin Grimmer",
+      "year": 2022,
+      "title": "A Simple Nearly Optimal Restart Scheme For Speeding Up First Order Methods",
+      "venue": "Foundations of Computational Mathematics, Vol. 22, pp. 211-256 (online 2021)",
+      "doi": "10.1007/s10208-021-09502-2",
+      "arxiv_id": "1803.00151v2",
+      "url": "https://arxiv.org/abs/1803.00151v2",
+      "crossref_citations_verified_2026_12_07": 26,
+      "opencitations_verified_2026_12_07": 18
+    },
+    {
+      "id": "kim_fessler_2016_mp",
+      "authors": "Donghwan Kim and Jeffrey A. Fessler",
+      "year": 2016,
+      "title": "Optimized first-order methods for smooth convex minimization",
+      "venue": "Mathematical Programming, Vol. 159, No. 1, pp. 81-107 (online 2015)",
+      "doi": "10.1007/s10107-015-0949-3",
+      "arxiv_id": "1406.5468v4",
+      "url": "https://arxiv.org/abs/1406.5468v4",
+      "crossref_citations_verified_2026_12_07": 138,
+      "opencitations_verified_2026_12_07": 118
+    },
+    {
+      "id": "kim_fessler_2018_jota",
+      "authors": "Donghwan Kim and Jeffrey A. Fessler",
+      "year": 2018,
+      "title": "Adaptive Restart of the Optimized Gradient Method for Convex Optimization",
+      "venue": "Journal of Optimization Theory and Applications, Vol. 178, pp. 240-263",
+      "doi": "10.1007/s10957-018-1287-4",
+      "arxiv_id": "1703.04641v2",
+      "url": "https://arxiv.org/abs/1703.04641v2",
+      "crossref_citations_verified_2026_12_07": 50,
+      "opencitations_verified_2026_12_07": 39
+    },
+    {
+      "id": "kim_fessler_2021_ogmg",
+      "authors": "Donghwan Kim and Jeffrey A. Fessler",
+      "year": 2021,
+      "title": "Optimizing the Efficiency of First-Order Methods for Decreasing the Gradient of Smooth Convex Functions",
+      "venue": "Journal of Optimization Theory and Applications, Vol. 188, pp. 192-219",
+      "doi": "10.1007/s10957-020-01776-w",
+      "arxiv_id": "1803.06600v4",
+      "url": "https://arxiv.org/abs/1803.06600v4"
+    },
+    {
+      "id": "alamo_limon_krupa_2019",
+      "authors": "Teodoro Alamo, Daniel Limon, and Pablo Krupa",
+      "year": 2019,
+      "title": "Restart FISTA with Global Linear Convergence",
+      "venue": "European Control Conference (ECC 2019), pp. 1969-1974",
+      "arxiv_id": "1906.09126v2",
+      "url": "https://arxiv.org/abs/1906.09126v2"
+    },
+    {
+      "id": "alamo_krupa_limon_2023",
+      "authors": "Teodoro Alamo, Pablo Krupa, and Daniel Limon",
+      "year": 2023,
+      "title": "Restart of Accelerated First-Order Methods With Linear Convergence Under a Quadratic Functional Growth Condition",
+      "venue": "IEEE Transactions on Automatic Control, Vol. 68, No. 1, pp. 612-619 (early access 2022)",
+      "doi": "10.1109/TAC.2022.3146054",
+      "arxiv_id": "2102.12387v2",
+      "url": "https://arxiv.org/abs/2102.12387v2",
+      "crossref_citations_verified_2026_12_07": 9,
+      "opencitations_verified_2026_12_07": 5
+    },
+    {
+      "id": "necoara_nesterov_glineur_2019",
+      "authors": "Ion Necoara, Yurii Nesterov, and Francois Glineur",
+      "year": 2019,
+      "title": "Linear convergence of first order methods for non-strongly convex optimization",
+      "venue": "Mathematical Programming, Vol. 175, pp. 69-107 (online 2018)",
+      "doi": "10.1007/s10107-018-1232-1",
+      "url": "https://doi.org/10.1007/s10107-018-1232-1",
+      "crossref_citations_verified_2026_12_07": 179,
+      "opencitations_verified_2026_12_07": 166
+    },
+    {
+      "id": "taylor_hendrickx_glineur_2017",
+      "authors": "Adrien B. Taylor, Julien M. Hendrickx, and Francois Glineur",
+      "year": 2017,
+      "title": "Smooth Strongly Convex Interpolation and Exact Worst-Case Performance of First-Order Methods",
+      "venue": "Mathematical Programming, Vol. 161, pp. 307-345 (online 2016)",
+      "doi": "10.1007/s10107-016-1009-3",
+      "url": "https://doi.org/10.1007/s10107-016-1009-3",
+      "crossref_citations_verified_2026_12_07": 134,
+      "opencitations_verified_2026_12_07": 118
+    },
+    {
+      "id": "taylor_hendrickx_glineur_2018_prox",
+      "authors": "Adrien B. Taylor, Julien M. Hendrickx, and Francois Glineur",
+      "year": 2018,
+      "title": "Exact Worst-Case Convergence Rates of the Proximal Gradient Method for Composite Convex Minimization",
+      "venue": "Journal of Optimization Theory and Applications, Vol. 178, pp. 455-476",
+      "doi": "10.1007/s10957-018-1298-1",
+      "arxiv_id": "1705.04398v2",
+      "url": "https://arxiv.org/abs/1705.04398v2"
+    },
+    {
+      "id": "van_scoy_freeman_lynch_2018",
+      "authors": "Bryan Van Scoy, Randy A. Freeman, and Kevin M. Lynch",
+      "year": 2018,
+      "title": "The Fastest Known Globally Convergent First-Order Method for Minimizing Strongly Convex Functions",
+      "venue": "IEEE Control Systems Letters, Vol. 2, No. 1, pp. 49-54",
+      "doi": "10.1109/LCSYS.2017.2722406",
+      "url": "https://doi.org/10.1109/LCSYS.2017.2722406",
+      "crossref_citations_verified_2026_12_07": 111,
+      "opencitations_verified_2026_12_07": 110
+    },
+    {
+      "id": "beck_teboulle_2009",
+      "authors": "Amir Beck and Marc Teboulle",
+      "year": 2009,
+      "title": "A Fast Iterative Shrinkage-Thresholding Algorithm for Linear Inverse Problems",
+      "venue": "SIAM Journal on Imaging Sciences, Vol. 2, No. 1, pp. 183-202",
+      "doi": "10.1137/080716542",
+      "url": "https://doi.org/10.1137/080716542",
+      "crossref_citations_verified_2026_12_07": 10051,
+      "opencitations_verified_2026_12_07": 9239
+    },
+    {
+      "id": "moursi_pavlovic_vavasis_2023",
+      "authors": "Walaa M. Moursi, Andrej Pavlovic, and Stephen A. Vavasis",
+      "year": 2023,
+      "title": "Adaptive gradient restart for accelerated gradient methods in 1D",
+      "venue": "arXiv preprint",
+      "arxiv_id": "2310.07674v1",
+      "url": "https://arxiv.org/abs/2310.07674v1"
+    },
+    {
+      "id": "aujol_et_al_2024_free_fista",
+      "authors": "Jean-Francois Aujol, Luca Calatroni, Charles Dossal, Hippolyte Labarriere, and Aude Rondepierre",
+      "year": 2024,
+      "title": "Parameter-Free FISTA by Adaptive Restart and Backtracking",
+      "venue": "SIAM Journal on Optimization, Vol. 34, No. 4, pp. 3259-3285",
+      "doi": "10.1137/23M158961X",
+      "arxiv_id": "2307.14323v1",
+      "url": "https://doi.org/10.1137/23M158961X"
+    },
+    {
+      "id": "aujol_dossal_labarriere_rondepierre_2026",
+      "authors": "Jean-Francois Aujol, Charles Dossal, Hippolyte Labarriere, and Aude Rondepierre",
+      "year": 2026,
+      "title": "Strong convergence of FISTA iterates under Holderian and quadratic growth conditions",
+      "venue": "Mathematical Programming (2026)",
+      "doi": "10.1007/s10107-026-02431-4",
+      "url": "https://doi.org/10.1007/s10107-026-02431-4"
+    },
+    {
+      "id": "bao_chen_li_shen_2025",
+      "authors": "Chenglong Bao, Liang Chen, Jiahong Li, and Zuowei Shen",
+      "year": 2025,
+      "title": "On the linear convergence of Nesterov's accelerated gradient method with gradient restart",
+      "venue": "Science China Mathematics (2025)",
+      "doi": "10.1007/s11425-025-2619-4",
+      "url": "https://doi.org/10.1007/s11425-025-2619-4"
+    },
+    {
+      "id": "bao_chen_li_sun_2026",
+      "authors": "Chenglong Bao, Liang Chen, Jiahong Li, and Defeng Sun",
+      "year": 2026,
+      "title": "On the Nonoccurrence of Gradient Restart in Nesterov Accelerated Gradient Method",
+      "venue": "arXiv preprint",
+      "arxiv_id": "2610.26546v1",
+      "url": "https://arxiv.org/abs/2610.26546v1"
+    },
+    {
+      "id": "goujaud_et_al_2024_pepit",
+      "authors": "Baptiste Goujaud, Celine Moucer, Francois Glineur, Julien M. Hendrickx, Adrien B. Taylor, and Aymeric Dieuleveut",
+      "year": 2024,
+      "title": "PEPit: computer-assisted worst-case analyses of first-order optimization methods in Python",
+      "venue": "Mathematical Programming Computation, Vol. 16, pp. 337-367",
+      "doi": "10.1007/s12532-024-00259-7",
+      "arxiv_id": "2201.04040v2",
+      "url": "https://arxiv.org/abs/2201.04040v2",
+      "crossref_citations_verified_2026_12_07": 18
+    }
+  ],
+  "per_theorem_novelty": {
+    "theorem_1_exact_scheduled_restart_pep_frontier": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "1-step GD distance-normalized L/6 bound is the N=h=1 case of Drori-Teboulle (2014, arXiv:1206.3209); exact strongly convex 1-step GD factors (1-1/kappa)^2 and ((kappa-1)/(kappa+1))^2 follow from Taylor-Hendrickx-Glineur (2018, arXiv:1705.04398); exact OGM worst-case attainment is due to Kim-Fessler (2016, arXiv:1406.5468v4); and asymptotic scheduled restart optimization K* ~ e*sqrt(8L/mu) for continuous-time / FGM bounds is in Nesterov (2013) and O'Donoghue-Candes (2015, Sec. 3.1).",
+      "novel_contribution": "Constructs an explicit closed-form rationalized OGM weight family (OGM-R: a_k = k+2 for k < K, a_K = (K+3)/2, b_K = (K+1)(K+3)/2) certified for every K >= 1 by an exact rank-1 plus diagonal LDL^T Gram identity over Q, derives exact rational finite-kappa integer transition thresholds kappa_{K->K+1} for the certified OGM-R and NAG-CD cycle bounds, separates rational O(1) vs exact-FISTA/OGM O(log kappa) period asymptotics, and gives elementary all-real-kappa proofs of the certificate crossovers against GD(1/L) (kappa >= 12 for OGM-R, kappa >= 29 for NAG-CD) and optimal GD (kappa >= 51 for OGM-R).",
+      "claim_verdicts": {
+        "1a_ogm_r_rational_weights_and_ldlt": "NEW",
+        "1a_exact_kim_fessler_ogm_attainment": "KNOWN",
+        "1a_nag_cd_lyapunov_certificate": "PARTIAL_OVERLAP",
+        "1a_gd_1step_f0l_and_fmul_bounds": "KNOWN",
+        "1b_exact_rational_certificate_transitions": "NEW",
+        "1b_asymptotic_scheduled_restart_baseline": "KNOWN",
+        "1b_universal_real_kappa_certificate_crossovers": "NEW"
+      }
+    },
+    "theorem_2_odonoghue_candes_function_vs_gradient_thresholds": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "O'Donoghue-Candes (2015, Sec. 4.2, arXiv:1204.3982v1) derived the 1D quadratic underdamped critical damping boundary q = ((1-beta)/(1+beta))^2; Moursi-Pavlovic-Vavasis (2023, arXiv:2310.07674v1) analyzed the retained-trial 1D gradient restart rule and characterized zero-crossing at the first trigger (narrower than arbitrary-pair 1D dominance on F_{0,L}(R)).",
+      "novel_contribution": "Proves universal 1D dominance f(x_{k+1}) > f(x_k) => f'(y_k)(x_{k+1} - x_k) > 0 for arbitrary (x_k, y_k) on all of F_{0,L}(R), separates underdamped oscillation and finite gradient firing from finite function firing via the exact period-3 anti-symmetric counterexample (beta=1/2, q=7/9 where x_{k+3} = -x_k/27 so Function Restart never fires), establishes exact step-1 and step-2 thresholds in Q and Q(sqrt(73))/Q(sqrt(2377)), and proves breakdown of 1D dominance in d >= 2 via the exact 2D rational witness A = diag(1/4, 4/5), x_0 = (1, 5), beta = 3/4 at k = 5 (F_5 > 0, G_5 < 0) with exact per-mode ratios 5703/7912 and 36273/130930.",
+      "claim_verdicts": {
+        "2a_universal_1d_f0l_dominance_and_quad_identity": "PARTIAL_OVERLAP",
+        "2b_underdamped_discriminant_boundary": "KNOWN",
+        "2b_period3_no_func_restart_counterexample_and_step12_thresholds": "NEW",
+        "2c_2d_dominance_breakdown_and_alignment_witnesses": "NEW"
+      }
+    },
+    "theorem_3_nonquadratic_c11_restart_failure_bifurcations": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "Bao-Chen-Li-Shen (2025, doi:10.1007/s11425-025-2619-4) proved discrete R-linear convergence of gradient-restarted NAG in a step-size < 1/L regime; Bao-Chen-Li-Sun (2026, arXiv:2610.26546v1) answered the Su-Boyd-Candes linear-convergence question negatively for the continuous ODE model alongside a separate discrete nonoccurrence example. Qualitative premature-restart remarks appear in O'Donoghue-Candes (2015) and Kim-Fessler (2018).",
+      "novel_contribution": "Constructs two explicit globally C^{1,1} F_{mu,L} Domino-Huber parameter families (constant-momentum NAG-sc with beta in [9/11, 1), q_2 = 4/5, d_M = 6*x_0^{(0)}/kappa, r = 1/6; and active-step NAG-C with beta_1 = 1/4, q_2 = 9/10, d_M = 12*x_0^{(0)}/kappa, r = 1/12) with an analytic closed-form uniform lower bound proving retained-trial Gradient Restart triggers on every odd step k = 1, 3, ..., 2M-1 across all M >= 1 and kappa >= 100 (forcing unaccelerated A^M slow-mode contraction), plus homogeneous universal sqrt(kappa) distance and gradient-norm rebound ceilings under missed Function Restart matched asymptotically as kappa -> infinity by explicit 1D 2-piece and 3-piece globally C^{1,1} F_{mu,L}(R) witnesses.",
+      "claim_verdicts": {
+        "3a_domino_huber_2m_premature_restart_collapse": "NEW",
+        "3a_finite_fixture_func_restart_zero_triggers": "NEW",
+        "3b_universal_homogeneous_sqrt_kappa_ceilings": "PARTIAL_OVERLAP",
+        "3b_2piece_and_3piece_c11_rebound_witnesses": "NEW"
+      }
+    },
+    "theorem_4_holderian_and_qg_adaptive_restart_frontiers": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "Roulet-d'Aspremont (2020, Prop. 2.2, arXiv:1702.03828v2) established the p-Holderian exponent O(T^{-2p/(p-2)}) and geometric restart schedule on a sublevel set; Renegar-Grimmer (2022, Sec. 3, arXiv:1803.00151v2) gave the known-f* value-halving rule; Alamo-Limon-Krupa (2019, arXiv:1906.09126v2), Fercoq-Qu (2019), Necoara-Nesterov-Glineur (2019), Alamo-Krupa-Limon (2023), Aujol et al. (2024, 2026) analyzed adaptive restarted FISTA under QG and Holderian growth.",
+      "novel_contribution": "Pairs sublevel-set p-Holderian growth (explicitly excluding global p > 2 growth for nonconstant L-smooth functions) with predetermined halving targets bar_Delta_m = 2^{-m} Delta_0 and exact zero-float OGM-R/NAG-CD LDL^T cycle bounds, gives exact horizon-aware halving counts max(1, ceil(sqrt(4*kappa+1)-2)) vs max(1, ceil(2*sqrt(2*kappa)-1)) and a finite round-robin logarithmic grid of independent fixed-period runs (contrasted against a quadratic counterexample ruling out sequential doubling), and provides an explicit pure-rational 1D globally C^{1,1} non-strongly-convex mu-QG spline separating parameter-free Grad/Func-Restart-NAG-C from unrestarted NAG-C, mis-tuned NAG-sc, mis-tuned Triple Momentum, and GD.",
+      "claim_verdicts": {
+        "4a_sublevel_holderian_exponent_and_geometric_schedule": "KNOWN",
+        "4a_predetermined_target_ogm_r_ldlt_constants": "PARTIAL_OVERLAP",
+        "4b_known_fstar_value_halving_rule": "KNOWN",
+        "4b_ogm_r_horizon_trials_and_round_robin_grid_vs_doubling_obstruction": "PARTIAL_OVERLAP",
+        "4c_nonsc_qg_spline_8_algorithm_separation": "NEW"
+      }
+    },
+    "theorem_5_bidirectional_pure_rational_separations": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "Qualitative advantages of adaptive restart over unrestarted NAG (O'Donoghue-Candes 2015) and of OGM over NAG (Kim-Fessler 2016, 2018) are established in the literature; our Theorem 5 enumerates a specific set of witnessed pairwise comparisons distinguishing exact finite-horizon trajectory separations from certified cycle-bound comparisons.",
+      "novel_contribution": "Provides self-contained zero-float pure-rational finite-horizon trajectory witnesses separating: (5a) Grad/Func-Restart-NAG-C over unrestarted NAG-C on 1D quadratics (>10^{10}x at kappa=4, T=40; >10^9x at kappa=9, T=60); (5b) unrestarted NAG-sc/NAG-C over Grad-Restart-NAG on the C^{1,1} Domino-Huber family (>1.52x at M=5, plus exact coordinate-0 ratio (6/5)^M/(1+M/5)) and on 2D diag(1/10, 3/4) at T=10; (5c) bidirectional Grad-Restart vs Func-Restart on 2D quadratics (>1967x vs >8.97x) and Domino-Huber M=5; and (5d) exact certified-bound ratio 2(K+3)/(K+1) > 2 plus trajectory wins of OGM-R over NAG-CD on kappa=100 (and reverse NAG-CD win at K=1 on L-mode) and bidirectional trajectory separations between OGM-R and optimal constant-step GD (opt-GD > 176x better at kappa=4, lam=1/2, K=4 alongside a separate upper-bound comparison; OGM-R > 19.4x better at kappa=100, K=34 plus universal certificate win for kappa >= 51).",
+      "claim_verdicts": {
+        "5a_finite_horizon_adaptive_vs_unrestarted_quad_gains": "PARTIAL_OVERLAP",
+        "5b_unrestarted_beats_grad_restart_domino_and_2d": "NEW",
+        "5c_bidirectional_grad_vs_func_2d_and_domino": "NEW",
+        "5d_ogm_r_vs_nag_cd_and_opt_gd_bidirectional": "PARTIAL_OVERLAP"
+      }
+    }
+  },
+  "searched_sources": [
+    "Angle A (arXiv API live query 2026-12-07): verified version-pinned IDs and primary texts for 1204.3982v1, 1206.3209v2, 1406.5468v4, 1503.01243v2, 1702.03828v2, 1703.04641v2, 1705.04398v2, 1709.02300v1, 1803.00151v2, 1803.06600v4, 1906.09126v2, 2102.12387v2, 2201.04040v2, 2307.14323v1, 2310.07674v1, 2610.26546v1, 2611.41731v1",
+    "Angle B (OpenAlex & Semantic Scholar live query 2026-12-07): BLOCKED by HTTP 429 rate-limit responses; citation verification performed via Angle C Crossref and OpenCitations instead",
+    "Angle C (Crossref REST API & OpenCitations Index API v2 live query 2026-12-07): verified bibliographic metadata, publication years, and citation counts for all journal DOIs including 10.1137/23M158961X, 10.1109/TAC.2022.3146054, 10.1007/s11425-025-2619-4, 10.1007/s10107-026-02431-4",
+    "Angle D (GitHub REST API live tree & raw source inspection 2026-12-07): audited PerformanceEstimation/PEPit (299 files) and AutoLyap/AutoLyap (381 files) directly via git-trees API and raw source files",
+    "Angle E (Zenodo REST API & DataCite REST API live query 2026-12-07): queried Zenodo (418 broad hits for '\"adaptive restart\" \"Nesterov\"') and DataCite (3 arXiv DOI records), screening top relevant optimization records"
+  ],
+  "sweep_log": [
+    {
+      "angle": "A",
+      "venue": "arXiv",
+      "query": "ti:restart AND (Nesterov OR FISTA OR OGM OR accelerated gradient)",
+      "date": "2026-12-07",
+      "status": "completed",
+      "result_count": 25,
+      "screened_count": 25,
+      "exclusion_notes": "Screened all 25 returned records and full-text primary anchors; overlaps with Roulet-d'Aspremont (Prop. 2.2), Renegar-Grimmer (Sec. 3), Alamo et al. (2019/2023), Moursi-Pavlovic-Vavasis (2310.07674v1), and Bao-Chen-Li-Sun (2610.26546v1) are explicitly recorded at claim level; remaining records address nonconvex, stochastic, or primal-dual settings outside our exact rational certificates."
+    },
+    {
+      "angle": "B",
+      "venue": "OpenAlex / Semantic Scholar",
+      "query": "adaptive restart Nesterov OGM PEP",
+      "date": "2026-12-07",
+      "status": "blocked",
+      "result_count": 0,
+      "screened_count": 0,
+      "exclusion_notes": "Both OpenAlex and Semantic Scholar endpoints returned HTTP 429 rate limits during sweep; angle B is explicitly marked blocked and not claimed complete."
+    },
+    {
+      "angle": "C",
+      "venue": "Crossref / OpenCitations",
+      "query": "DOI lookup for primary anchors and 2024-2026 restart journal articles",
+      "date": "2026-12-07",
+      "status": "completed",
+      "result_count": 18,
+      "screened_count": 18,
+      "exclusion_notes": "Verified exact publication metadata and DOIs for all 18 journal anchors including Free-FISTA (SIOPT 2024), Alamo et al. (IEEE TAC 2023), Bao-Chen-Li-Shen (Sci. China Math. 2025), and Aujol-Dossal-Labarriere-Rondepierre (Math. Program. 2026)."
+    },
+    {
+      "angle": "D",
+      "venue": "GitHub (PEPit & AutoLyap)",
+      "query": "Recursive git-trees inspection of PerformanceEstimation/PEPit and AutoLyap/AutoLyap",
+      "date": "2026-12-07",
+      "status": "completed",
+      "result_count": 680,
+      "screened_count": 680,
+      "exclusion_notes": "Scanned all 299 filenames in PEPit and 381 filenames in AutoLyap plus raw accelerated_gradient_convex.py and optimized_gradient.py; neither repository contains scheduled-restart period transition certificates, rationalized OGM-R, or 2D/Domino-Huber restart failure verifiers."
+    },
+    {
+      "angle": "E",
+      "venue": "Zenodo / DataCite",
+      "query": "\"adaptive restart\" \"Nesterov\"",
+      "date": "2026-12-07",
+      "status": "completed",
+      "result_count": 421,
+      "screened_count": 28,
+      "exclusion_notes": "Zenodo returned 418 broad full-text hits (mostly imaging/CFD/PDE software dumps and thesis archives mentioning Nesterov restart in passing); screened the 25 most recent/relevant Zenodo titles/descriptions plus all 3 DataCite arXiv DOI records (2501.07863, 2009.11233, 2110.02813) and found no matching exact rational OGM-R or Domino-Huber artifact; remaining broad Zenodo records were not exhaustively full-text inspected."
+    }
+  ],
+  "evidence": [
+    {
+      "venue": "A",
+      "id": "odonoghue_candes_2015_focm",
+      "anchor_id": "odonoghue_candes_2015",
+      "url": "https://arxiv.org/abs/1204.3982v1",
+      "source_locator": "Sec. 3.1 (optimal fixed restart e*sqrt(8L/mu)), Sec. 4.2 (1D critical damping boundary)",
+      "subclaims": ["1b_asymptotic_scheduled_restart_baseline", "2b_underdamped_discriminant_boundary", "5a_finite_horizon_adaptive_vs_unrestarted_quad_gains"],
+      "summary": "Brendan O'Donoghue and Emmanuel J. Candes (2015), Adaptive Restart for Accelerated Gradient Schemes, Found. Comput. Math. 15:715-732 (arXiv:1204.3982v1).",
+      "notes": "Establishes the function and gradient restart rules, the 1D critical damping boundary q = ((1-beta)/(1+beta))^2 (Sec. 4.2), and the asymptotic scheduled restart period optimization (Sec. 3.1); does not establish the period-3 anti-symmetric no-function-restart counterexample, exact 2D reversal F_5 > 0 with G_5 < 0, rational OGM-R LDL^T certificates, or Domino-Huber 2M-step collapse."
+    },
+    {
+      "venue": "A",
+      "id": "drori_teboulle_2014_mp",
+      "anchor_id": "drori_teboulle_2014",
+      "url": "https://arxiv.org/abs/1206.3209v2",
+      "source_locator": "Theorem 3.1 (N=h=1 gives L/(4N+2) = L/6 on F_{0,L})",
+      "subclaims": ["1a_gd_1step_f0l_and_fmul_bounds"],
+      "summary": "Yoel Drori and Marc Teboulle (2014), Performance of first-order methods for smooth convex minimization: a novel approach, Math. Program. 145:451-482 (arXiv:1206.3209v2).",
+      "notes": "Establishes the exact worst-case distance-normalized GD bound L/(4N+2) on F_{0,L}, whose N=1, h=1 case is L/6 (attributed as KNOWN in Theorem 1A)."
+    },
+    {
+      "venue": "A",
+      "id": "taylor_hendrickx_glineur_2018_jota",
+      "anchor_id": "taylor_hendrickx_glineur_2018_prox",
+      "url": "https://arxiv.org/abs/1705.04398v2",
+      "source_locator": "Theorem 3.1 (constant-step proximal gradient with zero nonsmooth part gives exact strongly convex GD objective contraction)",
+      "subclaims": ["1a_gd_1step_f0l_and_fmul_bounds"],
+      "summary": "Adrien B. Taylor, Julien M. Hendrickx, and Francois Glineur (2018), Exact Worst-Case Convergence Rates of the Proximal Gradient Method for Composite Convex Minimization, JOTA 178:455-476 (arXiv:1705.04398v2).",
+      "notes": "Establishes the exact 1-step strongly convex GD objective contraction factors (1 - 1/kappa)^2 and ((kappa-1)/(kappa+1))^2 (attributed as KNOWN in Theorem 1A)."
+    },
+    {
+      "venue": "A",
+      "id": "kim_fessler_2016_ogm_mp",
+      "anchor_id": "kim_fessler_2016_mp",
+      "url": "https://arxiv.org/abs/1406.5468v4",
+      "source_locator": "Theorem 2 & Section 5 (exact OGM bound L/(2*theta_K^2) and 1D quadratic attainment)",
+      "subclaims": ["1a_exact_kim_fessler_ogm_attainment", "1a_ogm_r_rational_weights_and_ldlt"],
+      "summary": "Donghwan Kim and Jeffrey A. Fessler (2016), Optimized first-order methods for smooth convex minimization, Math. Program. 159(1):81-107 (arXiv:1406.5468v4).",
+      "notes": "Establishes exact Kim-Fessler OGM and its zero-gap attainment on F_{0,L} (attributed as KNOWN); our Theorem 1A introduces the closed-form rationalized OGM-R variant with exact rank-1 plus diagonal LDL^T Gram identity over Q."
+    },
+    {
+      "venue": "A",
+      "id": "kim_fessler_2018_jota_restart",
+      "anchor_id": "kim_fessler_2018_jota",
+      "url": "https://arxiv.org/abs/1703.04641v2",
+      "source_locator": "Sections 3-5 (OGM, OGM', OGM-q, and adaptive restart heuristics)",
+      "subclaims": ["1a_ogm_r_rational_weights_and_ldlt", "5d_ogm_r_vs_nag_cd_and_opt_gd_bidirectional"],
+      "summary": "Donghwan Kim and Jeffrey A. Fessler (2018), Adaptive Restart of the Optimized Gradient Method for Convex Optimization, JOTA 178:240-263 (arXiv:1703.04641v2).",
+      "notes": "Studies OGM, OGM', OGM-q, and adaptive restart heuristics for convex minimization (distinct from the separate OGM-G gradient-norm paper arXiv:1803.06600v4); does not introduce rationalized OGM-R or exact rational certificate transition thresholds."
+    },
+    {
+      "venue": "A",
+      "id": "kim_fessler_2021_ogmg_ref",
+      "anchor_id": "kim_fessler_2021_ogmg",
+      "url": "https://arxiv.org/abs/1803.06600v4",
+      "source_locator": "Section 3 (OGM-G optimal gradient-norm decrease on F_{0,L})",
+      "subclaims": ["1a_exact_kim_fessler_ogm_attainment"],
+      "summary": "Donghwan Kim and Jeffrey A. Fessler (2021), Optimizing the Efficiency of First-Order Methods for Decreasing the Gradient of Smooth Convex Functions, JOTA 188:192-219 (arXiv:1803.06600v4).",
+      "notes": "Proper reference for OGM-G (gradient-norm minimization), distinct from the function-value OGM restart study in JOTA 2018 (arXiv:1703.04641v2)."
+    },
+    {
+      "venue": "A",
+      "id": "su_boyd_candes_2016_jmlr",
+      "anchor_id": "su_boyd_candes_2016",
+      "url": "https://arxiv.org/abs/1503.01243v2",
+      "source_locator": "Eq. (1) (NAG-C with zero momentum at x_1), Sec. 5 (speed restart & open question)",
+      "subclaims": ["2b_period3_no_func_restart_counterexample_and_step12_thresholds", "3a_domino_huber_2m_premature_restart_collapse"],
+      "summary": "Weijie Su, Stephen Boyd, and Emmanuel J. Candes (2016), A Differential Equation for Modeling Nesterov's Accelerated Gradient Method, JMLR 17(153):1-43 (arXiv:1503.01243v2).",
+      "notes": "Analyzes the continuous-time ODE for NAG-C (with zero momentum at x_1 in Eq. (1), explicitly distinguished in Sec. 1.2 from our active-step NAG-C indexing) and poses the open question on linear convergence of gradient restart."
+    },
+    {
+      "venue": "A",
+      "id": "roulet_daspremont_2020_siopt",
+      "anchor_id": "roulet_daspremont_2020",
+      "url": "https://arxiv.org/abs/1702.03828v2",
+      "source_locator": "Proposition 2.2 & Sec. 3 (Holderian sharpness on sublevel set and geometric restart schedule)",
+      "subclaims": ["4a_sublevel_holderian_exponent_and_geometric_schedule", "4b_ogm_r_horizon_trials_and_round_robin_grid_vs_doubling_obstruction"],
+      "summary": "Vincent Roulet and Alexandre d'Aspremont (2020), Sharpness, Restart, and Acceleration, SIOPT 30(1):262-289 (arXiv:1702.03828v2).",
+      "notes": "Establishes the sublevel-set Holderian exponent O(T^{-2p/(p-2)}) and geometric restart schedule (Prop. 2.2, attributed as KNOWN in Theorem 4A) and logarithmic grid restart."
+    },
+    {
+      "venue": "A",
+      "id": "renegar_grimmer_2022_focm",
+      "anchor_id": "renegar_grimmer_2022",
+      "url": "https://arxiv.org/abs/1803.00151v2",
+      "source_locator": "Section 3 (known-f* value-halving restart rule)",
+      "subclaims": ["4b_known_fstar_value_halving_rule"],
+      "summary": "James Renegar and Benjamin Grimmer (2022), A Simple Nearly Optimal Restart Scheme For Speeding Up First Order Methods, Found. Comput. Math. 22:211-256 (arXiv:1803.00151v2).",
+      "notes": "Explicitly introduces the known-f* value-halving restart scheme (Sec. 3, attributed as KNOWN in Theorem 4B); Theorem 4B pairs it with our exact OGM-R horizon-trial vs NAG-CD nested-trajectory halving counts."
+    },
+    {
+      "venue": "A",
+      "id": "alamo_limon_krupa_2019_ecc",
+      "anchor_id": "alamo_limon_krupa_2019",
+      "url": "https://arxiv.org/abs/1906.09126v2",
+      "source_locator": "Sections 3-4 (adaptive FISTA restart under quadratic growth)",
+      "subclaims": ["4a_predetermined_target_ogm_r_ldlt_constants", "4c_nonsc_qg_spline_8_algorithm_separation"],
+      "summary": "Teodoro Alamo, Daniel Limon, and Pablo Krupa (2019), Restart FISTA with Global Linear Convergence, ECC 2019 (arXiv:1906.09126v2).",
+      "notes": "Establishes adaptive FISTA restart with global linear convergence under quadratic growth, providing prior context for Theorem 4."
+    },
+    {
+      "venue": "A",
+      "id": "moursi_pavlovic_vavasis_2023_1d",
+      "anchor_id": "moursi_pavlovic_vavasis_2023",
+      "url": "https://arxiv.org/abs/2310.07674v1",
+      "source_locator": "Sections 2-3 (1D retained-trial gradient restart crossing at first trigger)",
+      "subclaims": ["2a_universal_1d_f0l_dominance_and_quad_identity"],
+      "summary": "Walaa M. Moursi, Andrej Pavlovic, and Stephen A. Vavasis (2023), Adaptive gradient restart for accelerated gradient methods in 1D, arXiv:2310.07674v1.",
+      "notes": "Studies the same retained-trial 1D gradient restart rule and characterizes crossing at the first trigger; overlaps the 1D mechanism in Theorem 2A while being narrower than the arbitrary-pair implication f(x_{k+1}) > f(x_k) => f'(y_k)(x_{k+1} - x_k) > 0 on all of F_{0,L}(R)."
+    },
+    {
+      "venue": "A",
+      "id": "bao_chen_li_sun_2026_nonoccurrence",
+      "anchor_id": "bao_chen_li_sun_2026",
+      "url": "https://arxiv.org/abs/2610.26546v1",
+      "source_locator": "Main theorems (negative answer for continuous ODE model + separate discrete nonoccurrence example)",
+      "subclaims": ["3a_domino_huber_2m_premature_restart_collapse"],
+      "summary": "Chenglong Bao, Liang Chen, Jiahong Li, and Defeng Sun (2026), On the Nonoccurrence of Gradient Restart in Nesterov Accelerated Gradient Method, arXiv:2610.26546v1.",
+      "notes": "Answers the Su-Boyd-Candes linear-convergence question negatively for the continuous ODE model alongside a separate discrete nonoccurrence example; our Theorem 3A establishes the complementary finite-horizon 2M-step premature-restart collapse (Domino-Huber) and Theorem 3B establishes missed-function-restart sqrt(kappa) rebounds."
+    },
+    {
+      "venue": "A",
+      "id": "kuruzov_et_al_2026_universal_restart_free",
+      "url": "https://arxiv.org/abs/2611.41731v1",
+      "source_locator": "Abstract & Section 2 (restart-free curvature-adaptive proximal acceleration)",
+      "subclaims": ["4c_nonsc_qg_spline_8_algorithm_separation"],
+      "summary": "Ilya Kuruzov, Alexander Vyguzov, Ivan Dorofeev, and Alexander Gasnikov (2026), Universal Restart-Free Proximal Acceleration with Upper and Lower Curvature Adaptation, arXiv:2611.41731v1 (submitted 2026-11-30).",
+      "notes": "Recent late-2026 preprint on restart-free curvature-adaptive proximal acceleration; does not address exact finite-K rationalized OGM-R transitions, 2D Function-vs-Gradient reversals, or Domino-Huber collapse."
+    },
+    {
+      "venue": "C",
+      "id": "alamo_krupa_limon_2023_tac",
+      "anchor_id": "alamo_krupa_limon_2023",
+      "url": "https://doi.org/10.1109/TAC.2022.3146054",
+      "source_locator": "IEEE TAC Vol. 68, No. 1, pp. 612-619 (2023; early access 2022)",
+      "subclaims": ["4a_predetermined_target_ogm_r_ldlt_constants"],
+      "summary": "Teodoro Alamo, Pablo Krupa, and Daniel Limon (2023), Restart of Accelerated First-Order Methods With Linear Convergence Under a Quadratic Functional Growth Condition, IEEE TAC 68(1):612-619.",
+      "notes": "Verified via Crossref (early access 2022, issue 2023); establishes linear convergence of restarted accelerated methods under QG."
+    },
+    {
+      "venue": "C",
+      "id": "aujol_et_al_2024_free_fista_siopt",
+      "anchor_id": "aujol_et_al_2024_free_fista",
+      "url": "https://doi.org/10.1137/23M158961X",
+      "source_locator": "SIOPT 34(4):3259-3285 (2024; preprint arXiv:2307.14323v1)",
+      "subclaims": ["4a_predetermined_target_ogm_r_ldlt_constants", "4c_nonsc_qg_spline_8_algorithm_separation"],
+      "summary": "Jean-Francois Aujol, Luca Calatroni, Charles Dossal, Hippolyte Labarriere, and Aude Rondepierre (2024), Parameter-Free FISTA by Adaptive Restart and Backtracking, SIOPT 34(4):3259-3285.",
+      "notes": "Parameter-free restarted FISTA with backtracking under QG; complementary to our exact rational OGM-R LDL^T bounds and non-SC QG spline separations."
+    },
+    {
+      "venue": "C",
+      "id": "aujol_dossal_labarriere_rondepierre_2026_mp",
+      "anchor_id": "aujol_dossal_labarriere_rondepierre_2026",
+      "url": "https://doi.org/10.1007/s10107-026-02431-4",
+      "source_locator": "Mathematical Programming (2026), Holderian and QG FISTA strong convergence",
+      "subclaims": ["4a_sublevel_holderian_exponent_and_geometric_schedule"],
+      "summary": "Jean-Francois Aujol, Charles Dossal, Hippolyte Labarriere, and Aude Rondepierre (2026), Strong convergence of FISTA iterates under Holderian and quadratic growth conditions, Math. Program. (2026).",
+      "notes": "Relevant 2026 context on Holderian and QG FISTA convergence without restart."
+    },
+    {
+      "venue": "C",
+      "id": "bao_chen_li_shen_2025_scm",
+      "anchor_id": "bao_chen_li_shen_2025",
+      "url": "https://doi.org/10.1007/s11425-025-2619-4",
+      "source_locator": "Science China Mathematics (2025), discrete R-linear convergence for step size < 1/L",
+      "subclaims": ["3a_domino_huber_2m_premature_restart_collapse"],
+      "summary": "Chenglong Bao, Liang Chen, Jiahong Li, and Zuowei Shen (2025), On the linear convergence of Nesterov's accelerated gradient method with gradient restart, Science China Mathematics (2025).",
+      "notes": "Establishes discrete R-linear convergence of gradient-restarted NAG in a step-size < 1/L regime; our Theorem 3A operates at standard step size 1/L on an explicit 2M-step C^{1,1} Domino-Huber family."
+    },
+    {
+      "venue": "D",
+      "id": "pepit_github_accelerated_gradient_convex",
+      "url": "https://github.com/PerformanceEstimation/PEPit/blob/master/PEPit/examples/unconstrained_convex_minimization/accelerated_gradient_convex.py",
+      "source_locator": "PEPit repository tree (299 files) & accelerated_gradient_convex.py",
+      "subclaims": ["1a_ogm_r_rational_weights_and_ldlt", "1b_exact_rational_certificate_transitions"],
+      "summary": "PEPit unconstrained_convex_minimization/accelerated_gradient_convex.py (live inspected 2026-12-07; full 299-file tree audited).",
+      "notes": "PEPit implements unrestarted FGM, strongly convex FGM, OGM, Heavy-Ball, and Triple Momentum, with zero scheduled or adaptive restart modules."
+    },
+    {
+      "venue": "D",
+      "id": "autolyap_github_repo",
+      "url": "https://github.com/AutoLyap/AutoLyap",
+      "source_locator": "AutoLyap repository tree (381 files)",
+      "subclaims": ["1a_ogm_r_rational_weights_and_ldlt", "1a_nag_cd_lyapunov_certificate"],
+      "summary": "AutoLyap GitHub repository (live 381-file tree inspected 2026-12-07).",
+      "notes": "AutoLyap implements unrestarted Nesterov, Heavy-Ball, and Triple Momentum Lyapunov analyses with zero restarted accelerated gradient modules."
+    },
+    {
+      "venue": "E",
+      "id": "zenodo_datacite_sweep_2026",
+      "url": "https://zenodo.org/api/records?q=%22adaptive+restart%22+%22Nesterov%22&sort=mostrecent",
+      "source_locator": "Zenodo query (418 broad hits, top 25 screened) & DataCite (3 arXiv DOI hits screened)",
+      "subclaims": ["1a_ogm_r_rational_weights_and_ldlt", "2c_2d_dominance_breakdown_and_alignment_witnesses", "3a_domino_huber_2m_premature_restart_collapse"],
+      "summary": "Zenodo REST API (418 broad full-text hits; top 25 screened) and DataCite REST API (3 arXiv DOI records screened) live sweep (2026-12-07).",
+      "notes": "None of the 25 screened recent Zenodo records or 3 DataCite records (2501.07863, 2009.11233, 2110.02813) overlap with our rational OGM-R coefficient sequence, 2D rational reversal, Domino-Huber family, or 1D rebound witnesses; remaining broad Zenodo hits were not exhaustively full-text inspected."
+    }
+  ],
+  "unresolved_gaps": [
+    "Angle B (OpenAlex and Semantic Scholar APIs) returned HTTP 429 rate-limit responses during the 2026-12-07 sweep and is explicitly marked in angles_blocked; citation verification for journal DOIs was completed via Crossref and OpenCitations instead.",
+    "Zenodo returned 418 broad full-text hits for '\"adaptive restart\" \"Nesterov\"'; only the 25 most recent/relevant records and all 3 DataCite arXiv DOI records were individually screened."
+  ],
+  "recall_caveat": "PARTIAL_OVERLAP reflects subclaim-level attribution across completed venues (A, C, D, E) with Angle B explicitly marked blocked due to HTTP 429 rate limits; absence of an exact duplicate among inspected sources does not guarantee that an uninspected Zenodo record or unindexed manuscript contains no overlapping lemma."
+}
