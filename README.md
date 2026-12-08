@@ -2,7 +2,7 @@
 
 Consolidated repository of standalone exact-arithmetic (`Fraction`, quotient-field, and symbolic `LDL^T`) Lyapunov proofs, Performance Estimation Problem (PEP) convergence frontiers, counterexamples, and COLT open-problem certificates. Each subdirectory preserves its full original Git history and standalone `./verify.sh`.
 
-**Total imported modules:** 110
+**Total imported modules:** 111
 
 | Folder | Files | `verify.sh` | Source Commit | Summary |
 | :--- | ---: | :---: | :--- | :--- |
@@ -104,6 +104,7 @@ Consolidated repository of standalone exact-arithmetic (`Fraction`, quotient-fie
 | [`simon-zilles-colt2015-rtd-vs-vcd/`](./simon-zilles-colt2015-rtd-vs-vcd) | 7 | yes | `f6b3d879fd` | Universal quadratic RTD-vs-VCD upper bound cut by 34.63% (39.3752 d^2 -> 25.7407 d^2; d=5: 190 vs 201) for Simon & Zilles (COLT 2015), with zero-float verifier |
 | [`slivkins-colt2011-monotone-mab-k2/`](./slivkins-colt2011-monotone-mab-k2) | 7 | yes | `de665ac6af` | Complete k=2 adversarial resolution of Slivkins (COLT 2011) monotone MAB allocations via canonical mixed EXP3, exact counterexamples, and k=3 antitonicity obstruction |
 | [`sra-pams2016-s-divergence-hilbertianity/`](./sra-pams2016-s-divergence-hilbertianity) | 6 | yes | `d381571bad` | Affine-slice classification, rank-1 projective orbits, exact integer witnesses, and 4th-order local obstruction for matrix S-divergence Hilbertianity (Sra, Proc. AMS 2016, Open Problem 1) |
+| [`stochastic-proximal-point-aprox-exact-pep-frontiers`](stochastic-proximal-point-aprox-exact-pep-frontiers/) | Stochastic Proximal Point & Truncated aProx | `proof.pdf` | `2,156` |
 | [`sun-ye-mp2021-ccd-triangular-truncation/`](./sun-ye-mp2021-ccd-triangular-truncation) | 6 | yes | `621687dfe0` | Exact effective-rank triangular truncation proof, zero-float verifier, and refutation of Sun-Ye (Math. Prog. 2021) C-CD Conjecture 4.1 & B_conj |
 | [`symmetric-multiclass-erm-gap/`](./symmetric-multiclass-erm-gap) | 6 | yes | `62f7a546ec` | Affirmative resolution of Daniely et al. (JMLR 2015) Open Question 19: Omega(ln d_N) ERM-vs-ERM gap for symmetric multiclass classes |
 | [`thg-2017-conjecture3-smooth-convex/`](./thg-2017-conjecture3-smooth-convex) | 7 | yes | `599c16cefa` | Full smooth-convex (mu=0) resolution of Taylor-Hendrickx-Glineur (Math. Prog. 2017) Conjecture 3 for all N >= 1 and h in [0, 2], with exact zero-float PEP verifier |

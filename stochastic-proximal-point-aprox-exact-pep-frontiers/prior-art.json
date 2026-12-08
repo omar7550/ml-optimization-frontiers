@@ -1,0 +1,449 @@
+{
+  "schema_version": "step0-prior-art-v2",
+  "sweep_date": "2026-12-07",
+  "problem_slug": "stochastic_proximal_point_aprox_exact_frontiers",
+  "problem_title": "Exact Rational PEP, Bias-Variance, Truncated-aProx, Weakly Convex Proximal-Linear, and 20-Pair Separation Frontiers for Stochastic Proximal Point Methods",
+  "exact_match": false,
+  "verdict": "PARTIAL_OVERLAP",
+  "angles_completed": ["A", "C", "E"],
+  "angles_blocked": ["B", "D"],
+  "no_exact_duplicate_found_in_searched_sources": true,
+  "primary_anchors": [
+    {
+      "id": "rockafellar_1976_ppa",
+      "authors": "R. Tyrrell Rockafellar",
+      "year": 1976,
+      "title": "Monotone Operators and the Proximal Point Algorithm",
+      "venue": "SIAM Journal on Control and Optimization, Vol. 14, No. 5, pp. 877-898",
+      "doi": "10.1137/0314056",
+      "url": "https://doi.org/10.1137/0314056",
+      "crossref_citations_verified_2026_12_07": 2836,
+      "opencitations_verified_2026_12_07": 2669
+    },
+    {
+      "id": "bertsekas_2011_ipm",
+      "authors": "Dimitri P. Bertsekas",
+      "year": 2011,
+      "title": "Incremental proximal methods for large scale convex optimization",
+      "venue": "Mathematical Programming, Vol. 129, No. 2, pp. 163-195",
+      "doi": "10.1007/s10107-011-0472-0",
+      "url": "https://doi.org/10.1007/s10107-011-0472-0",
+      "opencitations_verified_2026_12_07": 227
+    },
+    {
+      "id": "bianchi_2016_spp",
+      "authors": "Pascal Bianchi",
+      "year": 2016,
+      "title": "Ergodic Convergence of a Stochastic Proximal Point Algorithm",
+      "venue": "SIAM Journal on Optimization, Vol. 26, No. 4, pp. 2235-2260",
+      "doi": "10.1137/15M1017909",
+      "arxiv_id": "1504.05400v2",
+      "url": "https://arxiv.org/abs/1504.05400v2",
+      "crossref_citations_verified_2026_12_07": 32
+    },
+    {
+      "id": "ryu_boyd_2016_spi",
+      "authors": "Ernest K. Ryu and Stephen Boyd",
+      "year": 2016,
+      "title": "Stochastic Proximal Iteration: A Non-Asymptotic Improvement Upon Stochastic Gradient Descent",
+      "venue": "Stanford University Technical Report",
+      "url": "https://web.stanford.edu/~boyd/papers/spi.html"
+    },
+    {
+      "id": "toulis_airoldi_2017_aos",
+      "authors": "Panos Toulis and Edoardo M. Airoldi",
+      "year": 2017,
+      "title": "Asymptotic and finite-sample properties of estimators based on stochastic gradients",
+      "venue": "The Annals of Statistics, Vol. 45, No. 4, pp. 1694-1727",
+      "doi": "10.1214/16-AOS1506",
+      "arxiv_id": "1408.2923v6",
+      "url": "https://arxiv.org/abs/1408.2923v6",
+      "crossref_citations_verified_2026_12_07": 81
+    },
+    {
+      "id": "taylor_hendrickx_glineur_2017_pep",
+      "authors": "Adrien B. Taylor, Julien M. Hendrickx, and Francois Glineur",
+      "year": 2017,
+      "title": "Smooth strongly convex interpolation and exact worst-case performance of first-order methods",
+      "venue": "Mathematical Programming, Vol. 161, No. 1-2, pp. 307-345",
+      "doi": "10.1007/s10107-016-1009-3",
+      "arxiv_id": "1502.05666v6",
+      "url": "https://arxiv.org/abs/1502.05666v6",
+      "crossref_citations_verified_2026_12_07": 134
+    },
+    {
+      "id": "dieuleveut_durmus_bach_2020_sgd",
+      "authors": "Aymeric Dieuleveut, Alain Durmus, and Francis Bach",
+      "year": 2020,
+      "title": "Bridging the Gap between Constant Step Size Stochastic Gradient Descent and Markov Chains",
+      "venue": "The Annals of Statistics, Vol. 48, No. 3, pp. 1348-1382 (arXiv:1707.06386v2)",
+      "arxiv_id": "1707.06386v2",
+      "url": "https://arxiv.org/abs/1707.06386v2"
+    },
+    {
+      "id": "malinovsky_et_al_2020_local_prox",
+      "authors": "Grigory Malinovsky, Dmitry Kovalev, Elnur Gasanov, Laurent Condat, and Peter Richtarik",
+      "year": 2020,
+      "title": "From Local SGD to Local Fixed-Point Methods for Federated Learning",
+      "venue": "Proceedings of ICML 2020 (arXiv:2004.01442v2)",
+      "arxiv_id": "2004.01442v2",
+      "url": "https://arxiv.org/abs/2004.01442v2"
+    },
+    {
+      "id": "huang_qi_2024_polyak",
+      "authors": "Ya-Kui Huang and Hou-Duo Qi",
+      "year": 2024,
+      "title": "Analytic analysis of the worst-case complexity of the gradient method with exact line search and the Polyak stepsize",
+      "venue": "arXiv preprint arXiv:2407.04914v1",
+      "arxiv_id": "2407.04914v1",
+      "url": "https://arxiv.org/abs/2407.04914v1"
+    },
+    {
+      "id": "patrascu_necoara_2018_jmlr",
+      "authors": "Andrei Patrascu and Ion Necoara",
+      "year": 2018,
+      "title": "Nonasymptotic convergence of stochastic proximal point methods for constrained convex optimization",
+      "venue": "Journal of Machine Learning Research, Vol. 18, No. 198, pp. 1-42",
+      "arxiv_id": "1706.06297v1",
+      "url": "https://www.jmlr.org/papers/v18/17-347.html"
+    },
+    {
+      "id": "duchi_ruan_2018_phase_retrieval",
+      "authors": "John C. Duchi and Feng Ruan",
+      "year": 2018,
+      "title": "Solving (most) of a set of quadratic equalities: Composite optimization for robust phase retrieval",
+      "venue": "Information and Inference / arXiv:1705.02356v2",
+      "arxiv_id": "1705.02356v2",
+      "url": "https://arxiv.org/abs/1705.02356v2"
+    },
+    {
+      "id": "davis_drusvyatskiy_2019_siopt",
+      "authors": "Damek Davis and Dmitriy Drusvyatskiy",
+      "year": 2019,
+      "title": "Stochastic Model-Based Minimization of Weakly Convex Functions",
+      "venue": "SIAM Journal on Optimization, Vol. 29, No. 1, pp. 207-239",
+      "doi": "10.1137/18M1178244",
+      "arxiv_id": "1803.06523v3",
+      "url": "https://arxiv.org/abs/1803.06523v3",
+      "crossref_citations_verified_2026_12_07": 204
+    },
+    {
+      "id": "asi_duchi_2019_siopt",
+      "authors": "Hilal Asi and John C. Duchi",
+      "year": 2019,
+      "title": "Stochastic (Approximate) Proximal Point Methods: Convergence, Optimality, and Adaptivity",
+      "venue": "SIAM Journal on Optimization, Vol. 29, No. 3, pp. 2257-2290",
+      "doi": "10.1137/18M1230323",
+      "arxiv_id": "1810.05633v2",
+      "url": "https://arxiv.org/abs/1810.05633v2",
+      "opencitations_verified_2026_12_07": 57
+    },
+    {
+      "id": "asi_duchi_2019_pnas",
+      "authors": "Hilal Asi and John C. Duchi",
+      "year": 2019,
+      "title": "The importance of better models in stochastic optimization",
+      "venue": "Proceedings of the National Academy of Sciences, Vol. 116, No. 46, pp. 22924-22930",
+      "doi": "10.1073/pnas.1908018116",
+      "arxiv_id": "1903.08619v1",
+      "url": "https://arxiv.org/abs/1903.08619v1",
+      "crossref_citations_verified_2026_12_07": 34
+    },
+    {
+      "id": "loizou_vaswani_laradji_lacoste_julien_2021_sps",
+      "authors": "Nicolas Loizou, Sharan Vaswani, Issam Laradji, and Simon Lacoste-Julien",
+      "year": 2021,
+      "title": "Stochastic Polyak Step-size for SGD: An Adaptive Learning Rate for Fast Convergence",
+      "venue": "AISTATS 2021",
+      "arxiv_id": "2002.10542v3",
+      "url": "https://arxiv.org/abs/2002.10542v3"
+    },
+    {
+      "id": "richtarik_sadiev_demidovich_2024_unified_spp",
+      "authors": "Peter Richtarik, Abdurakhmon Sadiev, and Yury Demidovich",
+      "year": 2024,
+      "title": "A Unified Theory of Stochastic Proximal Point Methods without Smoothness",
+      "venue": "arXiv preprint",
+      "arxiv_id": "2405.15941v1",
+      "url": "https://arxiv.org/abs/2405.15941v1"
+    },
+    {
+      "id": "tovmasyan_malinovsky_condat_richtarik_2025_spp",
+      "authors": "Zhirayr Tovmasyan, Grigory Malinovsky, Laurent Condat, and Peter Richtarik",
+      "year": 2025,
+      "title": "Revisiting Stochastic Proximal Point Methods: Generalized Smoothness and Similarity",
+      "venue": "arXiv preprint",
+      "arxiv_id": "2502.03401v2",
+      "url": "https://arxiv.org/abs/2502.03401v2"
+    }
+  ],
+  "per_theorem_novelty": {
+    "theorem_1_exact_pep_contraction_stability_and_crossover": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "Deterministic proximal-point contraction 1/(1 + alpha*mu)^2 and explicit gradient contraction max((1 - alpha*mu)^2, (1 - alpha*L)^2) on F_{mu,L} are classical (Rockafellar 1976, Ryu-Boyd 2016, Patrascu-Necoara 2018, Taylor-Hendrickx-Glineur 2017).",
+      "novel_contribution": "Synthesizes exact zero-float LDL^T THG Gram certificates (explicitly noting rank 0 at alpha = 2/(L+mu) and the mu = L isotropic limit), derives the exact closed-form matched-step crossover alpha_cross^PEP (in Q(sqrt(kappa^2+6*kappa+1)) for rational mu, L; sqrt(2)/mu at mu = L), proves the optimal-SGD beat threshold alpha_beat = 2/(L-mu) > 2/L, and establishes exact heterogeneous-curvature interpolating finite-sum contraction crossings.",
+      "claim_verdicts": {
+        "1ab_spp_and_sgd_worst_case_factors": "KNOWN",
+        "1c_matched_step_pep_crossover_and_optimal_beat": "NEW",
+        "1c_heterogeneous_interpolating_sum_crossings": "PARTIAL_OVERLAP"
+      }
+    },
+    "theorem_2_exact_stationary_bias_variance_phase_diagram": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "Dieuleveut-Durmus-Bach (2020, Prop. 3, arXiv:1707.06386v2) establish the constant-step quadratic SGD stationary covariance identity under their alpha < 2/L restriction (which our Eq. (3.2) extends on heterogeneous finite sums to the sharp mean-square stability interval alpha < 2*Lbar/L2bar, strictly exceeding 2/L_max); Malinovsky et al. (2020) analyze fixed points of averaged proximal maps (matching Eq. (3.3) on affine proximal maps); Toulis-Airoldi (2017), Ryu-Boyd (2016), Richtarik et al. (2024), and Tovmasyan et al. (2025) study implicit SGD stability and constant-step neighborhoods.",
+      "novel_contribution": "Establishes the two exact bivariate quartic phase transitions P_MSE and P_Var separating SPP vs SGD at kappa_MSE* = (3+sqrt(5))/2 = phi^2 and kappa_Var* = 2+sqrt(3) (with exact zero-bias characterization for n >= 3 via symmetric cancellation), proves five distinct strict three-way orderings of {SGD, SPP, Trunc-aProx}, and certifies the exact 3x large-step stationary variance reduction of Trunc-aProx (1/12) over Exact-SPP (1/4).",
+      "claim_verdicts": {
+        "2a_sgd_constant_step_stationary_mse": "KNOWN",
+        "2a_spp_stationary_mean_fixed_point": "KNOWN",
+        "2b_quartic_phase_transitions_phi2_and_2_plus_sqrt3": "NEW",
+        "2c_five_strict_orderings_and_3x_large_step_variance": "NEW"
+      }
+    },
+    "theorem_3_exact_truncated_aprox_pep_and_misspecification": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "Asi-Duchi (2019, SIOPT & PNAS) and Loizou et al. (2021) introduce Trunc-aProx / capped SPS; Huang-Qi (2024, arXiv:2407.04914v1, Thm. 1 with psi(A)=A^{-1}, gamma=1/2) establish the quadratic-class contraction 1 - 3*mu*L/(L+mu)^2 (while their Thm. 3 claims it on all of F_{mu,L}); PEPit's polyak_steps_in_distance_to_optimum.py uses twice the uncapped step.",
+      "novel_contribution": "Establishes the exact piecewise all-alpha > 0 1-step worst-case contraction frontier — (1 - alpha*mu)^2 on (0, alpha_plat] and plateau rho_aProx^inf(mu, L) on [alpha_plat, inf) with exact plateau onset alpha_plat in (1/(L+mu), 1/(2*mu)) for dim H >= 2 — refutes Ya-Kui Huang and Hou-Duo Qi (2024, Thm. 3) on 1 < kappa < kappa_Polyak* via an exact 1D C^{1,1} witness (1681/4900 > 1/3 at kappa = 2) with explicit scale-invariant piecewise-rational LDL^T certificates for all kappa >= 3, proves the exact lower-bound mis-specification trichotomy (dead-zone gap [0, |delta|], exact-bound contraction max(1-alpha*L, 1/2)^2, and under-estimate breakdown at alpha >= 2/L with repelling period-2 orbit and linear instability), and separates {Trunc-aProx, SPP, SGD} on f(x)=max(3x-2, x, -3x).",
+      "claim_verdicts": {
+        "3a_quadratic_polyak_contraction_huang_qi_thm1": "KNOWN",
+        "3a_all_alpha_frontier_and_nonquadratic_refutation": "NEW",
+        "3b_misspecification_trichotomy_and_period2_breakdown": "NEW",
+        "3c_kinked_piecewise_linear_separation": "NEW"
+      }
+    },
+    "theorem_4_exact_weakly_convex_spp_collapse_and_spl_bifurcation": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "Davis-Drusvyatskiy (2019) establish weakly convex model-based convergence; Asi-Duchi (PNAS 2019, Sec. 5.1) note that truncated aProx coincides with prox-linear (SPL) on phase retrieval; Duchi-Ruan (2018, Sec. 2.1) establish local quadratic convergence of phase-retrieval prox-linear.",
+      "novel_contribution": "Proves the exact proximal uniqueness breakdown threshold alpha_prox = 1/rho on the smooth double-well quartic (exact supercritical pitchfork) and nonsmooth phase retrieval (exact interval prox_f(0) = [-1, 1] at alpha = 1 and two-point jump {-1, +1} for alpha > 1), derives the exact scalar SPL branch formula and sign-aware quadratic error recursion on |x_0| >= 1, certifies the pairwise SGM non-convergence bound max(|x_k-1|, |x_{k+1}-1|) >= 1/5 and Q(sqrt(5)) period-3 orbit, and gives bidirectional exact rational SPP vs SPL witnesses.",
+      "claim_verdicts": {
+        "4b_phase_retrieval_aprox_spl_equivalence_and_local_quad": "KNOWN",
+        "4a_double_well_and_pr_prox_bifurcations": "PARTIAL_OVERLAP",
+        "4b_scalar_spl_branch_basin_and_sgm_obstructions": "NEW"
+      }
+    },
+    "theorem_5_complete_20_pair_bidirectional_separations": {
+      "classification": "PARTIAL_OVERLAP",
+      "overlap_summary": "Bertsekas (2011) introduced cyclic vs randomized incremental proximal point; Ryu-Boyd (2016, Sec. 5.1) give the exact Row 1 witness f(x) = x^2/2, alpha = 3, x_0 = 1.",
+      "novel_contribution": "Establishes the exact all-m, all-h grouped cyclic Inc-PPM epoch-end error law ((1-q^m)/(1+q^m))^2 vs randomized SPP stationary per-update MSE h/(2+h) (with exact Q(sqrt(3)) crossover h = 1 + sqrt(3) against Trunc-aProx at m = 1 and unbounded SPP speedup under the scaling h = 1/m -> 0), and certifies all 20 ordered witness-specific separations across {SPP, Trunc-aProx, SGD, Inc-PPM, SPL} via direct algorithm updates, optimality conditions, and exact stationary fixed-point equations.",
+      "claim_verdicts": {
+        "5b_row1_ryu_boyd_sec51_witness": "KNOWN",
+        "5a_grouped_cyclic_epoch_end_mse_law": "NEW",
+        "5b_complete_20_pair_witness_matrix": "PARTIAL_OVERLAP"
+      }
+    }
+  },
+  "searched_sources": [
+    "Angle A (arXiv API & primary preprint inspection 2026-12-07): verified version-pinned anchors 1408.2923v6, 1502.05666v6, 1504.05400v2, 1705.02356v2, 1707.06386v2, 1803.06523v3, 1810.05633v2, 1903.08619v1, 2002.10542v3, 2004.01442v2, 2405.15941v1, 2407.04914v1, 2502.03401v2.",
+    "Angle B (Crossref / OpenAlex full-text search 2026-12-07): BLOCKED by Crossref HTTP 429 rate limits on full search queries (individual DOI/OpenCitations metadata verified and logged under Angle C/E).",
+    "Angle C (GitHub PEPit & AutoLyap source inspection + DOI checks 2026-12-07): inspected PEPit polyak_steps_in_distance_to_optimum.py (noting 2*(f-f*)/||g||^2 step) and AutoLyap proximal_point.py, plus verified publisher DOIs.",
+    "Angle D (Zenodo record full-text inspection 2026-12-07): BLOCKED for full-text record replay (API search returned 2 non-matching records; record inspection URLs restricted).",
+    "Angle E (Primary journal/institutional papers & targeted 2024-2026 preprints 2026-12-07): verified Ryu-Boyd (2016, Sec. 5.1), Patrascu-Necoara (JMLR 2018), Huang-Qi (2407.04914v1, Thms. 1 & 3), Dieuleveut-Durmus-Bach (1707.06386v2, Prop. 3), and Malinovsky et al. (2004.01442v2)."
+  ],
+  "sweep_log": [
+    {
+      "angle": "A",
+      "venue": "arXiv",
+      "query": "stochastic proximal point aProx Polyak weakly convex proximal linear",
+      "date": "2026-12-07",
+      "status": "completed",
+      "result_count": 20,
+      "screened_count": 20,
+      "exclusion_notes": "Identified exact antecedents in Huang-Qi (2407.04914v1 Thm. 1), Dieuleveut-Durmus-Bach (1707.06386v2 Prop. 3), Malinovsky et al. (2004.01442v2), Asi-Duchi (1903.08619v1 Sec. 5.1), and Duchi-Ruan (1705.02356v2 Sec. 2.1), all explicitly marked KNOWN."
+    },
+    {
+      "angle": "B",
+      "venue": "Crossref / OpenAlex Search",
+      "query": "stochastic proximal point exact phase diagram bias variance",
+      "date": "2026-12-07",
+      "status": "blocked",
+      "result_count": 0,
+      "screened_count": 0,
+      "exclusion_notes": "Crossref search and OpenAlex endpoints returned HTTP 429 rate limits; marked blocked rather than complete."
+    },
+    {
+      "angle": "C",
+      "venue": "GitHub (PEPit & AutoLyap) / DOI Metadata",
+      "query": "PEPit polyak_steps_in_distance_to_optimum.py & proximal_point.py + DOI checks",
+      "date": "2026-12-07",
+      "status": "completed",
+      "result_count": 680,
+      "screened_count": 680,
+      "exclusion_notes": "Confirmed PEPit polyak_steps_in_distance_to_optimum.py uses 2*(f-f*)/||g||^2 (twice the uncapped aProx step); confirmed neither repo implements the two quartic SPP-vs-SGD phase boundaries or grouped cyclic Inc-PPM epoch-end law."
+    },
+    {
+      "angle": "D",
+      "venue": "Zenodo",
+      "query": "\"stochastic proximal point\" \"incremental proximal\"",
+      "date": "2026-12-07",
+      "status": "blocked",
+      "result_count": 0,
+      "screened_count": 0,
+      "exclusion_notes": "Zenodo full-text record URLs are restricted on independent replay; marked blocked rather than complete."
+    },
+    {
+      "angle": "E",
+      "venue": "Primary Institutional & Journal Papers",
+      "query": "Ryu-Boyd SPI Sec. 5.1, Patrascu-Necoara JMLR, Huang-Qi Thm. 1/3",
+      "date": "2026-12-07",
+      "status": "completed",
+      "result_count": 6,
+      "screened_count": 6,
+      "exclusion_notes": "Verified Ryu-Boyd Sec. 5.1 exact Row 1 instance (marked KNOWN), Huang-Qi Thms. 1 & 3 (quadratic bound KNOWN, full F_{mu,L} claim refuted), and Patrascu-Necoara JMLR."
+    }
+  ],
+  "evidence": [
+    {
+      "venue": "A",
+      "id": "huang_qi_2024_thm1_thm3",
+      "anchor_id": "huang_qi_2024_polyak",
+      "url": "https://arxiv.org/abs/2407.04914v1",
+      "source_locator": "Theorems 1 & 3 (psi(A)=A^{-1}, gamma=1/2 quadratic contraction 1-3*mu*L/(L+mu)^2 vs full F_{mu,L} claim)",
+      "subclaims": ["3a_quadratic_polyak_contraction_huang_qi_thm1", "3a_all_alpha_frontier_and_nonquadratic_refutation"],
+      "summary": "Huang and Qi (2024, arXiv:2407.04914v1) establish the quadratic-class Polyak contraction 1 - 3*mu*L/(L+mu)^2 in Theorem 1 and claim the same bound on all of F_{mu,L} in Theorem 3.",
+      "notes": "Quadratic-class branch attributed as KNOWN; our Theorem 3(a) refutes their Theorem 3 full-F_{mu,L} extension on 1 < kappa < kappa_Polyak* via an exact 1D C^{1,1} witness (1681/4900 > 1/3 at kappa = 2)."
+    },
+    {
+      "venue": "A",
+      "id": "dieuleveut_durmus_bach_2020_prop3",
+      "anchor_id": "dieuleveut_durmus_bach_2020_sgd",
+      "url": "https://arxiv.org/abs/1707.06386v2",
+      "source_locator": "Proposition 3 (constant-step quadratic SGD invariant mean and covariance reducing to Eq. (3.2))",
+      "subclaims": ["2a_sgd_constant_step_stationary_mse"],
+      "summary": "Dieuleveut, Durmus, and Bach (Ann. Stat. 2020, arXiv:1707.06386v2) establish exact invariant mean and covariance identities for constant-step quadratic SGD.",
+      "notes": "Reduces to our 1D stationary SGD MSE (3.2); attributed as KNOWN."
+    },
+    {
+      "venue": "A",
+      "id": "malinovsky_2020_fixed_point",
+      "anchor_id": "malinovsky_et_al_2020_local_prox",
+      "url": "https://arxiv.org/abs/2004.01442v2",
+      "source_locator": "Sections 2-3 (fixed points of averaged proximal maps matching affine SPP stationary mean Eq. (3.3))",
+      "subclaims": ["2a_spp_stationary_mean_fixed_point"],
+      "summary": "Malinovsky et al. (ICML 2020, arXiv:2004.01442v2) analyze fixed points of averaged proximal operators.",
+      "notes": "On affine sample proximal maps this yields our SPP stationary-mean equation (3.3); attributed as KNOWN."
+    },
+    {
+      "venue": "A",
+      "id": "asi_duchi_2019_pnas_sec51",
+      "anchor_id": "asi_duchi_2019_pnas",
+      "url": "https://arxiv.org/abs/1903.08619v1",
+      "source_locator": "Section 5.1 (truncated phase-retrieval model yields updates identical to prox-linear SPL)",
+      "subclaims": ["4b_phase_retrieval_aprox_spl_equivalence_and_local_quad"],
+      "summary": "Asi and Duchi (PNAS 2019, arXiv:1903.08619v1) show the truncated aProx model yields updates identical to prox-linear on phase retrieval.",
+      "notes": "Exact phase-retrieval Trunc-aProx == SPL equivalence attributed as KNOWN."
+    },
+    {
+      "venue": "A",
+      "id": "duchi_ruan_2018_sec21",
+      "anchor_id": "duchi_ruan_2018_phase_retrieval",
+      "url": "https://arxiv.org/abs/1705.02356v2",
+      "source_locator": "Section 2.1 (local quadratic convergence of prox-linear method for phase retrieval)",
+      "subclaims": ["4b_phase_retrieval_aprox_spl_equivalence_and_local_quad", "4b_scalar_spl_branch_basin_and_sgm_obstructions"],
+      "summary": "Duchi and Ruan (2018, arXiv:1705.02356v2) establish local quadratic convergence of the prox-linear method for robust phase retrieval.",
+      "notes": "Local quadratic convergence attributed as KNOWN; Theorem 4(b) provides the exact scalar piecewise branch formula, global |x_0| >= 1 basin for alpha >= 1/2, and exact finite-step comparisons."
+    },
+    {
+      "venue": "A",
+      "id": "asi_duchi_2019_siopt_arxiv",
+      "anchor_id": "asi_duchi_2019_siopt",
+      "url": "https://arxiv.org/abs/1810.05633v2",
+      "source_locator": "Sections 2-4 (aProx model-based stochastic methods and stability under diminishing stepsizes)",
+      "subclaims": ["3b_misspecification_trichotomy_and_period2_breakdown", "2c_five_strict_orderings_and_3x_large_step_variance"],
+      "summary": "Asi and Duchi (SIOPT 2019, arXiv:1810.05633v2) introduce the aProx framework including Exact-SPP and Trunc-aProx.",
+      "notes": "Core pedigree anchor for aProx; does not derive our quartic phase boundaries, all-alpha PEP plateau, or mis-specification period-2 breakdown."
+    },
+    {
+      "venue": "A",
+      "id": "davis_drusvyatskiy_2019_arxiv",
+      "anchor_id": "davis_drusvyatskiy_2019_siopt",
+      "url": "https://arxiv.org/abs/1803.06523v3",
+      "source_locator": "Sections 2-4 (rho-weakly convex stochastic model-based minimization via Moreau envelope)",
+      "subclaims": ["4a_double_well_and_pr_prox_bifurcations"],
+      "summary": "Davis and Drusvyatskiy (SIOPT 2019, arXiv:1803.06523v3) analyze stochastic model-based methods for rho-weakly convex functions.",
+      "notes": "Core pedigree anchor for Theorem 4's weakly convex setting."
+    },
+    {
+      "venue": "A",
+      "id": "taylor_hendrickx_glineur_2017_thm4",
+      "anchor_id": "taylor_hendrickx_glineur_2017_pep",
+      "url": "https://arxiv.org/abs/1502.05666v6",
+      "source_locator": "Theorem 4 (exact F_{mu,L} interpolation inequalities Q_{i,j} >= 0)",
+      "subclaims": ["1ab_spp_and_sgd_worst_case_factors"],
+      "summary": "Taylor, Hendrickx, and Glineur (Math. Program. 2017, arXiv:1502.05666v6) establish exact F_{mu,L} interpolation conditions.",
+      "notes": "Foundational PEP interpolation framework for Theorems 1 and 3."
+    },
+    {
+      "venue": "A",
+      "id": "tovmasyan_richtarik_2025_spp",
+      "anchor_id": "tovmasyan_malinovsky_condat_richtarik_2025_spp",
+      "url": "https://arxiv.org/abs/2502.03401v2",
+      "source_locator": "Sections 2-4 (constant-step SPP neighborhoods under generalized smoothness and similarity)",
+      "subclaims": ["2b_quartic_phase_transitions_phi2_and_2_plus_sqrt3"],
+      "summary": "Tovmasyan, Malinovsky, Condat, and Richtarik (2025, arXiv:2502.03401v2) analyze SPP under generalized smoothness and similarity.",
+      "notes": "Recent 2025 SPP upper-bound literature; does not derive our exact quartic phase transitions or 20-pair separations."
+    },
+    {
+      "venue": "A",
+      "id": "loizou_2021_sps_arxiv",
+      "anchor_id": "loizou_vaswani_laradji_lacoste_julien_2021_sps",
+      "url": "https://arxiv.org/abs/2002.10542v3",
+      "source_locator": "Sections 2-3 (capped Stochastic Polyak Stepsize SPS_max equivalence to Trunc-aProx)",
+      "subclaims": ["3a_all_alpha_frontier_and_nonquadratic_refutation", "3b_misspecification_trichotomy_and_period2_breakdown"],
+      "summary": "Loizou et al. (AISTATS 2021, arXiv:2002.10542v3) analyze capped Stochastic Polyak Stepsize (SPS_max).",
+      "notes": "Foundational anchor for capped SPS / Trunc-aProx."
+    },
+    {
+      "venue": "C",
+      "id": "rockafellar_1976_crossref",
+      "anchor_id": "rockafellar_1976_ppa",
+      "url": "https://doi.org/10.1137/0314056",
+      "source_locator": "Section 2 (monotone operator proximal point contraction 1/(1+alpha*mu)^2)",
+      "subclaims": ["1ab_spp_and_sgd_worst_case_factors"],
+      "summary": "Rockafellar (1976, doi:10.1137/0314056) establishes firm nonexpansiveness and unconditional contraction of the proximal point algorithm.",
+      "notes": "Classical deterministic proximal-point contraction attributed as KNOWN."
+    },
+    {
+      "venue": "C",
+      "id": "bertsekas_2011_doi_csl",
+      "anchor_id": "bertsekas_2011_ipm",
+      "url": "https://doi.org/10.1007/s10107-011-0472-0",
+      "source_locator": "Sections 2-4 (cyclic vs randomized incremental proximal methods)",
+      "subclaims": ["5a_grouped_cyclic_epoch_end_mse_law"],
+      "summary": "Bertsekas (Math. Program. 2011, doi:10.1007/s10107-011-0472-0) develops cyclic and randomized incremental proximal methods.",
+      "notes": "Primary anchor for Theorem 5(a); does not derive our closed-form all-m, all-h grouped epoch-end MSE formula ((1-q^m)/(1+q^m))^2."
+    },
+    {
+      "venue": "C",
+      "id": "pepit_polyak_steps_source",
+      "url": "https://github.com/PerformanceEstimation/PEPit/blob/master/PEPit/examples/adaptive_methods/polyak_steps_in_distance_to_optimum.py",
+      "source_locator": "polyak_steps_in_distance_to_optimum.py (uses 2*(f-f*)/||g||^2, twice the uncapped Trunc-aProx step)",
+      "subclaims": ["3a_all_alpha_frontier_and_nonquadratic_refutation"],
+      "summary": "PEPit's Polyak-steps example implements the Barré-Taylor-d'Aspremont step 2*(f-f*)/||g||^2, which is twice the uncapped Trunc-aProx step (f-f*)/||g||^2 analyzed in Theorem 3.",
+      "notes": "Explicitly distinguishes PEPit's 2x Polyak step from our Trunc-aProx / SPS_max step."
+    },
+    {
+      "venue": "E",
+      "id": "ryu_boyd_2016_sec51",
+      "anchor_id": "ryu_boyd_2016_spi",
+      "url": "https://web.stanford.edu/~boyd/papers/spi.html",
+      "source_locator": "Section 5.1 (exact instance f(x)=x^2/2, alpha=3, x_0=1 with SGD (-2)^k vs SPP 4^{-k})",
+      "subclaims": ["1ab_spp_and_sgd_worst_case_factors", "5b_row1_ryu_boyd_sec51_witness"],
+      "summary": "Ryu and Boyd (2016, Sec. 5.1) exhibit the exact scalar instance f(x) = x^2/2, alpha = 3, x_0 = 1 separating SPP (4^{-k}) from exploding SGD ((-2)^k).",
+      "notes": "Row 1 witness instance explicitly attributed as KNOWN to Ryu & Boyd Sec. 5.1."
+    },
+    {
+      "venue": "E",
+      "id": "patrascu_necoara_2018_jmlr",
+      "anchor_id": "patrascu_necoara_2018_jmlr",
+      "url": "https://www.jmlr.org/papers/v18/17-347.html",
+      "source_locator": "Sections 3-4 (nonasymptotic constant- and diminishing-step SPP bounds)",
+      "subclaims": ["1c_heterogeneous_interpolating_sum_crossings", "2b_quartic_phase_transitions_phi2_and_2_plus_sqrt3"],
+      "summary": "Patrascu and Necoara (JMLR 2018) establish nonasymptotic expected-distance and function-value bounds for SPP.",
+      "notes": "Upper-bound literature complemented by our exact quartic phase boundaries and 20-pair separations."
+    }
+  ],
+  "unresolved_gaps": [
+    "Angle B (Crossref search and OpenAlex search) returned HTTP 429 rate limits, and Angle D (Zenodo full-text record URLs) were restricted on independent replay; both are explicitly marked in angles_blocked.",
+    "Whether the sixth strict three-way ordering (aProx < SGD < SPP) is strictly impossible on the 2-component inconsistent quadratic family or realizable on n >= 3 components remains an open direction."
+  ],
+  "recall_caveat": "PARTIAL_OVERLAP reflects claim-level attribution across completed venues (A, C, E) with Angles B and D explicitly marked blocked; all identified exact antecedents (Rockafellar 1976, Ryu-Boyd Sec. 5.1, Dieuleveut-Durmus-Bach Prop. 3, Malinovsky et al. 2020, Huang-Qi Thm. 1, Asi-Duchi PNAS Sec. 5.1, Duchi-Ruan Sec. 2.1) are marked KNOWN."
+}

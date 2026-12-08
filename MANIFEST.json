@@ -1,6 +1,6 @@
 {
   "repository": "omar7550/ml-optimization-frontiers",
-  "module_count": 110,
+  "module_count": 111,
   "modules": [
     {
       "folder": "3block-admm-exact-convergence-frontier",
@@ -770,6 +770,14 @@
       "folder": "sra-pams2016-s-divergence-hilbertianity",
       "previous_repo": "omar7550/sra-pams2016-s-divergence-hilbertianity",
       "imported_commit": "d381571bad787d257cba8aae9cfb42fbb1844836",
+      "file_count": 6,
+      "has_verify_sh": true,
+      "has_checksums": false
+    },
+    {
+      "folder": "stochastic-proximal-point-aprox-exact-pep-frontiers",
+      "previous_repo": "omar7550/3block-admm-exact-convergence-frontier",
+      "imported_commit": "ec6e8ee092d953ee9b4012c14402cf9e800048e7",
       "file_count": 6,
       "has_verify_sh": true,
       "has_checksums": false
